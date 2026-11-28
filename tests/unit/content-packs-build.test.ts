@@ -86,6 +86,24 @@ describe("sentences of a pack", () => {
     expect(built.errors.map((item) => item.text).join()).toMatch(/«minou» means what «chat» means/);
   });
 
+  it("refuses an option, the builder's too, that is a form of another word with the answer's concept", () => {
+    const list = words("fr", [
+      "ne\tadv\t\t\tنه\tne: منفی\tfunction\tno_card:1",
+      "te\tpron\t\t\tتو را\tte: تو را\tfunction\tno_card:1",
+      "le\tdet\t\t\tحرف تعریف\tle: حرف تعریف\tfunction\tno_card:1",
+      "pas\tadv\t\t\tنه\tpas: منفی\tfunction\tno_card:1",
+      "du\tdet\t\t\tاز\tdu: از\tfunction\tno_card:1",
+      "chien\tnoun\tm\t\tسگ\tسگ\tanimals",
+      "approcher\tverb\t\t\tنزدیک شدن\tنزدیک شدن\tspace",
+      "s'approcher\tverb\t\t\tنزدیک رفتن\tنزدیک شدن\tspace",
+    ]);
+    const build = (line: string) => buildSentences(analyzerOf("fr", list), [{ file: "s.txt", text: line }], "A1", new Set(list));
+    // «approches» is a form of «approcher», which shares the concept of «s'approcher».
+    expect(build("# s'approcher\nNe t'[approche] pas du chien. | به سگ نزدیک نشو.").errors.map((item) => item.text).join()).toMatch(/means what «s'approcher» means/);
+    // The import's forms of a reflexive verb keep its pronoun, so «approches» is not one of «s'approcher».
+    expect(build("# approcher\nLe chien [approche]. | سگ نزدیک می‌شود.").errors.map((item) => item.text).join()).not.toMatch(/means what/);
+  });
+
   it("never offers a French option that the word before the gap rules out by its form (ma amie, cet chat)", () => {
     const list = words("fr", [
       "ma\tdet\t\t\tمال من\tma: صفت ملکی\tfunction\tno_card:1",
@@ -611,6 +629,17 @@ describe("answers of a unit", () => {
     const answer = built.units[0].answer as { transforms: { accepted_outputs: string[] }[]; translations: { accepted_outputs: string[] }[] };
     expect(answer.transforms[0].accepted_outputs).toEqual(["Elle est grande."]);
     expect(answer.translations[0].accepted_outputs).toEqual(["Elle est grande."]);
+  });
+
+  it("refuses a «;» inside an answer and an answer written twice, as the import does", () => {
+    const analyzer = analyzerOf("fr", pack.words);
+    const unit = (lines: string[]) =>
+      buildGrammar(analyzer, [{ file: "u.txt", text: ["code: fr-a1-x", "title: عنوان", "scope: être", "rule: قاعده", "mistake: اشتباه", "lesson:", "درس", ...lines].join("\n") }], "A1").errors.map((item) => item.text);
+    // Answers are split at «;», so «Il est grand ; elle est petite.» becomes two answers, the second without its capital.
+    expect(unit(["translations:", "او بزرگ است؛ او کوچک است. => Il est grand ; elle est petite."]).join()).toMatch(/answers are split at «;»/);
+    expect(unit(["translations:", "او بزرگ است. => Il est grand. ; Il est grand."]).join()).toMatch(/the same answer is written twice/);
+    expect(unit(["transforms:", "Il est grand. => Elle est grande. ; Elle est grande. | جمله را با elle بنویس."]).join()).toMatch(/the same answer is written twice/);
+    expect(unit(["translations:", "او بزرگ است. => Il est grand. ; Elle est grande."])).toEqual([]);
   });
 });
 

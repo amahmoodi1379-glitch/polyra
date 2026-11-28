@@ -47,6 +47,11 @@ export type GrammarUnitSource = {
 type Note = { file: string; line: number; text: string };
 export type BuiltGrammar = { units: GrammarUnitSource[]; errors: Note[]; notes: Note[]; exceptions: { code: string; surface: string }[] };
 
+/** Answers are split at «;», so one that holds «;» («Il pleut ; par conséquent, …») turns into two half answers. */
+const startsSmall = (answer: string) => /^\p{Ll}/u.test(answer.trim());
+const repeats = (answers: string[]) => new Set(answers.map((answer) => answer.replace(/\s+/gu, " ").trim().toLowerCase())).size !== answers.length;
+const SPLIT_ANSWER = "an answer starts with a small letter: answers are split at «;», so write a «;» inside an answer as a comma";
+
 const SECTIONS = ["lesson", "table", "sets", "examples", "targets", "transforms", "translations"] as const;
 type Section = (typeof SECTIONS)[number];
 const HEADER_KEYS = ["code", "title", "scope", "can_do", "rule", "mistake", "tables"];
@@ -166,6 +171,8 @@ export function buildGrammar(analyzer: Analyzer, files: { file: string; text: st
         continue;
       }
       const checked = sentence(source, "—", item.line);
+      if (listOf(outputs, ";").some(startsSmall)) say(item.line, SPLIT_ANSWER);
+      if (repeats(listOf(outputs, ";"))) say(item.line, "the same answer is written twice: the import refuses the transform");
       const results = listOf(outputs, ";").map((result) => sentence(result, "—", item.line));
       if (!checked) continue;
       // The texts as learners see them: a {code} mark only tells the analyzer which word it is.
@@ -180,6 +187,8 @@ export function buildGrammar(analyzer: Analyzer, files: { file: string; text: st
         say(item.line, "a translation is «Persian sentence => right answer ; other right answer»");
         continue;
       }
+      if (results.some(startsSmall)) say(item.line, SPLIT_ANSWER);
+      if (repeats(results)) say(item.line, "the same answer is written twice: the import refuses the translation");
       const built = results.map((result) => sentence(result, prompt, item.line));
       if (built.some((result) => !result)) continue;
       translations.push({ prompt_fa: prompt, accepted_outputs: built.map((result) => result!.core.text), tokens: built[0]!.core.tokens });

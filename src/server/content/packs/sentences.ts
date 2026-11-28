@@ -159,15 +159,24 @@ export function buildSentences(analyzer: Analyzer, files: { file: string; text: 
         continue;
       }
       const target_ = target!;
-      const sameMeaning = given.filter((item) =>
-        (byLemma.get(fold(item)) ?? []).some(
+      // The import looks every option up by its forms too: «approches» is also a form of «approcher», which
+      // has the concept of «s'approcher», so even an option the builder made can be refused.
+      const sameMeaning = distractors.filter((item) =>
+        [
+          ...(byLemma.get(fold(item)) ?? []),
+          // The import's forms of a reflexive verb hold its pronoun, so «approches» is not one of «s'approcher».
+          ...analyzer.morph
+            .candidates(item)
+            .map((candidate) => candidate.word)
+            .filter((word) => !/^(se |s'|sich )/u.test(word.word.lemma)),
+        ].some(
           (other) =>
             other !== target_ &&
             ((target_.word.concept_fa && other.word.concept_fa === target_.word.concept_fa) || (tidyMeaning(target_.word.meaning_fa) !== "" && tidyMeaning(other.word.meaning_fa) === tidyMeaning(target_.word.meaning_fa))),
         ),
       );
       if (sameMeaning.length > 0) {
-        out.errors.push({ ...at, text: `the wrong option «${sameMeaning.join("», «")}» means what «${target_.word.lemma}» means, so the import refuses it: write another` });
+        out.errors.push({ ...at, text: `the wrong option «${sameMeaning.join("», «")}» means what «${target_.word.lemma}» means, so the import refuses it: write ${given.length ? "another" : "d: with three other wrong options"}` });
         continue;
       }
       out.lines.push({ ...at, target, text: analysis.text, tokens: analysis.tokens.map((token) => ({ surface: token.surface, code: token.code, inGap: token.inGap !== null })) });
