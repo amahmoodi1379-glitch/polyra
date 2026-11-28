@@ -195,7 +195,8 @@ translations:
 - `transforms`: «source => output ; other right output | Persian instruction». `translations`: «Persian
   sentence => right answer ; other right answer». Eight translations per unit (`prompt.grammar_counts`, PRD §8b.7),
   each with **every** right answer a learner may type, since a typed answer must match one: nous and on, both
-  genders where the Persian does not say, the question forms, the other right German word orders.
+  genders where the Persian does not say, the question forms, the other right German word orders. Every « ; »
+  starts another answer, so a sentence with a « ; » inside is written with a comma, and no answer is written twice.
 - Every item of a unit loads once, with the unit. The exception: short translations added to the file of a unit a
   server has already loaded come in on their own at its next start (P-TR); a translation the unit's first load
   brought and a teacher deleted or changed is never brought back.
