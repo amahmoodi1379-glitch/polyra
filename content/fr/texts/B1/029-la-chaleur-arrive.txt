@@ -18,7 +18,7 @@ sentences:
 - « De toute façon, à 40 degrés, on fait des erreurs, et sur un toit, c'est dangereux. » | «در هر حال، در ۴۰ درجه آدم اشتباه می‌کند و روی بام این خطرناک است.» | tts: « De toute façon, à quarante degrés, on fait des erreurs, et sur un toit, c'est dangereux. »
 - Les facteurs, eux, commenceront leur travail plus tôt, vers 7 heures. | نامه‌رسان‌ها هم کارشان را زودتر، حدود ساعت ۷، شروع می‌کنند. | tts: Les facteurs, eux, commenceront leur travail plus tôt, vers sept heures.
 - En cas de problème, il faut appeler le 15. | در صورت بروز مشکل باید با شمارهٔ ۱۵ تماس گرفت. | tts: En cas de problème, il faut appeler le quinze.
-- Selon la météo, ce ne sera sans doute pas la dernière chaleur de l'été. | به گفتهٔ هواشناسی، این احتمالاً آخرین موج گرمای تابستان نخواهد بود.
+- Selon la météo, il y aura sans doute d'autres jours de grande chaleur cet été. | به گفتهٔ هواشناسی، احتمالاً این تابستان روزهای خیلی گرم دیگری هم در پیش است.
 reading A:
 {"type":"mcq","prompt":"De quoi parle surtout cet article ?","prompt_fa":"این خبر بیشتر دربارهٔ چیست؟","options":["Les nouveaux horaires des bibliothèques de Lyon.","Une forte chaleur et les conseils pour se protéger.","Un nouveau numéro pour appeler un taxi.","Les vacances d'été des facteurs."],"correct":1,"explanation_fa":"خبر می‌گوید «La chaleur arrive» و بعد توصیه‌هایی برای سالمندان و کسانی که بیرون کار می‌کنند می‌دهد."}
 {"type":"tf","prompt":"La chaleur va durer au moins cinq jours.","prompt_fa":"گرما دست‌کم پنج روز طول می‌کشد.","correct":true,"explanation_fa":"خبر می‌گوید: «Les températures devraient rester très hautes pendant au moins cinq jours»."}
@@ -37,4 +37,4 @@ listening B:
 {"type":"mcq","prompt":"Où travaille Ali ?","prompt_fa":"علی کجا کار می‌کند؟","options":["Dans une bibliothèque.","À l'hôpital de Lyon.","À la poste.","Sur les toits de Lyon."],"correct":3,"explanation_fa":"می‌شنویم: «Ali, qui travaille sur les toits de Lyon depuis quinze ans»."}
 {"type":"num","prompt":"Quel numéro faut-il appeler en cas de problème ?","prompt_fa":"در صورت مشکل باید به چه شماره‌ای زنگ زد؟","answer":"15","accepted":["15","quinze","le 15","le quinze"],"explanation_fa":"می‌شنویم: «En cas de problème, il faut appeler le 15.»"}
 {"type":"tf","prompt":"Le docteur Rousseau travaille à l'hôpital de Lyon.","prompt_fa":"دکتر روسو در بیمارستان لیون کار می‌کند.","correct":true,"explanation_fa":"می‌شنویم: «le docteur Marc Rousseau, de l'hôpital de Lyon»."}
-{"type":"tf","prompt":"Selon la météo, il ne fera plus chaud cet été.","prompt_fa":"طبق پیش‌بینی هواشناسی، تابستان امسال دیگر هوا گرم نمی‌شود.","correct":false,"explanation_fa":"می‌شنویم: «ce ne sera sans doute pas la dernière chaleur de l'été»."}
+{"type":"tf","prompt":"Selon la météo, il ne fera plus chaud cet été.","prompt_fa":"طبق پیش‌بینی هواشناسی، تابستان امسال دیگر هوا گرم نمی‌شود.","correct":false,"explanation_fa":"می‌شنویم: «il y aura sans doute d'autres jours de grande chaleur cet été»."}

@@ -37,7 +37,7 @@ reading B:
 {"type":"cloze","prompt":"Complétez la phrase de la pharmacienne.","prompt_fa":"جملهٔ داروساز را کامل کنید.","text_with_gaps":"C'est vrai, vous avez mauvaise {{1}}. Vous pouvez rester chez vous quelques {{2}} ?","bank":["mine","jours","voix","nez"],"answers":["mine","jours"],"explanation_fa":"داروساز می‌گوید: «vous avez mauvaise mine. Vous pouvez rester chez vous quelques jours ?»"}
 listening A:
 {"type":"num","prompt":"Combien de tasses de café le client boit-il par jour ?","prompt_fa":"مشتری روزی چند فنجان قهوه می‌خورد؟","answer":"6","accepted":["6","six"],"explanation_fa":"مشتری می‌گوید: «Six, je crois.»"}
-{"type":"mcq","prompt":"Que conseille la pharmacienne à la place du café ?","prompt_fa":"داروساز به جای قهوه چه توصیه می‌کند؟","options":["Un thé très fort.","Un verre de lait chaud.","Un jus d'orange froid.","De l'eau chaude avec du miel."],"correct":3,"explanation_fa":"داروساز می‌گوید: «Buvez plutôt de l'eau chaude avec du miel et du citron.»"}
+{"type":"mcq","prompt":"Que propose la pharmacienne à la place du café ?","prompt_fa":"داروساز به جای قهوه چه توصیه می‌کند؟","options":["Un thé très fort.","Un verre de lait chaud.","Un jus d'orange froid.","De l'eau chaude avec du miel."],"correct":3,"explanation_fa":"داروساز می‌گوید: «Buvez plutôt de l'eau chaude avec du miel et du citron.»"}
 {"type":"tf","prompt":"Le client tousse surtout la nuit.","prompt_fa":"مشتری بیشتر شب‌ها سرفه می‌کند.","correct":true,"explanation_fa":"مشتری می‌گوید: «je tousse beaucoup, surtout la nuit»."}
 {"type":"tf","prompt":"Le client a de la fièvre.","prompt_fa":"مشتری تب دارد.","correct":false,"explanation_fa":"وقتی داروساز دربارهٔ تب می‌پرسد، مشتری می‌گوید: «Non, je ne crois pas.»"}
 listening B:

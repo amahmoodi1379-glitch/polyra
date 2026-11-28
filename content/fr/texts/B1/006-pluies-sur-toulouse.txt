@@ -17,7 +17,7 @@ sentences:
 - Certaines écoles ont quand même fermé à midi, et les parents sont venus chercher leurs enfants. | با این حال بعضی مدرسه‌ها ظهر تعطیل کردند و پدر و مادرها آمدند دنبال بچه‌هایشان.
 - Heureusement, personne ne s'est blessé. | خوشبختانه کسی آسیب ندید.
 - La mairie demande aux habitants de prendre au sérieux les messages de la météo et de ne pas prendre la voiture pendant les orages. | شهرداری از اهالی می‌خواهد هشدارهای هواشناسی را جدی بگیرند و موقع طوفان با ماشین بیرون نروند.
-- Selon la météo, la pluie va revenir jeudi soir, mais elle sera moins forte. | به گفتهٔ هواشناسی، پنجشنبه شب باز باران می‌آید، ولی کمتر شدید است.
+- Selon la météo, la pluie va revenir jeudi soir, mais elle sera moins forte. | به گفتهٔ هواشناسی، پنجشنبه شب باز باران می‌آید، ولی شدتش کمتر خواهد بود.
 - Toutes les écoles seront ouvertes jeudi. | پنجشنبه همهٔ مدرسه‌ها باز خواهند بود.
 reading A:
 {"type":"mcq","prompt":"De quoi parle cette nouvelle ?","prompt_fa":"این خبر دربارهٔ چیست؟","options":["D'un accident grave sur une route de Toulouse.","Des nouvelles écoles du centre de Toulouse.","D'une nuit de pluie très forte et de ses problèmes.","Du travail de nuit des chauffeurs de bus."],"correct":2,"explanation_fa":"خبر با این جمله شروع می‌شود: «De très fortes pluies sont tombées sur Toulouse» و بعد از خیابان‌های زیر آب و اتوبوس‌های دیرکرده می‌گوید."}
@@ -31,7 +31,7 @@ reading B:
 listening A:
 {"type":"num","prompt":"Les pompiers sont allés dans combien de maisons et de garages ?","prompt_fa":"آتش‌نشان‌ها به چند خانه و پارکینگ رفتند؟","answer":"150","accepted":["150","cent cinquante"],"explanation_fa":"می‌شنویم: «ils sont allés dans 150 maisons et garages pour sortir l'eau»."}
 {"type":"mcq","prompt":"Où l'homme de 70 ans a-t-il attendu les pompiers ?","prompt_fa":"مرد ۷۰ ساله کجا منتظر آتش‌نشان‌ها ماند؟","options":["Dans un café du centre.","Au milieu d'un pont.","Devant l'école de son fils.","Sur le toit de sa voiture."],"correct":3,"explanation_fa":"می‌شنویم: «Il a attendu les pompiers pendant deux heures, sur le toit de sa voiture.»"}
-{"type":"tf","prompt":"La pluie de jeudi soir sera moins forte.","prompt_fa":"باران پنجشنبه شب کمتر شدید خواهد بود.","correct":true,"explanation_fa":"می‌شنویم: «la pluie va revenir jeudi soir, mais elle sera moins forte»."}
+{"type":"tf","prompt":"La pluie de jeudi soir sera moins forte.","prompt_fa":"باران پنجشنبه شب شدت کمتری خواهد داشت.","correct":true,"explanation_fa":"می‌شنویم: «la pluie va revenir jeudi soir, mais elle sera moins forte»."}
 {"type":"tf","prompt":"Julie est fâchée contre les professeurs.","prompt_fa":"ژولی از دست معلم‌ها عصبانی است.","correct":false,"explanation_fa":"ژولی می‌گوید: «les professeurs ont été très gentils»."}
 listening B:
 {"type":"mcq","prompt":"À quelle heure le fils de Julie est-il arrivé à l'école ?","prompt_fa":"پسر ژولی ساعت چند به مدرسه رسید؟","options":["À 8 heures.","À 9 heures.","À 10 heures.","À midi."],"correct":2,"explanation_fa":"ژولی می‌گوید: «Mon fils est arrivé à l'école à 10 heures au lieu de 8 heures»."}

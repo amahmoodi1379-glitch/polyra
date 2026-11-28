@@ -26,7 +26,7 @@ A: Ah, très bien. Alors je prends le blanc : la couleur, ce n'est pas le plus i
 B: Très bien. Vous avez gardé votre ticket de caisse ? | بسیار خب. رسید خریدتان را نگه داشته‌اید؟
 A: Le voici. Je garde toujours tout, on ne sait jamais ! | بفرمایید. من همیشه همه‌چیز را نگه می‌دارم، آدم چه می‌داند!
 B: Parfait. Revenez vers midi, votre nouveau téléphone sera prêt. | عالی. حدود ظهر برگردید، گوشی جدیدتان آماده است.
-A: Merci beaucoup, Monsieur, vous me sauvez la journée ! | خیلی ممنون آقا، روزم را نجات دادید!
+A: Merci beaucoup, Monsieur, vous me sauvez la vie ! | خیلی ممنون آقا، نجاتم دادید!
 reading A:
 {"type":"mcq","prompt":"Quel est le problème du téléphone ?","prompt_fa":"مشکل گوشی چیست؟","options":["Son écran est cassé depuis hier soir.","Il est tombé dans l'eau ce matin.","Il ne s'allume plus depuis le matin.","Il ne garde plus les photos."],"correct":2,"explanation_fa":"مشتری می‌گوید: «Depuis ce matin, il ne s'allume plus.»"}
 {"type":"tf","prompt":"La cliente doit payer pour réparer son téléphone.","prompt_fa":"مشتری باید برای تعمیر گوشی‌اش پول بدهد.","correct":false,"explanation_fa":"فروشنده می‌گوید: «on le répare, et ça ne vous coûte rien»."}

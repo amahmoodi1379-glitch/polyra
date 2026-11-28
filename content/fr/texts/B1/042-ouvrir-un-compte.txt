@@ -22,7 +22,7 @@ A: D'habitude, 2 euros par mois, mais c'est gratuit la première année pour les
 B: Et je peux retirer de l'argent dans tous les distributeurs ? | می‌توانم از همهٔ دستگاه‌های خودپرداز پول بگیرم؟
 A: Oui, mais pas plus de 500 euros par semaine. Et à l'étranger, vous paierez un euro à chaque fois. | بله، ولی نه بیشتر از هفته‌ای ۵۰۰ یورو. در خارج از کشور هم هر بار یک یورو می‌پردازید. | tts: Oui, mais pas plus de cinq cents euros par semaine. Et à l'étranger, vous paierez un euro à chaque fois.
 A: Bon, signez ici. Je vous donne aussi une liste des papiers, pour que vous n'oubliiez rien demain. | خب، اینجا را امضا کنید. یک فهرست از مدارک هم به شما می‌دهم تا فردا چیزی را فراموش نکنید.
-B: Merci, Madame. En France, les papiers, c'est vraiment mon angoisse ! | ممنون خانم. در فرانسه کاغذبازی واقعاً کابوس من است!
+B: Merci, Madame. En France, les papiers, c'est vraiment l'angoisse ! | ممنون خانم. در فرانسه کاغذبازی واقعاً کابوس من است!
 A: Vous n'êtes pas le seul ! Bienvenue en France ! | فقط شما نیستید! به فرانسه خوش آمدید!
 reading A:
 {"type":"mcq","prompt":"Pourquoi Arash veut-il ouvrir un compte ?","prompt_fa":"آرش چرا می‌خواهد حساب باز کند؟","options":["Pour acheter un appartement.","Pour recevoir son salaire de l'hôtel.","Pour payer ses études en France.","Pour envoyer de l'argent en Iran."],"correct":1,"explanation_fa":"آرش می‌گوید: «mon patron a besoin d'un compte pour me verser mon salaire»."}
@@ -42,4 +42,4 @@ listening B:
 {"type":"mcq","prompt":"Que doit faire Arash pour voir son argent sur son téléphone ?","prompt_fa":"آرش برای دیدن پولش روی گوشی چه کار باید بکند؟","options":["Appeler la banque chaque mois.","Télécharger l'application de la banque.","Aller à un distributeur.","Envoyer un message à Madame Laurent."],"correct":1,"explanation_fa":"خانم لوران می‌گوید: «Vous téléchargez notre application et vous choisissez un mot de passe.»"}
 {"type":"mcq","prompt":"Depuis combien de temps Arash habite-t-il dans son appartement ?","prompt_fa":"آرش چند وقت است که در آپارتمانش زندگی می‌کند؟","options":["Depuis deux ans.","Depuis un mois.","Depuis dix jours.","Depuis une semaine."],"correct":2,"explanation_fa":"آرش می‌گوید: «j'habite dans cet appartement depuis dix jours seulement»."}
 {"type":"tf","prompt":"Madame Laurent donne à Arash une liste des papiers.","prompt_fa":"خانم لوران فهرست مدارک را به آرش می‌دهد.","correct":true,"explanation_fa":"خانم لوران می‌گوید: «Je vous donne aussi une liste des papiers»."}
-{"type":"tf","prompt":"Pour Arash, les papiers en France, c'est facile.","prompt_fa":"از نظر آرش، کارهای اداری در فرانسه آسان است.","correct":false,"explanation_fa":"آرش می‌گوید: «En France, les papiers, c'est vraiment mon angoisse !»"}
+{"type":"tf","prompt":"Pour Arash, les papiers en France, c'est facile.","prompt_fa":"از نظر آرش، کارهای اداری در فرانسه آسان است.","correct":false,"explanation_fa":"آرش می‌گوید: «En France, les papiers, c'est vraiment l'angoisse !»"}
