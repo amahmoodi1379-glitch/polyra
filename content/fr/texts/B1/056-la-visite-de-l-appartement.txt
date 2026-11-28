@@ -14,7 +14,7 @@ A: 750 euros, plus 60 euros par mois pour l'eau et le chauffage. | ۷۵۰ یور
 B: Et qu'est-ce qu'il faut payer en entrant ? | موقع اسباب‌کشی چه چیزهایی باید پرداخت؟
 A: Le premier mois de loyer, un autre mois à l'avance, et 400 euros pour l'agence. | اجارهٔ ماه اول، یک ماه دیگر پیش‌پیش، و ۴۰۰ یورو برای بنگاه. | tts: Le premier mois de loyer, un autre mois à l'avance, et quatre cents euros pour l'agence.
 B: Et le quartier, il est comment ? Il y a des magasins ? | محله چطور است؟ مغازه دارد؟
-A: Il y a une boulangerie en bas, un supermarché à deux minutes, et le métro est au bout de la rue. | پایین یک نانوایی هست، یک سوپرمارکت در دو دقیقه‌ای، و مترو هم سر خیابان است.
+A: Il y a une boulangerie en bas, un supermarché à deux minutes, et le métro est au bout de la rue. | پایین یک نانوایی هست، یک سوپرمارکت دو دقیقه آن‌طرف‌تر، و مترو هم سر خیابان است.
 A: C'est un quartier familial, avec une école et un grand parc. | محلهٔ خانوادگی است، با یک مدرسه و یک پارک بزرگ.
 B: Et les voisins ? Je ne voudrais pas vivre à côté de gens qui font la fête toute la nuit. | همسایه‌ها چطور؟ نمی‌خواهم کنار کسانی زندگی کنم که تمام شب مهمانی می‌گیرند.
 A: En dessous, c'est un vieux couple très discret. Au-dessus, une jeune femme joue du piano, mais jamais après 20 heures. | طبقهٔ پایین یک زن و شوهر مسن خیلی بی‌سروصدا هستند. طبقهٔ بالا یک خانم جوان پیانو می‌زند، ولی هیچ‌وقت بعد از ساعت هشت شب. | tts: En dessous, c'est un vieux couple très discret. Au-dessus, une jeune femme joue du piano, mais jamais après vingt heures.
@@ -24,7 +24,7 @@ A: Vous pouvez, mais je dois être honnête avec vous : trois autres personnes v
 A: Le propriétaire choisira le premier dossier complet. | صاحب‌خانه اولین پروندهٔ کامل را انتخاب می‌کند.
 B: Qu'est-ce qu'il faut mettre dans le dossier ? | در پرونده چه باید گذاشت؟
 A: Votre carte d'identité, votre contrat de travail et la preuve de vos trois derniers salaires. | کارت شناسایی، قرارداد کار و مدرک سه حقوق آخرتان.
-B: J'ai tout dans mon téléphone. Je vous envoie tout ça dès que je rentrerai chez moi. | همه را توی گوشی‌ام دارم. به محض این‌که به خانه برسم، همه را برایتان می‌فرستم.
+B: J'ai tout dans mon téléphone. Je vous enverrai tout ça dès que je rentrerai chez moi. | همه را توی گوشی‌ام دارم. به محض این‌که به خانه برسم، همه را برایتان می‌فرستم.
 A: Très bien. Si votre dossier arrive avant demain midi, vous avez de bonnes chances ! | خیلی خب. اگر پرونده‌تان تا فردا ظهر برسد، شانس خوبی دارید!
 reading A:
 {"type":"mcq","prompt":"Que fait Monsieur Rousseau ?","prompt_fa":"آقای روسو چه کار می‌کند؟","options":["Il vend son appartement.","Il visite un appartement à louer.","Il cherche un travail à l'agence.","Il rend visite à ses voisins."],"correct":1,"explanation_fa":"خانم ژیرار از بنگاه آپارتمان را نشان می‌دهد و آقای روسو دربارهٔ «le loyer» می‌پرسد."}
@@ -42,6 +42,6 @@ listening A:
 {"type":"tf","prompt":"Monsieur Rousseau travaille souvent la nuit.","prompt_fa":"آقای روسو اغلب شب‌ها کار می‌کند.","correct":true,"explanation_fa":"آقای روسو می‌گوید: «je travaille souvent la nuit»."}
 listening B:
 {"type":"mcq","prompt":"Quel dossier le propriétaire va-t-il choisir ?","prompt_fa":"صاحب‌خانه کدام پرونده را انتخاب می‌کند؟","options":["Le dossier de la personne la plus riche.","Le premier dossier complet.","Le dossier de Monsieur Rousseau.","Le dernier dossier arrivé."],"correct":1,"explanation_fa":"خانم ژیرار می‌گوید: «Le propriétaire choisira le premier dossier complet.»"}
-{"type":"mcq","prompt":"Quand Monsieur Rousseau va-t-il envoyer ses papiers ?","prompt_fa":"آقای روسو کی مدارکش را می‌فرستد؟","options":["Demain midi.","Dans une semaine.","Tout de suite, à l'agence.","Quand il rentrera chez lui."],"correct":3,"explanation_fa":"آقای روسو می‌گوید: «Je vous envoie tout ça dès que je rentrerai chez moi.»"}
+{"type":"mcq","prompt":"Quand Monsieur Rousseau va-t-il envoyer ses papiers ?","prompt_fa":"آقای روسو کی مدارکش را می‌فرستد؟","options":["Demain midi.","Dans une semaine.","Tout de suite, à l'agence.","Quand il rentrera chez lui."],"correct":3,"explanation_fa":"آقای روسو می‌گوید: «Je vous enverrai tout ça dès que je rentrerai chez moi.»"}
 {"type":"tf","prompt":"Au-dessus de l'appartement, il y a un vieux couple.","prompt_fa":"طبقهٔ بالای آپارتمان یک زن و شوهر مسن زندگی می‌کنند.","correct":false,"explanation_fa":"خانم ژیرار می‌گوید: «En dessous, c'est un vieux couple» و «Au-dessus, une jeune femme joue du piano»."}
 {"type":"tf","prompt":"Le quartier a une école et un grand parc.","prompt_fa":"محله یک مدرسه و یک پارک بزرگ دارد.","correct":true,"explanation_fa":"خانم ژیرار می‌گوید: «C'est un quartier familial, avec une école et un grand parc.»"}

@@ -8,7 +8,7 @@ why: avoir envie با de و مصدر می‌آید: j'ai envie de jouer.
 why: ضمیر leur («به آن‌ها») هیچ‌وقت s نمی‌گیرد: je vais leur parler.
 
 units: fr-b1-cause, fr-a1-passe-compose-avoir
-text: Ce matin, je suis arrivée en retard au bureau à cause de la neige. Heureusement, grâce {{de|à}} Paul, je n'ai rien {{manquée|manqué}}{manquer-2} : il m'a tout expliqué après la réunion.
+text: Ce matin, je suis arrivée{arriver} en retard au bureau à cause de la neige. Heureusement, grâce {{de|à}} Paul, je n'ai rien {{manquée|manqué}}{manquer-2} : il m'a tout expliqué après la réunion.
 fa: امروز صبح به خاطر برف دیر به دفتر رسیدم. خوشبختانه به لطف پل چیزی را از دست ندادم: بعد از جلسه همه‌چیز را برایم توضیح داد.
 why: grâce همیشه با à می‌آید: grâce à Paul.
 why: با avoir اسم مفعول با فاعل جور نمی‌شود: je n'ai rien manqué، حتی وقتی گوینده زن است.
@@ -41,7 +41,7 @@ why: au lieu همیشه با de می‌آید: au lieu de rester.
 why: parapluie مذکر است، پس «ـت» می‌شود ton: ton parapluie.
 
 units: fr-b1-ce-qui-ce-que, fr-a1-adjectifs-accord
-text: Pour ton anniversaire, je ne sais pas {{qu'est-ce|ce}} que je peux t'offrir. Dis-moi ce {{que|dont}} tu as besoin : un livre, un sac, une {{nouveau|nouvelle}} montre ?
+text: Pour ton anniversaire, je ne sais pas {{qu'est-ce|ce}} que je peux t'offrir. Dis-moi ce {{que|dont}} tu as besoin : un livre, un sac, une {{nouveau|nouvelle}} montre{montre} ?
 fa: برای تولدت نمی‌دانم چه چیزی می‌توانم به تو هدیه بدهم. بگو چه چیزی لازم داری: یک کتاب، یک کیف، یک ساعت مچی جدید؟
 why: در سؤال غیرمستقیم qu'est-ce que به ce que تبدیل می‌شود: je ne sais pas ce que…
 why: avoir besoin با de می‌آید، پس «آنچه» اینجا ce dont است: ce dont tu as besoin.

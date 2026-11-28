@@ -12,7 +12,7 @@ fa: سلام توما، ممنون برای پیامت. امروز صبح وقت
 why: message مذکر است، پس «ـت» می‌شود ton، نه ta.
 why: présenter با avoir صرف می‌شود، پس در plus-que-parfait هم avait می‌آید: il avait présenté.
 
-units: fr-a2-tout-tous, fr-b1-conditionnel
+units: fr-a2-tout-tous, fr-b1-conditionnel, fr-b1-conditionnel-usages
 text: Léa, tu travailles {{tout|toute}} la semaine et tu as l'air très fatiguée{fatigué}. À ta place, je {{prenais|prendrais}} quelques jours de vacances. Nous {{allerions|irions}} ensemble à la montagne : ça te ferait du bien !
 fa: لئا، تو تمام هفته کار می‌کنی و خیلی خسته به نظر می‌رسی. من جای تو بودم، چند روز مرخصی می‌گرفتم. با هم به کوهستان می‌رفتیم؛ حالت را خوب می‌کرد!
 why: semaine مؤنث است، پس «تمامِ» می‌شود toute: toute la semaine.
@@ -33,7 +33,7 @@ why: با être اسم مفعول با فاعل جور می‌شود؛ Julie م�
 why: partir در passé composé با être می‌آید، پس در plus-que-parfait هم با être: ils étaient partis.
 
 units: fr-b1-ne-que, fr-a1-passe-compose-etre
-text: Depuis janvier, mon frère ne mange que {{de|des}} légumes. Il dit qu'il se sent mieux, mais il a toujours faim. Hier, il {{a|est}} venu dîner chez nous et il a fini tout le pain !
+text: Depuis janvier, mon frère ne mange que {{de|des}} légumes. Il dit qu'il se sent mieux, mais il a toujours faim. Hier, il {{a|est}} venu dîner{dîner-verb} chez nous et il a fini tout le pain !
 fa: برادرم از ژانویه فقط سبزیجات می‌خورد. می‌گوید حالش بهتر است، ولی همیشه گرسنه است. دیروز برای شام پیش ما آمد و همهٔ نان را تمام کرد!
 why: ne … que منفی نیست و یعنی «فقط»، پس des مثل جملهٔ مثبت می‌ماند: que des légumes.
 why: venir در passé composé با être می‌آید: il est venu.
@@ -51,13 +51,13 @@ why: وقتی بعد از si فعل imparfait است، فعل دیگر condition
 why: آیندهٔ aller بی‌قاعده است و ریشه‌اش ir- است: nous irons.
 
 units: fr-a2-relatif-ou, fr-a2-depuis-il-y-a-pendant
-text: Je n'oublierai jamais le jour {{que|où}} je suis arrivé en France. Je ne connaissais personne et je ne parlais pas bien français. J'ai habité à Lyon {{depuis|pendant}} trois ans, puis j'ai trouvé un travail à Paris.
-fa: هیچ‌وقت روزی را که به فرانسه رسیدم فراموش نمی‌کنم. هیچ‌کس را نمی‌شناختم و فرانسوی را خوب حرف نمی‌زدم. سه سال در لیون زندگی کردم و بعد در پاریس کار پیدا کردم.
+text: Je n'oublierai jamais le jour {{que|où}} je suis arrivé en France. Je ne connaissais personne et je ne parlais pas bien français. J'ai d'abord habité à Lyon, puis j'ai trouvé un travail à Paris, où je vis {{pendant|depuis}} trois ans.
+fa: هیچ‌وقت روزی را که به فرانسه رسیدم فراموش نمی‌کنم. هیچ‌کس را نمی‌شناختم و فرانسوی را خوب حرف نمی‌زدم. اول در لیون زندگی کردم، بعد در پاریس کار پیدا کردم و سه سال است که آنجا زندگی می‌کنم.
 why: بعد از اسم زمان (le jour) «که» می‌شود où، نه que: le jour où.
-why: برای مدتی که در گذشته تمام شده pendant می‌آید؛ depuis برای کاری است که هنوز ادامه دارد.
+why: برای کاری که از گذشته شروع شده و هنوز ادامه دارد، depuis با زمان حال می‌آید؛ pendant برای مدتی است که تمام شده: je vis à Paris depuis trois ans.
 
 units: fr-a1-partitif, fr-b1-plus-que-parfait-recit
-text: Dimanche midi, nous avons laissé le poulet sur la table de la cuisine et nous sommes allés chercher {{de|du}} pain. Quand nous sommes rentrés, le chat {{a|avait}} déjà mangé la moitié du poulet ! Les enfants ont beaucoup ri.
-fa: یکشنبه ظهر مرغ را روی میز آشپزخانه گذاشتیم و رفتیم نان بگیریم. وقتی برگشتیم، گربه نصف مرغ را خورده بود! بچه‌ها خیلی خندیدند.
-why: برای مقداری از یک چیز (نان) du می‌آید، نه de: du pain.
+text: Dimanche midi, nous avons laissé le poulet sur la table de la cuisine et nous sommes allés faire {{de|du}} vélo. Quand nous sommes rentrés, le chat {{a|avait}} déjà mangé la moitié du poulet ! Les enfants ont beaucoup ri.
+fa: یکشنبه ظهر مرغ را روی میز آشپزخانه گذاشتیم و رفتیم دوچرخه‌سواری. وقتی برگشتیم، گربه نصف مرغ را خورده بود! بچه‌ها خیلی خندیدند.
+why: با faire برای ورزش و سرگرمی حرف تعریف بخشی (du، de la) می‌آید و vélo مذکر است: faire du vélo، نه de.
 why: گربه قبل از برگشتنِ ما مرغ را خورده بود؛ برای کاری که پیش از کار دیگری در گذشته تمام شده plus-que-parfait لازم است: avait mangé.

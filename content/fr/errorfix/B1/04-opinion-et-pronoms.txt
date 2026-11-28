@@ -8,7 +8,7 @@ why: heure مؤنث است: une heure.
 why: بعد از je ne pense pas que فعل subjonctif می‌آید: que mon chef soit d'accord.
 
 units: fr-b1-temps, fr-a2-relatif-qui
-text: Dès que tu {{arrives|arriveras}} à Paris la semaine prochaine, nous irons dîner chez mes parents, {{que|qui}} vivent près de la gare. Ils ont très envie de te rencontrer.
+text: Dès que tu {{arrives|arriveras}} à Paris la semaine prochaine, nous irons dîner{dîner-verb} chez mes parents, {{que|qui}} vivent près de la gare. Ils ont très envie de te rencontrer.
 fa: به محض اینکه هفتهٔ بعد به پاریس برسی، برای شام می‌رویم خانهٔ پدر و مادرم که نزدیک ایستگاه قطار زندگی می‌کنند. خیلی دلشان می‌خواهد با تو آشنا شوند.
 why: بعد از dès que برای کاری در آینده، فعل هم آینده می‌شود: dès que tu arriveras.
 why: «که» اینجا فاعل vivent است، پس qui می‌آید، نه que.

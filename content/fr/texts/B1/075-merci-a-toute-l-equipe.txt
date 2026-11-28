@@ -6,7 +6,7 @@ key_words: chirurgien, opération, prendre soin de, gentillesse, plateau
 sentences:
 - Cher docteur Moreau, chères infirmières, chers infirmiers, | دکتر مورو عزیز، پرستاران عزیز،
 - Il y a deux mois, je suis arrivé aux urgences de votre hôpital avec une forte douleur dans la poitrine. | دو ماه پیش با درد شدیدی در قفسهٔ سینه به اورژانس بیمارستان شما رسیدم.
-- Le soir même, j'étais sur votre table d'opération. | همان شب روی تخت عمل شما بودم.
+- La nuit même, j'étais sur votre table d'opération. | همان شب روی تخت عمل شما بودم.
 - Je vous écris aujourd'hui pour vous dire merci, à vous tous. | امروز برایتان می‌نویسم تا از همه‌تان تشکر کنم.
 - Docteur, vous êtes un chirurgien très occupé, mais avant l'opération, vous avez pris le temps de tout m'expliquer, avec patience, à 2 heures du matin. | آقای دکتر، شما جراحی هستید که سرتان خیلی شلوغ است، ولی پیش از عمل، ساعت دو بامداد، با حوصله وقت گذاشتید و همه‌چیز را برایم توضیح دادید. | tts: Docteur, vous êtes un chirurgien très occupé, mais avant l'opération, vous avez pris le temps de tout m'expliquer, avec patience, à deux heures du matin.
 - J'avais très peur, et vos mots m'ont rassuré. | خیلی می‌ترسیدم و حرف‌هایتان خیالم را راحت کرد.
@@ -25,7 +25,7 @@ sentences:
 - Pierre Laurent | پیر لوران
 reading A:
 {"type":"mcq","prompt":"Pourquoi Pierre Laurent écrit-il cette lettre ?","prompt_fa":"پیر لوران چرا این نامه را می‌نویسد؟","options":["Pour se plaindre des repas de l'hôpital.","Pour remercier ceux qui l'ont soigné.","Pour demander un nouveau rendez-vous.","Pour annoncer son départ en Bretagne."],"correct":1,"explanation_fa":"پیر می‌نویسد: «Je vous écris aujourd'hui pour vous dire merci, à vous tous.»"}
-{"type":"tf","prompt":"Pierre a eu son opération le jour où il est arrivé à l'hôpital.","prompt_fa":"پیر همان روزی که به بیمارستان رسید عمل شد.","correct":true,"explanation_fa":"پیر می‌نویسد: «Le soir même, j'étais sur votre table d'opération.»"}
+{"type":"tf","prompt":"Pierre a eu son opération quelques heures après son arrivée à l'hôpital.","prompt_fa":"پیر چند ساعت بعد از رسیدن به بیمارستان عمل شد.","correct":true,"explanation_fa":"پیر می‌نویسد: «La nuit même, j'étais sur votre table d'opération.»"}
 {"type":"tf","prompt":"Avant l'opération, Pierre n'avait pas peur.","prompt_fa":"پیر پیش از عمل نمی‌ترسید.","correct":false,"explanation_fa":"پیر می‌نویسد: «J'avais très peur, et vos mots m'ont rassuré.»"}
 {"type":"find","prompt":"Quelle phrase dit ce que Claire a fait la première nuit ?","prompt_fa":"کدام جمله می‌گوید کلر شب اول چه کار کرد؟","correct_sentence":7,"explanation_fa":"پیر می‌نویسد: «Claire est restée près de moi et m'a tenu la main pendant une heure.»"}
 reading B:

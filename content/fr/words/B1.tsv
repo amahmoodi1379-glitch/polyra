@@ -1374,7 +1374,6 @@ argent	noun	m		نقره	نقره	nature	code:argent-2	sense_of:argent	checked:le
 métal	noun	m	métaux	فلز	فلز	science
 caillou	noun	m	cailloux	سنگریزه	سنگریزه	nature
 rocher	noun	m		صخره	صخره	nature
-poussière	noun	f		غبار (هوا)	غبار (هوا)	weather	code:poussière-2	sense_of:poussière
 boue	noun	f		گل (خاک خیس)	گل (خاک خیس)	nature
 colline	noun	f		تپه	تپه	nature
 vallée	noun	f		دره	دره	nature
@@ -1391,7 +1390,6 @@ tonnerre	noun	m		رعد، تندر	رعد	weather
 inondation	noun	f		سیل	سیل	weather
 tremblement de terre	noun	m	tremblements de terre	زلزله	زلزله	nature
 catastrophe	noun	f		فاجعه، مصیبت (بزرگ)	فاجعه	society
-flamme	noun	f		شعلهٔ آتش	شعلهٔ آتش	nature	code:flamme-2	sense_of:flamme
 
 # animals
 espèce menacée	noun	f	espèces menacées	گونهٔ در خطر انقراض	گونهٔ در خطر انقراض	animals	parts:espèce
@@ -1443,8 +1441,6 @@ saveur	noun	f		طعم، مزه (خوب)	طعم	food
 amer	adj			تلخ	تلخ	food
 cru	adj			خام	خام	food
 cuit	adj			پخته	پخته	food
-frais	adj			تازه (غذا)	تازه (غذا)	food	code:frais-2	sense_of:frais
-plat	noun	m		غذا (یک بشقاب)، خوراک (منو)	غذا (یک بشقاب)	food	code:plat-2	sense_of:plat
 plateau	noun	m	plateaux	سینی	سینی	food
 poêle	noun	f		ماهیتابه	ماهیتابه	food
 micro-ondes	noun	m		مایکروویو	مایکروویو	food	checked:level
@@ -1488,9 +1484,7 @@ champion	noun	m		قهرمان (ورزش)	قهرمان (ورزش)	leisure
 compétition	noun	f		رقابت، مسابقات	رقابت	leisure
 s'entraîner	verb			تمرین کردن (ورزش)	تمرین کردن (ورزش)	leisure
 entraîneur	noun	m		مربی	مربی	leisure
-équipe	noun	f		تیم (ورزشی)	تیم (ورزشی)	leisure	code:équipe-2	sense_of:équipe
 supporter	noun	m		طرفدار (تیم)	طرفدار (تیم)	leisure	code:supporter-n
-course	noun	f		دو (مسابقه)، مسابقهٔ دو	دو (مسابقه)	leisure	code:course-2	sense_of:course
 pêche	noun	f		ماهیگیری	ماهیگیری	leisure	code:pêche-2	sense_of:pêche
 pêcher	verb			ماهی گرفتن	ماهی گرفتن	leisure
 jardinage	noun	m		باغبانی	باغبانی	leisure	checked:level

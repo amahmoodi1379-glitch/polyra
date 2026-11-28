@@ -9,7 +9,7 @@ why: Marie مؤنث است، پس صفت هم مؤنث می‌شود: désolée.
 
 units: fr-b1-possessifs, fr-a1-passe-compose-etre
 text: Nos nouveaux voisins ont deux enfants, comme nous, mais les nôtres sont plus âgés que les {{leur|leurs}}. Hier, leur ballon est tombé dans notre jardin et leur fils {{a|est}} venu sonner : « Bonjour, ce ballon est {{de|à}} moi ! »
-fa: همسایه‌های جدیدمان هم مثل ما دو بچه دارند، ولی بچه‌های ما از بچه‌های آن‌ها بزرگ‌ترند. دیروز توپشان توی حیاط ما افتاد و پسرشان آمد و زنگ زد: «سلام، این توپ مال من است!»
+fa: همسایه‌های جدیدمان هم مثل ما دو بچه دارند، ولی بچه‌های ما از بچه‌های آن‌ها بزرگ‌ترند. دیروز توپشان توی حیاط ما افتاد و پسرشان آمد و زنگ در را زد: «سلام، این توپ مال من است!»
 why: les leurs جمع است و leur هم مثل حرف تعریفش s می‌گیرد: les leurs.
 why: venir در passé composé با être می‌آید: il est venu.
 why: «مالِ کسی بودن» با à ساخته می‌شود، نه de: ce ballon est à moi.
@@ -57,8 +57,8 @@ why: اسم مفعول choisir بدون s است: j'ai choisi.
 why: questions مؤنث جمع است، پس à + lesquelles می‌شود auxquelles.
 
 units: fr-a1-adjectifs-place, fr-b1-y-en-verbes
-text: Mon frère fait de la photo depuis deux ans et il s'y intéresse de plus en plus. Il voulait mon {{vieux|vieil}} appareil : moi, je ne l'utilise plus, mais lui, il {{y|en}} a vraiment besoin. Alors je le lui ai offert pour son anniversaire.
-fa: برادرم دو سال است عکاسی می‌کند و روزبه‌روز بیشتر به آن علاقه پیدا می‌کند. دوربین قدیمی‌ام را می‌خواست: من دیگر از آن استفاده نمی‌کنم، ولی او واقعاً لازمش دارد. برای همین به مناسبت تولدش آن را به او هدیه دادم.
+text: Mon frère fait de la photo depuis deux ans et il s'y intéresse beaucoup. Il voulait mon {{vieux|vieil}} appareil : moi, je ne l'utilise plus, mais lui, il {{y|en}} a vraiment besoin. Alors je le lui ai offert pour son anniversaire.
+fa: برادرم دو سال است عکاسی می‌کند و خیلی به آن علاقه دارد. دوربین قدیمی‌ام را می‌خواست: من دیگر از آن استفاده نمی‌کنم، ولی او واقعاً لازمش دارد. برای همین به مناسبت تولدش آن را به او هدیه دادم.
 why: قبل از اسم مذکری که با صدادار شروع می‌شود، vieux می‌شود vieil: un vieil appareil.
 why: avoir besoin با de می‌آید، پس ضمیرش en است: il en a besoin.
 
@@ -66,5 +66,5 @@ units: fr-b1-comparaison, fr-b1-indefinis, fr-a2-adverbes-ment
 text: Dans mon cours de français du soir, il y a autant {{des|de}} femmes que d'hommes. La plupart {{de|des}} personnes travaillent la journée, alors le professeur parle {{lent|lentement}} et il fait beaucoup de pauses.
 fa: در کلاس شبانهٔ فرانسوی‌ام، تعداد زن‌ها و مردها یکی است. بیشتر آدم‌ها روزها کار می‌کنند، برای همین استاد آهسته حرف می‌زند و زیاد استراحت می‌دهد.
 why: بعد از autant برای اسم de می‌آید، بدون حرف تعریف: autant de femmes.
-why: la plupart با des می‌آید (de + les): la plupart des personnes.
+why: بعد از la plupart اسم با حرف تعریف می‌آید و de + les می‌شود des: la plupart des personnes.
 why: برای توصیف فعل قید لازم است، نه صفت: il parle lentement.

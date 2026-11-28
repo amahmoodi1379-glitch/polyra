@@ -1,7 +1,7 @@
 // Find the mistake, B1, part 6: A1/A2 points and B1 units 28 to 36 (consequence, reported speech, faire + infinitif, passive, pronominal verbs).
 
 units: fr-b1-consequence, fr-a2-indefinis
-text: Samedi, il y avait tellement {{des|de}} monde au marché que nous sommes partis au bout de dix minutes. Comme il faisait très chaud, nous sommes allés boire quelque chose de {{fraîche|frais}} au café.
+text: Samedi, il y avait tellement {{du|de}} monde au marché que nous sommes partis au bout de dix minutes. Comme il faisait très chaud, nous sommes allés boire quelque chose de {{fraîche|frais}} au café.
 fa: شنبه بازار آن‌قدر شلوغ بود که بعد از ده دقیقه رفتیم. چون هوا خیلی گرم بود، رفتیم در کافه یک چیز خنک بنوشیم.
 why: بعد از tellement برای اسم de می‌آید، بدون حرف تعریف: tellement de monde.
 why: بعد از quelque chose de صفت همیشه مذکر مفرد است: quelque chose de frais.
