@@ -1,0 +1,69 @@
+// Find the mistake, B1, part 4: A1/A2 points and B1 units 17 to 24 (opinion, time, aspect, conjunctions, gérondif, après avoir, two pronouns, lequel).
+
+units: fr-b1-subjonctif-opinion, fr-a1-un-une
+text: Je trouve que travailler à la maison {{soit|est}} très pratique : je gagne {{un|une}} heure par jour. Mais je ne pense pas que mon chef {{est|soit}} d'accord avec moi.
+fa: به نظرم کار کردن در خانه خیلی راحت است: روزی یک ساعت وقت برایم می‌ماند. ولی فکر نمی‌کنم رئیسم با من موافق باشد.
+why: بعد از je trouve que (نظر مثبت) فعل indicatif می‌آید، نه subjonctif: travailler à la maison est…
+why: heure مؤنث است: une heure.
+why: بعد از je ne pense pas que فعل subjonctif می‌آید: que mon chef soit d'accord.
+
+units: fr-b1-temps, fr-a2-relatif-qui
+text: Dès que tu {{arrives|arriveras}} à Paris la semaine prochaine, nous irons dîner chez mes parents, {{que|qui}} vivent près de la gare. Ils ont très envie de te rencontrer.
+fa: به محض اینکه هفتهٔ بعد به پاریس برسی، برای شام می‌رویم خانهٔ پدر و مادرم که نزدیک ایستگاه قطار زندگی می‌کنند. خیلی دلشان می‌خواهد با تو آشنا شوند.
+why: بعد از dès que برای کاری در آینده، فعل هم آینده می‌شود: dès que tu arriveras.
+why: «که» اینجا فاعل vivent است، پس qui می‌آید، نه que.
+
+units: fr-b1-aspect, fr-a2-imparfait-usage
+text: Hier soir, j'étais en train {{à|de}} préparer le dîner quand on a sonné à la porte. C'était mon voisin : il {{vient|venait}} de perdre ses clés et il ne {{peut|pouvait}} pas entrer chez lui.
+fa: دیشب داشتم شام درست می‌کردم که زنگ در را زدند. همسایه‌ام بود: تازه کلیدهایش را گم کرده بود و نمی‌توانست وارد خانه‌اش شود.
+why: être en train همیشه با de می‌آید: en train de préparer.
+why: در روایت گذشته، «تازه … کرده بود» با venir در imparfait ساخته می‌شود: il venait de perdre.
+why: برای توصیف حالت در گذشته imparfait لازم است: il ne pouvait pas entrer.
+
+units: fr-b1-subjonctif-conjonctions, fr-a2-pronoms-coi
+text: Avant {{que|de}} partir en vacances, ferme{fermer} bien toutes les fenêtres. Ne t'inquiète pas pour ton chat : je le garderai chez moi jusqu'à ce que tu {{reviens|reviennes}}, et je {{le|lui}} donnerai à manger deux fois par jour.
+fa: قبل از اینکه به تعطیلات بروی، همهٔ پنجره‌ها را خوب ببند. نگران گربه‌ات نباش: تا وقتی برگردی پیش خودم نگهش می‌دارم و روزی دو بار به او غذا می‌دهم.
+why: وقتی فاعل هر دو بخش یکی است، avant de و مصدر می‌آید، نه avant que: avant de partir.
+why: بعد از jusqu'à ce que فعل subjonctif می‌آید؛ revenir مثل venir است: que tu reviennes.
+why: donner à manger با à می‌آید (donner à manger à quelqu'un)، پس ضمیرش lui است، نه le.
+
+units: fr-b1-gerondif, fr-a2-accord-participe
+text: Mon grand-père a 80 ans et il est toujours en bonne santé. Il écoute la radio en{en} {{prendant|prenant}} son petit-déjeuner, puis il marche une heure dans le parc. Il parle aussi trois langues : il les a {{appris|apprises}} en{en} {{lire|lisant}} des journaux étrangers{étranger}.
+fa: پدربزرگم ۸۰ سال دارد و هنوز سالم است. موقع خوردن صبحانه رادیو گوش می‌دهد و بعد یک ساعت در پارک راه می‌رود. به سه زبان هم حرف می‌زند: آن‌ها را با خواندن روزنامه‌های خارجی یاد گرفته است.
+why: شکل -ant از ریشهٔ nous prenons ساخته می‌شود: en prenant.
+why: les (زبان‌ها، مؤنث جمع) قبل از avoir آمده، پس اسم مفعول با آن جور می‌شود: il les a apprises.
+why: بعد از en همیشه شکل -ant می‌آید، نه مصدر: en lisant.
+
+units: fr-b1-infinitif-passe, fr-a1-passe-compose-etre
+text: Après {{avoir|être}} arrivée à l'hôtel, Claire a pris une douche et elle a dormi deux heures. Après avoir {{dîner|dîné}} au restaurant de l'hôtel, elle est {{sorti|sortie}} se promener sur la plage.
+fa: کلر بعد از رسیدن به هتل دوش گرفت و دو ساعت خوابید. بعد از شام خوردن در رستوران هتل، بیرون رفت تا در ساحل قدم بزند.
+why: arriver در گذشته با être می‌آید، پس بعد از après هم être می‌آید: après être arrivée.
+why: بعد از après avoir اسم مفعول می‌آید، نه مصدر: après avoir dîné.
+why: sortir با être می‌آید و اسم مفعولش با Claire جور می‌شود: elle est sortie.
+
+units: fr-b1-doubles-pronoms, fr-a2-accord-participe
+text: Tu as reçu les photos de la fête ? Je te les ai {{envoyé|envoyées}} hier soir. Mes parents voulaient aussi les voir, alors je les {{lui|leur}} ai montrées ce matin.
+fa: عکس‌های مهمانی به دستت رسید؟ دیشب برایت فرستادمشان. پدر و مادرم هم می‌خواستند ببینندشان، برای همین امروز صبح نشانشان دادم.
+why: les (عکس‌ها، مؤنث جمع) قبل از avoir آمده، پس اسم مفعول با آن جور می‌شود: envoyées.
+why: «به آن‌ها» (به پدر و مادرم) جمع است، پس ضمیر دوم leur است: je les leur ai montrées.
+
+units: fr-a1-au-aux, fr-b1-doubles-pronoms, fr-a1-vouloir-pouvoir-devoir
+text: Tu as encore mon livre de cuisine ? Je voudrais faire une tarte {{au|aux}} pommes samedi, alors {{rends-moi-le|rends-le-moi}} avant vendredi, s'il te plaît. Si une recette te plaît, je peux te la {{donne|donner}}.
+fa: هنوز کتاب آشپزی‌ام پیش توست؟ می‌خواهم شنبه تارت سیب درست کنم، پس لطفاً تا قبل از جمعه پسش بده. اگر از دستوری خوشت آمده، می‌توانم آن را به تو بدهم.
+why: pommes جمع است، پس à + les می‌شود aux: une tarte aux pommes.
+why: در امر مثبت، le قبل از moi می‌آید: rends-le-moi.
+why: بعد از pouvoir فعل دوم مصدر است: je peux te la donner.
+
+units: fr-b1-relatif-lequel, fr-a2-relatif-ou, fr-a1-verbes-er
+text: L'entreprise pour {{qui|laquelle}} je travaille va bientôt déménager à Lyon. C'est une bonne nouvelle{nouvelle} pour moi, parce que c'est la ville {{que|où}} je suis né. Mes parents y {{habite|habitent}} encore et je pourrai les voir plus souvent.
+fa: شرکتی که در آن کار می‌کنم به‌زودی به لیون منتقل می‌شود. برای من خبر خوبی است، چون شهری است که در آن به دنیا آمده‌ام. پدر و مادرم هنوز آنجا زندگی می‌کنند و می‌توانم بیشتر ببینمشان.
+why: بعد از حرف اضافه برای چیز (entreprise) qui نمی‌آید؛ entreprise مؤنث مفرد است، پس laquelle: pour laquelle.
+why: برای جا «که» می‌شود où، نه que: la ville où je suis né.
+why: فاعل جمع است (mes parents)، پس فعل هم جمع می‌شود: ils habitent.
+
+units: fr-a1-possessifs-1, fr-b1-relatif-lequel, fr-b1-temps
+text: {{Mon|Ma}} nouvelle chambre est petite, mais j'adore la fenêtre par {{lequel|laquelle}} je vois la mer. Lorsque tu {{viens|viendras}} me voir en juillet, tu comprendras !
+fa: اتاق جدیدم کوچک است، ولی عاشق پنجره‌ای هستم که از آن دریا را می‌بینم. وقتی ژوئیه به دیدنم بیایی، می‌فهمی!
+why: chambre مؤنث است، پس «ـَم» می‌شود ma: ma nouvelle chambre.
+why: fenêtre مؤنث است، پس بعد از par می‌آید laquelle، نه lequel.
+why: بعد از lorsque برای کاری در آینده، فعل هم آینده می‌شود: lorsque tu viendras.

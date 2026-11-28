@@ -1,0 +1,17 @@
+prompt: برنامه‌هایت را برای سال آینده بنویس: چه کاری را شروع می‌کنی، کجا خواهی بود و چه آرزویی داری.
+words: 70-120
+checklist:
+- دست‌کم سه فعل در futur simple
+- یک جمله با quand یا dès que + futur
+- یک جمله با si + présent
+- یک جمله با j'aimerais que + subjonctif یا با faire + مصدر (je ferai réparer…)
+phrases:
+L'année prochaine, je commencerai… | سال آینده … را شروع می‌کنم.
+Dès que j'aurai mon visa, … | به محض اینکه ویزایم را بگیرم…
+Quand je serai à Lyon, … | وقتی در لیون باشم…
+Si tout va bien, … | اگر همه‌چیز خوب پیش برود…
+J'espère que cette année passera vite. | امیدوارم این سال زود بگذرد.
+model:
+L'année prochaine sera une année importante pour moi. En septembre, je commencerai un master de commerce à Lyon. Dès que j'aurai mon visa, je chercherai une chambre près de l'université. Quand je serai là-bas, je parlerai français tous les jours et je ferai enfin des progrès ! Je travaillerai aussi le week-end dans un café pour payer mes études. Avant de partir, je ferai réparer mon vieil ordinateur, parce que j'en aurai besoin pour mes cours. Si tout va bien, mes parents viendront me voir à Noël. J'aimerais que nous visitions ensemble les marchés de Noël d'Alsace.
+model_fa:
+سال آینده سال مهمی برای من خواهد بود. در سپتامبر کارشناسی ارشد بازرگانی را در لیون شروع می‌کنم. به محض اینکه ویزایم را بگیرم، دنبال اتاقی نزدیک دانشگاه می‌گردم. وقتی آنجا باشم، هر روز فرانسوی حرف می‌زنم و بالاخره پیشرفت می‌کنم! آخر هفته‌ها هم در یک کافه کار می‌کنم تا خرج درسم را بدهم. قبل از رفتن، کامپیوتر قدیمی‌ام را می‌دهم تعمیر کنند، چون برای کلاس‌هایم لازمش خواهم داشت. اگر همه‌چیز خوب پیش برود، پدر و مادرم کریسمس به دیدنم می‌آیند. دوست دارم با هم بازارهای کریسمس آلزاس را ببینیم.

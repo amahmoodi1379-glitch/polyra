@@ -1,0 +1,17 @@
+prompt: کار رؤیایی‌ات را توصیف کن: چه کاری بود، کجا و با چه کسانی کار می‌کردی و چه چیزی در آن برایت مهم است.
+words: 60-120
+checklist:
+- دست‌کم سه فعل در conditionnel (je serais، je travaillerais…)
+- یک جمله با ce qui یا ce que (Ce qui me plaît, c'est…)
+- یک جمله با dont
+- یک جمله با j'aimerais que + subjonctif
+phrases:
+Le travail de mes rêves, ce serait… | کار رؤیایی‌ام … است.
+Ce qui me plaît, c'est… | چیزی که از آن خوشم می‌آید … است.
+Je travaillerais surtout dehors. | بیشتر بیرون کار می‌کردم.
+J'aimerais que mon travail soit utile. | دوست دارم کارم مفید باشد.
+Ce dont j'ai besoin, c'est… | چیزی که لازم دارم … است.
+model:
+Le travail de mes rêves ? Je serais guide dans une petite ville de Provence dont je connaîtrais chaque rue. Ce qui me plaît, c'est de rencontrer des gens de tous les pays et de leur raconter l'histoire des lieux. Je travaillerais surtout dehors, et je ne passerais pas mes journées devant un ordinateur. J'aimerais aussi que mon travail soit utile : je voudrais que les touristes comprennent mieux la région et ses habitants. Je n'aurais pas besoin d'un gros salaire. Ce dont j'ai vraiment besoin, c'est d'un travail que j'aime.
+model_fa:
+کار رؤیایی‌ام؟ راهنمای تور در یک شهر کوچک در پرووانس می‌شدم که همهٔ کوچه‌هایش را می‌شناختم. چیزی که از آن خوشم می‌آید این است که با آدم‌هایی از همهٔ کشورها آشنا شوم و تاریخ آن مکان‌ها را برایشان تعریف کنم. بیشتر بیرون کار می‌کردم و روزهایم را جلوی کامپیوتر نمی‌گذراندم. دوست دارم کارم مفید هم باشد: می‌خواهم گردشگرها منطقه و مردمش را بهتر بشناسند. به حقوق زیادی نیاز نداشتم. چیزی که واقعاً لازم دارم، کاری است که دوستش داشته باشم.

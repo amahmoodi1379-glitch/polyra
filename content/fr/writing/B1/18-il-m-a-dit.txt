@@ -1,0 +1,23 @@
+prompt: یکی از دوستانت خبر مهمی به تو داده است. برای دوست دیگری پیام بنویس و تعریف کن او چه گفت و چه پرسید.
+words: 70-120
+checklist:
+- دست‌کم دو نقل قول با il / elle m'a dit que و تغییر زمان (imparfait، plus-que-parfait، conditionnel)
+- یک سؤال غیرمستقیم با il m'a demandé si یا où
+- یک دستور نقل‌شده با il m'a dit de + مصدر
+- یک کلمهٔ زمان مثل la veille یا le lendemain
+phrases:
+Tu ne devineras jamais ce qu'il m'a dit ! | باورت نمی‌شود چه به من گفت!
+Il m'a dit qu'il partirait… | به من گفت که … می‌رود.
+Elle m'a demandé si… | از من پرسید که آیا…
+Il m'a dit de ne rien dire. | به من گفت چیزی نگویم.
+la veille / le lendemain | روز قبلش / فردای آن روز
+model:
+Salut Chloé !
+Tu ne devineras jamais ce que Hugo m'a dit hier ! Il m'a appelée vers dix heures du soir. Il m'a dit qu'il avait reçu une offre de travail à Montréal et qu'il partirait au Canada en{en} septembre ! Il m'a expliqué qu'il avait passé l'entretien la veille, en ligne, et qu'il ne pensait pas réussir. Ensuite, il m'a demandé si je pourrais l'aider à vendre ses meubles. Bien sûr, j'ai dit oui ! Il m'a dit de ne rien dire à personne avant vendredi, parce qu'il voulait d'abord l'annoncer à ses parents. Alors, garde bien le secret !
+Bises,
+Léa
+model_fa:
+سلام کلوئه!
+باورت نمی‌شود دیروز اوگو چه به من گفت! حدود ساعت ده شب به من زنگ زد. گفت که یک پیشنهاد کار در مونترال گرفته و ماه سپتامبر به کانادا می‌رود! توضیح داد که روز قبلش مصاحبه را آنلاین داده بود و فکر نمی‌کرد قبول شود. بعد از من پرسید می‌توانم کمکش کنم وسایل خانه‌اش را بفروشد یا نه. معلوم است که گفتم آره! به من گفت تا جمعه به هیچ‌کس چیزی نگویم، چون می‌خواست اول به پدر و مادرش خبر بدهد. پس خوب رازداری کن!
+می‌بوسمت،
+لئا

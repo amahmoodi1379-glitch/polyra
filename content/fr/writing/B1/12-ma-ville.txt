@@ -1,0 +1,23 @@
+prompt: دوستی فرانسوی به شهر تو می‌آید. برایش ایمیل بنویس، شهرت را توصیف کن و بگو وقتی آمد با هم کجا می‌روید.
+words: 70-120
+checklist:
+- یک جمله با où یا dont برای توصیف یک جا
+- یک جمله با gérondif (en + -ant)
+- یک جمله با quand یا dès que + futur
+- یک توصیه با il faut que + subjonctif
+phrases:
+C'est la plus belle ville de… | زیباترین شهر … است.
+Il y a une grande place où… | یک میدان بزرگ هست که…
+En marchant au bord de la rivière, … | وقتی کنار رودخانه قدم بزنی…
+Quand tu arriveras, je t'emmènerai… | وقتی برسی، تو را به … می‌برم.
+Il faut absolument que tu goûtes… | حتماً باید … را بچشی.
+model:
+Chère Alice,
+Je suis contente que tu viennes à Ispahan en{en} mai ! À mon avis, c'est la plus belle ville d'Iran. Au centre, il y a une immense place où les familles se promènent le soir. Il y a aussi de vieux ponts dont les habitants sont très fiers. En{en} marchant au bord de la rivière le soir, tu entendras des gens qui chantent sous les ponts. Quand tu arriveras, je t'emmènerai au vieux marché pour acheter des épices et des tapis. Il faut absolument que tu goûtes aussi les glaces de la place : elles sont délicieuses !
+À bientôt,
+Shirin
+model_fa:
+آلیس عزیز،
+خیلی خوشحالم که ماه مه به اصفهان می‌آیی! به نظر من، زیباترین شهر ایران است. در مرکز شهر یک میدان خیلی بزرگ هست که خانواده‌ها شب‌ها در آن قدم می‌زنند. چند پل قدیمی هم هست که مردم شهر خیلی به آن‌ها افتخار می‌کنند. اگر شب کنار رودخانه قدم بزنی، صدای آدم‌هایی را می‌شنوی که زیر پل‌ها آواز می‌خوانند. وقتی برسی، تو را به بازار قدیمی می‌برم تا ادویه و فرش بخریم. حتماً باید بستنی‌های میدان را هم بچشی: خیلی خوشمزه‌اند!
+به امید دیدار،
+شیرین

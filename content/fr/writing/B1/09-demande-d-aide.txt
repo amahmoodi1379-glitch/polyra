@@ -1,0 +1,25 @@
+prompt: برای یکی از همکارانت پیام بنویس و برای کاری که باید زود تمامش کنی از او کمک بخواه.
+words: 60-110
+checklist:
+- دست‌کم دو جمله با il faut que + subjonctif
+- یک جمله با pour que + subjonctif
+- یک درخواست مؤدبانه با conditionnel (Tu pourrais… ?)
+- یک تشکر در آخر
+phrases:
+J'ai un petit service à te demander. | یک خواهش کوچک از تو دارم.
+Il faut que je finisse ce dossier avant jeudi. | باید این پرونده را تا پنجشنبه تمام کنم.
+Tu pourrais m'aider à… ? | می‌توانی کمکم کنی که…؟
+… pour que le chef puisse le lire vendredi. | … تا رئیس بتواند جمعه آن را بخواند.
+Je t'apporterai un café pour te remercier. | برای تشکر برایت قهوه می‌آورم.
+model:
+Salut Antoine,
+J'ai un petit service à te demander. Il faut que je finisse le dossier du nouveau projet avant jeudi, mais j'ai encore beaucoup de travail. Tu pourrais m'aider à vérifier les chiffres ? Tu es beaucoup plus rapide que moi avec l'ordinateur. Il faut aussi que quelqu'un lise le texte pour qu'il n'y ait pas de fautes.
+Si tu as une heure demain matin, on pourrait travailler ensemble dans la petite salle de réunion. Je t'apporterai un café et des croissants pour te remercier !
+Merci beaucoup,
+Sophie
+model_fa:
+سلام آنتوان،
+یک خواهش کوچک از تو دارم. باید پروندهٔ پروژهٔ جدید را تا پنجشنبه تمام کنم، ولی هنوز کلی کار دارم. می‌توانی کمکم کنی عددها را بررسی کنم؟ تو با کامپیوتر خیلی از من سریع‌تری. لازم است یک نفر هم متن را بخواند تا غلطی در آن نباشد.
+اگر فردا صبح یک ساعت وقت داری، می‌توانیم با هم در اتاق جلسهٔ کوچک کار کنیم. برای تشکر برایت قهوه و کروسان می‌آورم!
+خیلی ممنون،
+سوفی

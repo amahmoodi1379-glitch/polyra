@@ -1,0 +1,63 @@
+// Find the mistake, B1, part 1: A1/A2 points and the first B1 units (plus-que-parfait, conditionnel, si + imparfait, ne … que).
+
+units: fr-a1-passe-compose-etre, fr-a1-adjectifs-accord
+text: Samedi, nous {{avons|sommes}} allés à la plage avec les enfants. L'eau était {{froid|froide}}, mais ils ont nagé tout l'après-midi. Le soir, nous avons mangé du poisson dans un petit restaurant du port.
+fa: شنبه با بچه‌ها به ساحل رفتیم. آب سرد بود، ولی آن‌ها تمام بعدازظهر شنا کردند. شب در یک رستوران کوچکِ بندر ماهی خوردیم.
+why: aller در passé composé با être می‌آید، نه avoir: nous sommes allés.
+why: eau مؤنث است (l'eau)، پس صفتش هم مؤنث می‌شود: froide.
+
+units: fr-a1-possessifs-1, fr-b1-plus-que-parfait
+text: Bonjour Thomas, merci pour {{ta|ton}} message. Ce matin, quand je suis arrivé à la réunion, le directeur {{était|avait}} déjà présenté le nouveau projet. Tu peux m'appeler cet après-midi pour tout m'expliquer ?
+fa: سلام توما، ممنون برای پیامت. امروز صبح وقتی به جلسه رسیدم، مدیر پروژهٔ جدید را معرفی کرده بود. می‌توانی امروز بعدازظهر به من زنگ بزنی و همه‌چیز را برایم توضیح بدهی؟
+why: message مذکر است، پس «ـت» می‌شود ton، نه ta.
+why: présenter با avoir صرف می‌شود، پس در plus-que-parfait هم avait می‌آید: il avait présenté.
+
+units: fr-a2-tout-tous, fr-b1-conditionnel
+text: Léa, tu travailles {{tout|toute}} la semaine et tu as l'air très fatiguée{fatigué}. À ta place, je {{prenais|prendrais}} quelques jours de vacances. Nous {{allerions|irions}} ensemble à la montagne : ça te ferait du bien !
+fa: لئا، تو تمام هفته کار می‌کنی و خیلی خسته به نظر می‌رسی. من جای تو بودم، چند روز مرخصی می‌گرفتم. با هم به کوهستان می‌رفتیم؛ حالت را خوب می‌کرد!
+why: semaine مؤنث است، پس «تمامِ» می‌شود toute: toute la semaine.
+why: برای کار فرضی («من جای تو بودم…») conditionnel لازم است، نه imparfait: je prendrais.
+why: ریشهٔ conditionnel فعل aller مثل آینده‌اش ir- است: nous irions، نه allerions.
+
+units: fr-b1-si-imparfait, fr-a1-pas-de
+text: Ta nouvelle maison a l'air magnifique ! Si j'{{aurais|avais}} une voiture, je {{viens|viendrais}} te voir plus souvent. Malheureusement, il n'y a pas {{des|de}} bus le dimanche.
+fa: خانهٔ جدیدت فوق‌العاده به نظر می‌رسد! اگر ماشین داشتم، بیشتر به دیدنت می‌آمدم. متأسفانه یکشنبه‌ها اتوبوس نیست.
+why: بعد از si هیچ‌وقت conditionnel نمی‌آید؛ برای فرض imparfait لازم است: si j'avais.
+why: در جملهٔ دیگرِ فرض conditionnel می‌آید، نه زمان حال: je viendrais.
+why: بعد از فعل منفی، des به de تبدیل می‌شود: il n'y a pas de bus.
+
+units: fr-a1-passe-compose-etre, fr-b1-plus-que-parfait
+text: Samedi, Julie est {{arrivé|arrivée}} à la fête de Marc vers minuit, mais ses amis {{avaient|étaient}} déjà partis. Elle a parlé un peu avec Marc, puis elle est rentrée chez elle en{en} taxi.
+fa: شنبه ژولی حدود نیمه‌شب به مهمانی مارک رسید، ولی دوستانش رفته بودند. کمی با مارک حرف زد و بعد با تاکسی به خانه برگشت.
+why: با être اسم مفعول با فاعل جور می‌شود؛ Julie مؤنث است: arrivée.
+why: partir در passé composé با être می‌آید، پس در plus-que-parfait هم با être: ils étaient partis.
+
+units: fr-b1-ne-que, fr-a1-passe-compose-etre
+text: Depuis janvier, mon frère ne mange que {{de|des}} légumes. Il dit qu'il se sent mieux, mais il a toujours faim. Hier, il {{a|est}} venu dîner chez nous et il a fini tout le pain !
+fa: برادرم از ژانویه فقط سبزیجات می‌خورد. می‌گوید حالش بهتر است، ولی همیشه گرسنه است. دیروز برای شام پیش ما آمد و همهٔ نان را تمام کرد!
+why: ne … que منفی نیست و یعنی «فقط»، پس des مثل جملهٔ مثبت می‌ماند: que des légumes.
+why: venir در passé composé با être می‌آید: il est venu.
+
+units: fr-b1-conditionnel-usages, fr-a2-pronoms-coi
+text: Ton chef ne répond pas à tes messages ? À ta place, j'{{irai|irais}} {{le|lui}} parler directement dans son bureau. C'est souvent plus simple qu'un long message.
+fa: رئیست به پیام‌هایت جواب نمی‌دهد؟ من جای تو بودم، مستقیم به دفترش می‌رفتم و با او حرف می‌زدم. این معمولاً از یک پیام طولانی ساده‌تر است.
+why: بعد از à ta place برای نصیحت conditionnel می‌آید، نه آینده: j'irais.
+why: parler با à می‌آید (parler à quelqu'un)، پس ضمیرش lui است، نه le.
+
+units: fr-b1-si-imparfait, fr-a2-futur-irreguliers
+text: Notre appartement est trop petit. Si nous avions une chambre de plus, nous {{inviterons|inviterions}} nos parents pour Noël. Cette année encore, nous {{allerons|irons}} chez eux, à Lyon.
+fa: آپارتمان ما خیلی کوچک است. اگر یک اتاق بیشتر داشتیم، پدر و مادرمان را برای کریسمس دعوت می‌کردیم. امسال هم باز پیش آن‌ها، به لیون، می‌رویم.
+why: وقتی بعد از si فعل imparfait است، فعل دیگر conditionnel می‌شود، نه آینده: nous inviterions.
+why: آیندهٔ aller بی‌قاعده است و ریشه‌اش ir- است: nous irons.
+
+units: fr-a2-relatif-ou, fr-a2-depuis-il-y-a-pendant
+text: Je n'oublierai jamais le jour {{que|où}} je suis arrivé en France. Je ne connaissais personne et je ne parlais pas bien français. J'ai habité à Lyon {{depuis|pendant}} trois ans, puis j'ai trouvé un travail à Paris.
+fa: هیچ‌وقت روزی را که به فرانسه رسیدم فراموش نمی‌کنم. هیچ‌کس را نمی‌شناختم و فرانسوی را خوب حرف نمی‌زدم. سه سال در لیون زندگی کردم و بعد در پاریس کار پیدا کردم.
+why: بعد از اسم زمان (le jour) «که» می‌شود où، نه que: le jour où.
+why: برای مدتی که در گذشته تمام شده pendant می‌آید؛ depuis برای کاری است که هنوز ادامه دارد.
+
+units: fr-a1-partitif, fr-b1-plus-que-parfait-recit
+text: Dimanche midi, nous avons laissé le poulet sur la table de la cuisine et nous sommes allés chercher {{de|du}} pain. Quand nous sommes rentrés, le chat {{a|avait}} déjà mangé la moitié du poulet ! Les enfants ont beaucoup ri.
+fa: یکشنبه ظهر مرغ را روی میز آشپزخانه گذاشتیم و رفتیم نان بگیریم. وقتی برگشتیم، گربه نصف مرغ را خورده بود! بچه‌ها خیلی خندیدند.
+why: برای مقداری از یک چیز (نان) du می‌آید، نه de: du pain.
+why: گربه قبل از برگشتنِ ما مرغ را خورده بود؛ برای کاری که پیش از کار دیگری در گذشته تمام شده plus-que-parfait لازم است: avait mangé.

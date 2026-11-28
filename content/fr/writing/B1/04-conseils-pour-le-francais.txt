@@ -1,0 +1,24 @@
+prompt: دوستت می‌خواهد فرانسوی یاد بگیرد. برایش پیام بنویس و با conditionnel چند نصیحت به او بکن.
+words: 60-120
+checklist:
+- دست‌کم دو نصیحت با tu devrais یا tu pourrais
+- یک جمله با à ta place, je …
+- یک جمله با il vaudrait mieux
+- یک جمله با si + présent و futur برای نتیجهٔ کار
+phrases:
+Tu devrais écouter la radio en français. | بهتر است رادیوی فرانسوی گوش کنی.
+Tu pourrais aussi… | می‌توانی … هم بکنی.
+À ta place, je regarderais des films français. | من جای تو بودم، فیلم فرانسوی می‌دیدم.
+Il vaudrait mieux travailler un peu chaque jour. | بهتر است هر روز کمی کار کنی.
+N'aie pas peur de faire des fautes. | از اشتباه کردن نترس.
+Bon courage ! | موفق باشی!
+model:
+Salut Nima,
+Tu veux apprendre le français ? C'est une très bonne idée ! Voici mes conseils. D'abord, tu devrais apprendre quelques mots chaque jour : il vaudrait mieux travailler dix minutes tous les jours que trois heures le dimanche. Tu pourrais aussi écouter la radio française dans le bus. À ta place, je regarderais des films français que je connais déjà en persan. Et surtout, n'aie pas peur de parler : les fautes, ce n'est pas grave. Si tu continues comme ça, tu parleras bien dans un an !
+Bon courage,
+Arash
+model_fa:
+سلام نیما،
+می‌خواهی فرانسوی یاد بگیری؟ فکر خیلی خوبی است! این هم نصیحت‌های من. اول اینکه بهتر است هر روز چند کلمه یاد بگیری: هر روز ده دقیقه کار کردن بهتر از سه ساعت در روز یکشنبه است. می‌توانی توی اتوبوس رادیوی فرانسوی هم گوش کنی. من جای تو بودم، فیلم‌های فرانسوی‌ای را می‌دیدم که از قبل به فارسی دیده‌ام. و مهم‌تر از همه، از حرف زدن نترس: اشتباه کردن اشکالی ندارد. اگر همین‌طور ادامه بدهی، یک سال دیگر خوب حرف می‌زنی!
+موفق باشی،
+آرش

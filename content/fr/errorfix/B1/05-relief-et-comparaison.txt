@@ -1,0 +1,70 @@
+// Find the mistake, B1, part 5: A1/A2 points and B1 units 20 to 30 (emphasis, possessive and demonstrative pronouns, y/en, indefinites, comparison).
+
+units: fr-b1-mise-en-relief, fr-a1-possessifs-1, fr-a1-adjectifs-accord
+text: Hier soir, au restaurant, c'est moi qui {{a|ai}} payé l'addition, parce que Marie avait oublié {{sa|son}} portefeuille. Elle était très {{désolé|désolée}} et elle m'invitera la semaine prochaine.
+fa: دیشب در رستوران، من بودم که صورت‌حساب را پرداختم، چون ماری کیف پولش را فراموش کرده بود. خیلی ناراحت بود و هفتهٔ بعد مرا مهمان می‌کند.
+why: بعد از c'est moi qui فعل با moi جور می‌شود: c'est moi qui ai payé.
+why: portefeuille مذکر است، پس son می‌آید، حتی وقتی صاحبش زن است.
+why: Marie مؤنث است، پس صفت هم مؤنث می‌شود: désolée.
+
+units: fr-b1-possessifs, fr-a1-passe-compose-etre
+text: Nos nouveaux voisins ont deux enfants, comme nous, mais les nôtres sont plus âgés que les {{leur|leurs}}. Hier, leur ballon est tombé dans notre jardin et leur fils {{a|est}} venu sonner : « Bonjour, ce ballon est {{de|à}} moi ! »
+fa: همسایه‌های جدیدمان هم مثل ما دو بچه دارند، ولی بچه‌های ما از بچه‌های آن‌ها بزرگ‌ترند. دیروز توپشان توی حیاط ما افتاد و پسرشان آمد و زنگ زد: «سلام، این توپ مال من است!»
+why: les leurs جمع است و leur هم مثل حرف تعریفش s می‌گیرد: les leurs.
+why: venir در passé composé با être می‌آید: il est venu.
+why: «مالِ کسی بودن» با à ساخته می‌شود، نه de: ce ballon est à moi.
+
+units: fr-b1-demonstratifs, fr-a1-adjectifs-accord, fr-a2-relatif-que
+text: Dans le magasin, j'hésite entre deux vestes. {{Celui-ci|Celle-ci}} est plus {{long|longue}}, mais celle-là est moins chère. Ça dépend aussi des chaussures {{qui|que}} je vais porter !
+fa: در مغازه بین دو کت مانده‌ام. این یکی بلندتر است، ولی آن یکی ارزان‌تر است. به کفش‌هایی که می‌خواهم بپوشم هم بستگی دارد!
+why: veste مؤنث است، پس «این یکی» می‌شود celle-ci، نه celui-ci.
+why: صفت با veste جور می‌شود و مؤنثِ long می‌شود longue.
+why: «که» اینجا مفعول porter است، پس que می‌آید، نه qui: les chaussures que je vais porter.
+
+units: fr-b1-y-en-verbes, fr-a2-superlatif, fr-a1-possessifs-2
+text: Tu te souviens de notre voyage en Italie, il y a dix ans ? Je m'{{y|en}} souviens très bien : c'était le plus beau voyage {{dans|de}} ma vie. J'y pense souvent quand je regarde {{notre|nos}} photos.
+fa: سفرمان به ایتالیا، ده سال پیش، یادت هست؟ من خیلی خوب یادم هست: زیباترین سفر زندگی‌ام بود. وقتی عکس‌هایمان را نگاه می‌کنم، اغلب به آن فکر می‌کنم.
+why: se souvenir با de می‌آید، پس ضمیرش en است: je m'en souviens.
+why: بعد از صفت عالی، «ـِ» (زیباترین سفرِ زندگی‌ام) با de ساخته می‌شود، نه dans: le plus beau voyage de ma vie.
+why: photos جمع است، پس «ـِمان» می‌شود nos: nos photos.
+
+units: fr-b1-indefinis, fr-a2-tout-tous
+text: Dans notre équipe, chacun {{ont|a}} son bureau, mais tout le monde {{mangent|mange}} ensemble à midi. La plupart de mes collègues {{apporte|apportent}} à manger de chez eux.
+fa: در تیم ما هرکس میز خودش را دارد، ولی ظهرها همه با هم غذا می‌خورند. بیشتر همکارانم از خانه غذا می‌آورند.
+why: chacun («هرکس») مفرد است و فعلش هم مفرد می‌آید: chacun a.
+why: tout le monde با اینکه یعنی «همه»، فعل مفرد می‌گیرد: tout le monde mange.
+why: بعد از la plupart de و اسم جمع، فعل جمع می‌شود: la plupart de mes collègues apportent.
+
+units: fr-b1-comparaison, fr-a1-adjectifs-accord
+text: Cette année, j'ai beaucoup plus {{du|de}} travail que l'année dernière. Mon collègue Marc est dans la même situation : il travaille {{aussi|autant}} que moi, et nous sommes de plus en plus {{fatigué|fatigués}}. Il faudrait embaucher quelqu'un !
+fa: امسال خیلی بیشتر از پارسال کار دارم. همکارم مارک هم همین وضع را دارد: او هم به اندازهٔ من کار می‌کند و ما روزبه‌روز خسته‌تر می‌شویم. باید یک نفر را استخدام کرد!
+why: بعد از plus برای اسم de می‌آید، بدون حرف تعریف: plus de travail.
+why: با فعل برای «به اندازهٔ» autant می‌آید، نه aussi: il travaille autant que moi.
+why: nous (من و مارک) جمع است، پس صفت هم جمع می‌شود: fatigués.
+
+units: fr-b1-subjonctif-conjonctions, fr-b1-gerondif, fr-a1-le-la
+text: D'accord, je te prête ma voiture ce week-end, à condition que tu {{fais|fasses}} le plein avant de la ramener. Tu peux passer la{la-pron} prendre en{en} {{sortir|sortant}} du bureau. Les clés sont dans {{la|le}} tiroir de l'entrée{entrée-2}.
+fa: باشه، این آخر هفته ماشینم را به تو قرض می‌دهم، به شرطی که قبل از برگرداندنش باکش را پر کنی. می‌توانی وقتی از دفتر بیرون می‌آیی، بیایی و ببریش. کلیدها توی کشوی راهروی ورودی است.
+why: بعد از à condition que فعل subjonctif می‌آید: que tu fasses.
+why: بعد از en شکل -ant می‌آید، نه مصدر: en sortant.
+why: tiroir مذکر است: le tiroir.
+
+units: fr-b1-mise-en-relief, fr-a1-passe-compose-participes, fr-b1-relatif-lequel
+text: C'est demain {{qui|que}} j'ai mon entretien pour le poste de comptable. Hier soir, j'ai {{choisis|choisi}} mes vêtements et j'ai préparé des réponses à toutes les questions {{auxquels|auxquelles}} je devrai peut-être répondre.
+fa: مصاحبهٔ کاری‌ام برای شغل حسابداری فرداست. دیشب لباس‌هایم را انتخاب کردم و برای همهٔ سؤال‌هایی که شاید مجبور شوم به آن‌ها جواب بدهم، جواب آماده کردم.
+why: در c'est … que برای زمان (demain) que می‌آید، نه qui: c'est demain que.
+why: اسم مفعول choisir بدون s است: j'ai choisi.
+why: questions مؤنث جمع است، پس à + lesquelles می‌شود auxquelles.
+
+units: fr-a1-adjectifs-place, fr-b1-y-en-verbes
+text: Mon frère fait de la photo depuis deux ans et il s'y intéresse de plus en plus. Il voulait mon {{vieux|vieil}} appareil : moi, je ne l'utilise plus, mais lui, il {{y|en}} a vraiment besoin. Alors je le lui ai offert pour son anniversaire.
+fa: برادرم دو سال است عکاسی می‌کند و روزبه‌روز بیشتر به آن علاقه پیدا می‌کند. دوربین قدیمی‌ام را می‌خواست: من دیگر از آن استفاده نمی‌کنم، ولی او واقعاً لازمش دارد. برای همین به مناسبت تولدش آن را به او هدیه دادم.
+why: قبل از اسم مذکری که با صدادار شروع می‌شود، vieux می‌شود vieil: un vieil appareil.
+why: avoir besoin با de می‌آید، پس ضمیرش en است: il en a besoin.
+
+units: fr-b1-comparaison, fr-b1-indefinis, fr-a2-adverbes-ment
+text: Dans mon cours de français du soir, il y a autant {{des|de}} femmes que d'hommes. La plupart {{de|des}} personnes travaillent la journée, alors le professeur parle {{lent|lentement}} et il fait beaucoup de pauses.
+fa: در کلاس شبانهٔ فرانسوی‌ام، تعداد زن‌ها و مردها یکی است. بیشتر آدم‌ها روزها کار می‌کنند، برای همین استاد آهسته حرف می‌زند و زیاد استراحت می‌دهد.
+why: بعد از autant برای اسم de می‌آید، بدون حرف تعریف: autant de femmes.
+why: la plupart با des می‌آید (de + les): la plupart des personnes.
+why: برای توصیف فعل قید لازم است، نه صفت: il parle lentement.

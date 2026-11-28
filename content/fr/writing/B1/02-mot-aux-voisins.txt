@@ -1,0 +1,26 @@
+prompt: شنبه در خانه‌ات مهمانی می‌گیری. برای همسایه‌ها یادداشتی بنویس، خبرشان کن، از قبل برای سروصدا عذرخواهی کن و آن‌ها را هم دعوت کن.
+words: 60-110
+checklist:
+- دست‌کم دو فعل در futur simple
+- یک درخواست مؤدبانه با conditionnel (pourriez-vous… ? یا je voudrais…)
+- یک عذرخواهی از قبل برای سروصدا
+- یک جملهٔ دعوت از همسایه‌ها
+phrases:
+Samedi soir, je fêterai mon anniversaire. | شنبه شب تولدم را جشن می‌گیرم.
+Il y aura un peu de musique. | کمی موسیقی خواهد بود.
+Excusez-moi pour le bruit. | ببخشید برای سروصدا.
+Pourriez-vous m'envoyer un message ? | ممکن است به من پیام بدهید؟
+Vous êtes invités ! | شما هم دعوتید!
+Ce serait un plaisir de vous voir. | خوشحال می‌شوم شما را ببینم.
+model:
+Chers voisins,
+Samedi soir, je fêterai mes trente ans dans mon appartement, au troisième étage. Mes amis arriveront vers vingt heures et la fête finira probablement assez tard. Il y aura de la musique, alors excusez-nous pour le bruit. Nous fermerons les fenêtres après vingt-deux heures. Si vous ne pouvez pas dormir, pourriez-vous m'envoyer un message ou frapper à ma porte ?
+Et bien sûr, vous êtes invités ! Ce serait un plaisir de vous voir et de mieux vous connaître.
+Merci beaucoup,
+Léa
+model_fa:
+همسایه‌های عزیز،
+شنبه شب در آپارتمانم در طبقهٔ سوم سی‌سالگی‌ام را جشن می‌گیرم. دوستانم حدود ساعت هشت شب می‌آیند و مهمانی احتمالاً تا دیروقت طول می‌کشد. موسیقی هم خواهد بود، برای همین از قبل برای سروصدا عذر می‌خواهیم. بعد از ساعت ده شب پنجره‌ها را می‌بندیم. اگر نتوانستید بخوابید، ممکن است به من پیام بدهید یا در بزنید؟
+و البته شما هم دعوتید! خیلی خوشحال می‌شوم شما را ببینم و بیشتر با هم آشنا شویم.
+خیلی ممنون،
+لئا

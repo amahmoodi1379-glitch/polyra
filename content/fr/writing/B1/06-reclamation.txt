@@ -1,0 +1,28 @@
+prompt: از یک فروشگاه اینترنتی کتاب خریده‌ای، ولی سفارشت ناقص و دیر رسیده است. یک ایمیل رسمی شکایت بنویس و بگو چه می‌خواهی.
+words: 60-110
+checklist:
+- یک فعل در plus-que-parfait برای چیزی که فروشگاه قول داده بود
+- یک جمله با ne … que یا ne … aucun(e)
+- یک درخواست با je voudrais que + subjonctif
+- شروع و پایان رسمی نامه (Madame, Monsieur … Cordialement)
+phrases:
+Madame, Monsieur, | خانم یا آقای محترم (شروع نامهٔ رسمی)
+Le 3 mars, j'ai acheté… sur votre site. | روز ۳ مارس … را از سایت شما خریدم.
+Je n'ai reçu que deux livres. | فقط دو کتاب به دستم رسیده است.
+Je n'ai eu aucune réponse. | هیچ جوابی نگرفته‌ام.
+Je voudrais que vous me rendiez mon argent. | می‌خواهم پولم را پس بدهید.
+Cordialement, | با احترام،
+model:
+Madame, Monsieur,
+Le 3 mars, j'ai acheté trois livres sur votre site internet. Vous aviez promis de les envoyer en deux jours, mais j'ai attendu dix jours et je n'ai reçu que deux livres. De plus, une page de l'un d'eux est déchirée. Je vous ai écrit deux fois, mais je n'ai eu aucune réponse.
+Je voudrais que vous m'envoyiez le troisième livre cette semaine et que vous remplaciez le livre déchiré. Sinon, j'aimerais que vous me rendiez mon argent.
+Je vous remercie de votre réponse.
+Cordialement,
+Karim Moreau
+model_fa:
+خانم یا آقای محترم،
+روز ۳ مارس سه کتاب از سایت اینترنتی شما خریدم. قول داده بودید آن‌ها را دو روزه بفرستید، ولی ده روز صبر کردم و فقط دو کتاب به دستم رسید. علاوه بر این، یک صفحه از یکی از آن‌ها پاره است. دو بار برایتان نوشتم، ولی هیچ جوابی نگرفتم.
+می‌خواهم کتاب سوم را همین هفته برایم بفرستید و کتاب پاره را عوض کنید. در غیر این صورت، دوست دارم پولم را پس بدهید.
+از پاسخ شما سپاسگزارم.
+با احترام،
+کریم مورو

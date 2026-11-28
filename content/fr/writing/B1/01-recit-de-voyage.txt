@@ -1,0 +1,26 @@
+prompt: برای یک دوست ایمیل بنویس و سفری را که تازه از آن برگشته‌ای تعریف کن: کجا رفتی، چه کردی و هوا و جا چطور بود.
+words: 70-120
+checklist:
+- دست‌کم سه فعل در passé composé برای کارهایی که کردی
+- دست‌کم دو فعل در imparfait برای توصیف هوا، جا یا عادت‌های سفر
+- دست‌کم یک فعل در plus-que-parfait (کاری که قبل از کار دیگری انجام شده بود)
+- یک سؤال از دوستت در آخر ایمیل
+phrases:
+Je viens de rentrer de… | تازه از … برگشته‌ام.
+Il faisait beau et la mer était chaude. | هوا خوب بود و دریا گرم بود.
+Nous avions réservé un hôtel près du port. | هتلی نزدیک بندر رزرو کرده بودیم.
+Le dernier jour, nous avons visité… | روز آخر از … دیدن کردیم.
+Et toi, comment se passent tes vacances ? | تو چطور؟ تعطیلاتت چطور می‌گذرد؟
+Bises | می‌بوسمت (پایان نامهٔ دوستانه)
+model:
+Salut Camille !
+Je viens de rentrer de Marseille, où j'ai passé une semaine avec ma sœur. Il faisait très beau et la mer était encore chaude. Nous avions réservé un petit hôtel près du port, et le matin, nous prenions le petit-déjeuner sur la terrasse. Un jour, nous avons pris le bateau pour aller sur une île. Un soir, nous avons dîné dans un restaurant que mon collègue avait découvert l'été dernier : le poisson était délicieux ! Le dernier jour, nous avons visité un musée et nous avons acheté du savon pour toute la famille.
+Et toi, comment se passent tes vacances ?
+Bises,
+Sara
+model_fa:
+سلام کامی!
+تازه از مارسی برگشته‌ام؛ یک هفته آنجا با خواهرم بودم. هوا خیلی خوب بود و دریا هنوز گرم بود. یک هتل کوچک نزدیک بندر رزرو کرده بودیم و صبح‌ها صبحانه را روی تراس می‌خوردیم. یک روز با قایق به یک جزیره رفتیم. یک شب در رستورانی شام خوردیم که همکارم تابستان گذشته پیدایش کرده بود: ماهی‌اش خوشمزه بود! روز آخر به یک موزه رفتیم و برای همهٔ خانواده صابون خریدیم.
+تو چطور؟ تعطیلاتت چطور می‌گذرد؟
+می‌بوسمت،
+سارا

@@ -1,0 +1,22 @@
+prompt: یکی از خاطره‌های کودکی‌ات را تعریف کن: کجا بودی، زندگی‌ات چطور بود و آن روز چه اتفاقی افتاد.
+words: 70-120
+checklist:
+- دست‌کم سه فعل در imparfait برای عادت‌ها و توصیف
+- دست‌کم دو فعل در plus-que-parfait
+- یک ماجرا با passé composé (کاری که یک بار اتفاق افتاد)
+- یک جمله دربارهٔ اینکه امروز دربارهٔ این خاطره چه حسی داری
+phrases:
+Quand j'étais petit(e), … | وقتی بچه بودم…
+Chaque été, nous allions… | هر تابستان می‌رفتیم…
+Un jour, … | یک روز…
+Mon grand-père m'avait promis… | پدربزرگم به من قول داده بود…
+Je n'oublierai jamais ce jour. | هیچ‌وقت آن روز را فراموش نمی‌کنم.
+Aujourd'hui encore, ce souvenir me fait sourire. | هنوز هم این خاطره لبخند به لبم می‌آورد.
+model:
+Quand j'étais petit, je passais tous les étés chez mes grands-parents, dans un village près de Tabriz. Mon grand-père se levait très tôt et il travaillait dans son jardin. Moi, je l'aidais et je jouais avec les chats du voisin.
+Un été, il m'avait promis une surprise pour mon anniversaire. Ce matin-là, je suis sorti dans le jardin et j'ai vu un petit vélo rouge sous un arbre. Il l'avait acheté en secret à Tabriz et il l'avait caché chez un ami. J'ai fait du vélo dans le village toute la journée.
+Je n'oublierai jamais ce jour : aujourd'hui encore, ce souvenir me fait sourire.
+model_fa:
+وقتی بچه بودم، همهٔ تابستان‌ها را در خانهٔ پدربزرگ و مادربزرگم در روستایی نزدیک تبریز می‌گذراندم. پدربزرگم خیلی زود بیدار می‌شد و در باغش کار می‌کرد. من کمکش می‌کردم و با گربه‌های همسایه بازی می‌کردم.
+یک تابستان به من قول داده بود برای تولدم یک چیز غافلگیرکننده داشته باشد. صبح آن روز به باغ رفتم و زیر یک درخت یک دوچرخهٔ کوچک قرمز دیدم. پنهانی آن را در تبریز خریده بود و در خانهٔ یکی از دوستانش قایمش کرده بود. تمام روز در روستا دوچرخه‌سواری کردم.
+هیچ‌وقت آن روز را فراموش نمی‌کنم: هنوز هم این خاطره لبخند به لبم می‌آورد.

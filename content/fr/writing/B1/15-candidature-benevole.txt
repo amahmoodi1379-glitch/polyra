@@ -1,0 +1,26 @@
+prompt: انجمنی که به بچه‌ها در درس‌هایشان کمک می‌کند دنبال داوطلب است. برایش یک نامهٔ رسمی بنویس، خودت و تجربه‌ات را معرفی کن و بگو چرا می‌خواهی کمک کنی.
+words: 70-120
+checklist:
+- شروع و پایان رسمی نامه
+- یک جمله با pour que یا afin que + subjonctif
+- یک جمله با gérondif برای تجربه‌ات (En travaillant…)
+- یک جمله با c'est … que یا c'est … qui
+phrases:
+Je souhaiterais devenir bénévole dans votre association. | مایلم در انجمن شما داوطلب شوم.
+J'ai déjà de l'expérience avec les enfants. | با بچه‌ها تجربه دارم.
+En travaillant avec eux, j'ai appris… | با کار کردن با آن‌ها یاد گرفتم…
+C'est pour cette raison que… | به همین دلیل است که…
+Je suis libre le samedi matin. | شنبه‌ها صبح وقتم آزاد است.
+Je vous remercie de votre attention. | از توجه شما سپاسگزارم.
+model:
+Madame, Monsieur,
+J'ai lu votre annonce sur internet et je souhaiterais devenir bénévole dans votre association, qui aide les enfants à faire leurs devoirs. Je suis étudiante en mathématiques et j'ai déjà de l'expérience : l'année dernière, j'ai donné des cours aux deux enfants de mes voisins. En{en} travaillant avec eux, j'ai appris à être patiente. C'est pour cette raison que je voudrais continuer : j'aimerais aider des enfants afin qu'ils aient confiance en eux, même si leurs parents n'ont pas les moyens de payer un professeur. Je suis libre le mercredi après-midi et le samedi matin.
+Je vous remercie de votre attention.
+Cordialement,
+Inès Laurent
+model_fa:
+خانم یا آقای محترم،
+آگهی شما را در اینترنت خواندم و مایلم در انجمن شما که به بچه‌ها در انجام تکالیفشان کمک می‌کند داوطلب شوم. دانشجوی ریاضی هستم و تجربه هم دارم: پارسال به دو بچهٔ همسایه‌هایم درس دادم. با کار کردن با آن‌ها یاد گرفتم صبور باشم. به همین دلیل است که می‌خواهم ادامه بدهم: دوست دارم به بچه‌ها کمک کنم تا به خودشان اعتماد داشته باشند، حتی اگر پدر و مادرشان توان پرداخت هزینهٔ معلم را نداشته باشند. چهارشنبه‌ها بعدازظهر و شنبه‌ها صبح وقتم آزاد است.
+از توجه شما سپاسگزارم.
+با احترام،
+اینس لوران

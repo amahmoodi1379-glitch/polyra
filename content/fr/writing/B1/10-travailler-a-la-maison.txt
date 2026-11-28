@@ -1,0 +1,18 @@
+prompt: نظرت را دربارهٔ کار کردن از خانه بنویس: خوبی‌ها و بدی‌هایش چیست و در آخر خودت چه فکر می‌کنی؟
+words: 70-120
+checklist:
+- یک جمله با je pense que یا je trouve que + indicatif
+- یک جمله با je ne pense pas que یا je ne crois pas que + subjonctif
+- یک جمله با alors que برای مقایسه
+- یک نتیجه‌گیری در آخر (Bref, … یا À mon avis, …)
+phrases:
+À mon avis, … | به نظر من…
+D'un côté, … De l'autre, … | از یک طرف… از طرف دیگر…
+Je pense que c'est pratique. | فکر می‌کنم راحت است.
+Je ne crois pas qu'on puisse tout faire à la maison. | فکر نمی‌کنم بشود همهٔ کارها را در خانه انجام داد.
+… alors qu'au bureau, … | … در حالی که در دفتر…
+Bref, … | خلاصه…
+model:
+Travailler à la maison : bonne ou mauvaise idée ? À mon avis, c'est une bonne solution deux ou trois jours par semaine. D'un côté, je pense que c'est très pratique : on ne perd pas de temps dans le métro et on organise sa journée comme on veut. De l'autre, je ne crois pas qu'on puisse tout faire de chez soi. Au bureau, on parle avec ses collègues et on partage des idées, alors qu'à la maison, on est souvent seul devant son écran. Il est possible aussi que certaines personnes travaillent trop chez elles, parce qu'elles ne savent pas s'arrêter. Bref, je ne pense pas que ce soit parfait, mais je trouve que ça rend la vie plus facile.
+model_fa:
+کار کردن در خانه: فکر خوبی است یا بد؟ به نظر من، دو سه روز در هفته راه‌حل خوبی است. از یک طرف، فکر می‌کنم خیلی راحت است: آدم وقتش را در مترو هدر نمی‌دهد و روزش را هر طور بخواهد برنامه‌ریزی می‌کند. از طرف دیگر، فکر نمی‌کنم بشود همهٔ کارها را از خانه انجام داد. در دفتر آدم با همکارانش حرف می‌زند و ایده‌هایش را با آن‌ها در میان می‌گذارد، در حالی که در خانه اغلب تنها جلوی صفحهٔ کامپیوترش است. ممکن است بعضی‌ها هم در خانه زیادی کار کنند، چون نمی‌دانند کی دست بکشند. خلاصه، فکر نمی‌کنم بی‌نقص باشد، ولی به نظرم زندگی را راحت‌تر می‌کند.

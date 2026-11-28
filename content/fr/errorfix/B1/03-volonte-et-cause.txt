@@ -1,0 +1,67 @@
+// Find the mistake, B1, part 3: A1/A2 points and B1 units 9 to 16 (subjonctif, cause, ce qui / ce que, purpose, contrast).
+
+units: fr-b1-subjonctif-volonte, fr-a2-verbes-infinitif, fr-a2-pronoms-coi
+text: Mes parents veulent que je {{deviens|devienne}} médecin, comme mon grand-père. Mais moi, j'adore la musique et j'ai envie {{à|de}} jouer dans un groupe. Ce soir, je vais {{leurs|leur}} parler franchement.
+fa: پدر و مادرم می‌خواهند مثل پدربزرگم پزشک شوم. ولی من عاشق موسیقی‌ام و دلم می‌خواهد در یک گروه بنوازم. امشب رک و راست با آن‌ها حرف می‌زنم.
+why: بعد از vouloir que فعل subjonctif می‌آید؛ devenir مثل venir است: que je devienne.
+why: avoir envie با de و مصدر می‌آید: j'ai envie de jouer.
+why: ضمیر leur («به آن‌ها») هیچ‌وقت s نمی‌گیرد: je vais leur parler.
+
+units: fr-b1-cause, fr-a1-passe-compose-avoir
+text: Ce matin, je suis arrivée en retard au bureau à cause de la neige. Heureusement, grâce {{de|à}} Paul, je n'ai rien {{manquée|manqué}}{manquer-2} : il m'a tout expliqué après la réunion.
+fa: امروز صبح به خاطر برف دیر به دفتر رسیدم. خوشبختانه به لطف پل چیزی را از دست ندادم: بعد از جلسه همه‌چیز را برایم توضیح داد.
+why: grâce همیشه با à می‌آید: grâce à Paul.
+why: با avoir اسم مفعول با فاعل جور نمی‌شود: je n'ai rien manqué، حتی وقتی گوینده زن است.
+
+units: fr-b1-ce-qui-ce-que, fr-a1-adjectifs-accord
+text: Dans mon quartier, ce {{que|qui}} me plaît, c'est le marché du dimanche matin. J'y trouve tout ce que j'aime, et les légumes sont moins {{cher|chers}} qu'au supermarché.
+fa: در محله‌ام، چیزی که از آن خوشم می‌آید بازار یکشنبه صبح است. هرچه دوست دارم آنجا پیدا می‌کنم، و سبزیجات از سوپرمارکت ارزان‌ترند.
+why: ce اینجا فاعل plaît است، پس ce qui می‌آید، نه ce que.
+why: légumes جمع است، پس صفت هم جمع می‌شود: moins chers.
+
+units: fr-b1-subjonctif-sentiments, fr-a1-villes-pays
+text: Je suis très contente que tu {{viens|viennes}} à notre mariage ! C'est dommage que ton mari ne {{peut|puisse}} pas venir. N'oublie pas : la fête aura lieu le 14 juin, {{à|au}} Portugal, chez les parents de Hugo.
+fa: خیلی خوشحالم که به عروسی‌مان می‌آیی! حیف که شوهرت نمی‌تواند بیاید. یادت نرود: جشن ۱۴ ژوئن در پرتغال، خانهٔ پدر و مادر اوگو برگزار می‌شود.
+why: بعد از être content que فعل subjonctif می‌آید: que tu viennes.
+why: بعد از c'est dommage que هم subjonctif لازم است؛ subjonctif فعل pouvoir می‌شود puisse.
+why: Portugal مذکر است، پس «در» می‌شود au: au Portugal.
+
+units: fr-a1-avoir, fr-b1-but, fr-a2-verbes-infinitif
+text: Chaque mardi, je retrouve Shirin dans un café. Elle {{est|a}} 25 ans et elle vient de Tabriz. Je parle lentement pour qu'elle {{comprend|comprenne}} tout, et elle m'apprend {{de|à}} écrire quelques mots en persan.
+fa: هر سه‌شنبه شیرین را در یک کافه می‌بینم. ۲۵ سالش است و اهل تبریز است. آهسته حرف می‌زنم تا همه‌چیز را بفهمد، و او به من یاد می‌دهد چند کلمه به فارسی بنویسم.
+why: سن را در فرانسوی با avoir می‌گویند: elle a 25 ans.
+why: بعد از pour que فعل subjonctif می‌آید: pour qu'elle comprenne.
+why: apprendre با à و مصدر می‌آید: elle m'apprend à écrire.
+
+units: fr-b1-opposition, fr-a1-possessifs-1
+text: Même s'il {{pleuvra|pleut}} demain, nous ferons la randonnée prévue. Au lieu {{à|de}} rester à la maison devant la télé, nous prendrons l'air ! N'oublie pas {{ta|ton}} parapluie.
+fa: حتی اگر فردا باران ببارد، کوه‌پیمایی‌ای را که برنامه‌اش را ریخته‌ایم می‌رویم. به‌جای اینکه در خانه جلوی تلویزیون بمانیم، هوا می‌خوریم! چترت را فراموش نکن.
+why: بعد از même si، مثل si، آینده نمی‌آید؛ زمان حال لازم است: même s'il pleut.
+why: au lieu همیشه با de می‌آید: au lieu de rester.
+why: parapluie مذکر است، پس «ـت» می‌شود ton: ton parapluie.
+
+units: fr-b1-ce-qui-ce-que, fr-a1-adjectifs-accord
+text: Pour ton anniversaire, je ne sais pas {{qu'est-ce|ce}} que je peux t'offrir. Dis-moi ce {{que|dont}} tu as besoin : un livre, un sac, une {{nouveau|nouvelle}} montre ?
+fa: برای تولدت نمی‌دانم چه چیزی می‌توانم به تو هدیه بدهم. بگو چه چیزی لازم داری: یک کتاب، یک کیف، یک ساعت مچی جدید؟
+why: در سؤال غیرمستقیم qu'est-ce que به ce que تبدیل می‌شود: je ne sais pas ce que…
+why: avoir besoin با de می‌آید، پس «آنچه» اینجا ce dont است: ce dont tu as besoin.
+why: montre مؤنث است و مؤنثِ nouveau می‌شود nouvelle.
+
+units: fr-b1-subjonctif-volonte, fr-a1-le-la
+text: Bonjour à tous, j'aimerais que vous m'{{envoyez|envoyiez}} vos idées avant vendredi. Il est important que tout le monde {{lit|lise}} le projet avant {{le|la}} réunion de lundi. Merci !
+fa: سلام به همه، دوست دارم ایده‌هایتان را تا قبل از جمعه برایم بفرستید. مهم است که همه قبل از جلسهٔ دوشنبه طرح را بخوانند. ممنون!
+why: بعد از j'aimerais que فعل subjonctif می‌آید؛ برای vous شکلش مثل imparfait است: que vous m'envoyiez.
+why: بعد از il est important que هم subjonctif لازم است: que tout le monde lise.
+why: réunion مؤنث است: la réunion.
+
+units: fr-b1-subjonctif-sentiments, fr-a1-adjectifs-accord
+text: Nous passons Noël en Alsace cette année. J'ai peur qu'il {{fait|fasse}} très froid, mais les marchés de Noël y sont {{magnifique|magnifiques}}. Je regrette seulement que mon frère doive travailler ce jour-là.
+fa: امسال کریسمس را در آلزاس می‌گذرانیم. می‌ترسم هوا خیلی سرد باشد، ولی بازارهای کریسمس آنجا فوق‌العاده‌اند. فقط حیف که برادرم باید آن روز کار کند.
+why: بعد از avoir peur que فعل subjonctif می‌آید؛ subjonctif فعل faire می‌شود fasse.
+why: marchés جمع است، پس صفت هم جمع می‌شود: magnifiques.
+
+units: fr-a2-tout-tous, fr-b1-opposition
+text: Ma sœur et moi, nous sommes très différentes. Elle court {{toutes|tous}} les matins, alors que moi, je reste au lit le plus longtemps possible. Même si elle {{soit|est}} fatiguée{fatigué}, elle va aussi à la salle de sport le soir !
+fa: من و خواهرم خیلی با هم فرق داریم. او هر روز صبح می‌دود، در حالی که من تا جایی که بشود در رختخواب می‌مانم. حتی اگر خسته باشد، عصرها باشگاه هم می‌رود!
+why: matin مذکر است، پس «همه» می‌شود tous: tous les matins.
+why: بعد از même si فعل indicatif می‌آید، نه subjonctif: même si elle est fatiguée.

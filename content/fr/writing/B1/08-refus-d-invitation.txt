@@ -1,0 +1,27 @@
+prompt: دوستت تو را به جشن تولدش دعوت کرده، ولی نمی‌توانی بروی. جوابش را بنویس: تشکر کن، دلیلت را بگو و روز دیگری پیشنهاد بده.
+words: 60-110
+checklist:
+- یک تشکر برای دعوت
+- دلیل نیامدنت با comme یا parce que
+- یک جمله با c'est dommage que یا je suis triste que + subjonctif
+- یک پیشنهاد برای روز دیگر با conditionnel
+phrases:
+Merci beaucoup pour ton invitation ! | خیلی ممنون برای دعوتت!
+Malheureusement, je ne pourrai pas venir. | متأسفانه نمی‌توانم بیایم.
+Comme je pars à Lyon ce week-end, … | چون این آخر هفته به لیون می‌روم…
+C'est vraiment dommage que la fête soit ce jour-là. | واقعاً حیف که مهمانی همان روز است.
+Tu serais libre mardi prochain ? | سه‌شنبهٔ بعد وقت داری؟
+model:
+Chère Manon,
+Merci beaucoup pour ton invitation, ça me fait très plaisir ! Malheureusement, je ne pourrai pas venir à ta fête samedi. Comme ma sœur se marie le même jour à Nantes, je dois partir vendredi soir avec toute ma famille. C'est vraiment dommage que les deux fêtes soient le même week-end ! Je suis triste de ne pas pouvoir fêter ton anniversaire avec toi.
+Est-ce que tu serais libre mardi prochain ? On pourrait dîner ensemble dans le petit restaurant italien que tu aimes, et je t'apporterais ton cadeau.
+Passe une très bonne soirée samedi !
+Bises,
+Julie
+model_fa:
+مانون عزیز،
+خیلی ممنون برای دعوتت، خیلی خوشحالم کرد! متأسفانه شنبه نمی‌توانم به جشنت بیایم. چون خواهرم همان روز در نانت عروسی می‌کند، باید جمعه شب با همهٔ خانواده‌ام راه بیفتم. واقعاً حیف که این دو جشن در یک آخر هفته‌اند! ناراحتم که نمی‌توانم تولدت را با تو جشن بگیرم.
+سه‌شنبهٔ بعد وقت داری؟ می‌توانیم با هم در همان رستوران ایتالیایی کوچکی که دوستش داری شام بخوریم و من هم هدیه‌ات را برایت می‌آورم.
+شنبه شب خیلی خوبی داشته باشی!
+می‌بوسمت،
+ژولی

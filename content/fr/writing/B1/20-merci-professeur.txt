@@ -1,0 +1,25 @@
+prompt: سال تحصیلی تمام شده است. برای معلم فرانسوی‌ات نامهٔ تشکر بنویس و بگو این کلاس چه تغییری در تو ایجاد کرد.
+words: 70-120
+checklist:
+- یک جمله با grâce à
+- یک جمله با c'est vous qui یا c'est grâce à vous que
+- یک فعل مجهول (j'ai été accepté(e)…) یا یک فعل در plus-que-parfait
+- یک جمله با je suis heureux / heureuse que + subjonctif
+- یک خداحافظی گرم و مؤدبانه در آخر
+phrases:
+Je voulais vous remercier pour… | می‌خواستم از شما برای … تشکر کنم.
+Grâce à vous, … | به لطف شما…
+C'est vous qui m'avez donné envie de… | شما بودید که مرا به … علاقه‌مند کردید.
+J'ai été accepté(e) à l'université. | در دانشگاه پذیرفته شدم.
+Je n'oublierai jamais vos cours. | هیچ‌وقت کلاس‌هایتان را فراموش نمی‌کنم.
+Merci encore pour tout, | باز هم برای همه‌چیز ممنونم،
+model:
+Chère Madame Rousseau,
+Je voulais vous remercier pour cette année de cours. Quand je suis arrivée dans votre classe en septembre, je n'osais pas parler et j'avais très peur de faire des fautes. Grâce à vous, j'ai appris à ne plus{plus-2} avoir peur. C'est vous qui m'avez donné envie de lire des romans français, et je viens de finir mon troisième ! J'ai aussi une bonne nouvelle{nouvelle} : j'ai été acceptée à l'université de Lyon pour l'année prochaine. Je suis très heureuse que vous soyez la première à le savoir{savoir} ! Je n'oublierai jamais vos cours, ni votre patience.
+Merci encore pour tout,
+Shirin
+model_fa:
+خانم روسوی عزیز،
+می‌خواستم برای این یک سال کلاس از شما تشکر کنم. وقتی سپتامبر به کلاستان آمدم، جرئت نمی‌کردم حرف بزنم و خیلی از اشتباه کردن می‌ترسیدم. به لطف شما یاد گرفتم دیگر نترسم. شما بودید که مرا به خواندن رمان‌های فرانسوی علاقه‌مند کردید و تازه سومی را تمام کرده‌ام! یک خبر خوب هم دارم: برای سال آینده در دانشگاه لیون پذیرفته شده‌ام. خیلی خوشحالم که شما اولین کسی هستید که این را می‌فهمد! هیچ‌وقت کلاس‌ها و صبرتان را فراموش نمی‌کنم.
+باز هم برای همه‌چیز ممنونم،
+شیرین

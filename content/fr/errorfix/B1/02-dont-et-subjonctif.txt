@@ -1,0 +1,68 @@
+// Find the mistake, B1, part 2: A1/A2 points and B1 units 3 to 10 (negation, dont, the first subjonctif).
+
+units: fr-b1-negation, fr-a1-adjectifs-accord
+text: Mon nouveau travail me plaît beaucoup. Je n'ai {{aucune|aucun}} problème avec mes collègues : ils sont tous très {{gentil|gentils}}. Mais je pars souvent de chez moi sans {{prends|prendre}} de petit-déjeuner, alors j'ai faim à dix heures !
+fa: کار جدیدم را خیلی دوست دارم. با همکارانم هیچ مشکلی ندارم؛ همه‌شان خیلی مهربان‌اند. ولی اغلب بدون صبحانه از خانه بیرون می‌روم و ساعت ده گرسنه‌ام!
+why: problème با اینکه به e ختم می‌شود مذکر است، پس aucun می‌آید، نه aucune.
+why: صفت با ضمیرش در شمار جور می‌شود؛ ils جمع است: gentils.
+why: بعد از sans فعل همیشه مصدر است: sans prendre.
+
+units: fr-b1-relatif-dont, fr-a1-possessifs-1, fr-a1-adjectifs-accord
+text: Tu te souviens du restaurant italien {{que|dont}} je t'ai parlé ? Nous y avons dîné samedi avec Paul et {{son|sa}} femme. Les pâtes étaient {{délicieux|délicieuses}} et le service très rapide.
+fa: رستوران ایتالیایی‌ای را که درباره‌اش با تو حرف زدم یادت هست؟ شنبه با پل و همسرش آنجا شام خوردیم. پاستاها خوشمزه بودند و سرویس خیلی سریع بود.
+why: parler با de می‌آید (parler d'un restaurant)، پس «که» اینجا dont است، نه que.
+why: femme مؤنث است، پس son به sa تبدیل می‌شود، حتی وقتی صاحبش مرد است.
+why: pâtes مؤنث و جمع است، پس صفت هم مؤنث جمع می‌شود: délicieuses.
+
+units: fr-b1-relatif-dont, fr-a1-villes-pays, fr-a2-verbes-infinitif
+text: Devant l'école, j'ai parlé avec une femme {{que|dont}} le fils est dans la classe de Léa. Elle vient {{de|du}} Maroc et elle est très sympathique. Nous avons décidé {{à|de}} nous retrouver au parc le mercredi avec les enfants.
+fa: جلوی مدرسه با زنی حرف زدم که پسرش در کلاس لئاست. اهل مراکش است و خیلی خوش‌برخورد است. تصمیم گرفتیم چهارشنبه‌ها با بچه‌ها در پارک همدیگر را ببینیم.
+why: برای «که … ـَش» (زنی که پسرش) dont می‌آید: une femme dont le fils.
+why: Maroc مذکر است، پس «از» می‌شود du: du Maroc.
+why: décider با de و مصدر می‌آید: décider de.
+
+units: fr-b1-subjonctif, fr-a1-possessifs-1
+text: Demain, tes parents arrivent à midi. Il faut que nous {{finissons|finissions}} le ménage avant dix heures. Moi, je fais la cuisine ; toi, il faut que tu sortes les poubelles et que tu ranges {{ton|ta}} chambre.
+fa: فردا ظهر پدر و مادرت می‌رسند. باید تا ساعت ده نظافت خانه را تمام کنیم. من غذا درست می‌کنم؛ تو باید سطل‌های زباله را بیرون ببری و اتاقت را مرتب کنی.
+why: بعد از il faut que فعل subjonctif می‌آید؛ برای nous شکلش مثل imparfait است: que nous finissions.
+why: chambre مؤنث است، پس «ـت» می‌شود ta: ta chambre.
+
+units: fr-b1-subjonctif-irreguliers, fr-a2-futur-irreguliers
+text: Pour notre voyage à Lyon, il faut que vous {{avez|ayez}} vos billets avant lundi. De mon côté, il faut que je fasse la réservation de l'hôtel. Je vous {{appelerai|appellerai}} jeudi pour tout vérifier.
+fa: برای سفرمان به لیون، باید تا قبل از دوشنبه بلیت‌هایتان را داشته باشید. من هم باید هتل را رزرو کنم. پنجشنبه به شما زنگ می‌زنم تا همه‌چیز را بررسی کنیم.
+why: subjonctif فعل avoir بی‌قاعده است: que vous ayez.
+why: در آیندهٔ appeler حرف l دوتا می‌شود: j'appellerai، vous appellerez.
+
+units: fr-b1-negation, fr-a2-pronoms-cod
+text: J'ai cherché ce vieux film pendant des mois et je l'ai enfin trouvé dans une petite boutique. Aucun de mes amis ne le {{connaissent|connaît}}. Samedi, je vais {{leur|les}} inviter à la maison pour le regarder ensemble.
+fa: ماه‌ها دنبال این فیلم قدیمی گشتم و بالاخره در یک مغازهٔ کوچک پیدایش کردم. هیچ‌کدام از دوستانم آن را نمی‌شناسند. شنبه دعوتشان می‌کنم خانه‌ام تا با هم ببینیمش.
+why: aucun مفرد است و فعلش هم مفرد می‌آید، حتی با de mes amis: aucun ne le connaît.
+why: inviter بدون à می‌آید (inviter quelqu'un)، پس ضمیرش les است، نه leur.
+
+units: fr-b1-relatif-dont, fr-b1-subjonctif-irreguliers, fr-a1-le-la
+text: Je suis passée à la bibliothèque ce matin et j'ai trouvé le livre {{que|dont}} tu as besoin pour ton examen. Il faut que tu {{viens|viennes}} le chercher chez moi avant samedi, parce que je pars en vacances {{le|la}} semaine prochaine.
+fa: امروز صبح سری به کتابخانه زدم و کتابی را که برای امتحانت لازم داری پیدا کردم. باید تا قبل از شنبه بیایی خانه‌ام و آن را ببری، چون هفتهٔ بعد به تعطیلات می‌روم.
+why: avoir besoin با de می‌آید (avoir besoin d'un livre)، پس «که» اینجا dont است: le livre dont tu as besoin.
+why: subjonctif فعل venir دو ریشه دارد؛ برای tu می‌شود que tu viennes.
+why: semaine مؤنث است، پس حرف تعریفش la است: la semaine prochaine.
+
+units: fr-a1-au-aux, fr-b1-subjonctif, fr-b1-subjonctif-irreguliers
+text: Je suis allé chez le médecin parce que j'avais mal {{à|au}} dos depuis une semaine. Selon lui, il faut que je {{dors|dorme}} mieux et que je {{bois|boive}} plus d'eau.
+fa: پیش دکتر رفتم چون یک هفته بود کمردرد داشتم. به نظر او باید بهتر بخوابم و آب بیشتری بنوشم.
+why: à و le با هم au می‌شوند: mal au dos.
+why: بعد از il faut que فعل subjonctif می‌آید؛ dormir از ils dorment ساخته می‌شود: que je dorme.
+why: subjonctif فعل boire ریشهٔ boiv- دارد: que je boive.
+
+units: fr-a1-villes-pays, fr-a1-verbes-er, fr-b1-si-imparfait
+text: Tu habites {{à|au}} Canada depuis six mois et tu me {{manque|manques}} beaucoup. Si tu {{vivrais|vivais}} plus près, on se verrait tous les week-ends. Heureusement, on peut se parler en vidéo !
+fa: شش ماه است که در کانادا زندگی می‌کنی و خیلی دلم برایت تنگ شده. اگر نزدیک‌تر زندگی می‌کردی، هر آخر هفته همدیگر را می‌دیدیم. خوشبختانه می‌توانیم تصویری با هم حرف بزنیم!
+why: Canada مذکر است، پس «در» می‌شود au: au Canada.
+why: با tu فعل -er همیشه s می‌گیرد: tu manques.
+why: بعد از si هیچ‌وقت conditionnel نمی‌آید؛ برای فرض imparfait لازم است: si tu vivais.
+
+units: fr-b1-negation, fr-a2-pronoms-coi, fr-b1-conditionnel
+text: Je n'ai {{aucun|aucune}} idée pour l'anniversaire de ma mère. Un week-end à Rome, peut-être ? Elle adore l'Italie et ça {{la|lui}} {{fairait|ferait}} très plaisir.
+fa: هیچ ایده‌ای برای تولد مادرم ندارم. شاید یک آخر هفته در رم؟ عاشق ایتالیاست و خیلی خوشحالش می‌کرد.
+why: idée مؤنث است، پس aucune می‌آید، نه aucun.
+why: faire plaisir با à می‌آید (faire plaisir à quelqu'un)، پس ضمیرش lui است.
+why: ریشهٔ conditionnel فعل faire مثل آینده‌اش fer- است: ça ferait.

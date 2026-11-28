@@ -1,0 +1,17 @@
+prompt: دربارهٔ خوبی‌ها و بدی‌های شبکه‌های اجتماعی یک متن کوتاه بنویس و در آخر نظر خودت را بگو.
+words: 70-120
+checklist:
+- یک جمله با pourtant یا cependant
+- یک جمله با alors que یا tandis que
+- یک جمله با de plus en plus یا plus de … que
+- یک جمله با tellement … que یا c'est pourquoi
+phrases:
+Les réseaux sociaux ont des avantages et des inconvénients. | شبکه‌های اجتماعی خوبی‌ها و بدی‌هایی دارند.
+On peut garder le contact avec… | می‌شود با … در تماس ماند.
+Pourtant, … | با این حال…
+… alors que … | … در حالی که…
+C'est pourquoi je pense que… | برای همین فکر می‌کنم…
+model:
+Aujourd'hui, les réseaux sociaux prennent de plus en plus de place dans notre vie. Ils ont des avantages : on peut garder le contact avec des amis qui vivent loin, et on apprend vite les nouvelles{nouvelle}. Pourtant, ils ont aussi des inconvénients. Beaucoup de jeunes passent plus de temps sur leur téléphone qu'avec leurs amis. Sur internet, tout le monde a l'air heureux, alors que la vraie vie est souvent plus compliquée. Certaines personnes regardent tellement de photos parfaites qu'elles finissent par se sentir tristes. C'est pourquoi je pense qu'il faut utiliser les réseaux sociaux sans exagérer : une heure par jour, ça suffit !
+model_fa:
+امروزه شبکه‌های اجتماعی روزبه‌روز جای بیشتری در زندگی ما می‌گیرند. خوبی‌هایی دارند: می‌شود با دوستانی که دور زندگی می‌کنند در تماس ماند و خبرها را زود فهمید. با این حال، بدی‌هایی هم دارند. خیلی از جوان‌ها بیشتر از اینکه با دوستانشان باشند، با تلفنشان وقت می‌گذرانند. در اینترنت همه خوشحال به نظر می‌رسند، در حالی که زندگی واقعی اغلب پیچیده‌تر است. بعضی‌ها آن‌قدر عکس‌های بی‌نقص می‌بینند که آخرش غمگین می‌شوند. برای همین فکر می‌کنم باید بدون زیاده‌روی از شبکه‌های اجتماعی استفاده کرد: روزی یک ساعت کافی است!

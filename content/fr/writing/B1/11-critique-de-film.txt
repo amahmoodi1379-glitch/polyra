@@ -1,0 +1,18 @@
+prompt: نقدی کوتاه دربارهٔ فیلم یا کتابی بنویس که اخیراً دیده‌ای یا خوانده‌ای: داستانش چیست، چه چیزی را دوست داشتی و آیا آن را به دیگران پیشنهاد می‌کنی.
+words: 70-120
+checklist:
+- یک جمله با ce qui یا ce que (Ce qui m'a plu, c'est…)
+- یک جمله با même si
+- دست‌کم دو فعل در passé composé برای داستان یا برای خودت
+- یک توصیه به خواننده در آخر (با impératif یا conditionnel)
+phrases:
+Je viens de voir… | تازه … را دیدم.
+L'histoire se passe à… | داستان در … اتفاق می‌افتد.
+Ce qui m'a plu, c'est… | چیزی که از آن خوشم آمد…
+Même si la fin est un peu triste, … | حتی اگر پایانش کمی غمگین است…
+Ce n'est pas mon film préféré, mais… | فیلم محبوبم نیست، ولی…
+Allez le voir ! | بروید ببینیدش!
+model:
+Hier soir, j'ai vu « Le Petit Café », un film français qui vient de sortir. L'histoire se passe à Lyon : une jeune femme qui a perdu son travail décide d'ouvrir un café dans le quartier de son enfance. Au début, personne ne vient et elle pense tout arrêter. Puis, peu à peu, les voisins commencent à venir, et le café devient le lieu préféré{préféré} du quartier. Ce qui m'a plu, c'est la musique et les personnages, qui sont drôles et très humains. Même si on devine la fin assez vite, j'ai passé un très bon moment. Si vous cherchez un film pour sourire, allez le voir !
+model_fa:
+دیشب «کافهٔ کوچک» را دیدم، یک فیلم فرانسوی که تازه اکران شده. داستان در لیون اتفاق می‌افتد: زن جوانی که کارش را از دست داده تصمیم می‌گیرد در محلهٔ کودکی‌اش یک کافه باز کند. اول هیچ‌کس نمی‌آید و او به فکر می‌افتد همه‌چیز را رها کند. بعد کم‌کم همسایه‌ها می‌آیند و کافه محبوب‌ترین جای محله می‌شود. چیزی که از آن خوشم آمد موسیقی و شخصیت‌ها بود که بامزه و خیلی انسانی‌اند. حتی اگر آدم پایانش را زود حدس بزند، لحظه‌های خیلی خوبی را گذراندم. اگر دنبال فیلمی هستید که لبخند به لبتان بیاورد، بروید ببینیدش!

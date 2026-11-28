@@ -1,0 +1,69 @@
+// Find the mistake, B1, part 6: A1/A2 points and B1 units 28 to 36 (consequence, reported speech, faire + infinitif, passive, pronominal verbs).
+
+units: fr-b1-consequence, fr-a2-indefinis
+text: Samedi, il y avait tellement {{des|de}} monde au marché que nous sommes partis au bout de dix minutes. Comme il faisait très chaud, nous sommes allés boire quelque chose de {{fraîche|frais}} au café.
+fa: شنبه بازار آن‌قدر شلوغ بود که بعد از ده دقیقه رفتیم. چون هوا خیلی گرم بود، رفتیم در کافه یک چیز خنک بنوشیم.
+why: بعد از tellement برای اسم de می‌آید، بدون حرف تعریف: tellement de monde.
+why: بعد از quelque chose de صفت همیشه مذکر مفرد است: quelque chose de frais.
+
+units: fr-b1-discours-indirect-passe, fr-a1-passe-compose-etre
+text: Lundi, le plombier m'a dit au téléphone qu'il {{viendra|viendrait}} le lendemain matin. Je l'ai attendu jusqu'à midi, mais il n'est jamais venu. Plus tard, il m'a expliqué que sa voiture était {{tombé|tombée}} en panne.
+fa: دوشنبه لوله‌کش پشت تلفن به من گفت که فردای آن روز صبح می‌آید. تا ظهر منتظرش ماندم، ولی هیچ‌وقت نیامد. بعداً برایم توضیح داد که ماشینش خراب شده بود.
+why: بعد از فعل گفتن در گذشته، آینده به conditionnel تبدیل می‌شود: il m'a dit qu'il viendrait.
+why: tomber با être می‌آید و اسم مفعولش با voiture (مؤنث) جور می‌شود: était tombée.
+
+units: fr-b1-interrogation-indirecte, fr-a1-possessifs-1
+text: À l'aéroport, le policier m'a demandé {{qu'est-ce|ce}} que je venais faire en France. Ensuite, il m'a demandé {{que|si}} j'avais un billet de retour et il a noté {{ma|mon}} adresse à Paris.
+fa: در فرودگاه، مأمور پلیس از من پرسید برای چه کاری به فرانسه آمده‌ام. بعد پرسید بلیت برگشت دارم یا نه و نشانی‌ام در پاریس را یادداشت کرد.
+why: در سؤال غیرمستقیم qu'est-ce que به ce que تبدیل می‌شود: il m'a demandé ce que…
+why: برای سؤال بله/نه در نقل قول si می‌آید: il m'a demandé si…
+why: adresse مؤنث است، ولی چون با صدادار شروع می‌شود mon می‌گیرد، نه ma: mon adresse.
+
+units: fr-b1-faire-infinitif, fr-a2-adverbes-ment
+text: Ce matin, je me suis fait {{coupé|couper}} les cheveux. Ensuite, je suis allé chercher ma voiture au garage : je l'ai {{faite|fait}} réparer la semaine dernière et maintenant, elle marche très {{bon|bien}} !
+fa: امروز صبح موهایم را کوتاه کردم. بعد رفتم ماشینم را از تعمیرگاه بگیرم: هفتهٔ پیش داده بودم تعمیرش کنند و حالا خیلی خوب کار می‌کند!
+why: بعد از se faire فعل دوم مصدر است: je me suis fait couper.
+why: در faire + مصدر، اسم مفعول fait هیچ‌وقت جور نمی‌شود: je l'ai fait réparer.
+why: برای توصیف فعل قید لازم است، نه صفت: elle marche bien.
+
+units: fr-b1-passif, fr-a2-accord-participe
+text: La cathédrale de Reims a été {{construit|construite}} il y a 800 ans. Aujourd'hui, elle est visitée {{de|par}} des milliers de touristes chaque année. Nous l'avons {{visité|visitée}} en famille dimanche dernier.
+fa: کلیسای جامع رنس ۸۰۰ سال پیش ساخته شده است. امروز هر سال هزاران گردشگر از آن دیدن می‌کنند. ما یکشنبهٔ گذشته با خانواده از آن دیدن کردیم.
+why: در مجهول اسم مفعول با فاعل جور می‌شود؛ cathédrale مؤنث است: construite.
+why: در مجهول، انجام‌دهندهٔ کار با par می‌آید: visitée par des milliers de touristes.
+why: l' (کلیسا، مؤنث) قبل از avoir آمده، پس اسم مفعول با آن جور می‌شود: nous l'avons visitée.
+
+units: fr-a2-passe-compose-pronominaux, fr-a1-villes-pays, fr-b1-pronominaux
+text: Léa et Nicolas se sont {{rencontré|rencontrés}} à l'université. Ensuite, Nicolas est parti travailler {{au|en}} Belgique et, pendant un an, ils se sont {{écrits|écrit}} de longues lettres. Aujourd'hui, ils sont mariés et ils ont deux enfants.
+fa: لئا و نیکولا در دانشگاه با هم آشنا شدند. بعد نیکولا برای کار به بلژیک رفت و یک سال برای همدیگر نامه‌های بلند نوشتند. امروز ازدواج کرده‌اند و دو بچه دارند.
+why: در فعل ضمیری با être اسم مفعول با فاعل جور می‌شود (se اینجا مفعول مستقیم است): ils se sont rencontrés.
+why: Belgique مؤنث است، پس «به» می‌شود en: en Belgique.
+why: écrire با à می‌آید (écrire à quelqu'un)، پس se اینجا مفعول غیرمستقیم است و اسم مفعول جور نمی‌شود: ils se sont écrit.
+
+units: fr-b1-passif, fr-a1-adjectifs-accord, fr-a2-verbes-infinitif
+text: La semaine dernière, ma voiture a été {{volé|volée}}{voler-2} devant chez moi. Heureusement, le voleur a été arrêté{arrêter-2} deux jours plus tard. Les policiers ont été très {{patient|patients}} et ils m'ont aidé {{de|à}} remplir tous les papiers.
+fa: هفتهٔ گذشته ماشینم را جلوی خانه‌ام دزدیدند. خوشبختانه دزد دو روز بعد دستگیر شد. پلیس‌ها خیلی با حوصله بودند و در پر کردن همهٔ فرم‌ها به من کمک کردند.
+why: در مجهول اسم مفعول با فاعل جور می‌شود؛ voiture مؤنث است: volée.
+why: policiers جمع است، پس صفت هم جمع می‌شود: patients.
+why: aider با à و مصدر می‌آید: ils m'ont aidé à remplir.
+
+units: fr-b1-interrogation-indirecte, fr-a1-au-aux
+text: Quand je suis rentré à deux heures du matin, ma mère m'attendait dans le salon. Elle voulait savoir {{qu'est-ce|ce}} qui s'était passé et pourquoi je n'avais pas répondu {{à|au}} téléphone. Ensuite, elle m'a dit {{que|de}} l'appeler la prochaine fois.
+fa: وقتی ساعت دو بامداد به خانه برگشتم، مادرم در اتاق نشیمن منتظرم بود. می‌خواست بداند چه اتفاقی افتاده و چرا تلفن را جواب نداده‌ام. بعد به من گفت دفعهٔ بعد به او زنگ بزنم.
+why: در سؤال غیرمستقیم qu'est-ce qui به ce qui تبدیل می‌شود: elle voulait savoir ce qui…
+why: répondre با à می‌آید و à + le می‌شود au: répondre au téléphone.
+why: برای نقل دستور در گذشته de و مصدر می‌آید، نه que: elle m'a dit de l'appeler.
+
+units: fr-b1-faire-infinitif, fr-a2-relatif-qui
+text: Mon oncle est très drôle : il fait {{rit|rire}} tout le monde avec des histoires {{que|qui}} durent parfois une heure ! Le problème, c'est qu'il ne laisse jamais les autres {{parlent|parler}}.
+fa: عمویم خیلی بامزه است: با قصه‌هایی که گاهی یک ساعت طول می‌کشد همه را می‌خنداند! مشکل اینجاست که هیچ‌وقت نمی‌گذارد بقیه حرف بزنند.
+why: بعد از faire فعل دوم مصدر است: il fait rire tout le monde.
+why: «که» اینجا فاعل durent است، پس qui می‌آید، نه que.
+why: بعد از laisser فعل دوم مصدر است: il ne laisse jamais les autres parler.
+
+units: fr-b1-pronominaux, fr-a1-passe-compose-etre, fr-b1-consequence
+text: Le premier jour, une collègue s'est {{moqué|moquée}} de mon accent devant tout le monde. J'étais tellement gênée que je n'ai rien dit. Le lendemain, elle est {{venu|venue}} s'excuser et aujourd'hui, nous sommes amies. C'est {{pour|pourquoi}} il ne faut jamais juger trop vite.
+fa: روز اول، یکی از همکارانم جلوی همه لهجه‌ام را مسخره کرد. آن‌قدر خجالت کشیدم که چیزی نگفتم. فردای آن روز آمد و عذرخواهی کرد و حالا با هم دوستیم. برای همین هیچ‌وقت نباید زود قضاوت کرد.
+why: در فعل ضمیری مثل se moquer اسم مفعول با فاعل جور می‌شود: elle s'est moquée.
+why: venir با être می‌آید و اسم مفعولش با elle جور می‌شود: elle est venue.
+why: «برای همین» در فرانسوی c'est pourquoi است، نه c'est pour.
