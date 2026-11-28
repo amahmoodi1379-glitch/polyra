@@ -3,10 +3,10 @@ title: عوض کردن اتاق هتل
 situation: شب است و در یک هتل در مارسی هستی. پنجره اتاقت رو به یک خیابان شلوغ است و از سروصدا خوابت نمی‌برد. به پذیرش پایین رفته‌ای و با کارمند پذیرش حرف می‌زنی.
 turns:
 B: Bonsoir, madame. Que puis-je faire pour vous ? | عصر بخیر، خانم. چه کاری از دستم برمی‌آید؟
-- Bonsoir. Je suis dans la chambre 312, et je voudrais la changer, si c'est possible. | عصر بخیر. در اتاق ۳۱۲ هستم و اگر بشود می‌خواهم خودِ اتاق را تغییر بدهم. | tts: Bonsoir. Je suis dans la chambre trois cent douze, et je voudrais la changer, si c'est possible.
-+ Bonsoir. Je suis dans la chambre 312, et je voudrais en changer, si c'est possible. | عصر بخیر. در اتاق ۳۱۲ هستم و اگر بشود می‌خواهم اتاقم را عوض کنم. | tts: Bonsoir. Je suis dans la chambre trois cent douze, et je voudrais en changer, si c'est possible.
-- Bonsoir. Je suis dans la chambre 312, et je voudrais y changer, si c'est possible. | عصر بخیر. در اتاق ۳۱۲ هستم و اگر بشود می‌خواهم آنجا عوض کنم. | tts: Bonsoir. Je suis dans la chambre trois cent douze, et je voudrais y changer, si c'est possible.
-why: «عوض کردن اتاق» در فرانسوی «changer de chambre» است و چون با de می‌آید، ضمیرش en است: «en changer». «la changer» یعنی خودِ اتاق را تغییر بدهی، و y اینجا جا ندارد.
+- Bonsoir. Je suis dans la chambre 312, et je voudrais changer de chambre, si ce serait possible. | عصر بخیر. در اتاق ۳۱۲ هستم و اگر ممکن باشد می‌خواهم اتاقم را عوض کنم. | tts: Bonsoir. Je suis dans la chambre trois cent douze, et je voudrais changer de chambre, si ce serait possible.
++ Bonsoir. Je suis dans la chambre 312, et je voudrais changer de chambre, si c'est possible. | عصر بخیر. در اتاق ۳۱۲ هستم و اگر بشود می‌خواهم اتاقم را عوض کنم. | tts: Bonsoir. Je suis dans la chambre trois cent douze, et je voudrais changer de chambre, si c'est possible.
+- Bonsoir. Je suis dans la chambre 312, et je voudrais rester dans ma chambre, si c'est possible. | عصر بخیر. در اتاق ۳۱۲ هستم و اگر بشود می‌خواهم در اتاقم بمانم. | tts: Bonsoir. Je suis dans la chambre trois cent douze, et je voudrais rester dans ma chambre, si c'est possible.
+why: «عوض کردن اتاق» در فرانسوی «changer de chambre» است. بعد از si هیچ‌وقت وجه شرطی (ce serait) نمی‌آید: «si c'est possible». آمده‌ای اتاقت را عوض کنی، پس «rester dans ma chambre» (در اتاقم بمانم) برعکس منظورت است.
 B: Il y a un problème avec la chambre ? | اتاق مشکلی دارد؟
 + Elle donne sur une rue très bruyante. Même en fermant la fenêtre, j'entends toutes les voitures. | پنجره‌اش رو به یک خیابان خیلی پرسروصداست. حتی وقتی پنجره را می‌بندم، صدای همه ماشین‌ها را می‌شنوم.
 - Elle donne sur une rue très bruyante. Même en fermer la fenêtre, j'entends toutes les voitures. | پنجره‌اش رو به یک خیابان خیلی پرسروصداست. حتی وقتی پنجره را می‌بندم، صدای همه ماشین‌ها را می‌شنوم.
@@ -22,7 +22,7 @@ B: Attendez, je regarde… J'en ai une au deuxième étage, côté cour. Elle es
 + Ce n'est pas grave : je peux très bien me passer de bain. Je la prends ! | مهم نیست: بدون وان هم کاملاً سر می‌کنم. برش می‌دارم!
 - Ce n'est pas grave : je peux très bien te passer de bain. Je la prends ! | مهم نیست: بدون وان هم کاملاً سر می‌کنم. برش می‌دارم!
 why: «se passer de» یعنی «بدون چیزی سر کردن»، و با je ضمیرش me است: «je peux me passer de bain»؛ te درباره کس دیگری است. «C'est très grave» با «بدون وان سر می‌کنم» نمی‌خواند.
-B: Très bien. Vous voulez que quelqu'un vous aide à monter vos affaires{affaires} ? | خیلی خوب. می‌خواهید کسی کمکتان کند وسایلتان را ببرید بالا؟
+B: Très bien. Vous voulez que quelqu'un vous aide à porter vos affaires{affaires} ? | خیلی خوب. می‌خواهید کسی در بردن وسایلتان کمکتان کند؟
 + Non merci, ce n'est pas la peine : je n'ai qu'un petit sac. | نه ممنون، لازم نیست: فقط یک کیف کوچک دارم.
 - Oui merci, ce n'est pas la peine : je n'ai qu'un petit sac. | بله ممنون، لازم نیست: فقط یک کیف کوچک دارم.
 - Non merci, ce n'est pas la peine : je n'ai que trois grosses valises. | نه ممنون، لازم نیست: فقط سه چمدان بزرگ دارم.

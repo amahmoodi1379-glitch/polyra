@@ -23,10 +23,10 @@ B: Oui. À votre place{place-2}, je lui interdirais les jeux vidéo le soir, pen
 - Vous avez raison. Désormais, je veux qu'il fasse ses devoirs{devoir-noun} avant que jouer. | حق با شماست. از این به بعد می‌خواهم قبل از بازی کردن تکالیفش را انجام بدهد.
 why: بعد از «je veux que» وجه التزامی می‌آید: «qu'il fasse»، نه «qu'il fait». پیش از مصدر «avant de» می‌آید: «avant de jouer»؛ «avant que» با جمله کامل می‌آید، نه با مصدر.
 B: C'est une très bonne idée. Et parlez-lui aussi : avec le déménagement, il est peut-être un peu stressé. | فکر خیلی خوبی است. با او حرف هم بزنید: با این اسباب‌کشی، شاید کمی استرس دارد.
-- C'est possible. Il ne nous y a jamais parlé, mais je lui poserai la question. | ممکن است. هیچ‌وقت درباره‌اش به ما چیزی نگفته، ولی از او می‌پرسم.
-- C'est possible. Il ne nous en a jamais parlé, mais je lui posais la question. | ممکن است. هیچ‌وقت درباره‌اش به ما چیزی نگفته، ولی از او می‌پرسیدم.
-+ C'est possible. Il ne nous en a jamais parlé, mais je lui poserai la question. | ممکن است. هیچ‌وقت درباره‌اش به ما چیزی نگفته، ولی از او می‌پرسم.
-why: «parler de quelque chose» با de است، پس ضمیرش en است: «il ne nous en a jamais parlé»؛ y اینجا جا ندارد. پرسیدن کاری برای بعد است، پس آینده «je lui poserai»، نه ماضی استمراری «posais».
+- C'est possible. Il ne le nous a jamais dit, mais je lui poserai la question. | ممکن است. هیچ‌وقت این را به ما نگفته، ولی از او می‌پرسم.
+- C'est possible. Il ne nous l'a jamais dit, mais je lui posais la question. | ممکن است. هیچ‌وقت این را به ما نگفته، ولی از او می‌پرسیدم.
++ C'est possible. Il ne nous l'a jamais dit, mais je lui poserai la question. | ممکن است. هیچ‌وقت این را به ما نگفته، ولی از او می‌پرسم.
+why: وقتی دو ضمیر کنار هم می‌آیند، nous پیش از le (l') می‌آید: «il ne nous l'a jamais dit»، نه «il ne le nous a». پرسیدن کاری برای بعد است، پس آینده «je lui poserai»، نه ماضی استمراری «posais».
 B: Et si ça ne va pas mieux dans un mois, je vous rappellerai. | و اگر تا یک ماه دیگر بهتر نشد، دوباره به شما زنگ می‌زنم.
 - D'accord. Merci de m'être prévenue, et de prendre soin de lui. | باشد. ممنون که خبرم کردید و حواستان به او هست.
 + D'accord. Merci de m'avoir prévenue, et de prendre soin de lui. | باشد. ممنون که خبرم کردید و حواستان به او هست.

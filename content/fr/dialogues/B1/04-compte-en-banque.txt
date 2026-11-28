@@ -1,6 +1,6 @@
 code: fr-b1-d004
 title: باز کردن حساب بانکی
-situation: تازه به فرانسه آمده‌ای و پیش یک خانم دوست زندگی می‌کنی. در بانک هستی و کارمند بانک برای باز کردن حساب با تو حرف می‌زند.
+situation: تازه به فرانسه آمده‌ای و فعلاً خانه یکی از دوستانت زندگی می‌کنی. در بانک هستی و کارمند بانک برای باز کردن حساب با تو حرف می‌زند.
 turns:
 B: Bonjour, madame, asseyez-vous. Qu'est-ce que je peux faire pour vous ? | سلام، خانم، بنشینید. چه کاری از دستم برمی‌آید؟
 - Bonjour. Je viens d'arriver en France et je voudrais ouvrir une compte. | سلام. تازه به فرانسه آمده‌ام و می‌خواهم یک حساب باز کنم.
