@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft } from "lucide-react";
+import { OctoArt } from "@/components/brand/octo";
 import { Wordmark } from "@/components/brand/wordmark";
 import { t } from "@/i18n";
 import { allVoices, voiceLicences } from "@/lib/audio/voices";
@@ -49,10 +50,11 @@ export default function AboutPage() {
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-[600px] flex-col gap-12 px-5 pt-12 pb-16 sm:pt-16">
       <Link href="/" aria-label={t("about.back")} className="w-fit rounded-[10px]">
-        <Wordmark className="text-[34px]" />
+        <Wordmark className="text-brand dark:text-brand-text text-[32px]" />
       </Link>
 
       <header className="flex flex-col gap-3">
+        <OctoArt kind="book" alt={t("about.art")} className="mb-2 w-[min(180px,46vw)]" />
         <h1 className="text-ink text-[28px] leading-tight font-extrabold text-balance">{isolateLatin(t("about.title"))}</h1>
         <p className="text-ink-2 text-[16px] leading-8">{isolateLatin(t("about.lead"))}</p>
       </header>

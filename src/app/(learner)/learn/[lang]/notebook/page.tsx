@@ -23,7 +23,7 @@ export default async function NotebookPage({ params }: PageProps<"/learn/[lang]/
   return (
     <main className="app">
       <div className="screen fill">
-        <PageBar title={t("learn.notebook.title")} back={`/learn/${language}`} />
+        <PageBar title={t("learn.notebook.title")} back={`/learn/${language}/library`} />
         {lines.length === 0 ? (
           <div className="empty">
             <Icon name="l-note" />

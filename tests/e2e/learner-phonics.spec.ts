@@ -47,7 +47,7 @@ function fakeFrenchVoice() {
 
 /** Answers one round to its end: the first choice, the first sound with «بررسی», or the first gap with «ثبت». */
 async function playRound(page: Page): Promise<string[]> {
-  const end = page.getByRole("heading", { name: "جلسه تمام شد" });
+  const end = page.getByRole("heading", { name: /تمام شد$/ });
   const next = page.locator(".fb").getByRole("button", { name: "ادامه" });
   const sound = page.locator(".opts.snd3 .opt").first();
   const tie = page.locator(".liaison .tie").first();
@@ -97,9 +97,10 @@ test("a learner from zero plays round 1 of each kind of phonics lesson and reads
   await expect(lessons.nth(1)).toContainText("بعد از درس قبلی");
   await expect(page.locator("a.entry")).toHaveCount(0);
 
-  // With a voice: from the home page's link, three rounds one after the other.
+  // With a voice: from «کتابخانه من», three rounds one after the other.
   await page.addInitScript(fakeFrenchVoice);
   await page.goto("/learn/fr");
+  await page.getByRole("link", { name: /کتابخانه من/ }).click();
   await page.getByRole("link", { name: /الفبا و تلفظ/ }).click();
   await expect(page).toHaveURL(/\/learn\/fr\/phonics$/);
   await page.screenshot({ path: testInfo.outputPath("phonics-page.png"), fullPage: true });

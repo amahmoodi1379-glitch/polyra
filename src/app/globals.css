@@ -4,7 +4,7 @@
 /*
  * Polyra design tokens. Source: DESIGN.md (the "Jelly" direction).
  * Six owner colors: #D81E5B #A8134A #F0527F #FDE7EF #2B1020 #1FB5A8.
- * Day ground is a lighter blush; night ground is aubergine.
+ * Day ground is a warm near-white; night ground is a very dark aubergine with #2B1020 cards (DECISIONS.md 30 Nov 2026).
  * Correct answers are teal, wrong answers deep raspberry (never a generic red).
  */
 
@@ -21,12 +21,13 @@
 }
 
 :root {
-  --ground: #fff6f9;
+  --ground: #fffafc;
   --surface: #ffffff;
   --tint: #fde7ef;
   --tint-2: #f9d5e2;
-  --line: #f0dde5;
-  --line-2: #e2c4d1;
+  --line: #f2e2e9;
+  --line-2: #e6d0da;
+  --track: #f3e3ea;
   --ink: #2b1020;
   --ink-2: #5e3f50;
   --ink-3: #7a5a6c;
@@ -45,22 +46,18 @@
   --g-f: #8e3bb0;
   --g-m: #2962c4;
   --g-n: #a66c0c;
-  /* Learner app: duotone skill icons, the jelly's body and rim, and the wordmark's moving fill. */
-  --ico-body: #fbdce7;
-  --ico-line: #d81e5b;
-  --ico-acc: #d81e5b;
+  /* Learner app: the octopus jelly's body. */
   --j-a: #d81e5b;
   --j-b: #f0527f;
   --j-c: #a8134a;
-  --j-t: #1fb5a8;
   --j-dark: 0;
-  --w1: #ffffff;
-  --w2: #fde7ef;
-  --w3: #bff3ec;
-  --w4: #ffc9da;
-  --glass: rgb(255 246 249 / 0.84);
+  --glass: rgb(255 250 252 / 0.78);
   --scrim: rgb(43 16 32 / 0.38);
-  --shadow-1: 0 1px 2px rgb(43 16 32 / 0.05), 0 10px 26px -14px rgb(120 20 60 / 0.28);
+  /* The soft blush behind the jelly and the brand art. */
+  --home-glow: rgb(253 231 239 / 0.75);
+  --art-glow: rgb(240 82 127 / 0.2);
+  --focus: #f0527f;
+  --shadow-1: 0 1px 2px rgb(43 16 32 / 0.05), 0 10px 28px -16px rgb(43 16 32 / 0.22);
   --shadow-2: 0 -1px 0 rgb(43 16 32 / 0.04), 0 -18px 44px -22px rgb(120 20 60 / 0.4);
   --btn-glow: 0 10px 22px -10px rgb(216 30 91 / 0.6);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -70,32 +67,33 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --ground: #2b1020;
-    --surface: #381a2b;
-    --tint: #45213a;
-    --tint-2: #552845;
-    --line: #4a2a3d;
-    --line-2: #61394f;
+    --ground: #170911;
+    --surface: #2b1020;
+    --tint: #3a1a2c;
+    --tint-2: #4a2238;
+    --line: rgb(253 231 239 / 0.08);
+    --line-2: rgb(253 231 239 / 0.15);
+    --track: rgb(253 231 239 / 0.1);
     --ink: #fde7ef;
     --ink-2: #dcc0cd;
     --ink-3: #b994a8;
     --brand-text: #f27aa0;
     --ok: #3fd3c5;
-    --ok-soft: #1d3a3b;
+    --ok-soft: rgb(31 181 168 / 0.16);
     --bad: #f27aa0;
-    --bad-soft: #4d1a33;
+    --bad-soft: rgb(240 82 127 / 0.15);
     --idk: #dcc0cd;
-    --idk-soft: #45213a;
+    --idk-soft: #3a1a2c;
     --g-f: #d9a2ee;
     --g-m: #9dbbf5;
     --g-n: #e9b75e;
-    --ico-body: #5a2846;
-    --ico-line: #f0527f;
-    --ico-acc: #f0527f;
     --j-dark: 1;
-    --glass: rgb(56 26 43 / 0.86);
-    --scrim: rgb(10 2 7 / 0.6);
-    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 28px -14px rgb(0 0 0 / 0.6);
+    --glass: rgb(23 9 17 / 0.76);
+    --scrim: rgb(5 1 3 / 0.62);
+    --home-glow: rgb(216 30 91 / 0.13);
+    --art-glow: rgb(240 82 127 / 0.26);
+    --focus: #f27aa0;
+    --shadow-1: 0 0 0 1px rgb(253 231 239 / 0.03), 0 14px 30px -18px rgb(0 0 0 / 0.7);
     --shadow-2: 0 -1px 0 rgb(255 255 255 / 0.04), 0 -18px 44px -20px rgb(0 0 0 / 0.7);
     --btn-glow: 0 10px 24px -10px rgb(216 30 91 / 0.75);
     color-scheme: dark;
@@ -103,32 +101,33 @@
 }
 
 :root[data-theme="dark"] {
-  --ground: #2b1020;
-  --surface: #381a2b;
-  --tint: #45213a;
-  --tint-2: #552845;
-  --line: #4a2a3d;
-  --line-2: #61394f;
+  --ground: #170911;
+  --surface: #2b1020;
+  --tint: #3a1a2c;
+  --tint-2: #4a2238;
+  --line: rgb(253 231 239 / 0.08);
+  --line-2: rgb(253 231 239 / 0.15);
+  --track: rgb(253 231 239 / 0.1);
   --ink: #fde7ef;
   --ink-2: #dcc0cd;
   --ink-3: #b994a8;
   --brand-text: #f27aa0;
   --ok: #3fd3c5;
-  --ok-soft: #1d3a3b;
+  --ok-soft: rgb(31 181 168 / 0.16);
   --bad: #f27aa0;
-  --bad-soft: #4d1a33;
+  --bad-soft: rgb(240 82 127 / 0.15);
   --idk: #dcc0cd;
-  --idk-soft: #45213a;
+  --idk-soft: #3a1a2c;
   --g-f: #d9a2ee;
   --g-m: #9dbbf5;
   --g-n: #e9b75e;
-  --ico-body: #5a2846;
-  --ico-line: #f0527f;
-  --ico-acc: #f0527f;
   --j-dark: 1;
-  --glass: rgb(56 26 43 / 0.86);
-  --scrim: rgb(10 2 7 / 0.6);
-  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 28px -14px rgb(0 0 0 / 0.6);
+  --glass: rgb(23 9 17 / 0.76);
+  --scrim: rgb(5 1 3 / 0.62);
+  --home-glow: rgb(216 30 91 / 0.13);
+  --art-glow: rgb(240 82 127 / 0.26);
+  --focus: #f27aa0;
+  --shadow-1: 0 0 0 1px rgb(253 231 239 / 0.03), 0 14px 30px -18px rgb(0 0 0 / 0.7);
   --shadow-2: 0 -1px 0 rgb(255 255 255 / 0.04), 0 -18px 44px -20px rgb(0 0 0 / 0.7);
   --btn-glow: 0 10px 24px -10px rgb(216 30 91 / 0.75);
   color-scheme: dark;
@@ -142,6 +141,7 @@
   --color-tint-2: var(--tint-2);
   --color-line: var(--line);
   --color-line-2: var(--line-2);
+  --color-track: var(--track);
   --color-ink: var(--ink);
   --color-ink-2: var(--ink-2);
   --color-ink-3: var(--ink-3);

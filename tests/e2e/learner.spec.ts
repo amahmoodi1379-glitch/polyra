@@ -32,7 +32,7 @@ test("a tester starts French, plays a whole session through a lost connection an
   await page.getByRole("button", { name: "شروع جلسه" }).click();
   await expect(page).toHaveURL(/\/learn\/fr\/session(\?scope=mixed)?$/);
 
-  const end = page.getByRole("heading", { name: "جلسه تمام شد" });
+  const end = page.getByRole("heading", { name: /تمام شد$/ });
   const next = page.locator(".fb").getByRole("button", { name: "ادامه" });
   const seen = page.getByRole("button", { name: /^(یاد گرفتم، برو تمرین|فهمیدم، برو تمرین|فهمیدم)$/ });
   const option = page.locator(".opts .opt:not([disabled])").first();
@@ -73,8 +73,10 @@ test("a tester starts French, plays a whole session through a lost connection an
   await expect(page.getByText(/^فردا/)).toBeVisible({ timeout: 20_000 });
   await expect(page.getByText(/کلمه تازه/)).toBeVisible();
 
-  await page.getByRole("button", { name: "برگشت" }).click();
+  await page.getByRole("button", { name: /^(برگشت|تا فردا)$/ }).click();
   await expect(page).toHaveURL(/\/learn\/fr$/);
+  // The reading pages are gathered in «کتابخانه من» (DECISIONS.md 30 Nov 2026).
+  await page.getByRole("link", { name: /کتابخانه من/ }).click();
   await page.getByRole("link", { name: /کلمه‌های من/ }).click();
   await expect(page.getByRole("heading", { name: "کلمه‌های من" })).toBeVisible();
   const words = page.locator(".entries a.entry");

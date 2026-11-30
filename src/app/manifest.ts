@@ -5,8 +5,8 @@ import { t } from "@/i18n";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "polyra",
-    short_name: "polyra",
+    name: t("app.name"),
+    short_name: t("app.name"),
     description: t("app.description"),
     lang: "fa",
     dir: "rtl",
@@ -14,8 +14,8 @@ export default function manifest(): MetadataRoute.Manifest {
     scope: "/",
     display: "standalone",
     orientation: "portrait",
-    background_color: "#FFF6F9",
-    theme_color: "#FFF6F9",
+    background_color: "#FFFAFC",
+    theme_color: "#FFFAFC",
     icons: [
       { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
       { src: "/icons/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" },

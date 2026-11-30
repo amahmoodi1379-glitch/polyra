@@ -25,7 +25,7 @@ async function signIn(page: Page, phone: string) {
 
 /** Plays the first session to its end with «نمی‌دانم», «ادامه» and «فهمیدم». */
 async function playToEnd(page: Page) {
-  const end = page.getByRole("heading", { name: "جلسه تمام شد" });
+  const end = page.getByRole("heading", { name: /تمام شد$/ });
   const next = page.locator(".fb").getByRole("button", { name: "ادامه" });
   const seen = page.getByRole("button", { name: /^(یاد گرفتم، برو تمرین|فهمیدم، برو تمرین|فهمیدم)$/ });
   const idk = page.getByRole("button", { name: "نمی‌دانم", exact: true });
@@ -45,7 +45,7 @@ test("the manifest, its icons and the service worker are served", async ({ reque
   const manifest = await request.get("/manifest.webmanifest");
   expect(manifest.ok()).toBe(true);
   const body = await manifest.json();
-  expect(body).toMatchObject({ name: "polyra", start_url: "/", display: "standalone", dir: "rtl", lang: "fa" });
+  expect(body).toMatchObject({ name: "Polyra", start_url: "/", display: "standalone", dir: "rtl", lang: "fa" });
   for (const icon of body.icons as { src: string; sizes: string }[]) {
     const file = await request.get(icon.src);
     expect(file.ok(), icon.src).toBe(true);

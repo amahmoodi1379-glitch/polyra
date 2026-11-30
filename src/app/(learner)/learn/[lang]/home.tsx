@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, useTransition, type CSSProperties } from "react";
+import { Wordmark } from "@/components/brand/wordmark";
 import { Icon, type IconName } from "@/components/learn/icons";
 import { Jelly } from "@/components/learn/jelly";
 import { Mixed } from "@/components/learn/mixed";
@@ -12,6 +13,7 @@ import { buzz, sfx } from "@/components/learn/sfx";
 import { Sheet } from "@/components/learn/sheet";
 import { useToast } from "@/components/learn/toast";
 import { formatNumber, t, tRich } from "@/i18n";
+import type { PlanHighlights } from "@/engine/session/highlights";
 import type { SkillName } from "@/engine/state";
 import { TRAVEL_DAYS } from "@/lib/travel";
 import { cn } from "@/lib/utils";
@@ -60,19 +62,33 @@ function planText(plan: PlanLine): string | null {
   }
 }
 
-function startLine(data: HomeData): string {
+/** «۱۲ مرور، ۳ کلمه تازه و درس حرف تعریف»: what the start button would teach today (DECISIONS.md 30 Nov 2026). */
+function planParts(h: PlanHighlights, writing: boolean): string[] {
+  const fresh = [
+    h.resumeText ? t("learn.home.todayResumeText") : null,
+    h.lesson ? t("learn.home.todayLesson", { title: h.lesson }) : h.newUnits > 0 ? t("learn.home.todayUnits", { n: h.newUnits }) : null,
+    h.newWords > 0 ? t("learn.home.todayWords", { n: h.newWords }) : null,
+    h.newTexts > 0 ? (h.newTexts === 1 ? t("learn.home.todayText") : t("learn.home.todayTexts", { n: h.newTexts })) : null,
+    h.newConj > 0 ? t("learn.home.todayConj", { n: h.newConj }) : null,
+    h.phonics ? t("learn.home.todayPhonics") : null,
+    h.speaking ? t("learn.home.todaySpeaking") : null,
+  ].filter((part): part is string => !!part);
+  // At most three things, reviews first: a line the eye takes in at once.
+  const parts = [h.reviews > 0 ? t("learn.home.todayReviews", { n: h.reviews }) : null, ...fresh.slice(0, h.reviews > 0 ? 2 : 3)].filter((part): part is string => !!part);
+  if (writing && parts.length < 3) parts.push(t("learn.home.todayWriting"));
+  return parts;
+}
+
+const listFa = (parts: string[]) => (parts.length < 2 ? (parts[0] ?? "") : `${parts.slice(0, -1).join("، ")}${t("learn.home.and")}${parts[parts.length - 1]}`);
+
+/** The kicker and the line under the octopus. */
+function today(data: HomeData): { kicker: string | null; line: string; sub: string | null } {
   const { start } = data;
-  if (data.locked) return t("learn.home.subLocked");
-  if (start.resume) return t("learn.home.subResume", { minutes: start.minutes });
-  if (start.empty) return t("learn.home.subEmpty");
-  // «۱۵ دقیقه · ادامه متن و ۱۲ مرور» when a text left half-way leads the session (PRD §3.2).
-  const parts = [
-    start.resumeText ? t("learn.home.subResumeText") : null,
-    start.reviews > 0 ? t("learn.home.subReviews", { n: start.reviews }) : null,
-    start.newItems > 0 ? t("learn.home.subNew", { n: start.newItems }) : null,
-  ].filter(Boolean);
-  if (parts.length === 0) return t("learn.start.minutes", { n: start.minutes });
-  return t("learn.home.sub", { minutes: start.minutes, parts: parts.join(t("learn.home.and")) });
+  if (data.locked) return { kicker: null, line: t("learn.home.subLocked"), sub: null };
+  if (start.resume) return { kicker: t("learn.home.todayMinutes", { n: start.minutes }), line: t("learn.home.todayResume"), sub: null };
+  if (start.empty) return { kicker: null, line: t("learn.home.todayDone"), sub: t("learn.home.todayDoneSub") };
+  const parts = start.highlights ? planParts(start.highlights, !!data.writing) : [];
+  return { kicker: t("learn.home.todayKicker", { minutes: start.minutes }), line: parts.length > 0 ? listFa(parts) : t("learn.home.todayMinutes", { n: start.minutes }), sub: null };
 }
 
 function lockText(tile: SkillTile) {
@@ -117,40 +133,32 @@ export function Home({ data, languageName, languages, account, lengths, freeze, 
   if (opened && opened.skill !== lastSkill) setLastSkill(opened.skill);
   const tile = data.skills.find((item) => item.skill === lastSkill);
 
+  const line = today(data);
+  const libraryLine = [
+    links.words > 0 ? t("learn.home.wordsCount", { n: links.words }) : null,
+    links.lessons > 0 ? t("learn.home.lessonsCount", { n: links.lessons }) : null,
+    links.notebook > 0 ? t("learn.library.notebookCount", { n: links.notebook }) : null,
+  ].filter(Boolean);
+
   return (
-    <main className="app">
+    <main className="app home">
       <section className="screen" aria-label={languageName}>
         <header className="tb">
-          <div className="tb-s">
-            {languages.length > 1 ? (
-              <button type="button" className="lang" aria-label={t("learn.home.langSwitch", { language: languageName })} onClick={() => show("lang")}>
-                <span className="monogram lat">{monogram(lang)}</span>
-                {languageName}
-                <Icon name="l-chev" className="i chev" />
-              </button>
-            ) : (
-              <span className="lang">
-                <span className="monogram lat">{monogram(lang)}</span>
-                {languageName}
-              </span>
-            )}
-            <button type="button" className="lvl" aria-label={t("learn.home.level", { level: data.overall })} onClick={() => show("level")}>
-              <b className="lat">{data.overall}</b>
-            </button>
-          </div>
+          <Wordmark className="tb-logo" />
           <div className="tb-e">
             <button
               type="button"
-              className={cn("stat str num", !data.streak.today && "faint")}
+              className={cn("chip str num", !data.streak.today && "faint")}
               aria-label={data.streak.today ? t("learn.home.streak", { n: data.streak.count }) : t("learn.home.streakNotToday", { n: data.streak.count })}
               onClick={() => show("streak")}
             >
               <Icon name="l-chain" />
               {formatNumber(data.streak.count)}
             </button>
-            <button type="button" className="stat frz num" aria-label={t("learn.home.freezes", { n: data.streak.freezes })} onClick={() => show("streak")}>
-              <Icon name="l-snow" />
-              {formatNumber(data.streak.freezes)}
+            <button type="button" className="chip lvl" aria-label={t("learn.home.level", { level: data.overall })} onClick={() => show("level")}>
+              {languageName}
+              <span className="sep" aria-hidden="true" />
+              <b className="lat">{data.overall}</b>
             </button>
             <button type="button" className="tb-btn" aria-label={t("learn.home.settings")} onClick={() => show("settings")}>
               <Icon name="l-gear" />
@@ -159,9 +167,9 @@ export function Home({ data, languageName, languages, account, lengths, freeze, 
         </header>
         {plan ? (
           data.plan.kind === "tester" ? (
-            <p className="plan num">{plan}</p>
+            <p className="access num">{plan}</p>
           ) : (
-            <Link className="plan num" href={`/learn/${lang}/plans`} data-plan-line={data.plan.kind} onClick={() => sfx("press", 0.4)}>
+            <Link className="access num" href={`/learn/${lang}/plans`} data-plan-line={data.plan.kind} onClick={() => sfx("press", 0.4)}>
               {plan}
             </Link>
           )
@@ -196,9 +204,13 @@ export function Home({ data, languageName, languages, account, lengths, freeze, 
               go("mixed");
             }}
           />
-          <span className="sub num" id="start-sub">
-            {startLine(data)}
-          </span>
+          <div className="today" id="start-sub" data-day={idle ? "done" : undefined}>
+            {line.kicker ? <p className="kicker num">{line.kicker}</p> : null}
+            <p className="say num">
+              <Mixed text={line.line} />
+            </p>
+            {line.sub ? <p className="sub">{line.sub}</p> : null}
+          </div>
           {!device.started && !idle && !data.locked ? <span className="hint">{t("learn.home.hint")}</span> : null}
           {reduced ? <span className="rm">{t("learn.home.reducedMotion")}</span> : null}
           {data.pathDone ? (
@@ -218,121 +230,59 @@ export function Home({ data, languageName, languages, account, lengths, freeze, 
           </button>
         ) : data.quick && !idle ? (
           <button type="button" className="quick" onClick={() => (sfx("press", 0.4), go("quick"))}>
+            <Icon name="l-clock" className="i s" />
             {t("learn.home.quick")}
           </button>
         ) : null}
 
-        <div className="skills" role="group" aria-label={t("learn.home.skillsLabel")}>
-          {data.skills.map((item) => {
-            const name = t(`learn.skill.${item.skill}`);
-            return (
-              <div key={item.skill} className={cn("sk", item.lock && "off")}>
-                <button
-                  type="button"
-                  className="sk-main"
-                  aria-label={
-                    item.lock
-                      ? t("learn.home.skillOff", { skill: name, why: lockText(item) })
-                      : [t("learn.home.skillSession", { skill: name, level: item.level }), waitingText(item)].filter(Boolean).join("، ")
-                  }
-                  onClick={() => {
-                    if (playable(item)) {
-                      sfx("press", 0.4);
-                      go(item.skill as Scope);
-                    } else show(item.skill);
-                  }}
-                >
-                  <Icon name={skillIcon[item.skill]} />
-                  <span className="nm">{name}</span>
-                  {item.lock ? (
-                    <span className="lock num">{lockText(item)}</span>
-                  ) : (
-                    <>
-                      <span className="lv lat">{item.level}</span>
-                      <span className="bar" style={percent(item.progress)} aria-hidden="true">
-                        <i />
-                      </span>
-                      {item.text ? (
-                        <span className="wait" aria-hidden="true">
-                          {waitingText(item)}
-                        </span>
-                      ) : null}
-                    </>
-                  )}
-                </button>
-                <button type="button" className="more" aria-label={t("learn.home.skillDetails", { skill: name })} onClick={() => show(item.skill)}>
-                  <Icon name="l-dots" />
-                </button>
-              </div>
-            );
-          })}
+        <div className="home-lower">
+          <section className="card prog" aria-labelledby="prog-title">
+            <div className="prog-head">
+              <h2 id="prog-title">{t("learn.home.progress")}</h2>
+              <span className="num">
+                {languageName} <span className="lat">{data.overall}</span>
+              </span>
+            </div>
+            <div className="prog-skills">
+              {data.skills.map((item) => {
+                const name = t(`learn.skill.${item.skill}`);
+                const pct = Math.round(Math.max(0, Math.min(1, item.progress)) * 100);
+                return (
+                  <button
+                    key={item.skill}
+                    type="button"
+                    className={cn("pskill", item.lock && "off")}
+                    aria-label={[t("learn.home.skillDetails", { skill: name }), item.lock ? lockText(item) : t("learn.home.skillLevel", { level: item.level, n: pct }), item.lock ? null : waitingText(item)]
+                      .filter(Boolean)
+                      .join("، ")}
+                    onClick={() => show(item.skill)}
+                  >
+                    <span className="ico-tile">
+                      <Icon name={item.lock ? "l-lock" : skillIcon[item.skill]} />
+                      {item.text && !item.lock ? <i className="dot" aria-hidden="true" /> : null}
+                    </span>
+                    <span className="nm">{name}</span>
+                    <span className="bar" style={percent(item.lock ? 0 : item.progress)} aria-hidden="true">
+                      <i />
+                    </span>
+                    <span className="lv num">{item.lock ? t("learn.home.skillClosed") : <><span className="lat">{item.level}</span> · {t("learn.home.percent", { n: pct })}</>}</span>
+                  </button>
+                );
+              })}
+            </div>
+          </section>
+
+          <Link className="card lib-entry" href={`/learn/${lang}/library`} onClick={() => sfx("press", 0.4)}>
+            <span className="ico-tile">
+              <Icon name="l-book" />
+            </span>
+            <span className="txt">
+              <b>{t("learn.library.title")}</b>
+              <span className="num">{libraryLine.length > 0 ? libraryLine.join(" · ") : t("learn.library.emptyLine")}</span>
+            </span>
+            <Icon name="l-back" className="i s fwd chev" />
+          </Link>
         </div>
-
-        {data.writing && !data.locked ? (
-          <nav className="links" aria-label={t("learn.writing.title")}>
-            <Link href={`/learn/${lang}/writing`} onClick={() => sfx("press", 0.4)}>
-              <Icon name="l-text" />
-              <span className="t">{t("learn.writing.homeCard")}</span>
-              <span className="cnt num">{t("learn.writing.homeSub", { min: data.writing.min, max: data.writing.max })}</span>
-              <Icon name="l-back" className="i s fwd" />
-            </Link>
-          </nav>
-        ) : null}
-
-        {links.notebook + links.words + links.lessons + links.texts + links.writings > 0 || links.phonics ? (
-          <nav className="links" aria-label={t("learn.home.linksLabel")}>
-            {links.notebook > 0 ? (
-              <Link href={`/learn/${lang}/notebook`} onClick={() => sfx("press", 0.4)}>
-                <Icon name="l-note" />
-                <span className="t">{t("learn.home.notebook")}</span>
-                <b className="badge num">{formatNumber(links.notebook)}</b>
-                <Icon name="l-back" className="i s fwd" />
-              </Link>
-            ) : null}
-            {links.words > 0 ? (
-              <Link href={`/learn/${lang}/words`} onClick={() => sfx("press", 0.4)}>
-                <Icon name="l-stack" />
-                <span className="t">{t("learn.home.words")}</span>
-                <span className="cnt num">{t("learn.home.wordsCount", { n: links.words })}</span>
-                <Icon name="l-back" className="i s fwd" />
-              </Link>
-            ) : null}
-            {links.lessons > 0 ? (
-              <Link href={`/learn/${lang}/lessons`} onClick={() => sfx("press", 0.4)}>
-                <Icon name="l-book" />
-                <span className="t">{t("learn.home.lessons")}</span>
-                <span className="cnt num">{t("learn.home.lessonsCount", { n: links.lessons })}</span>
-                <Icon name="l-back" className="i s fwd" />
-              </Link>
-            ) : null}
-            {links.texts > 0 ? (
-              <Link href={`/learn/${lang}/texts`} onClick={() => sfx("press", 0.4)}>
-                <Icon name="l-text" />
-                <span className="t">{t("learn.home.texts")}</span>
-                <span className="cnt num">{t("learn.home.textsCount", { n: links.texts })}</span>
-                <Icon name="l-back" className="i s fwd" />
-              </Link>
-            ) : null}
-            {links.writings > 0 ? (
-              <Link href={`/learn/${lang}/writings`} onClick={() => sfx("press", 0.4)}>
-                <Icon name="l-text" />
-                <span className="t">{t("learn.home.writings")}</span>
-                <span className="cnt num">{t("learn.home.writingsCount", { n: links.writings })}</span>
-                <Icon name="l-back" className="i s fwd" />
-              </Link>
-            ) : null}
-            {links.phonics ? (
-              <Link href={`/learn/${lang}/phonics`} onClick={() => sfx("press", 0.4)}>
-                <Icon name="l-spk1" />
-                <span className="t">{t("learn.home.phonics")}</span>
-                <span className="cnt num">
-                  {links.phonics.done ? t("learn.home.phonicsDone", { n: links.phonics.total }) : t("learn.home.phonicsCount", { index: links.phonics.index, total: links.phonics.total })}
-                </span>
-                <Icon name="l-back" className="i s fwd" />
-              </Link>
-            ) : null}
-          </nav>
-        ) : null}
       </section>
 
       <Sheet open={open === "level"} onClose={close} labelledBy="level-title">
@@ -360,6 +310,11 @@ export function Home({ data, languageName, languages, account, lengths, freeze, 
             </div>
           ))}
         </dl>
+        {languages.length > 1 ? (
+          <button type="button" className="secondary" onClick={() => show("lang")}>
+            {t("learn.home.langSwitch", { language: languageName })}
+          </button>
+        ) : null}
         <button type="button" className="ghost" onClick={close}>
           {t("learn.levelSheet.close")}
         </button>

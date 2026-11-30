@@ -1,0 +1,194 @@
+/*
+ * The Polyra octopus (src/components/brand/octo.tsx). The face is drawn in the art's own colors on a
+ * pink body, so it is the same in both themes.
+ */
+
+.octo-face {
+  overflow: visible;
+  pointer-events: none;
+}
+.octo-face .glasses circle {
+  fill: rgb(255 236 244 / 0.1);
+  stroke: #2b1020;
+  stroke-width: 4.8;
+}
+.octo-face .glasses path {
+  fill: none;
+  stroke: #2b1020;
+  stroke-width: 4.6;
+  stroke-linecap: round;
+}
+.octo-face .iris {
+  fill: #1f0613;
+}
+.octo-face .ring {
+  fill: none;
+  stroke: #7a2350;
+  stroke-width: 3.2;
+  stroke-linecap: round;
+  opacity: 0.7;
+}
+.octo-face .hl {
+  fill: #fff;
+}
+.octo-face .hl.s {
+  opacity: 0.9;
+}
+.octo-face .ck ellipse {
+  fill: #ff9ebf;
+  opacity: 0.8;
+}
+.octo-face :is(.mouth, .mouth-alt, .shut path, .wk) {
+  fill: none;
+  stroke: #2b1020;
+  stroke-width: 4.5;
+  stroke-linecap: round;
+}
+.octo-face .glint {
+  fill: none;
+  stroke: #fff;
+  stroke-opacity: 0.45;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.octo-face :is(.shut, .wk, .mouth-alt) {
+  display: none;
+}
+.octo-face .eye {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 70ms linear;
+}
+.octo-face .pupil {
+  transition: transform 90ms linear;
+}
+.octo-face.blink .eye {
+  transform: scaleY(0.1);
+}
+
+/* Asleep: the day's plan is done. */
+.octo-face[data-mood="sleep"] .open {
+  display: none;
+}
+.octo-face[data-mood="sleep"] .shut {
+  display: inline;
+}
+/* A wink, as in the owner's round drawing: the session is about to start. */
+.octo-face[data-mood="wink"] .eye.r {
+  display: none;
+}
+.octo-face[data-mood="wink"] .wk {
+  display: inline;
+}
+/* Reading: building the session. */
+.octo-face[data-mood="busy"] .pupil {
+  transform: translate(-4px, 5px);
+}
+/* Something went wrong. */
+.octo-face[data-mood="puzzled"] .pupil {
+  transform: translate(5px, -5px);
+}
+.octo-face[data-mood="puzzled"] .mouth {
+  display: none;
+}
+.octo-face[data-mood="puzzled"] .mouth-alt {
+  display: inline;
+}
+
+/* ───────── the small octopus ───────── */
+.octo-mini {
+  position: relative;
+  display: block;
+  width: var(--octo-s, 132px);
+  height: var(--octo-s, 132px);
+  flex: none;
+}
+.octo-mini::before {
+  content: "";
+  position: absolute;
+  inset: auto 22% 7% 22%;
+  height: 7%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(43 16 32 / 0.18), transparent);
+}
+.octo-mini img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.octo-mini .octo-face {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 60%;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+.octo-mini .octo-face:not([data-mood="sleep"]) .eye {
+  animation: octo-blink 5.2s infinite;
+}
+.octo-mini.bob > :is(img, .octo-face) {
+  animation: octo-bob 1.6s cubic-bezier(0.65, 0, 0.35, 1) infinite alternate;
+}
+.octo-mini.bob > .octo-face {
+  animation-name: octo-bob-face;
+}
+@keyframes octo-blink {
+  0%,
+  94%,
+  100% {
+    transform: none;
+  }
+  96.5% {
+    transform: scaleY(0.1);
+  }
+}
+@keyframes octo-bob {
+  from {
+    translate: 0 0;
+  }
+  to {
+    translate: 0 -6%;
+  }
+}
+@keyframes octo-bob-face {
+  from {
+    translate: 0 0;
+  }
+  to {
+    translate: 0 calc(var(--octo-s, 132px) * -0.06);
+  }
+}
+
+/* ───────── the owner's drawings ───────── */
+.octo-art {
+  position: relative;
+  display: block;
+  isolation: isolate;
+}
+.octo-art::before {
+  content: "";
+  position: absolute;
+  inset: 14% 12% 8%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, var(--art-glow), transparent);
+  filter: blur(14px);
+}
+.octo-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .octo-mini .octo-face .eye,
+  .octo-mini.bob > :is(img, .octo-face) {
+    animation: none;
+  }
+}

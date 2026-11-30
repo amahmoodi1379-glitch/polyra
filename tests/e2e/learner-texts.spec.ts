@@ -66,7 +66,7 @@ test("a reader leaves a text half-way, finds it again, answers it with and witho
   await page.getByRole("button", { name: "ادامه" }).click();
 
   // Whatever else the session holds, «نمی‌دانم» and «ادامه» take it to its end.
-  const end = page.getByRole("heading", { name: "جلسه تمام شد" });
+  const end = page.getByRole("heading", { name: /تمام شد$/ });
   for (let step = 0; step < 40 && !(await end.isVisible()); step++) {
     const idk = page.getByRole("button", { name: "نمی‌دانم", exact: true });
     const next = page.getByRole("button", { name: "ادامه", exact: true });
@@ -81,6 +81,7 @@ test("a reader leaves a text half-way, finds it again, answers it with and witho
 
   // «متن‌های من» (PRD §7.9): the text is there for good, to read and hear freely, with no question.
   await page.goto("/learn/fr");
+  await page.getByRole("link", { name: /کتابخانه من/ }).click();
   await page.getByRole("link", { name: /متن‌های من/ }).click();
   await expect(page).toHaveURL(/\/learn\/fr\/texts$/);
   // Every text the session brought had its first round (the rest with «نمی‌دانم»), the latest on top.

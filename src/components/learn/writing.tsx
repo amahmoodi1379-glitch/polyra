@@ -81,6 +81,7 @@ export function WritingEditor({
   minToFinish,
   trying,
   preview = false,
+  onDone,
 }: {
   language: string;
   task: WritingTaskC;
@@ -88,6 +89,8 @@ export function WritingEditor({
   trying: boolean;
   /** «بازبینی»: the same page in the panel's phone frame; nothing is sent or saved. */
   preview?: boolean;
+  /** The last step of a session (DECISIONS.md 30 Nov 2026): the end screen comes next, not the home. */
+  onDone?: () => void;
 }) {
   const toast = useToast();
   const [text, setText] = useState("");
@@ -155,7 +158,13 @@ export function WritingEditor({
           {preview ? null : <p className="note">{saved === null ? t("learn.writing.triedNote") : t("learn.writing.saved")}</p>}
           <WrittenView id={saved} text={text.trim()} ticks={[]} task={task} language={language} />
         </div>
-        {preview ? null : (
+        {preview ? null : onDone ? (
+          <div className="cta">
+            <button type="button" className="primary jelly-press" onPointerDown={(event) => squish(event.currentTarget)} onClick={onDone}>
+              {t("learn.writing.stepDone")}
+            </button>
+          </div>
+        ) : (
           <div className="cta">
             <Link className="primary jelly-press" href={`/learn/${language}`}>
               {t("learn.writing.back")}

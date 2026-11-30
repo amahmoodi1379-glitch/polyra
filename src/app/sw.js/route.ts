@@ -85,7 +85,8 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.startsWith("/_next/static/")) event.respondWith(staticFile(request));
+  // Brand drawings carry a version in their address (src/components/brand/octo.tsx), so they can be kept like built files.
+  if (url.pathname.startsWith("/_next/static/") || (url.pathname.startsWith("/brand/") && url.search)) event.respondWith(staticFile(request));
   else if (url.pathname.startsWith("/media/")) event.respondWith(media(request));
 });
 

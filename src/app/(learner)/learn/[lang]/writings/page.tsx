@@ -28,7 +28,7 @@ export default async function MyWritingsPage({ params }: PageProps<"/learn/[lang
   return (
     <main className="app">
       <div className="screen">
-        <PageBar title={t("learn.writings.title")} back={`/learn/${language}`} />
+        <PageBar title={t("learn.writings.title")} back={`/learn/${language}/library`} />
         {entries.length === 0 ? (
           <div className="empty">
             <Icon name="l-text" />

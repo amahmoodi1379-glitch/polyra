@@ -1065,6 +1065,36 @@ describe("speaking and writing (PRD §8b)", () => {
     const mine = await myWritings(user, "fr");
     expect(mine.map((item) => item.ticks)).toEqual([[0, 2]]);
   });
+
+  it("after a session (DECISIONS.md 30 Nov 2026): the week's writing is the last step of a mixed one, and the end says when today's plan is done", async () => {
+    const user = await enrolled();
+    await testDb.skillLevel.updateMany({ where: { user_id: user.id, language: "fr", skill: "vocab" }, data: { level: "B1" } });
+    const task = await testDb.writingTask.findFirstOrThrow({ where: { language: "fr" }, orderBy: { id: "asc" } });
+    const first = await started(user);
+    const end = await playAll(user, first);
+    expect(end).toMatchObject({ dayDone: false, writing: { task: { id: task.id }, minToFinish: 30 } });
+    // The stored end is the one the browser got, so a reload shows the same step.
+    expect(await sessionEnd(user, first.id)).toEqual(end);
+
+    const text = Array.from({ length: 40 }, () => "Je mange du pain.").join(" ");
+    expect(await saveWriting(user, { language: "fr", taskId: task.id, text, ticks: [], seconds: 600 }, NOW)).toMatchObject({ kind: "ok" });
+    // Played until nothing is left: once written, the writing is not asked again, and the last end says the day is done.
+    let at = NOW;
+    let last = end;
+    for (let i = 0; i < 12 && !last?.dayDone; i++) {
+      at = new Date(at.getTime() + 20 * 60_000);
+      const result = await startSession(user, { language: "fr", scope: "mixed", noAudio: false, cap: "none" }, at);
+      if (result.kind !== "session") throw new Error(`Expected a session, got ${result.kind}`);
+      last = await playAll(user, result.bundle, at);
+      expect(last?.writing).toBeNull();
+    }
+    expect(last?.dayDone).toBe(true);
+    const after = await startSession(user, { language: "fr", scope: "mixed", noAudio: false, cap: "none" }, new Date(at.getTime() + 60_000));
+    expect(after.kind).toBe("nothing_left");
+    // «یک جلسه دیگر» is offered exactly when an extra session can be built.
+    const extra = await startSession(user, { language: "fr", scope: "extra", noAudio: false, cap: null }, new Date(at.getTime() + 120_000));
+    expect(extra.kind === "session").toBe(last!.extra);
+  });
 });
 
 describe("removing the demo", () => {

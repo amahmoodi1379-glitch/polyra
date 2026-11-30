@@ -6,6 +6,7 @@ import { phonicsProgress } from "@/engine/phonics";
 import { seeded } from "@/engine/random";
 import { activeCards, isDue, noteCard } from "@/engine/session/build";
 import { introducedCardWords } from "@/engine/session/newmaterial";
+import type { PlanHighlights } from "@/engine/session/highlights";
 import { makeEnv } from "@/engine/session/views";
 import { num } from "@/engine/settings";
 import type { SkillName } from "@/engine/state";
@@ -57,7 +58,7 @@ export type HomeData = {
   overall: string;
   streak: { count: number; today: boolean; freezes: number };
   /** `resumeText`: «ادامه متن» on the start line (PRD §3.2). */
-  start: { minutes: number; reviews: number; newItems: number; empty: boolean; resume: boolean; resumeText: boolean };
+  start: { minutes: number; reviews: number; newItems: number; empty: boolean; resume: boolean; resumeText: boolean; highlights: PlanHighlights | null };
   quick: boolean;
   /** «تمرین بیشتر روی کلمه‌های امروز», offered when the day is done (PRD §10.8). */
   extra: boolean;
@@ -243,7 +244,7 @@ export async function homeData(user: Learner, language: LanguageCode, now = new 
     language,
     overall: overallLevel(content, { vocab: vocab.level, grammar: grammarOpen ? gLevel : null, listening: heard.open ? listening.level : null, reading: read.open ? reading.level : null }),
     streak: { count: streak.streakCount, today: doneToday(streak, today), freezes: streak.freezeCount },
-    start: { minutes: preview.minutes, reviews: preview.reviews, newItems: preview.newItems, empty: preview.empty, resume: !!open && open.scope === "mixed", resumeText: preview.resumeText },
+    start: { minutes: preview.minutes, reviews: preview.reviews, newItems: preview.newItems, empty: preview.empty, resume: !!open && open.scope === "mixed", resumeText: preview.resumeText, highlights: preview.highlights },
     quick: preview.quick,
     extra: preview.extra,
     plan: await planLine(user, enrollment, now),

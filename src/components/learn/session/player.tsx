@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { OctoMini } from "@/components/brand/octo";
 import { Icon } from "@/components/learn/icons";
 import { enter, squish } from "@/components/learn/motion";
 import { buzz, sfx } from "@/components/learn/sfx";
@@ -26,6 +27,7 @@ import { installState, keepSessionSound } from "@/components/learn/install";
 import { flush, listenOutbox, send, useOffline, waiting } from "./outbox";
 import { DialogueStage, ErrorfixStage, SpeakStage } from "./speaking";
 import { TextReview, TextStage, TextWordsFace, type TextProgressNote } from "./text";
+import { WritingStep } from "./writing-step";
 import type { Answers } from "./text-questions";
 
 /**
@@ -99,6 +101,8 @@ export function Player({ language, languageName, scope: firstScope }: { language
   const [plan, setPlan] = useState<SessionPlan | null>(null);
   const [done, setDone] = useState<Done | null>(null);
   const [summary, setSummary] = useState<EndSummary | null>(null);
+  /** This week's writing as the session's last step (DECISIONS.md 30 Nov 2026): asked, being written, or left for the end screen. */
+  const [writingStep, setWritingStep] = useState<"ask" | "write" | "over">("ask");
   const [muted, setMuted] = useState(false);
   /** A phonics session whose round left for want of sound: its end says why instead of a score. */
   const [dropped, setDropped] = useState<"muted" | "noVoice" | null>(null);
@@ -135,6 +139,7 @@ export function Player({ language, languageName, scope: firstScope }: { language
     setPlan(next.plan);
     setDone(null);
     setSummary(null);
+    setWritingStep("ask");
     seq.current = next.nextSeq;
     elapsed.current = Number(stored.get(`polyra.elapsed.${next.id}`) ?? 0) || 0;
     setMuted(stored.get(`polyra.mute.${next.id}`) === "1");
@@ -496,8 +501,14 @@ export function Player({ language, languageName, scope: firstScope }: { language
       <Frame>
         {bar(null)}
         <div className="loading" role="status" aria-live="polite">
-          <span className="blob-fallback" aria-hidden="true" />
-          <p>{t("learn.session.loading")}</p>
+          <OctoMini mood="busy" size={124} bob />
+          <h1>{t("learn.session.loading")}</h1>
+          <p>{t("learn.session.loadingSub")}</p>
+          <span className="dots" aria-hidden="true">
+            <i />
+            <i />
+            <i />
+          </span>
         </div>
       </Frame>
     );
@@ -557,10 +568,16 @@ export function Player({ language, languageName, scope: firstScope }: { language
     return (
       <Frame>
         {bar(null)}
-        <div className="calm">
-          <span className="mark">
-            <Icon name={icon} />
-          </span>
+        <div className={cn("calm", (phase.which === "nothingLeft" || phase.which === "failed" || phase.which === "gone") && "octo")}>
+          {phase.which === "nothingLeft" ? (
+            <OctoMini mood="sleep" size={132} />
+          ) : phase.which === "failed" || phase.which === "gone" ? (
+            <OctoMini mood="puzzled" size={124} />
+          ) : (
+            <span className="mark">
+              <Icon name={icon} />
+            </span>
+          )}
           <h1>{t(`learn.states.${phase.which}.title`)}</h1>
           <p>{t(`learn.states.${phase.which}.body`)}</p>
         </div>
@@ -610,6 +627,25 @@ export function Player({ language, languageName, scope: firstScope }: { language
 
   if (phase.k === "end" || !plan || !bundle || !card) {
     const counters = plan?.counters ?? { correct: 0, wrong: 0 };
+    // This week's writing comes first, as the session's last step, while it waits (DECISIONS.md 30 Nov 2026).
+    if (summary?.writing && writingStep !== "over") {
+      return (
+        <Frame>
+          {bar(1)}
+          <WritingStep
+            language={language}
+            task={summary.writing.task}
+            minToFinish={summary.writing.minToFinish}
+            writing={writingStep === "write"}
+            onWrite={() => setWritingStep("write")}
+            onDone={() => {
+              setWritingStep("over");
+              window.scrollTo({ top: 0 });
+            }}
+          />
+        </Frame>
+      );
+    }
     return (
       <Frame>
         {bar(1)}
@@ -622,6 +658,10 @@ export function Player({ language, languageName, scope: firstScope }: { language
           minutes={Math.max(1, Math.round((plan?.budgetSec ?? 0) / 60))}
           waiting={summary ? null : offline ? "offline" : "sending"}
           onAgain={again}
+          onExtra={() => {
+            setScope("extra");
+            restart("extra");
+          }}
           onBack={home}
         />
       </Frame>

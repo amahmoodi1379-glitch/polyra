@@ -30,7 +30,7 @@ test("«این را بلدم» skips teaching a new word and keeps it for a late
   await expect(page).toHaveURL(/\/learn\/fr\/session(\?scope=mixed)?$/);
 
   const iknow = page.locator("[data-iknow]");
-  const end = page.getByRole("heading", { name: "جلسه تمام شد" });
+  const end = page.getByRole("heading", { name: /تمام شد$/ });
   const next = page.locator(".fb").getByRole("button", { name: "ادامه" });
   const seen = page.getByRole("button", { name: /^(یاد گرفتم، برو تمرین|فهمیدم، برو تمرین|فهمیدم)$/ });
   const idk = page.getByRole("button", { name: "نمی‌دانم", exact: true });

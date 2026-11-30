@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { OctoArt } from "@/components/brand/octo";
 import { Wordmark } from "@/components/brand/wordmark";
 import { t } from "@/i18n";
 import { getCurrentUser } from "@/server/auth/session";
@@ -19,8 +20,14 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
   if (await getCurrentUser()) redirect(next);
 
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-[400px] flex-col px-5 pt-[max(12vh,48px)] pb-10 sm:justify-center sm:pt-10 sm:pb-[14vh]">
-      <Wordmark as="p" className="mb-10 text-[34px]" />
+    <main className="mx-auto flex min-h-dvh w-full max-w-[400px] flex-col px-5 pt-[max(5vh,24px)] pb-10 sm:justify-center sm:pt-10 sm:pb-[10vh]">
+      {/* The welcome (DECISIONS.md 30 Nov 2026): the logo, the octopus and the one promise of the app. */}
+      <div className="mb-8 flex flex-col items-center text-center">
+        <Wordmark as="p" className="text-brand dark:text-brand-text text-[32px]" />
+        <OctoArt kind="book" alt={t("login.art")} className="mt-3 w-[min(168px,44vw)]" />
+        <h1 className="mt-3 text-[22px] leading-[1.45] font-extrabold text-balance">{t("login.tagline")}</h1>
+        <p className="text-ink-2 mt-1 max-w-[32ch] text-[14px] leading-7 text-pretty">{t("login.taglineSub")}</p>
+      </div>
       {query.deleted === "1" ? (
         <p role="status" className="bg-tint text-ink mb-8 rounded-[18px] px-4 py-3 text-[14px] leading-7 font-bold" data-deleted>
           {t("login.deleted")}

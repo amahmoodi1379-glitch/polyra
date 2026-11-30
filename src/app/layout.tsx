@@ -7,9 +7,9 @@ import { defaultLocale, locales, t } from "@/i18n";
 import { themeScript } from "@/lib/theme-script";
 
 export const metadata: Metadata = {
-  title: { default: "polyra", template: "%s · polyra" },
+  title: { default: t("app.name"), template: `%s · ${t("app.name")}` },
   description: t("app.description"),
-  appleWebApp: { capable: true, title: "polyra", statusBarStyle: "default" },
+  appleWebApp: { capable: true, title: t("app.name"), statusBarStyle: "default" },
   icons: { apple: "/icons/apple-touch-icon.png" },
 };
 
@@ -18,8 +18,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#FFF6F9" },
-    { media: "(prefers-color-scheme: dark)", color: "#2B1020" },
+    { media: "(prefers-color-scheme: light)", color: "#FFFAFC" },
+    { media: "(prefers-color-scheme: dark)", color: "#170911" },
   ],
 };
 

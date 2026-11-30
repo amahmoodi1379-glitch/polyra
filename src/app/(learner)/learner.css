@@ -26,12 +26,13 @@
     outline-offset: 3px;
     border-radius: 12px;
   }
-  & svg.i {
+  /* One duotone icon family (icons.tsx): a pale body in the icon's own color under a round line. */
+  & :is(svg.i, svg.ico) {
     width: 22px;
     height: 22px;
     fill: none;
     stroke: currentColor;
-    stroke-width: 1.6;
+    stroke-width: 1.7;
     stroke-linecap: round;
     stroke-linejoin: round;
     flex-shrink: 0;
@@ -40,10 +41,16 @@
     width: 18px;
     height: 18px;
   }
+  /* The four skills: a little larger, in the brand's text color unless placed on something. */
   & svg.ico {
     width: 26px;
     height: 26px;
-    flex-shrink: 0;
+    color: var(--brand-text);
+  }
+  & .ico-tile svg.ico {
+    width: 24px;
+    height: 24px;
+    color: inherit;
   }
   /* A chevron that points along the reading direction. */
   & [dir="ltr"] .fwd,
@@ -57,6 +64,8 @@
     padding-inline: var(--gutter);
     min-height: 100dvh;
     position: relative;
+    /* Glows reach past the column; the page never scrolls sideways. Clip keeps the sticky bars working. */
+    overflow-x: clip;
   }
   & .screen {
     display: flex;
@@ -79,41 +88,92 @@
     gap: 18px;
   }
 
-  /* ───────── top bar ───────── */
+  /* ───────── top bar: the logo, the streak, language and level, settings ───────── */
   & .tb {
     position: sticky;
     top: env(safe-area-inset-top, 0px);
     z-index: 20;
     margin-inline: calc(var(--gutter) * -1);
-    padding: 8px 14px;
+    padding: 8px 12px 8px 16px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 6px;
-    background: color-mix(in oklab, var(--ground) 84%, transparent);
-    -webkit-backdrop-filter: blur(14px) saturate(1.3);
-    backdrop-filter: blur(14px) saturate(1.3);
+    background: var(--glass);
+    -webkit-backdrop-filter: blur(16px) saturate(1.4);
+    backdrop-filter: blur(16px) saturate(1.4);
   }
-  & .tb-s,
+  [dir="ltr"] & .tb,
+  &[dir="ltr"] .tb {
+    padding: 8px 16px 8px 12px;
+  }
+  & .tb-logo {
+    font-size: 25px;
+    color: var(--brand);
+  }
   & .tb-e {
     display: flex;
     align-items: center;
-    gap: 2px;
+    gap: 6px;
   }
-  & .lang {
-    display: flex;
+  & .chip {
+    display: inline-flex;
     align-items: center;
-    gap: 8px;
-    min-height: 44px;
-    padding-inline: 4px 6px;
-    border-radius: 14px;
+    gap: 6px;
+    height: 36px;
+    padding-inline: 12px;
+    border-radius: 999px;
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1px var(--line-2);
+    font-size: 13.5px;
     font-weight: 700;
-    font-size: 15px;
+    white-space: nowrap;
+    transition:
+      transform 0.14s var(--ease-out),
+      background-color 0.16s var(--ease-std);
   }
-  & .lang .chev {
-    width: 16px;
-    height: 16px;
+  & .chip:active {
+    transform: scale(0.96);
+  }
+  & .chip .i {
+    width: 18px;
+    height: 18px;
+  }
+  & .chip.str .i {
+    color: var(--brand-text);
+  }
+  & .chip.str.faint {
     color: var(--ink-3);
+  }
+  & .chip.str.faint .i {
+    color: var(--ink-3);
+  }
+  & .chip .sep {
+    width: 1px;
+    height: 14px;
+    background: var(--line-2);
+  }
+  & .chip b {
+    font: 600 14.5px/1 var(--font-lat);
+    font-variation-settings: "SOFT" 100;
+    color: var(--brand-text);
+  }
+  & .tb-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    color: var(--ink-2);
+    transition:
+      transform 0.14s var(--ease-out),
+      background-color 0.16s var(--ease-std);
+  }
+  & .tb-btn:active {
+    transform: scale(0.94);
+  }
+  & :is(.tb-btn, .chip):hover {
+    background: var(--tint);
   }
   & .monogram {
     width: 32px;
@@ -126,71 +186,21 @@
     color: var(--brand-text);
     background: var(--tint);
   }
-  & .lvl {
-    min-width: 44px;
-    height: 44px;
-    display: grid;
-    place-items: center;
-  }
-  & .lvl b {
-    display: grid;
-    place-items: center;
-    min-width: 38px;
-    height: 28px;
-    padding-inline: 8px;
-    border-radius: 10px;
-    font: 600 15px/1 var(--font-lat);
-    font-variation-settings: "SOFT" 100;
-    color: var(--brand-text);
-    background: var(--tint);
-  }
-  & .stat {
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    min-height: 44px;
-    padding-inline: 7px;
-    border-radius: 14px;
-    font-weight: 700;
-    font-size: 14px;
-  }
-  & .stat .i {
-    width: 19px;
-    height: 19px;
-  }
-  & .stat.str .i {
-    color: var(--brand);
-  }
-  & .stat.str.faint {
-    color: var(--ink-3);
-  }
-  & .stat.str.faint .i {
-    color: var(--brand-soft);
-    opacity: 0.7;
-  }
-  & .stat.frz .i {
-    color: var(--teal);
-  }
-  & .tb-btn {
-    width: 44px;
-    height: 44px;
-    border-radius: 14px;
-    display: grid;
-    place-items: center;
-    color: var(--ink-2);
-  }
-  & :is(.lang, .stat, .tb-btn, .lvl):is(:hover, :active) {
-    background: var(--tint);
-  }
-  & .plan {
+  /* The free period or the subscription: a quiet line under the bar (PRD §3.8). */
+  & .access {
     align-self: center;
-    min-height: 44px;
-    margin-block: -16px -14px;
+    min-height: 40px;
+    margin-block: -14px -18px;
+    padding-inline: 12px;
+    border-radius: 12px;
     display: flex;
     align-items: center;
-    font-size: 13px;
+    font-size: 12.5px;
     color: var(--ink-3);
     text-align: center;
+  }
+  & a.access:active {
+    background: var(--tint);
   }
 
   /* The home's one notice bar (PRD §3.11), closed with a tap. */
@@ -217,78 +227,107 @@
     color: var(--ok);
   }
 
-  /* ───────── the jelly ───────── */
+  /* ───────── the jelly: the octopus start button ───────── */
   & .hero {
+    position: relative;
+    margin-top: -12px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 4px;
+    gap: 2px;
+    isolation: isolate;
+  }
+  /* A soft blush behind the octopus, so the home has one warm centre. */
+  & .hero::before {
+    content: "";
+    position: absolute;
+    inset: -8% -5% 22%;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(60% 52% at 50% 46%, var(--home-glow), transparent 72%);
   }
   & .start {
     position: relative;
     display: block;
-    width: 100%;
-    height: 330px;
-    border-radius: 40px;
+    width: min(320px, 86%);
+    aspect-ratio: 1;
+    border-radius: 46%;
     touch-action: manipulation;
     -webkit-user-select: none;
     user-select: none;
   }
-  & .start canvas {
+  & .start::before {
+    content: "";
+    position: absolute;
+    inset: 16% 14% 12%;
+    z-index: -1;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, var(--art-glow), transparent);
+    filter: blur(14px);
+  }
+  & .start:focus-visible {
+    outline: 0;
+    box-shadow: inset 0 0 0 3px var(--focus);
+  }
+  & .start canvas,
+  & .start .body-fallback {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
     display: block;
   }
-  & .wordmark {
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    font: 640 60px/1 var(--font-lat);
-    font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 144;
-    letter-spacing: -0.02em;
-    white-space: nowrap;
-    padding: 0.06em 0.08em 0.24em;
-    transform: translate(-50%, -48%);
-    pointer-events: none;
-    background: linear-gradient(100deg, var(--w1) 0%, var(--w2) 22%, var(--w3) 44%, var(--w4) 66%, var(--w1) 88%, var(--w2) 100%);
-    background-size: 300% 100%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    filter: drop-shadow(0 2px 5px rgb(110 8 44 / 0.38));
-    animation: lx-wm-flow 7s linear infinite;
-    will-change: transform;
-  }
-  & .blob-fallback {
+  & .start .body-fallback {
     display: none;
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    width: 230px;
-    height: 220px;
-    margin: -116px 0 0 -115px;
-    background: radial-gradient(circle at 34% 30%, #ff9dbc 0, var(--brand-soft) 22%, var(--brand) 55%, var(--brand-press) 100%);
-    border-radius: 48% 52% 46% 54% / 55% 45% 55% 45%;
-    box-shadow: 0 22px 40px -18px rgb(168 19 74 / 0.6);
-    animation: lx-fb-morph 6s ease-in-out infinite;
-  }
-  & .start.no-gl .blob-fallback {
-    display: block;
+    transform-origin: 50% 50%;
   }
   & .start.no-gl canvas {
     display: none;
   }
+  & .start.no-gl .body-fallback {
+    display: block;
+  }
+  & .start .octo-face {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 60%;
+    height: auto;
+    transform: translate(-50%, -50%);
+    will-change: transform;
+  }
   & .start:disabled {
     cursor: default;
   }
-  & .hero .sub {
-    font-size: 13.5px;
-    color: var(--ink-2);
+  /* The plan line under the octopus (DECISIONS.md 30 Nov 2026). */
+  & .today {
+    margin-top: -20px;
+    padding-inline: 8px;
     text-align: center;
   }
+  & .today .kicker {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-3);
+  }
+  & .today .say {
+    margin-top: 2px;
+    font-size: 19px;
+    line-height: 1.55;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+  & .today .say .lat {
+    font-size: 1.04em;
+    font-weight: 500;
+  }
+  & .today .sub {
+    margin-top: 2px;
+    font-size: 14px;
+    color: var(--ink-2);
+  }
   & .hero .hint {
+    margin-top: 4px;
     font-size: 12.5px;
     color: var(--brand-text);
     font-weight: 600;
@@ -299,97 +338,205 @@
   }
   & .hero .path-done {
     max-width: 34ch;
+    margin-top: 6px;
     font-size: 12.5px;
     line-height: 1.8;
     color: var(--ink-2);
     text-align: center;
     text-wrap: pretty;
   }
+  /* «امروز وقت کم دارم»: a quiet second way in, never a second button. */
   & .quick {
     align-self: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
     min-height: 44px;
     padding-inline: 14px;
     border-radius: 14px;
-    font-weight: 700;
+    font-weight: 600;
     font-size: 14px;
+    color: var(--ink-2);
+    margin-top: -10px;
+  }
+  & .quick .i {
     color: var(--brand-text);
-    margin-top: -6px;
   }
   & .quick:active {
     background: var(--tint);
   }
 
-  /* ───────── skills ───────── */
-  & .skills {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 8px;
-  }
-  & .sk {
-    position: relative;
-    border-radius: 22px;
+  /* ───────── «پیشرفت من» and «کتابخانه من» ───────── */
+  & .card {
     background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
     box-shadow: var(--shadow-1);
   }
-  & .sk-main {
-    width: 100%;
-    height: 100%;
+  & .ico-tile {
+    position: relative;
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    background: var(--tint);
+    color: var(--brand-text);
+    display: grid;
+    place-items: center;
+    flex: none;
+  }
+  & .ico-tile .dot {
+    position: absolute;
+    top: -2px;
+    inset-inline-end: -2px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--teal);
+    box-shadow: 0 0 0 2px var(--surface);
+  }
+  & .home-lower {
+    display: grid;
+    gap: 12px;
+    margin-top: 4px;
+  }
+  & .prog {
+    padding: 14px 12px 12px;
+  }
+  & .prog-head {
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 0 6px 10px;
+  }
+  & .prog-head h2 {
+    font-size: 15px;
+    font-weight: 700;
+  }
+  & .prog-head > span {
+    font-size: 12.5px;
+    color: var(--ink-3);
+  }
+  & .prog-skills {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+  & .pskill {
+    display: grid;
+    justify-items: center;
     gap: 6px;
-    padding: 20px 4px 16px;
-    border-radius: 22px;
+    padding: 8px 2px 6px;
+    border-radius: 16px;
     text-align: center;
     transition:
-      transform 0.25s var(--ease-out),
-      background-color 0.2s var(--ease-std);
+      transform 0.14s var(--ease-out),
+      background-color 0.16s var(--ease-std);
   }
-  & .sk-main:active {
-    transform: scale(0.95);
+  & .pskill:active {
+    transform: scale(0.96);
+    background: var(--tint);
   }
-  & .sk .ico {
-    width: 34px;
-    height: 34px;
+  & .pskill .ico-tile {
+    width: 40px;
+    height: 40px;
+    border-radius: 13px;
   }
-  & .sk .nm {
-    font-size: 12.5px;
-    font-weight: 700;
+  & .pskill .nm {
+    font-size: 13px;
+    font-weight: 600;
     line-height: 1.3;
   }
-  & .sk .lv {
-    font: 600 18px/1 var(--font-lat);
-    font-variation-settings: "SOFT" 100;
+  & .pskill .bar {
+    width: 78%;
+    height: 4px;
   }
-  /* «یک متن منتظر توست»: a quiet line under the bar, in the correct-answer teal. */
-  & .sk .wait {
-    font-size: 10.5px;
-    font-weight: 600;
-    line-height: 1.35;
-    color: var(--ok);
-    padding-inline: 4px;
-    text-wrap: balance;
-  }
-  & .sk .lock {
-    font-size: 11px;
-    line-height: 1.45;
+  & .pskill .lv {
+    font-size: 11.5px;
+    font-weight: 500;
+    line-height: 1.2;
     color: var(--ink-3);
-    padding-inline: 4px;
-    text-wrap: balance;
   }
-  & .sk.off .ico {
-    filter: grayscale(1);
-    opacity: 0.55;
+  & .pskill .lv .lat {
+    font-size: 12px;
   }
-  & .sk.off .nm,
-  & .sk.off .lv {
+  & .pskill.off .ico-tile {
+    background: transparent;
+    box-shadow: inset 0 0 0 1.5px var(--line-2);
     color: var(--ink-3);
+  }
+  & .pskill.off .nm {
+    color: var(--ink-2);
+  }
+  & :is(.lib-entry, .lrow) {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-align: start;
+    color: inherit;
+    text-decoration: none;
+  }
+  & .lib-entry {
+    padding: 14px 16px;
+    transition: transform 0.14s var(--ease-out);
+  }
+  & .lib-entry:active {
+    transform: scale(0.985);
+  }
+  & :is(.lib-entry, .lrow) .txt {
+    flex: 1;
+    min-width: 0;
+  }
+  & :is(.lib-entry, .lrow) b {
+    display: block;
+    font-size: 15.5px;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+  & :is(.lib-entry, .lrow) .txt > span {
+    display: block;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--ink-3);
+  }
+  & :is(.lib-entry, .lrow) .chev {
+    color: var(--ink-3);
+  }
+  & .lib-list {
+    padding: 4px 14px;
+  }
+  & .lrow {
+    min-height: 68px;
+    padding-block: 10px;
+    transition: opacity 0.2s var(--ease-std);
+  }
+  & .lrow + .lrow {
+    border-top: 1px solid var(--line);
+  }
+  & .lrow:active {
+    opacity: 0.6;
+  }
+  & .lrow .count {
+    min-width: 28px;
+    height: 26px;
+    padding-inline: 8px;
+    border-radius: 13px;
+    background: var(--tint);
+    color: var(--brand-text);
+    font-size: 12.5px;
+    font-weight: 800;
+    display: grid;
+    place-items: center;
+  }
+  /* This week's writing waits: the one row with the brand behind it. */
+  & .lrow.now .ico-tile {
+    background: var(--brand);
+    color: var(--on-brand);
   }
   & .bar {
     width: 64%;
     height: 6px;
     border-radius: 3px;
-    background: var(--tint);
+    background: var(--track);
     position: relative;
     overflow: hidden;
   }
@@ -402,26 +549,6 @@
     background: linear-gradient(90deg, var(--brand-soft), var(--brand));
     box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.45);
   }
-  & .sk .more {
-    position: absolute;
-    top: 0;
-    inset-inline-end: 0;
-    width: 40px;
-    height: 36px;
-    display: grid;
-    place-items: center;
-    color: var(--ink-3);
-    border-radius: 12px;
-  }
-  & .sk .more .i {
-    width: 18px;
-    height: 18px;
-    stroke-width: 2.6;
-  }
-  & .sk .more:is(:hover, :active) {
-    color: var(--brand-text);
-  }
-
   /* ───────── list cards ───────── */
   & .links {
     display: flex;
@@ -1829,16 +1956,22 @@
 
   /* ───────── end ───────── */
   & .end-head {
-    padding-top: 22px;
+    padding-top: 10px;
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 2px;
+    text-align: center;
+  }
+  & .end-art {
+    width: min(168px, 46vw);
+    margin-bottom: 4px;
   }
   & .end-head h1 {
     margin: 0;
     font-weight: 800;
-    font-size: 36px;
-    line-height: 1.25;
+    font-size: 30px;
+    line-height: 1.3;
     text-wrap: balance;
   }
   & .end-head p {
@@ -2022,6 +2155,15 @@
     gap: 10px;
     padding-top: 12vh;
   }
+  /* A calm state with the octopus: centred under it. */
+  & .calm.octo {
+    align-items: center;
+    text-align: center;
+    padding-top: 9vh;
+  }
+  & .calm.octo p {
+    max-width: 32ch;
+  }
   & .calm h1 {
     margin: 0;
     font-weight: 800;
@@ -2048,17 +2190,57 @@
     width: 26px;
     height: 26px;
   }
+  /* Building the session: the octopus reads while the plan comes (DECISIONS.md 30 Nov 2026). */
   & .loading {
-    display: grid;
-    place-items: center;
-    min-height: 60dvh;
+    min-height: 64dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    text-align: center;
   }
-  & .loading span {
-    width: 54px;
-    height: 54px;
-    border-radius: 48% 52% 46% 54% / 55% 45% 55% 45%;
-    background: radial-gradient(circle at 34% 30%, #ff9dbc 0, var(--brand-soft) 22%, var(--brand) 55%, var(--brand-press) 100%);
-    animation: lx-wobble 1.4s ease-in-out infinite;
+  & .loading h1 {
+    margin: 14px 0 0;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.45;
+    text-wrap: balance;
+  }
+  & .loading p {
+    max-width: 30ch;
+    font-size: 14.5px;
+    color: var(--ink-2);
+  }
+  & .dots {
+    display: inline-flex;
+    gap: 5px;
+    margin-top: 16px;
+  }
+  & .dots i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--brand-soft);
+    animation: lx-dot 0.9s cubic-bezier(0.65, 0, 0.35, 1) infinite alternate;
+  }
+  & .dots i:nth-child(2) {
+    animation-delay: 150ms;
+  }
+  & .dots i:nth-child(3) {
+    animation-delay: 300ms;
+  }
+  & .write-step {
+    gap: 12px;
+    padding-top: 6vh;
+  }
+  & .write-step .prompt {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.4;
+  }
+  & .write-step .prod-kicker {
+    color: var(--brand-text);
   }
 
   /* ───────── onboarding ───────── */
@@ -2151,6 +2333,14 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
+  }
+  & .intro-head.with-art {
+    padding-top: 2vh;
+    align-items: center;
+    text-align: center;
+  }
+  & .intro-art {
+    width: min(170px, 46vw);
   }
   & .intro-head h1 {
     margin: 0;
@@ -2673,14 +2863,14 @@
   }
 }
 
-@keyframes lx-wm-flow {
-  to {
-    background-position: -300% 0;
+@keyframes lx-dot {
+  from {
+    opacity: 0.35;
+    transform: translateY(0);
   }
-}
-@keyframes lx-fb-morph {
-  50% {
-    border-radius: 56% 44% 52% 48% / 44% 56% 44% 56%;
+  to {
+    opacity: 1;
+    transform: translateY(-4px);
   }
 }
 @keyframes lx-jelly-in {
@@ -2723,20 +2913,6 @@
 @keyframes lx-breathe {
   50% {
     background: var(--tint-2);
-  }
-}
-@keyframes lx-wobble {
-  0%,
-  100% {
-    transform: scale(1, 1);
-    border-radius: 48% 52% 46% 54% / 55% 45% 55% 45%;
-  }
-  40% {
-    transform: scale(1.12, 0.88);
-  }
-  70% {
-    transform: scale(0.94, 1.06);
-    border-radius: 56% 44% 52% 48% / 44% 56% 44% 56%;
   }
 }
 
@@ -3609,9 +3785,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .lx .wordmark,
-  .lx .blob-fallback,
-  .lx .loading span {
+  .lx .dots i {
     animation: none;
   }
 }
@@ -3898,16 +4072,6 @@
   }
 
   /* ───────── lock page, plans and «اشتراک من» (PRD §3.8, §12.4) ───────── */
-  & a.plan {
-    text-decoration: none;
-    color: var(--brand-text);
-    font-weight: 700;
-    padding-inline: 12px;
-    border-radius: 12px;
-  }
-  & a.plan:is(:hover, :active) {
-    background: var(--tint);
-  }
   & .lock-head {
     display: flex;
     flex-direction: column;

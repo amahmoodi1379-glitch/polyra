@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { RotateCcw } from "lucide-react";
 import { CopyButton } from "@/components/admin/copy-button";
+import { OctoMini } from "@/components/brand/octo";
 import { Button } from "@/components/ui/button";
 import { t } from "@/i18n";
 import { errorCode } from "@/lib/error-code";
@@ -42,6 +43,8 @@ export function ErrorScreen({ error, retry, place }: Props) {
   return (
     <section className={cn("flex w-full flex-col gap-6", admin ? "max-w-[520px] py-6" : "mx-auto min-h-dvh max-w-[440px] justify-center px-5 py-12")}>
       <div className="flex flex-col gap-2">
+        {/* The octopus comes to the learner's error and offline screens, never to the panel (DECISIONS.md 30 Nov 2026). */}
+        {admin ? null : <OctoMini mood="puzzled" size={116} className="mb-2" />}
         <h1 className="text-ink text-[26px] leading-snug font-extrabold text-balance">{t(title)}</h1>
         <p className="text-ink-2 max-w-[52ch]">{t(body)}</p>
       </div>

@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, useTransition } from "react";
 import Link from "next/link";
 import { changeSessionLength, levelDown } from "@/app/(learner)/actions";
+import { OctoArt } from "@/components/brand/octo";
 import { promptInstall } from "@/components/learn/install";
 import { Icon, type IconName } from "@/components/learn/icons";
 import { Mixed } from "@/components/learn/mixed";
@@ -26,6 +27,7 @@ export function EndScreen({
   minutes,
   waiting,
   onAgain,
+  onExtra,
   onBack,
 }: {
   summary: EndSummary | null;
@@ -37,6 +39,8 @@ export function EndScreen({
   minutes: number;
   waiting: "sending" | "offline" | null;
   onAgain: () => void;
+  /** «تمرین بیشتر روی کلمه‌های امروز» once the day is done (PRD §10.8). */
+  onExtra: () => void;
   onBack: () => void;
 }) {
   const station = useRef<HTMLDivElement>(null);
@@ -70,13 +74,16 @@ export function EndScreen({
       ].filter(Boolean)
     : [];
   const stationInfo = summary?.station;
+  // Nothing of today's plan is left (DECISIONS.md 30 Nov 2026): the app says so, and «تا فردا» leads.
+  const dayDone = !!summary?.dayDone;
 
   if (summary?.pathDone) return <PathDone done={summary.pathDone} onBack={onBack} />;
 
   return (
     <>
       <div className="end-head" ref={head}>
-        <h1>{t("learn.end.title")}</h1>
+        <OctoArt kind="book" alt={t("learn.end.art")} className="end-art" />
+        <h1>{dayDone ? t("learn.end.dayDone") : t("learn.end.title")}</h1>
         <p className="num">{t("learn.end.meta", { language: languageName, minutes })}</p>
       </div>
       <div className="score num">
@@ -168,29 +175,57 @@ export function EndScreen({
         </div>
       )}
 
-      <div className="cta">
-        <button
-          type="button"
-          className="primary jelly-press"
-          onPointerDown={(event) => squish(event.currentTarget)}
-          onClick={() => {
-            sfx("arrival", 0.45);
-            onAgain();
-          }}
-        >
-          {t("learn.end.again")}
-        </button>
-        <button
-          type="button"
-          className="ghost"
-          onClick={() => {
-            sfx("droplet", 0.4);
-            onBack();
-          }}
-        >
-          {t("learn.end.back")}
-        </button>
-      </div>
+      {dayDone ? (
+        <div className="cta">
+          <button
+            type="button"
+            className="primary jelly-press"
+            onPointerDown={(event) => squish(event.currentTarget)}
+            onClick={() => {
+              sfx("droplet", 0.45);
+              onBack();
+            }}
+          >
+            {t("learn.end.toTomorrow")}
+          </button>
+          {summary?.extra ? (
+            <button
+              type="button"
+              className="ghost"
+              onClick={() => {
+                sfx("arrival", 0.4);
+                onExtra();
+              }}
+            >
+              {t("learn.end.oneMore")}
+            </button>
+          ) : null}
+        </div>
+      ) : (
+        <div className="cta">
+          <button
+            type="button"
+            className="primary jelly-press"
+            onPointerDown={(event) => squish(event.currentTarget)}
+            onClick={() => {
+              sfx("arrival", 0.45);
+              onAgain();
+            }}
+          >
+            {t("learn.end.again")}
+          </button>
+          <button
+            type="button"
+            className="ghost"
+            onClick={() => {
+              sfx("droplet", 0.4);
+              onBack();
+            }}
+          >
+            {t("learn.end.back")}
+          </button>
+        </div>
+      )}
     </>
   );
 }

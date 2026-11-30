@@ -2,7 +2,9 @@ import { randomUUID } from "node:crypto";
 import type { Content, Track } from "@/engine/content";
 import { grammarLevel, grammarProgress, indexItems, vocabProgress } from "@/engine/levels";
 import { buildSession, type BuildEffects, type BuildOptions } from "@/engine/session/build";
+import { planHighlights, type PlanHighlights } from "@/engine/session/highlights";
 import { closeRounds } from "@/engine/session/play";
+import type { WritingTaskC } from "@/engine/production";
 import type { Scope, SessionPlan } from "@/engine/session/types";
 import { num, type Settings } from "@/engine/settings";
 import { parseItemKey, type LearnerSnapshot, type SkillName } from "@/engine/state";
@@ -43,6 +45,12 @@ export type EndSummary = {
   message: EndMessage | null;
   /** «مسیر عمومی را تا B2 تمام کردی» (PRD §3.13): once, in place of the end screen, with what was learned. */
   pathDone?: { level: string; words: number; units: number; texts: number; days: number } | null;
+  /** Nothing of today's plan is left (DECISIONS.md 30 Nov 2026): «برنامه امروز تمام شد» and «تا فردا» first. Absent in older ends. */
+  dayDone?: boolean;
+  /** «تمرین بیشتر روی کلمه‌های امروز» is on offer once the day is done. */
+  extra?: boolean;
+  /** This week's writing, the last step of a mixed session while it waits (PRD §8b.6 as changed on 30 Nov 2026). */
+  writing?: { task: WritingTaskC; minToFinish: number } | null;
 };
 export type EndMessage =
   /** «یک سطح پایین‌تر برویم؟» (PRD §11.7); `applied` once «بله» was pressed. */
@@ -272,6 +280,8 @@ export async function previewSession(user: Learner, language: string, now = new 
     reviews: built.kind === "plan" ? built.plan.summary.reviews : 0,
     newItems: built.kind === "plan" ? built.plan.summary.newItems : 0,
     resumeText: built.kind === "plan" && built.plan.summary.resumeText,
+    /** The plan line under the jelly (DECISIONS.md 30 Nov 2026). */
+    highlights: built.kind === "plan" ? planHighlights(built.plan) : (null as PlanHighlights | null),
     empty: built.kind !== "plan",
     quick: quick.kind === "plan",
     extra,

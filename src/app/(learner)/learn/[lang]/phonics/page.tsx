@@ -25,7 +25,7 @@ export default async function PhonicsPage({ params }: PageProps<"/learn/[lang]/p
   return (
     <main className="app">
       <div className="screen">
-        <PageBar title={t("learn.phonicsPage.title")} back={`/learn/${language}`} />
+        <PageBar title={t("learn.phonicsPage.title")} back={`/learn/${language}/library`} />
         <p className="phon-lead">{progress.done ? t("learn.phonicsPage.allDone") : t("learn.phonicsPage.lead")}</p>
         {progress.done ? null : next ? (
           <Link className="primary jelly-press" href={`/learn/${language}/session?scope=phonics`}>

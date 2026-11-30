@@ -8,8 +8,10 @@ import { num } from "@/engine/settings";
 import { itemKey, parseItemKey } from "@/engine/state";
 import { tehranDate } from "@/engine/time";
 import type { Prisma } from "@/generated/prisma/client";
+import type { LanguageCode } from "@/server/content/languages";
 import { db } from "@/server/db";
 import { logError } from "@/server/errors";
+import { afterSession } from "./after";
 import { finishSession } from "./finish";
 import { recordSample } from "./placement";
 import { asDate, loadPhonicsStates, textStateRow } from "./learner";
@@ -306,6 +308,17 @@ export async function submitAnswer(user: Learner, request: AnswerRequest, server
     { timeout: 20_000 },
   );
   if (noted.mismatch) await logError("session.answer", new Error(noted.mismatch), { userId: user.id, requestId: request.answerId });
+  // What comes after (DECISIONS.md 30 Nov 2026): the day done or not, and the week's writing as the last step.
+  // Worked out once the session is closed, then kept with its end screen for a reload.
+  if (response.kind === "ok" && response.end) {
+    try {
+      const after = await afterSession(user, first.language as LanguageCode, first.scope, at);
+      response.end = { ...response.end, ...after };
+      await db.$executeRaw`UPDATE session SET plan = jsonb_set(plan, '{end}', ${JSON.stringify(response.end)}::jsonb) WHERE id = ${request.sessionId}::uuid`;
+    } catch (error) {
+      await logError("session.after", error, { userId: user.id, requestId: request.answerId });
+    }
+  }
   return response;
 }
 

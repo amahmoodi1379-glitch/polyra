@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState, useTransition } from "react";
+import { OctoArt } from "@/components/brand/octo";
 import { Icon } from "@/components/learn/icons";
 import { squish } from "@/components/learn/motion";
 import { buzz, sfx } from "@/components/learn/sfx";
@@ -80,7 +81,8 @@ export function StartFlow({ language, languageName, askLength, lengths, initialL
           </>
         ) : (
           <>
-            <header className="intro-head" style={{ paddingTop: "4vh" }}>
+            <header className="intro-head with-art">
+              <OctoArt kind="headphones" alt={t("learn.start.art")} className="intro-art" />
               <h1>{t("learn.start.beginTitle", { language: languageName })}</h1>
               <p className="promise">{t("learn.start.promise")}</p>
             </header>

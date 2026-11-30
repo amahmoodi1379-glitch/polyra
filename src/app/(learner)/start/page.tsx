@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { OctoArt } from "@/components/brand/octo";
 import { Icon } from "@/components/learn/icons";
 import { t } from "@/i18n";
 import { languageInfo } from "@/server/content/languages";
@@ -30,7 +31,8 @@ export default async function StartPage() {
           </div>
         ) : (
           <>
-            <header className="intro-head">
+            <header className="intro-head with-art">
+              <OctoArt kind="headphones" alt={t("learn.start.art")} className="intro-art" />
               <h1>{t("learn.start.pickTitle")}</h1>
             </header>
             <nav className="choices">

@@ -27,7 +27,7 @@ export default async function WritingPage({ params, searchParams }: PageProps<"/
   return (
     <main className="app">
       <div className="screen fill">
-        <PageBar title={t("learn.writing.title")} back={`/learn/${language}`} />
+        <PageBar title={t("learn.writing.title")} back={`/learn/${language}/library`} />
         {!page || page.locked ? (
           <div className="empty">
             <Icon name="l-text" />
