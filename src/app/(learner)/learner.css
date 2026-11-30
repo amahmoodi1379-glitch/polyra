@@ -391,7 +391,7 @@
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    background: var(--teal);
+    background: var(--brand);
     box-shadow: 0 0 0 2px var(--surface);
   }
   & .home-lower {
@@ -424,6 +424,7 @@
   & .pskill {
     display: grid;
     justify-items: center;
+    align-content: start;
     gap: 6px;
     padding: 8px 2px 6px;
     border-radius: 16px;
@@ -458,6 +459,14 @@
   }
   & .pskill .lv .lat {
     font-size: 12px;
+  }
+  & .pskill .wait {
+    margin-top: -2px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--brand-text);
+    text-wrap: balance;
   }
   & .pskill.off .ico-tile {
     background: transparent;

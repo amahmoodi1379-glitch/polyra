@@ -7,6 +7,9 @@ related_targets: []
 
 # Polyra learner app (prototype)
 
+History: the app moved on from this prototype on 30 Nov 2026 (the octopus brand, one action on home,
+«کتابخانه من»; DECISIONS.md). `DESIGN.md` is the current system; the brief below describes the prototype.
+
 Scope: the learner's daily loop on a phone: home, word card, exercise, answer feedback, session end,
 settings, skill sheet. Visitor mode: Operate.
 

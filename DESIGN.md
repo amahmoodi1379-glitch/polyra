@@ -1,6 +1,6 @@
 ---
 name: Polyra
-description: A Persian app for learning French and German, where one living raspberry jelly starts the day's session and everything around it stays calm.
+description: A Persian app for learning French and German, where one living octopus jelly starts the day's session and everything around it stays calm.
 colors:
   raspberry: "#D81E5B"
   raspberry-deep: "#A8134A"
@@ -8,11 +8,12 @@ colors:
   blush: "#FDE7EF"
   aubergine: "#2B1020"
   teal: "#1FB5A8"
-  blush-ground: "#FFF6F9"
+  day-ground: "#FFFAFC"
   surface: "#FFFFFF"
   blush-deep: "#F9D5E2"
-  hairline: "#F0DDE5"
-  hairline-strong: "#E2C4D1"
+  hairline: "#F2E2E9"
+  hairline-strong: "#E6D0DA"
+  track: "#F3E3EA"
   ink-soft: "#5E3F50"
   ink-faint: "#7A5A6C"
   raspberry-text: "#C21852"
@@ -22,8 +23,9 @@ colors:
   gender-feminine: "#8E3BB0"
   gender-masculine: "#2962C4"
   gender-neuter: "#A66C0C"
-  night-surface: "#381A2B"
-  night-tint: "#45213A"
+  night-ground: "#170911"
+  night-surface: "#2B1020"
+  night-tint: "#3A1A2C"
   night-ink: "#FDE7EF"
   night-ink-soft: "#DCC0CD"
   night-ink-faint: "#B994A8"
@@ -33,13 +35,6 @@ colors:
   night-gender-masculine: "#9DBBF5"
   night-gender-neuter: "#E9B75E"
 typography:
-  wordmark:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
-    fontSize: "60px"
-    fontWeight: 640
-    lineHeight: 1
-    letterSpacing: "-0.02em"
-    fontVariation: "'SOFT' 100, 'WONK' 1, 'opsz' 144"
   headword:
     fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
     fontSize: "92px"
@@ -181,30 +176,34 @@ components:
 
 ## Overview
 
-**Creative North Star: "The Jelly on the Desk"**
+**Creative North Star: "The Octopus on the Desk"**
 
-A calm, well-lit study desk with one irresistible object on it: a glossy raspberry jelly with the word
-"polyra" on it. The jelly is alive. It breathes, shifts shape, squashes under the finger and starts
-the day's session. Everything else on the desk is tidy and quiet: soft blush paper, white cards,
-aubergine ink, generous corners. The fun lives in one place so the rest of the app can stay serious
-about learning without ever feeling childish.
+A calm, well-lit study desk with one irresistible friend on it: a glossy pink octopus in round glasses.
+On the home screen it is a living jelly. It breathes, blinks, looks toward the finger, squashes under
+the touch, winks and starts the day's session. Everything else on the desk is tidy and quiet: warm
+white paper, white cards, aubergine ink, generous corners. The fun lives in one place so the rest of
+the app can stay serious about learning without ever feeling childish.
 
-The audience is Persian-speaking adults who study in short daily gaps on a phone. The interface is
-right-to-left Persian by default and must flip cleanly to left-to-right for other interface languages.
-French and German text is always set in a soft serif so the language being learned looks like a
-beautiful book, not a game. Density is low on the learner's daily loop: one decision per screen, big
-targets, the answer area at the thumb.
+The audience is Persian-speaking adults who study in short daily gaps on a phone. The product promise
+is one tap: the learner presses the octopus and the app decides the words, grammar, texts, listening,
+speaking and writing of the day. The interface is right-to-left Persian by default and must flip
+cleanly to left-to-right for other interface languages. French and German text is always set in a
+soft serif so the language being learned looks like a beautiful book, not a game. Density is low on
+the learner's daily loop: one decision per screen, big targets, the answer area at the thumb.
 
 The owner rejected three earlier worlds: flat geometry (childish), the engraved certificate and
-Tehran modernism. The owner then fixed the palette to six colors and asked for the jelly Start button.
-Treat both as permanent.
+Tehran modernism. The owner fixed the palette to six colors, asked for the jelly Start button, and on
+30 Nov 2026 made their octopus drawings the brand (DECISIONS.md). Treat all three as permanent.
 
 **Key Characteristics:**
 - Six brand colors only; every other value is a tint, shade or wash of one of them.
-- One living material (the jelly). It appears on Start and, small and still, on the station drop.
+- One living thing: the octopus jelly on home. The octopus appears elsewhere only at its set moments
+  and never during an exercise.
+- The round Polyra logo (the octopus head inside the "o") everywhere the name appears.
 - Persian in Vazirmatn, the target language in Fraunces with its SOFT axis turned up.
-- Day and night designed separately; night is aubergine, not grey.
+- Day and night designed separately: warm near-white by day, very dark aubergine by night.
 - Soft, tinted shadows and generous radii (20 to 28px); no hard edges, no hard offset shadows.
+- Round duotone icons from the same family as the octopus.
 - Sound, light haptics and spring motion on every touch, all switchable, all reduced-motion aware.
 
 ## Colors
@@ -228,16 +227,19 @@ means "right" or "safe".
   lightens to **Night Teal Text** (#3FD3C5) by night. **Teal Wash** (#DDF5F2) fills a correct option.
 
 ### Neutral
-- **Blush Ground** (#FFF6F9): the day page. Deliberately lighter than blush so a full screen of it
-  does not tire the eye (owner approved).
-- **Blush** (#FDE7EF): tinted surfaces: chips, secondary buttons, segmented tracks, the station panel,
-  progress tracks, hover and pressed backgrounds. **Blush Deep** (#F9D5E2) is its pressed step.
+- **Day Ground** (#FFFAFC): the day page, a warm near-white with only a breath of blush, so the pink
+  octopus and the raspberry actions stand out and a full screen does not tire the eye (owner, 30 Nov
+  2026; it replaced #FFF6F9).
+- **Blush** (#FDE7EF): tinted surfaces: chips, secondary buttons, segmented tracks, icon tiles, the
+  station panel, hover and pressed backgrounds. **Blush Deep** (#F9D5E2) is its pressed step.
+  Progress tracks use the quieter **Track** (#F3E3EA).
 - **Surface** (#FFFFFF): cards, sheets and answer options by day.
 - **Aubergine** (#2B1020): ink by day and the ground by night. **Ink Soft** (#5E3F50) for secondary
   text, **Ink Faint** (#7A5A6C) for hints and meta text (5.6:1 on blush ground).
-- **Hairline** (#F0DDE5) and **Hairline Strong** (#E2C4D1): dividers inside cards and dashed rules.
-- Night: ground Aubergine (#2B1020), surface **Night Surface** (#381A2B), tint **Night Tint**
-  (#45213A), ink **Night Ink** (#FDE7EF), soft ink #DCC0CD, faint ink #B994A8.
+- **Hairline** (#F2E2E9) and **Hairline Strong** (#E6D0DA): dividers inside cards and dashed rules.
+- Night (owner, 30 Nov 2026): ground **Night Ground** (#170911, the ground of the wink drawing),
+  cards and sheets Aubergine (#2B1020), tint **Night Tint** (#3A1A2C), hairlines and tracks are
+  blush at 8 to 15% opacity, ink **Night Ink** (#FDE7EF), soft ink #DCC0CD, faint ink #B994A8.
 
 ### Gender colors
 Fixed per gender wherever a noun appears (PRD §5), always beside the written article, never alone:
@@ -267,8 +269,9 @@ Fraunces with SOFT 100 has rounded, slightly wonky terminals that match the jell
 and German like a good dictionary. Both are OFL and self-hosted in the app (rule 9).
 
 ### Hierarchy
-- **Wordmark** (Fraunces 640, 60px, SOFT 100, WONK 1, opsz 144): "polyra", lowercase, on the jelly
-  only. Its fill is a slow-moving gradient of white, blush, mint and pink (owner's request).
+- **Logo**: the round Polyra lettering from the owner's drawings, an SVG path
+  (`src/components/brand/wordmark.tsx`) in raspberry text color, with the octopus head inside the
+  "o". It is not set in a font. 25px tall in the top bar, 32px on login.
 - **Headword** (Fraunces 600, 92px, line-height 1.05): the word being introduced. The article sits
   before it at 0.36em, italic, in the gender color.
 - **Display** (Vazirmatn 800, 36px, 1.25): screen titles such as «جلسه تمام شد».
@@ -286,7 +289,9 @@ and German like a good dictionary. Both are OFL and self-hosted in the app (rule
 Latin text is isolated (`direction: ltr; unicode-bidi: isolate`) so it never scrambles inside a
 Persian line.
 
-**The No Uppercase Rule.** No uppercase eyebrows, no letter-spaced kicker labels above headings.
+**The No Uppercase Rule.** No uppercase eyebrows, no letter-spaced kicker labels above headings. A
+kicker is a short Persian line in raspberry text at label size, used only above the plan line on home
+and the writing step.
 
 ## Layout
 
@@ -298,9 +303,17 @@ nothing stretches to fill a wide screen.
   is a 44px target.
 - **Action area at the thumb.** Primary and secondary actions live in a sticky bottom block (12px top
   padding, 14px plus safe area at the bottom) on blurred ground. The screen content above it scrolls.
-- **Home** order (PRD §3.2): top bar, subscription line, the jelly hero (330px tall) with its
-  subtitle, the short-session link, four skill cards in one row of four, then the links card.
-- **Session end** order follows PRD §3.9 exactly.
+- **Home** order (PRD §3.2 as changed on 30 Nov 2026): top bar (logo, streak chip, language and level
+  chip, settings), subscription line, the octopus jelly (a square of `min(320px, 86%)`), today's plan
+  in words under it («امروز: ۱۲ مرور، ۳ کلمه تازه و درس حرف تعریف» and the minutes), the
+  short-session link, then below the fold the calm «پیشرفت من» card (four skills, each a row with icon,
+  bar and level that opens its sheet) and one «کتابخانه من» entry. Home has exactly one action.
+- **«کتابخانه من»** gathers the reading pages in one card list: this week's writing when it waits,
+  the mistakes notebook, words, lessons, texts, phonics and past writings, each with a count.
+- **Session end** order follows PRD §3.9, with the octopus reading a book on top. When nothing of
+  today's plan is left the title is «برنامه امروز تمام شد», the primary is «تا فردا» and «یک جلسه
+  دیگر» is the ghost button. When this week's writing waits, a mixed session asks for it first as its
+  last step («قدم آخر جلسه»), with «بنویس» and «این بار نه».
 - Minimum touch target is 44px everywhere; answer options are 76px tall in a two-column grid with a
   10px gap.
 - Digits that line up use tabular figures. Persian digits are used in Persian text.
@@ -320,11 +333,13 @@ buttons) get an inner top highlight and a raspberry glow; flat containers never 
   only, together with `inset 0 1px 0 rgba(255,255,255,.38)`.
 
 ### Named Rules
-**The One Living Thing Rule.** Only the jelly moves on its own. Everything else moves only in
-response to a touch or a state change.
+**The One Living Thing Rule.** Only the octopus jelly moves on its own. Everything else moves only in
+response to a touch or a state change. The small octopus on the loading screen may bob while the
+session is built; that is a state, not decoration.
 
-**The Glass Is Furniture Rule.** Blur is used only for bars that content scrolls under (top bar,
-session bar, bottom action block). No decorative glass cards.
+**The Glass Is For Floating Layers Rule** (owner, 30 Nov 2026). Blur is used only on layers that float
+over content: the top bar, the session bar, the bottom action block, sheets and the feedback sheet.
+Primary buttons get a fine CSS liquid sheen, never a WebGL glass. No decorative glass cards.
 
 ## Shapes
 
@@ -333,24 +348,38 @@ buttons and answer options 20px, cards 22px, the station panel 24px, sheets 28px
 Circles for the play button, the mini play button, monograms and feedback marks. Progress bars are
 rounded tracks (radius half their height) with a light-raspberry to raspberry fill.
 
-Skill icons are custom duotone drawings on a 24-unit grid: a soft blush body with a fine raspberry
-outline plus one solid raspberry part. Vocabulary is stacked word cards with an "A", grammar a
-sentence tree, listening headphones, reading an open book. Line icons elsewhere are 1.6px strokes
-with round caps.
+Every learner icon is redrawn round and duotone (owner, 30 Nov 2026), in the same family as the
+octopus: a body in the current color at 16% opacity under a 1.7px round-capped outline, plus at most
+one solid part (`src/components/learn/icons.tsx`). Vocabulary is stacked word cards, grammar a
+sentence tree, listening headphones, reading an open book, writing a pen. On home and in the library
+an icon sits in a 40px blush **icon tile** with a 14px radius.
 
 ## Components
 
-### The Jelly (Start)
-- **What:** the Start button. A WebGL raspberry jelly (signed-distance blob with two orbiting lobes,
-  height-field normals, specular highlights, a teal-and-pink rim) with the wordmark on top. No
-  «شروع» label (owner decision); the PRD subtitle «۱۵ دقیقه · ۱۸ مرور و ۶ مطلب جدید» stays under it,
-  plus a first-time hint «ژله را لمس کن تا جلسه شروع شود» until the first start.
-- **Touch:** squashes toward the finger on press (spring k 260, damping 13), bulges toward the
-  pointer, ripples from the touch point, plays a soft press sound and a 10ms buzz. On release it
-  swells (lift spring k 200, damping 14, target 1.18 at 140ms) and the session opens at 480ms.
-- **Fallback:** without WebGL a CSS blob with a morphing border-radius. With reduced motion the jelly
-  is drawn once, still, with a one-line note.
+### The Octopus Jelly (Start)
+- **What:** the Start button. A WebGL pink jelly shaped like the octopus's head and short arms with
+  suckers (signed-distance body, height-field normals, specular highlights), with the octopus face in
+  SVG over it: round glasses with a glint, glossy eyes that blink and follow the finger, pink cheeks
+  and a smile. No «شروع» label (owner decision); its accessible name is «شروع جلسه». The plan line
+  sits under it, plus a first-time hint «هشت‌پا را لمس کن تا جلسه شروع شود» until the first start.
+- **Touch:** squashes toward the finger on press (spring k 260, damping 13), the face squashes with
+  it, plays a soft press sound and a 10ms buzz. On release it winks, swells (lift spring k 200,
+  damping 14, target 1.18 at 140ms) and the session opens at 480ms.
+- **Asleep:** when today's plan is done the eyes close; a touch opens them for 1.4s and the sheet
+  offers more practice.
+- **Fallback:** without WebGL a still image of the octopus body under the same face. With reduced
+  motion it is drawn once, still, with a one-line note.
 - **Scope:** home only. Pauses drawing when home is hidden.
+
+### The Octopus (brand)
+- **Where:** only at set moments (owner, 30 Nov 2026): welcome and choosing a language (with
+  headphones), login and «درباره» (with a book), the jelly, building the session (small, reading,
+  bobbing), the session end (with a book), today's plan done (asleep), offline and errors (puzzled).
+  Never during an exercise or after an answer, never in the teacher panel.
+- **How:** `src/components/brand/octo.tsx`: `OctoArt` shows the owner's drawings (`/brand/*.webp`) on a
+  soft pink glow; `OctoMini` is the body image with the live SVG face and one of five moods (open,
+  sleep, wink, busy, puzzled). The octopus has no name and never speaks; the app speaks in its own
+  voice.
 
 ### Buttons
 - **Shape:** generously rounded (20px), 58px tall for primary.
@@ -364,16 +393,22 @@ with round caps.
 - **Focus:** a 2px light-raspberry outline with 3px offset on every focusable element.
 
 ### Chips
+- **Top bar chips:** surface pills with a hairline ring: the streak («زنجیره»: a chain and the count) and the
+  language with the overall level («فرانسوی | A1»), each opening its sheet.
 - **Level chip:** blush with raspberry-text Fraunces, 28px tall, 10px radius. Calm, not glossy.
 - **Count badge:** blush pill, raspberry-text, 800 weight.
 
 ### Cards / Containers
 - **Corner Style:** 22px.
-- **Background:** surface (white by day, #381A2B by night).
+- **Background:** surface (white by day, #2B1020 on the #170911 ground by night).
 - **Shadow Strategy:** card lift (see Elevation).
 - **Border:** none; rows inside a card are divided by a 1px hairline.
 - **Internal Padding:** 14 to 18px; list cards use 16px side padding and 54 to 56px rows.
 - **Tinted panel:** the station panel is blush, 24px radius, no shadow.
+- **«پیشرفت من» card:** a card with a small heading and four quiet rows: icon tile, skill name,
+  a 6px track with the level's progress, and the level in Fraunces. A teal dot on the tile means a text
+  waits in that skill. No row is a call to action; each opens its skill sheet, where «فقط این مهارت را
+  تمرین کن» lives.
 
 ### Answer options
 - **Default:** surface, 1px hairline inset ring, card lift, Fraunces 24px.
@@ -398,9 +433,11 @@ link.
   light-raspberry focus ring.
 
 ### Navigation
-The learner app has no tab bar. Home is the hub; the session has a sticky session bar (close,
-progress track, sound toggle). Sheets (settings, skill details) rise from the bottom over an
-aubergine scrim and close with Escape, the scrim, or a button.
+The learner app has no tab bar. Home is the hub with one action; the reading pages hang off
+«کتابخانه من» and their back arrow returns there. The session has a sticky session bar (close,
+progress track, sound toggle). Sheets (settings, streak, level, skill details) rise from the bottom
+over an aubergine scrim and close with Escape, the scrim, or a button. The level sheet holds
+«تعویض زبان» when the learner has more than one language.
 
 ### Station drop
 At session end a raspberry teardrop with the station number falls in, squashes and settles
@@ -412,7 +449,8 @@ At session end a raspberry teardrop with the station number falls in, squashes a
 - **Do** keep every color inside the six brand colors, their tints and washes, plus the three gender colors.
 - **Do** use teal only for "right" and the streak freeze, and deep raspberry (#A8134A) for "wrong".
 - **Do** set the language being learned in Fraunces SOFT and isolate it as left-to-right text.
-- **Do** design night separately: aubergine ground (#2B1020), #381A2B surfaces, lighter text tints.
+- **Do** design night separately: #170911 ground, #2B1020 cards and sheets, lighter text tints.
+- **Do** keep the octopus to its set moments and keep one action on home.
 - **Do** give every touch a response: a short squash or spring, a soft sound and a light buzz, each
   switchable in settings and silent under reduced motion.
 - **Do** keep touch targets at 44px or more, and the main action in the bottom block at the thumb.
@@ -421,9 +459,11 @@ At session end a raspberry teardrop with the station number falls in, squashes a
 ### Don't:
 - **Don't** add a second living or self-moving element next to the jelly; the rest of the screen stays calm.
 - **Don't** write «شروع» on the jelly or replace it with a regular button.
-- **Don't** use emoji, mascots, confetti, XP, leagues or badges (PRD §1, §2).
+- **Don't** put the octopus inside an exercise, after an answer or in the teacher panel, and don't give
+  it a name or speech bubbles.
+- **Don't** use emoji, confetti, XP, leagues or badges (PRD §1, §2).
 - **Don't** return to the rejected worlds: flat geometric skill shapes, engraved certificate paper,
   Tehran modernism, or a cool grey and cobalt "business" palette.
-- **Don't** use gradient text anywhere except the jelly wordmark.
+- **Don't** use gradient text anywhere.
 - **Don't** use uppercase eyebrows, hard offset shadows, or decorative glass cards.
 - **Don't** show a gender color without its written article.

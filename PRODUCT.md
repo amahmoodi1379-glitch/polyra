@@ -55,9 +55,13 @@ new item is introduced before it is tested, and the first attempt is never penal
 - No gamification devices such as leagues or XP. (PRD §1)
 - Brand palette fixed by the owner to six colors: #D81E5B, #A8134A, #F0527F, #FDE7EF, #2B1020,
   #1FB5A8 (`DECISIONS.md`). Wrong answers deep raspberry #A8134A, correct answers teal #1FB5A8.
-- The Start button is a moving, shape-changing jelly with "polyra" written on it in a shifting
-  gradient, with no "شروع" label (owner's words: «بامزه‌تر»). It is the only playful element; the
-  rest stays calm and refined so the app never feels childish (owner rejected earlier worlds as
-  childish). Dark mode must stay as attractive as light.
+- The owner's pink octopus in round glasses is the brand (30 Nov 2026), with the round Polyra logo.
+  The Start button is a moving jelly with the octopus face, with no "شروع" label (owner's words:
+  «بامزه‌تر»). It is the only playful element on home; the octopus appears elsewhere only at set
+  moments (welcome, building the session, session end, day done, offline, error, about), never in an
+  exercise or the teacher panel, has no name and never speaks. The rest stays calm and refined so the
+  app never feels childish (owner rejected earlier worlds as childish). Dark mode must stay as
+  attractive as light.
+- One tap: home has a single action, and the app decides the rest of the day's work.
 - Sound matters (button and answer sounds on by default, switchable). Each skill has a meaningful,
   weighty icon, not an arbitrary shape.

@@ -266,6 +266,8 @@ export function Home({ data, languageName, languages, account, lengths, freeze, 
                       <i />
                     </span>
                     <span className="lv num">{item.lock ? t("learn.home.skillClosed") : <><span className="lat">{item.level}</span> · {t("learn.home.percent", { n: pct })}</>}</span>
+                    {/* PRD §10.4: the skill whose text waits says so on its button. */}
+                    {item.text && !item.lock ? <span className="wait">{waitingText(item)}</span> : null}
                   </button>
                 );
               })}

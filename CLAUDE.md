@@ -30,9 +30,10 @@ would help, ask the owner to generate it and give a ready-made prompt.
 ## Design
 - Direction: "Jelly". The owner rejected Geometry, Certificate and Tehran modernism and fixed the brand palette
   to six colors: #D81E5B, #A8134A, #F0527F, #FDE7EF, #2B1020, #1FB5A8 (roles in `DECISIONS.md`; wrong answer
-  #A8134A, correct #1FB5A8). Start is a shape-shifting WebGL jelly with the "polyra" wordmark in a moving
-  gradient and no "شروع" label; it is the only playful element, the rest stays calm. Built on every screen in
-  `design/prototypes/polyra-jelly.html`. The design system (tokens, components, motion, rules) is `DESIGN.md`
+  #A8134A, correct #1FB5A8). Since 30 Nov 2026 the owner's pink octopus in round glasses is the brand, with the
+  round Polyra logo: Start is a WebGL jelly with the octopus face and no "شروع" label, the only playful element and
+  the only action on home; the octopus appears elsewhere only at its set moments, never in an exercise or the
+  panel (DECISIONS.md, `DESIGN.md`). First built in `design/prototypes/polyra-jelly.html`. The design system (tokens, components, motion, rules) is `DESIGN.md`
   with `.impeccable/design.json`; the prototype's contract lives in `.impeccable/surfaces/`. Older prototypes in
   `design/prototypes/` are history. Prototypes load Motion from a CDN and fonts from Google Fonts only because
   they are hosted previews; the app self-hosts everything (rule 9).
@@ -149,7 +150,8 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `speak_state`/`dialogue_state`/`errorfix_state`; `src/server/learn/writing.ts` the writing card, page, save (week, streak) and
   «نوشته‌های من» (route `api/learn/writing`). Browser: `src/components/learn/session/speaking.tsx` (the three screens, also in
   the panel's preview), `src/components/learn/writing.tsx`, pages `learn/[lang]/writing` (`?task=` for a tester's try, not kept)
-  and `writings`. Demo: `fixtures/demo-fr/speaking.ts`. «آزمایش مثل زبان‌آموز»: `productionOverview` in `rehearse.ts`.
+  and `writings`. The week's writing is also the last step of a mixed session: `src/server/learn/after.ts` (after the last
+  answer: `dayDone`, `extra` and `writing`, merged into the stored end) and `session/writing-step.tsx`. Demo: `fixtures/demo-fr/speaking.ts`. «آزمایش مثل زبان‌آموز»: `productionOverview` in `rehearse.ts`.
 - Placement (PRD §11): `src/engine/placement.ts` (the blocks, grammar, texts, «ادامه نمی‌دهم», the result, `placementOutcome`,
   the sample after it with `applySampleAnswer`, `typoForms`, and `placementReadiness` for the panel). The sample's words are
   probation `sample` cards (W5a with `typo`); its grammar sentences are plan key `g:<target id>` (G5b, `review_log.kind =
@@ -192,12 +194,16 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `src/app/api/learn/*` (`tap` queues a touched word, PRD §5.9, via `tap.ts`). `lists.ts` feeds the reading pages.
   Demo content: `fixtures/demo-fr` (data and `build.ts`), loaded by `src/server/content/demo.ts`.
 - Learner app (`src/app/(learner)`, styles in `learner.css` under `.lx`): `/start` and `/start/[lang]` (onboarding),
-  `/learn/[lang]` (home: `home.tsx` with the WebGL jelly `src/components/learn/jelly.tsx`, skill tiles and sheets),
+  `/learn/[lang]` (home: `home.tsx` with the WebGL octopus jelly `src/components/learn/jelly.tsx`, the plan line from
+  `planHighlights` in `src/engine/session/highlights.ts`, the «پیشرفت من» card and sheets), `/learn/[lang]/library`
+  («کتابخانه من», the way into every reading page),
   `/learn/[lang]/session` (`src/components/learn/session/player.tsx`: the browser runs `playCard`, answers go through
   `outbox.ts`, a localStorage queue that survives a lost connection; `exercise.tsx` draws every answer kind,
   `cards.tsx` the word card, lesson and tables, `feedback.tsx`, `end.tsx`, `keyboard.tsx` the in-app keyboard),
   and the reading pages `notebook`, `words`, `words/[id]`, `lessons`, `lessons/[id]`, `texts`, `texts/[id]`, `phonics`, `phonics/[id]`. Sounds, haptics and motion:
-  `src/components/learn/{sfx,motion,speak}.ts`; Latin words inside Persian text: `mixed.tsx`.
+  `src/components/learn/{sfx,motion,speak}.ts`; Latin words inside Persian text: `mixed.tsx`. Brand: `src/components/brand/`
+  (`wordmark.tsx` the round logo as an SVG path, `octo.tsx` with `OctoArt` for the owner's drawings in `public/brand` and
+  `OctoMini`/`OctoFace` with moods, `octo.css`); learner icons are round duotone in `src/components/learn/icons.tsx`.
 - `src/i18n/fa.json`: every Persian interface string; `t("key", vars)` from `@/i18n`.
 - `src/components/ui`: shadcn/ui sources, converted to logical (start/end) classes for RTL.
 - Next.js 16 differs from older versions; read `node_modules/next/dist/docs/` before using an API (see `AGENTS.md`).

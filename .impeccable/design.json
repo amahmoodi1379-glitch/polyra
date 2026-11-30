@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-10-12T17:30:58Z",
+  "generatedAt": "2026-11-30T15:00:00Z",
   "title": "Design System: Polyra",
   "extensions": {
     "colorMeta": {
@@ -100,11 +100,11 @@
           "#B8FFF5"
         ]
       },
-      "blush-ground": {
+      "day-ground": {
         "role": "neutral",
-        "displayName": "Blush Ground",
-        "canonical": "#FFF6F9",
-        "oklch": "oklch(98.1% 0.010 354.9)",
+        "displayName": "Day Ground",
+        "canonical": "#FFFAFC",
+        "oklch": "oklch(99.0% 0.006 350)",
         "tonalRamp": [
           "#0F090B",
           "#282224",
@@ -151,7 +151,7 @@
       "hairline": {
         "role": "neutral",
         "displayName": "Hairline",
-        "canonical": "#F0DDE5",
+        "canonical": "#F2E2E9",
         "oklch": "oklch(91.5% 0.023 350.1)",
         "tonalRamp": [
           "#13070C",
@@ -167,8 +167,24 @@
       "hairline-strong": {
         "role": "neutral",
         "displayName": "Hairline Strong",
-        "canonical": "#E2C4D1",
+        "canonical": "#E6D0DA",
         "oklch": "oklch(84.9% 0.038 349.9)",
+        "tonalRamp": [
+          "#16050D",
+          "#321C27",
+          "#4F3843",
+          "#6F5561",
+          "#907480",
+          "#B295A2",
+          "#D8BBC7",
+          "#FEE7F1"
+        ]
+      },
+      "track": {
+        "role": "neutral",
+        "displayName": "Track",
+        "canonical": "#F3E3EA",
+        "oklch": "oklch(93.0% 0.017 350)",
         "tonalRamp": [
           "#16050D",
           "#321C27",
@@ -324,11 +340,27 @@
           "#FEEBD6"
         ]
       },
+      "night-ground": {
+        "role": "neutral",
+        "displayName": "Night Ground",
+        "canonical": "#170911",
+        "oklch": "oklch(16.0% 0.035 345)",
+        "tonalRamp": [
+          "#1A0210",
+          "#361829",
+          "#543446",
+          "#745164",
+          "#967184",
+          "#B891A5",
+          "#DFB7CB",
+          "#FFE7F3"
+        ]
+      },
       "night-surface": {
         "role": "neutral",
         "displayName": "Night Surface",
-        "canonical": "#381A2B",
-        "oklch": "oklch(26.7% 0.054 346.3)",
+        "canonical": "#2B1020",
+        "oklch": "oklch(22.0% 0.050 346)",
         "tonalRamp": [
           "#1A0210",
           "#361829",
@@ -343,7 +375,7 @@
       "night-tint": {
         "role": "neutral",
         "displayName": "Night Tint",
-        "canonical": "#45213A",
+        "canonical": "#3A1A2C",
         "oklch": "oklch(30.7% 0.066 339.9)",
         "tonalRamp": [
           "#1B0014",
@@ -486,9 +518,9 @@
       }
     },
     "typographyMeta": {
-      "wordmark": {
-        "displayName": "Wordmark",
-        "purpose": "\"polyra\" on the jelly only, with a slow-moving gradient fill."
+      "logo": {
+        "displayName": "Logo",
+        "purpose": "The round Polyra lettering from the owner's drawings, an SVG path with the octopus head inside the \"o\"; not a font."
       },
       "headword": {
         "displayName": "Headword",
@@ -632,12 +664,12 @@
       "css": ".ds-chip-level{display:inline-grid;place-items:center;min-width:38px;height:28px;padding:0 8px;border-radius:10px;background:#FDE7EF;color:#C21852;font:600 15px/1 Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100}"
     },
     {
-      "name": "Skill Card",
+      "name": "Progress Row",
       "kind": "card",
       "refersTo": "card",
-      "description": "One of the four skills on home: duotone icon, name, level, progress.",
-      "html": "<button class=\"ds-skill\"><svg viewBox=\"0 0 24 24\" width=\"34\" height=\"34\"><path fill=\"#D81E5B\" d=\"M9.4 3H18.6A2.4 2.4 0 0 1 21 5.4V14.6A2.4 2.4 0 0 1 18.6 17H18.2V5.8H7V5.4A2.4 2.4 0 0 1 9.4 3Z\"/><rect x=\"3\" y=\"7\" width=\"14\" height=\"14\" rx=\"2.4\" fill=\"#FBDCE7\" stroke=\"#D81E5B\" stroke-width=\"1.1\"/></svg><span class=\"ds-skill-nm\">واژگان</span><span class=\"ds-skill-lv\">A2</span><span class=\"ds-bar\"><i style=\"width:60%\"></i></span></button>",
-      "css": ".ds-skill{width:92px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:20px 4px 16px;border:0;border-radius:22px;background:#fff;color:#2B1020;box-shadow:0 1px 2px rgba(43,16,32,.05),0 10px 26px -14px rgba(120,20,60,.28);cursor:pointer;transition:transform .25s cubic-bezier(.16,1,.3,1)} .ds-skill:active{transform:scale(.95)} .ds-skill:focus-visible{outline:2px solid #F0527F;outline-offset:3px} .ds-skill-nm{font:700 12.5px/1.3 Vazirmatn,Tahoma,sans-serif} .ds-skill-lv{font:600 18px/1 Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100} .ds-bar{width:64%;height:6px;border-radius:3px;background:#FDE7EF;position:relative;overflow:hidden} .ds-bar i{position:absolute;inset-block:0;inset-inline-start:0;border-radius:3px;background:linear-gradient(90deg,#F0527F,#D81E5B)}"
+      "description": "One of the four quiet skill rows in the «پیشرفت من» card on home: icon tile, name, track and level; it opens the skill sheet.",
+      "html": "<button class=\"ds-prow\"><span class=\"ds-tile\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"#D81E5B\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"6\" width=\"13\" height=\"14\" rx=\"3\" fill=\"#D81E5B\" fill-opacity=\".16\"/><path d=\"M8 4h9a3 3 0 0 1 3 3v10\"/></svg></span><span class=\"ds-prow-nm\">واژگان</span><span class=\"ds-bar\"><i style=\"width:60%\"></i></span><span class=\"ds-prow-lv\">A2</span></button>",
+      "css": ".ds-prow{width:300px;display:grid;grid-template-columns:40px 1fr 72px auto;align-items:center;gap:12px;padding:10px 14px;border:0;border-radius:16px;background:#fff;color:#2B1020;cursor:pointer;transition:background-color .2s} .ds-prow:hover{background:#FFFAFC} .ds-prow:focus-visible{outline:2px solid #F0527F;outline-offset:3px} .ds-tile{display:grid;place-items:center;width:40px;height:40px;border-radius:14px;background:#FDE7EF} .ds-prow-nm{font:700 14px/1.3 Vazirmatn,Tahoma,sans-serif;text-align:start} .ds-prow-lv{font:600 16px/1 Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;color:#C21852} .ds-bar{height:6px;border-radius:3px;background:#F3E3EA;position:relative;overflow:hidden} .ds-bar i{position:absolute;inset-block:0;inset-inline-start:0;border-radius:3px;background:linear-gradient(90deg,#F0527F,#D81E5B)}"
     },
     {
       "name": "Answer Option",
@@ -645,7 +677,7 @@
       "refersTo": "answer-option",
       "description": "A choice in an exercise; turns teal when right and deep raspberry when wrong.",
       "html": "<div class=\"ds-opts\"><button class=\"ds-opt ds-opt-wrong\">plage</button><button class=\"ds-opt ds-opt-ok\">gare</button><button class=\"ds-opt\">banque</button></div>",
-      "css": ".ds-opts{display:grid;grid-template-columns:repeat(2,140px);gap:10px} .ds-opt{min-height:76px;border:0;border-radius:20px;background:#fff;color:#2B1020;font:500 24px/1 Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100,'opsz' 36;box-shadow:0 1px 2px rgba(43,16,32,.05),0 10px 26px -14px rgba(120,20,60,.28),inset 0 0 0 1px #F0DDE5;cursor:pointer;transition:background-color .25s,box-shadow .25s} .ds-opt:hover{box-shadow:0 1px 2px rgba(43,16,32,.05),0 10px 26px -14px rgba(120,20,60,.28),inset 0 0 0 1px #E2C4D1} .ds-opt:focus-visible{outline:2px solid #F0527F;outline-offset:3px} .ds-opt-ok{background:#DDF5F2;color:#0E8077;box-shadow:inset 0 0 0 2px #1FB5A8} .ds-opt-wrong{background:#FBE0EA;color:#A8134A;box-shadow:inset 0 0 0 2px #A8134A}"
+      "css": ".ds-opts{display:grid;grid-template-columns:repeat(2,140px);gap:10px} .ds-opt{min-height:76px;border:0;border-radius:20px;background:#fff;color:#2B1020;font:500 24px/1 Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100,'opsz' 36;box-shadow:0 1px 2px rgba(43,16,32,.05),0 10px 26px -14px rgba(120,20,60,.28),inset 0 0 0 1px #F2E2E9;cursor:pointer;transition:background-color .25s,box-shadow .25s} .ds-opt:hover{box-shadow:0 1px 2px rgba(43,16,32,.05),0 10px 26px -14px rgba(120,20,60,.28),inset 0 0 0 1px #E6D0DA} .ds-opt:focus-visible{outline:2px solid #F0527F;outline-offset:3px} .ds-opt-ok{background:#DDF5F2;color:#0E8077;box-shadow:inset 0 0 0 2px #1FB5A8} .ds-opt-wrong{background:#FBE0EA;color:#A8134A;box-shadow:inset 0 0 0 2px #A8134A}"
     },
     {
       "name": "Segmented Control",
@@ -660,18 +692,20 @@
       "kind": "input",
       "description": "On and off settings such as sounds and haptics.",
       "html": "<label class=\"ds-switch\"><input type=\"checkbox\" checked><i></i></label>",
-      "css": ".ds-switch{position:relative;display:inline-block;width:52px;height:32px} .ds-switch input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer} .ds-switch i{position:absolute;inset:0;border-radius:16px;background:#E2C4D1;transition:background-color .25s;pointer-events:none} .ds-switch i::after{content:'';position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 2px 5px rgba(43,16,32,.25);transition:transform .45s cubic-bezier(.34,1.56,.64,1)} .ds-switch input:checked+i{background:#D81E5B} .ds-switch input:checked+i::after{transform:translateX(20px)} .ds-switch input:focus-visible+i{outline:2px solid #F0527F;outline-offset:2px}"
+      "css": ".ds-switch{position:relative;display:inline-block;width:52px;height:32px} .ds-switch input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer} .ds-switch i{position:absolute;inset:0;border-radius:16px;background:#E6D0DA;transition:background-color .25s;pointer-events:none} .ds-switch i::after{content:'';position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 2px 5px rgba(43,16,32,.25);transition:transform .45s cubic-bezier(.34,1.56,.64,1)} .ds-switch input:checked+i{background:#D81E5B} .ds-switch input:checked+i::after{transform:translateX(20px)} .ds-switch input:focus-visible+i{outline:2px solid #F0527F;outline-offset:2px}"
     }
   ],
   "narrative": {
-    "northStar": "The Jelly on the Desk",
-    "overview": "A calm, well-lit study desk with one irresistible object on it: a glossy raspberry jelly with the word \"polyra\" on it. The jelly is alive. It breathes, shifts shape, squashes under the finger and starts the day's session. Everything else on the desk is tidy and quiet: soft blush paper, white cards, aubergine ink, generous corners. The fun lives in one place so the rest of the app can stay serious about learning without ever feeling childish.\n\nThe audience is Persian-speaking adults who study in short daily gaps on a phone. The interface is right-to-left Persian by default and must flip cleanly to left-to-right for other interface languages. French and German text is always set in a soft serif so the language being learned looks like a beautiful book, not a game. Density is low on the learner's daily loop: one decision per screen, big targets, the answer area at the thumb.\n\nThe owner rejected three earlier worlds: flat geometry (childish), the engraved certificate and Tehran modernism. The owner then fixed the palette to six colors and asked for the jelly Start button. Treat both as permanent.",
+    "northStar": "The Octopus on the Desk",
+    "overview": "A calm, well-lit study desk with one irresistible friend on it: a glossy pink octopus in round glasses.\nOn the home screen it is a living jelly. It breathes, blinks, looks toward the finger, squashes under\nthe touch, winks and starts the day's session. Everything else on the desk is tidy and quiet: warm\nwhite paper, white cards, aubergine ink, generous corners. The fun lives in one place so the rest of\nthe app can stay serious about learning without ever feeling childish.\n\nThe audience is Persian-speaking adults who study in short daily gaps on a phone. The product promise\nis one tap: the learner presses the octopus and the app decides the words, grammar, texts, listening,\nspeaking and writing of the day. The interface is right-to-left Persian by default and must flip\ncleanly to left-to-right for other interface languages. French and German text is always set in a\nsoft serif so the language being learned looks like a beautiful book, not a game. Density is low on\nthe learner's daily loop: one decision per screen, big targets, the answer area at the thumb.\n\nThe owner rejected three earlier worlds: flat geometry (childish), the engraved certificate and\nTehran modernism. The owner fixed the palette to six colors, asked for the jelly Start button, and on\n30 Nov 2026 made their octopus drawings the brand (DECISIONS.md). Treat all three as permanent.",
     "keyCharacteristics": [
       "Six brand colors only; every other value is a tint, shade or wash of one of them.",
-      "One living material (the jelly). It appears on Start and, small and still, on the station drop.",
+      "One living thing: the octopus jelly on home. The octopus appears elsewhere only at its set moments and never during an exercise.",
+      "The round Polyra logo (the octopus head inside the \"o\") everywhere the name appears.",
       "Persian in Vazirmatn, the target language in Fraunces with its SOFT axis turned up.",
-      "Day and night designed separately; night is aubergine, not grey.",
+      "Day and night designed separately: warm near-white by day, very dark aubergine by night.",
       "Soft, tinted shadows and generous radii (20 to 28px); no hard edges, no hard offset shadows.",
+      "Round duotone icons from the same family as the octopus.",
       "Sound, light haptics and spring motion on every touch, all switchable, all reduced-motion aware."
     ],
     "rules": [
@@ -697,17 +731,17 @@
       },
       {
         "name": "The No Uppercase Rule",
-        "body": "No uppercase eyebrows, no letter-spaced kicker labels above headings.",
+        "body": "No uppercase eyebrows, no letter-spaced kicker labels above headings. A kicker is a short Persian line in raspberry text at label size, used only above the plan line on home and the writing step.",
         "section": "typography"
       },
       {
         "name": "The One Living Thing Rule",
-        "body": "Only the jelly moves on its own. Everything else moves only in response to a touch or a state change.",
+        "body": "Only the octopus jelly moves on its own. Everything else moves only in response to a touch or a state change. The small octopus on the loading screen may bob while the session is built; that is a state, not decoration.",
         "section": "elevation"
       },
       {
-        "name": "The Glass Is Furniture Rule",
-        "body": "Blur is used only for bars that content scrolls under (top bar, session bar, bottom action block). No decorative glass cards.",
+        "name": "The Glass Is For Floating Layers Rule",
+        "body": "(owner, 30 Nov 2026). Blur is used only on layers that float over content: the top bar, the session bar, the bottom action block, sheets and the feedback sheet. Primary buttons get a fine CSS liquid sheen, never a WebGL glass. No decorative glass cards.",
         "section": "elevation"
       }
     ],
@@ -715,7 +749,8 @@
       "**Do** keep every color inside the six brand colors, their tints and washes, plus the three gender colors.",
       "**Do** use teal only for \"right\" and the streak freeze, and deep raspberry (#A8134A) for \"wrong\".",
       "**Do** set the language being learned in Fraunces SOFT and isolate it as left-to-right text.",
-      "**Do** design night separately: aubergine ground (#2B1020), #381A2B surfaces, lighter text tints.",
+      "**Do** design night separately: #170911 ground, #2B1020 cards and sheets, lighter text tints.",
+      "**Do** keep the octopus to its set moments and keep one action on home.",
       "**Do** give every touch a response: a short squash or spring, a soft sound and a light buzz, each switchable in settings and silent under reduced motion.",
       "**Do** keep touch targets at 44px or more, and the main action in the bottom block at the thumb.",
       "**Do** self-host Vazirmatn and Fraunces in the app; prototypes may use Google Fonts only as previews."
@@ -723,9 +758,10 @@
     "donts": [
       "**Don't** add a second living or self-moving element next to the jelly; the rest of the screen stays calm.",
       "**Don't** write «شروع» on the jelly or replace it with a regular button.",
-      "**Don't** use emoji, mascots, confetti, XP, leagues or badges (PRD §1, §2).",
+      "**Don't** put the octopus inside an exercise, after an answer or in the teacher panel, and don't give it a name or speech bubbles.",
+      "**Don't** use emoji, confetti, XP, leagues or badges (PRD §1, §2).",
       "**Don't** return to the rejected worlds: flat geometric skill shapes, engraved certificate paper, Tehran modernism, or a cool grey and cobalt \"business\" palette.",
-      "**Don't** use gradient text anywhere except the jelly wordmark.",
+      "**Don't** use gradient text anywhere.",
       "**Don't** use uppercase eyebrows, hard offset shadows, or decorative glass cards.",
       "**Don't** show a gender color without its written article."
     ]
