@@ -79,7 +79,7 @@ const french = table({
 
 const german = table({
   der: "der die das den dem des",
-  die: "die der den",
+  die: "die der den denen", // denen: the Dativ plural of the relative and demonstrative pronoun (die Leute, denen …)
   das: "das dem des",
   ein: "ein eine einen einem einer eines",
   kein: "kein keine keinen keinem keiner keines",
