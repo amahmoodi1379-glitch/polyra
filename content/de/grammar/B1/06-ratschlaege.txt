@@ -56,7 +56,7 @@ An deiner Stelle{Stelle-2} [hätte] ich keine Angst vor der Prüfung. | من ج�
 Ihr wollt nach Wien? An [eurer] Stelle{Stelle-2} würde ich den Zug nehmen. | می‌خواهید به وین بروید؟ من جای شما بودم، با قطار می‌رفتم. | d: euer, eure, euren | full: Ihr wollt nach Wien? Ich würde an eurer Stelle den Zug nehmen.
 An deiner Stelle{Stelle-2} würde ich das Angebot [annehmen]. | من جای تو بودم، پیشنهاد را قبول می‌کردم. | d: annehme, angenommen, nehme an | ok: akzeptieren | hint: (annehmen) | full: Ich würde an deiner Stelle das Angebot annehmen.
 Was [würdest] du an meiner Stelle{Stelle-2} machen? | تو جای من بودی چه کار می‌کردی؟ | d: würde, wurdest, würdet
-Welchen Kurs [würden] Sie mir empfehlen? | شما کدام دوره را به من پیشنهاد می‌کنید؟ | d: würde, wurden, würdest | ok: könnten
+Welchen Kurs [würden] Sie mir empfehlen? | شما کدام دوره را به من پیشنهاد می‌کنید؟ | d: würdet, wurden, würdest | ok: könnten
 Was [sollte] ich jetzt am besten machen? | حالا بهتر است چه کار کنم؟ | d: solltest, sollten, sollst | ok: soll
 Du [müsstest] morgen unbedingt zum Arzt gehen. | فردا حتماً باید پیش دکتر بروی. | d: müsste, müsstet, musstest | ok: musst, solltest | full: Morgen müsstest du unbedingt zum Arzt gehen.
 Du [könntest] morgen deine Nachbarin um Hilfe bitten. | می‌توانی فردا از همسایه‌ات کمک بخواهی. | d: könnte, könntet, konntest | ok: kannst | full: Morgen könntest du deine Nachbarin um Hilfe bitten.
@@ -65,7 +65,7 @@ Wenn du müde bist, [könntest] du dich ein bisschen ausruhen. | اگر خسته
 Du [müsstest] öfter eine Pause machen, du arbeitest zu{zu-adv} viel. | باید بیشتر استراحت کنی، زیادی کار می‌کنی. | d: müsste, müsstet, müssten | ok: musst, solltest
 Es [wäre] besser, wenn du heute im Bett bleibst. | بهتر است امروز در رختخواب بمانی. | d: wären, wärst, hätte | ok: ist | full: Wenn du heute im Bett bleibst, wäre es besser.
 Es wäre besser, wenn du vor dem Essen deine Hände [waschen würdest]. | بهتر است قبل از غذا دست‌هایت را بشویی. | d: würdest waschen, waschen wurdest, waschen würde | ok: wäschst | full: Wenn du vor dem Essen deine Hände waschen würdest, wäre es besser.
-Es wäre gut, wenn Sie uns morgen kurz [anrufen würden]. | خوب می‌شود اگر فردا یک زنگ کوتاه به ما بزنید. | d: würden anrufen, anrufen wurden, anrufen würde | ok: anrufen, anrufen könnten | full: Wenn Sie uns morgen kurz anrufen würden, wäre es gut.
+Es wäre gut, wenn Sie uns morgen kurz [anrufen würden]. | خوب می‌شود اگر فردا یک زنگ کوتاه به ما بزنید. | d: würden anrufen, anrufen wurden, anrufen würdet | ok: anrufen, anrufen könnten | full: Wenn Sie uns morgen kurz anrufen würden, wäre es gut.
 Es wäre besser, heute nicht mit dem Auto [zu fahren]. | بهتر است امروز با ماشین نرویم. | d: fahren, gefahren, zufahren | hint: (fahren)
 Es wäre schön, wenn du am Samstag [mitkommen könntest]. | خیلی خوب می‌شد اگر شنبه با ما می‌آمدی. | d: könntest mitkommen, mitkommen konntest, mitkommen könnte | ok: mitkommen kannst, mitkommen würdest, mitkämst | full: Wenn du am Samstag mitkommen könntest, wäre es schön.
 Wir [könnten] nächsten Samstag am See grillen. | می‌توانیم شنبه آینده کنار دریاچه کباب درست کنیم. | d: könnte, könntet, konnten | ok: können | full: Nächsten Samstag könnten wir am See grillen.
@@ -84,7 +84,7 @@ Ich [würde] an deiner Stelle{Stelle-2} zuerst mit dem Chef [sprechen]. | من �
 An Ihrer Stelle{Stelle-2} [würde] ich die Wohnung nicht [mieten]. | من جای شما بودم، آپارتمان را اجاره نمی‌کردم. | d: wurde, würden, würdest / miete, gemietet, mietet | full: Ich würde an Ihrer Stelle die Wohnung nicht mieten.
 Du [könntest] morgen den Hausmeister fragen, er [würde] dir bestimmt helfen. | می‌توانی فردا از سرایدار بپرسی، حتماً کمکت می‌کند. | d: könnte, könntet, konntest / wurde, würdest, würden | ok: kannst / wird | full: Morgen könntest du den Hausmeister fragen, er würde dir bestimmt helfen.
 [Hättest] du morgen Zeit? Wir [könnten] zusammen für die Prüfung lernen. | فردا وقت داری؟ می‌توانیم با هم برای امتحان درس بخوانیم. | d: Hätte, Hättet, Hattest / könnte, könntet, könntest | ok: Hast / können
-Was [würden] Sie mir raten? [Sollte] ich die Stelle annehmen? | شما به من چه توصیه‌ای می‌کنید؟ کار را قبول کنم؟ | d: würde, wurden, würdest / Sollten, Solltest, Sollt | ok:  / Soll
+Was [würden] Sie mir raten? [Sollte] ich die Stelle annehmen? | شما به من چه توصیه‌ای می‌کنید؟ کار را قبول کنم؟ | d: würdet, wurden, würdest / Sollten, Solltest, Sollt | ok:  / Soll
 Es [wäre] besser, wenn du mehr Gemüse [essen würdest]. | بهتر است بیشتر سبزیجات بخوری. | d: wären, wärst, hätte / würdest essen, essen wurdest, essen würde | ok: ist / isst | full: Wenn du mehr Gemüse essen würdest, wäre es besser.
 Du [müsstest] mal mit dem Vermieter sprechen, das [wäre] am besten. | باید یک بار با صاحب‌خانه صحبت کنی، این از همه بهتر است. | d: müsste, müsstet, müssten / wärst, wären, hätte | ok: musst, solltest / ist
 Wie [wäre] es, wenn wir am Freitag Pizza [bestellen würden]? | چطور است جمعه پیتزا سفارش بدهیم؟ | d: würde, wärst, wären / würden bestellen, bestellen wurden, bestellen würdet | ok:  / bestellen
