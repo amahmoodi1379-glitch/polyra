@@ -1,0 +1,102 @@
+code: de-b1-plusquamperfekt
+title: ماضی بعید (Plusquamperfekt): Ich hatte gegessen. Er war gegangen.
+scope: ساخت Plusquamperfekt: Präteritum فعل کمکی haben یا sein + اسم مفعول (ich hatte gemacht، sie war gegangen)، انتخاب haben یا sein درست مثل Perfekt، جای اسم مفعول در آخر جمله و جای hatte و war در آخر جمله پیرو (…, weil ich den Bus verpasst hatte)، منفی، سؤال و فعل‌های ضمیری؛ کاربردش برای کاری که پیش از کار دیگری در گذشته تمام شده بود، کنار Präteritum و Perfekt. nachdem و bevor در واحد بعد می‌آیند.
+can_do: حالا می‌توانی بگویی چه کاری پیش از کار دیگری در گذشته انجام شده بود یا نشده بود: Als wir ankamen, hatte der Film schon angefangen. Ich hatte meinen Schlüssel vergessen. Der Zug war schon abgefahren.
+rule: Präteritum فعل haben یا sein + اسم مفعول در آخر جمله: ich hatte gegessen، er war gegangen؛ هر فعلی که Perfekt آن با sein است اینجا هم با sein است؛ در جمله پیرو hatte یا war آخرِ آخر می‌آید: …, weil ich viel gearbeitet hatte.
+mistake: فارسی ماضی بعید را همیشه با «بودن» می‌سازد («خورده بودم»)، برای همین فارسی‌زبان‌ها در آلمانی هم war می‌گذارند: «Ich war meinen Schlüssel vergessen» و «Es war geregnet» غلط‌اند؛ درست: Ich hatte meinen Schlüssel vergessen. Es hatte geregnet. برعکسش هم پیش می‌آید: فعل‌هایی که Perfekt آن‌ها با sein است با hatte نمی‌آیند: «Der Zug hatte abgefahren» غلط است؛ درست: Der Zug war abgefahren.
+tables: Plusquamperfekt
+lesson:
+در فارسی وقتی کاری پیش از کار دیگری در گذشته تمام شده بود، ماضی بعید می‌گوییم: «وقتی به سینما رسیدیم، فیلم شروع شده بود». آلمانی هم برای همین زمانی به اسم Plusquamperfekt دارد: Als wir ins Kino kamen, hatte der Film schon angefangen.
+
+ساختنش آسان است: همان Perfekt است، فقط haben یا sein به‌جای زمان حال در Präteritum می‌آید: ich habe gegessen ← ich hatte gegessen، ich bin gegangen ← ich war gegangen.
+
+Präteritum فعل haben: ich hatte، du hattest، er/sie/es hatte، wir hatten، ihr hattet، sie و Sie hatten. Präteritum فعل sein: ich war، du warst، er/sie/es war، wir waren، ihr wart، sie و Sie waren.
+
+فارسی ماضی بعید را همیشه با «بودن» می‌سازد («خورده بودم»)، ولی آلمانی بیشتر فعل‌ها را با haben می‌سازد: ich hatte gegessen یعنی «خورده بودم»؛ «ich war gegessen» غلط است.
+
+فعل‌هایی که Perfekt آن‌ها با sein است اینجا هم با sein می‌آیند: فعل‌های رفت‌وآمد و جابه‌جایی (gehen، fahren، kommen، ankommen، abfahren، umziehen، aufstehen)، عوض شدن حال (einschlafen، aufwachen، werden) و خود sein، bleiben و passieren: Der Zug war schon abgefahren. Was war passiert?
+
+اسم مفعول مثل Perfekt آخر جمله می‌رود: Ich hatte meine Brille zu Hause vergessen. در جمله پیرو (weil، dass، als، wenn …) hatte یا war آخرِ آخر می‌آید: …, weil ich meinen Schlüssel vergessen hatte.
+
+Plusquamperfekt همیشه به یک زمان گذشته دیگر تکیه دارد: کار بعدی را با Präteritum یا Perfekt می‌گویی و کار قبلی را با Plusquamperfekt: Als ich aufwachte, waren meine Eltern schon zur Arbeit gefahren. schon، noch nie، noch nicht و vorher زیاد همراهش می‌آیند.
+
+nicht و nie مثل Perfekt پیش از اسم مفعول می‌آیند: Ich hatte das Buch noch nicht gelesen. Max war noch nie in Österreich gewesen. ضمیر فعل‌های ضمیری بعد از hatte می‌نشیند: Er hatte sich sehr verändert.
+
+مواظب باش: «بودنِ» ماضی بعید فارسی را مستقیم ترجمه نکن؛ اول از خودت بپرس Perfekt این فعل با haben است یا با sein.
+table:
+ضمیر | machen (با haben) | gehen (با sein)
+ich | hatte gemacht | war gegangen
+du | hattest gemacht | warst gegangen
+er، sie، es | hatte gemacht | war gegangen
+wir | hatten gemacht | waren gegangen
+ihr | hattet gemacht | wart gegangen
+sie، Sie | hatten gemacht | waren gegangen
+sets:
+با hatte: gegessen, gearbeitet, vergessen, gekocht, geregnet, gelesen, angefangen
+با war: gegangen, gefahren, angekommen, eingeschlafen, umgezogen, gewesen, passiert
+examples:
+Als wir ins Kino kamen, hatte der Film schon angefangen. | وقتی به سینما رسیدیم، فیلم شروع شده بود.
+Ich hatte meinen Schlüssel vergessen und musste auf meinen Mann warten. | کلیدم را جا گذاشته بودم و مجبور شدم منتظر شوهرم بمانم.
+Lena war schon nach Hause gegangen, als ich im Büro ankam. | وقتی به دفتر رسیدم، لنا به خانه رفته بود.
+Wir waren müde, weil wir den ganzen{ganz} Tag gewandert waren. | خسته بودیم، چون تمام روز پیاده‌روی کرده بودیم.
+Ich hatte diesen Film noch nie gesehen. | این فیلم را هیچ‌وقت ندیده بودم.
+targets:
+Als ich den Fernseher einschaltete, [hatte] das Spiel schon angefangen. | وقتی تلویزیون را روشن کردم، بازی شروع شده بود. | d: war, hatten, hattest | hint: (haben) | full: Das Spiel hatte schon angefangen, als ich den Fernseher einschaltete.
+Ich konnte nicht in die Wohnung, weil ich meinen Schlüssel [vergessen hatte]. | نمی‌توانستم وارد خانه شوم، چون کلیدم را جا گذاشته بودم. | d: hatte vergessen, vergessen war, vergessen hattest | full: Weil ich meinen Schlüssel vergessen hatte, konnte ich nicht in die Wohnung.
+Als ich am Bahnhof ankam, [war] der Zug schon abgefahren. | وقتی به ایستگاه رسیدم، قطار رفته بود. | d: hatte, waren, warst | hint: (sein) | full: Der Zug war schon abgefahren, als ich am Bahnhof ankam.
+Ich war sehr müde, weil ich die ganze{ganz} Nacht [gearbeitet hatte]. | خیلی خسته بودم، چون تمام شب کار کرده بودم. | d: hatte gearbeitet, gearbeitet war, gearbeitet hattest | full: Weil ich die ganze Nacht gearbeitet hatte, war ich sehr müde.
+Wir [hatten] einen Tisch reserviert, aber das Restaurant war geschlossen. | میز رزرو کرده بودیم، ولی رستوران بسته بود. | d: waren, hattet, hattest | hint: (haben)
+Vor dieser Reise [war] Max noch nie in Österreich gewesen. | ماکس قبل از این سفر هیچ‌وقت به اتریش نرفته بود. | d: hatte, waren, warst | hint: (sein) | full: Max war vor dieser Reise noch nie in Österreich gewesen.
+Ich hatte das Buch schon [gelesen], deshalb kannte ich das Ende. | کتاب را قبلاً خوانده بودم، برای همین آخرش را می‌دانستم. | d: gelest, las, lesen | hint: (lesen)
+Als der Arzt kam, [war] mein Opa schon eingeschlafen. | وقتی دکتر آمد، پدربزرگم خوابش برده بود. | d: hatte, waren, wart | hint: (sein) | full: Mein Opa war schon eingeschlafen, als der Arzt kam.
+Sara hatte ihre{ihr-det} Freundin seit drei Jahren nicht [gesehen]. | سارا سه سال بود که دوستش را ندیده بود. | d: sah, sieht, sehen | hint: (sehen)
+Im Restaurant merkte ich, dass ich meine Kreditkarte nicht [mitgenommen hatte]. | در رستوران متوجه شدم که کارت اعتباری‌ام را با خودم نبرده بودم. | d: hatte mitgenommen, mitgenommen war, mitgenommen hatten
+[Hattest] du die Wohnung vorher schon einmal gesehen? | قبلش آپارتمان را یک بار دیده بودی؟ | d: Hatte, Warst, Hattet | hint: (haben)
+Um zehn Uhr [waren] alle Gäste schon nach Hause gegangen. | ساعت ده همه مهمان‌ها به خانه رفته بودند. | d: hatten, war, wart | hint: (sein) | full: Alle Gäste waren um zehn Uhr schon nach Hause gegangen.
+Paul war nervös, denn er [hatte] noch nie vor so vielen Leuten gesprochen. | پاول عصبی بود، چون تا آن موقع هیچ‌وقت جلوی این همه آدم صحبت نکرده بود. | d: war, hatten, hattest | hint: (haben)
+Meine Frau und ich [hatten] uns zwei Jahre vorher im Urlaub kennengelernt. | من و همسرم دو سال قبلش در تعطیلات با هم آشنا شده بودیم. | d: waren, hattet, hatte | hint: (haben)
+Es [hatte] die ganze{ganz} Nacht geregnet, und die Straßen waren nass. | تمام شب باران آمده بود و خیابان‌ها خیس بودند. | d: war, hatten, hattest | hint: (haben)
+Ich habe die Prüfung bestanden, weil ich viel [gelernt hatte]. | امتحان را قبول شدم، چون زیاد درس خوانده بودم. | d: hatte gelernt, gelernt war, gelernt hattet | full: Weil ich viel gelernt hatte, habe ich die Prüfung bestanden.
+Am Morgen sahen wir, dass es in der Nacht [geschneit hatte]. | صبح دیدیم که شب برف آمده بود. | d: hatte geschneit, geschneit war, schneite hatte | full: Wir sahen am Morgen, dass es in der Nacht geschneit hatte.
+Als ich nach Hause kam, [hatte] meine Mutter schon das Essen gekocht. | وقتی به خانه رسیدم، مادرم غذا را پخته بود. | d: war, hatten, hattest | hint: (haben) | full: Meine Mutter hatte schon das Essen gekocht, als ich nach Hause kam.
+Das Auto fuhr wieder, weil mein Bruder es am Wochenende [repariert hatte]. | ماشین دوباره کار می‌کرد، چون برادرم آخر هفته تعمیرش کرده بود. | d: hatte repariert, repariert war, gerepariert hatte
+Ich [hatte] meine Brille zu Hause vergessen und konnte nichts lesen. | عینکم را در خانه جا گذاشته بودم و نمی‌توانستم چیزی بخوانم. | d: war, hattest, hatten | hint: (haben)
+[Warst] du vor diesem Sommer schon einmal in Deutschland gewesen? | قبل از این تابستان یک بار به آلمان رفته بودی؟ | d: Hattest, Wart, War | hint: (sein)
+Der Kellner brachte eine Suppe, die ich nicht [bestellt hatte]. | گارسون سوپی آورد که من سفارش نداده بودم. | d: hatte bestellt, bestellt war, gebestellt hatte
+Ich erkannte meinen alten Lehrer nicht, weil er sich sehr [verändert hatte]. | معلم قدیمی‌ام را نشناختم، چون خیلی تغییر کرده بود. | d: hatte verändert, verändert war, verändert hattest | full: Weil er sich sehr verändert hatte, erkannte ich meinen alten Lehrer nicht.
+Wir [waren] den ganzen{ganz} Tag im Hotel geblieben, weil es stark regnete. | تمام روز در هتل مانده بودیم، چون باران شدیدی می‌آمد. | d: hatten, wart, war | hint: (sein) | full: Weil es stark regnete, waren wir den ganzen Tag im Hotel geblieben.
+Herr Weber [hatte] den Termin vergessen, deshalb musste ich eine Stunde warten. | آقای وبر قرار را فراموش کرده بود، برای همین مجبور شدم یک ساعت منتظر بمانم. | d: war, hatten, hattest | hint: (haben)
+Als ich aufwachte, [waren] meine Eltern schon zur Arbeit gefahren. | وقتی بیدار شدم، پدر و مادرم سر کار رفته بودند. | d: hatten, war, wart | hint: (sein) | full: Meine Eltern waren schon zur Arbeit gefahren, als ich aufwachte.
+Ich hatte die E-Mail schon [geschrieben], als mein Chef anrief. | وقتی رئیسم زنگ زد، ایمیل را نوشته بودم. | d: geschreibt, schrieb, schreiben | hint: (schreiben) | full: Als mein Chef anrief, hatte ich die E-Mail schon geschrieben.
+Felix war traurig, weil seine Mannschaft das Spiel [verloren hatte]. | فلیکس ناراحت بود، چون تیمش بازی را باخته بود. | d: hatte verloren, verloren war, verliert hatte | full: Weil seine Mannschaft das Spiel verloren hatte, war Felix traurig.
+Wir [hatten] alles für die Party vorbereitet, aber dann sagten alle ab. | همه‌چیز را برای مهمانی آماده کرده بودیم، ولی بعد همه گفتند که نمی‌آیند. | d: waren, hattet, hatte | hint: (haben)
+Bis gestern [hatte] ich von diesem Problem nichts gewusst. | تا دیروز از این مشکل خبر نداشتم. | d: war, hatten, hattest | hint: (haben) | full: Ich hatte bis gestern von diesem Problem nichts gewusst.
+Wir kamen zu spät, weil wir den Bus [verpasst hatten]. | دیر رسیدیم، چون اتوبوس را از دست داده بودیم. | d: hatten verpasst, verpasst waren, verpasst hattet | full: Weil wir den Bus verpasst hatten, kamen wir zu spät.
+Was [war] passiert? Alle sahen so traurig aus. | چه اتفاقی افتاده بود؟ همه خیلی ناراحت به نظر می‌رسیدند. | d: hatte, waren, warst | hint: (sein)
+Meine Großeltern [waren] 1970 von Isfahan nach Teheran umgezogen. | پدربزرگ و مادربزرگم سال ۱۹۷۰ از اصفهان به تهران اسباب‌کشی کرده بودند. | d: hatten, war, wart | hint: (sein)
+Als wir zurückkamen, war die Tür offen: Ich hatte sie nicht [abgeschlossen]. | وقتی برگشتیم، در باز بود: قفلش نکرده بودم. | d: abgeschließt, schloss ab, abschließen | hint: (abschließen)
+Ich rief bei Lena an, aber sie war schon aus dem Haus [gegangen]. | به خانه لنا زنگ زدم، ولی از خانه بیرون رفته بود. | d: gegeht, ging, gehen | hint: (gehen)
+Wir waren sehr hungrig, denn wir [hatten] den ganzen{ganz} Tag nichts [gegessen]. | خیلی گرسنه بودیم، چون تمام روز چیزی نخورده بودیم. | d: waren, hattet, hatte / gegesst, aßen, essen
+Als ich ins Büro kam, [hatten] die Kollegen den Kaffee schon [getrunken]. | وقتی به دفتر رسیدم، همکارها قهوه را خورده بودند. | d: waren, hattet, hatte / getrinkt, tranken, trinken | full: Die Kollegen hatten den Kaffee schon getrunken, als ich ins Büro kam.
+Anna [war] im Sommer nach Köln [umgezogen], deshalb sahen wir uns selten. | آنا تابستان به کلن اسباب‌کشی کرده بود، برای همین کم همدیگر را می‌دیدیم. | d: hatte, waren, warst / umgezieht, zog um, umziehen
+[Hattet] ihr das Hotel schon vorher [gebucht]? | هتل را از قبل رزرو کرده بودید؟ | d: Wart, Hatten, Hattest / gebuchen, buchtet, buchen
+Leila [war] mit 18 Jahren nach Deutschland [gekommen]. | لیلا در ۱۸ سالگی به آلمان آمده بود. | d: hatte, waren, warst / gekommt, kam, kommen | full: Mit 18 Jahren war Leila nach Deutschland gekommen.
+Er [hatte] sich gut auf das Vorstellungsgespräch [vorbereitet], deshalb bekam er die Stelle. | او خودش را برای مصاحبه خوب آماده کرده بود، برای همین کار را گرفت. | d: war, hatten, hattest / vorgebereitet, vorbereitete, vorbereiten
+transforms:
+Ich habe den Schlüssel vergessen. => Ich hatte den Schlüssel vergessen. | فعل را به Plusquamperfekt ببر.
+Der Zug ist schon abgefahren. => Der Zug war schon abgefahren. | فعل را به Plusquamperfekt ببر.
+Wir haben die Wohnung aufgeräumt. => Wir hatten die Wohnung aufgeräumt. | فعل را به Plusquamperfekt ببر.
+Lena ist nach Berlin umgezogen. => Lena war nach Berlin umgezogen. | فعل را به Plusquamperfekt ببر.
+Es hat die ganze{ganz} Nacht geregnet. => Es hatte die ganze{ganz} Nacht geregnet. | فعل را به Plusquamperfekt ببر.
+Du bist früh aufgestanden. => Du warst früh aufgestanden. | فعل را به Plusquamperfekt ببر.
+Ihr habt den Film schon gesehen. => Ihr hattet den Film schon gesehen. | فعل را به Plusquamperfekt ببر.
+Er war müde, weil er viel gearbeitet hat. => Er war müde, weil er viel gearbeitet hatte. | فعل جمله weil را به Plusquamperfekt ببر.
+translations:
+کلیدم را جا گذاشته بودم. => Ich hatte meinen Schlüssel vergessen. ; Ich hatte meine Schlüssel vergessen.
+قطار رفته بود. => Der Zug war abgefahren. ; Der Zug war schon abgefahren.
+تمام شب باران آمده بود. => Es hatte die ganze{ganz} Nacht geregnet. ; Die ganze{ganz} Nacht hatte es geregnet.
+سارا به برلین اسباب‌کشی کرده بود. => Sara war nach Berlin umgezogen. ; Sara war nach Berlin gezogen.
+وقتی رسیدیم، فیلم شروع شده بود. => Als wir ankamen, hatte der Film schon angefangen. ; Als wir ankamen, hatte der Film angefangen. ; Als wir ankamen, hatte der Film schon begonnen. ; Als wir ankamen, hatte der Film begonnen. ; Der Film hatte schon angefangen, als wir ankamen. ; Der Film hatte angefangen, als wir ankamen. ; Der Film hatte schon begonnen, als wir ankamen. ; Der Film hatte begonnen, als wir ankamen.
+خیلی خسته بودم، چون تمام شب کار کرده بودم. => Ich war sehr müde, weil ich die ganze{ganz} Nacht gearbeitet hatte. ; Weil ich die ganze{ganz} Nacht gearbeitet hatte, war ich sehr müde. ; Ich war sehr müde, denn ich hatte die ganze{ganz} Nacht gearbeitet.
+یک میز رزرو کرده بودیم. => Wir hatten einen Tisch reserviert.
+چیزی نخورده بودم. => Ich hatte nichts gegessen.
