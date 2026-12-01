@@ -1,0 +1,93 @@
+code: de-b1-nachdem-bevor
+title: nachdem و bevor: بعد از اینکه، قبل از اینکه
+scope: جمله پیرو با nachdem (بعد از اینکه) و bevor (قبل از اینکه) با فعل در آخر، جمله پیرو اول یا دوم (Nachdem ich gegessen hatte, ging ich …)، قانون زمان nachdem (جمله اصلی در حال ← nachdem با Perfekt؛ جمله اصلی در Präteritum یا Perfekt ← nachdem با Plusquamperfekt) و هم‌زمانی معمول در bevor؛ فرق آن‌ها با حرف اضافه nach و vor (nach dem Essen، vor der Prüfung) و با قیدهای danach و vorher. während، seitdem، bis، sobald و solange در واحد بعد می‌آیند.
+can_do: حالا می‌توانی ترتیب کارها را بگویی: Nachdem ich gefrühstückt habe, fahre ich zur Arbeit. Bevor ich ins Bett gehe, lese ich noch ein bisschen.
+rule: nachdem و bevor فعل صرف‌شده را به آخر جمله می‌فرستند؛ جمله nachdem یک زمان عقب‌تر از جمله اصلی است: Nachdem ich gegessen habe, gehe ich … / Nachdem ich gegessen hatte, ging ich …؛ nach و vor فقط با اسم می‌آیند: nach dem Essen، vor dem Essen.
+mistake: فارسی‌زبان‌ها «بعد از اینکه» و «قبل از اینکه» را کلمه‌به‌کلمه با nach و vor می‌سازند: «Nach ich gegessen habe …» و «Vor ich gehe …» غلط‌اند؛ درست: Nachdem ich gegessen habe … Bevor ich gehe … زمان عقب‌تر nachdem را هم فراموش می‌کنند: «Nachdem wir aßen, gingen wir ins Kino» غلط است؛ درست: Nachdem wir gegessen hatten, gingen wir ins Kino.
+lesson:
+nachdem یعنی «بعد از اینکه» و bevor یعنی «قبل از اینکه». هر دو جمله پیرو می‌سازند، پس فعل صرف‌شده به آخر جمله می‌رود: …, nachdem ich gegessen habe. …, bevor ich ins Bett gehe.
+
+اگر جمله پیرو اول بیاید، جمله اصلی با فعل شروع می‌شود: Nachdem ich gegessen hatte, ging ich spazieren. Bevor wir fahren, tanken wir.
+
+nachdem یک قانون زمان دارد: کار جمله nachdem پیش‌تر تمام شده، پس زمانش یک قدم عقب‌تر از جمله اصلی است. جمله اصلی در زمان حال ← nachdem با Perfekt: Nachdem ich gefrühstückt habe, fahre ich zur Arbeit. جمله اصلی در Präteritum یا Perfekt ← nachdem با Plusquamperfekt: Nachdem wir gegessen hatten, gingen wir ins Kino.
+
+فارسی هم بعد از «بعد از اینکه» گذشته می‌آورد («بعد از اینکه غذا خوردم، می‌روم»)؛ پس اینجا آلمانی با فارسی هم‌جهت است.
+
+bevor این قانون را ندارد و معمولاً هر دو جمله یک زمان دارند: Bevor ich ins Bett gehe, lese ich. Bevor wir fuhren, tankten wir. فارسی بعد از «قبل از اینکه» التزامی می‌آورد («قبل از اینکه بروم»)، ولی آلمانی همان زمان معمولی را: bevor ich gehe.
+
+حرف اضافه nach و vor فقط با اسم می‌آیند: nach dem Essen، vor der Prüfung. nachdem و bevor با یک جمله کامل می‌آیند: nachdem ich gegessen habe، bevor ich esse. «nach ich gegessen habe» غلط است.
+
+danach (بعدش) و vorher (قبلش) قیدند، نه حرف ربط؛ جمله بعد از آن‌ها فعل را در جای دوم دارد: Ich kaufe noch ein, danach koche ich. Der Film fängt um acht an, vorher gehen wir essen.
+table:
+جمله اصلی | جمله nachdem | مثال
+زمان حال | Perfekt | Nachdem ich gegessen habe, gehe ich spazieren.
+Präteritum یا Perfekt | Plusquamperfekt | Nachdem ich gegessen hatte, ging ich spazieren.
+sets:
+با اسم (حرف اضافه): nach dem Essen, vor der Prüfung, nach der Arbeit, vor dem Frühstück
+با جمله (فعل آخر): nachdem ich gegessen habe, bevor ich gehe, nachdem wir angekommen waren
+قید (فعل جای دوم): danach koche ich, vorher tanken wir
+examples:
+Nachdem ich gefrühstückt habe, fahre ich mit dem Bus zur Arbeit. | بعد از اینکه صبحانه خوردم، با اتوبوس سر کار می‌روم.
+Nachdem Anna ihre{ihr-det} Arbeit beendet hatte, rief sie ihre{ihr-det} Mutter an. | آنا بعد از اینکه کارش را تمام کرد، به مادرش زنگ زد.
+Bevor ich ins Bett gehe, lese ich noch ein bisschen. | قبل از اینکه بخوابم، کمی کتاب می‌خوانم.
+Wir haben getankt, bevor wir nach Köln gefahren sind. | قبل از اینکه به کلن برویم، بنزین زدیم.
+Nach dem Essen trinken wir immer einen Tee. | بعد از غذا همیشه چای می‌خوریم.
+targets:
+[Nachdem] ich die Hausaufgaben gemacht hatte, ging ich ins Kino. | بعد از اینکه تکالیفم را انجام دادم، به سینما رفتم. | d: Nach, Danach, Nachher | full: Ich ging ins Kino, nachdem ich die Hausaufgaben gemacht hatte.
+Wir sind spazieren gegangen, [nachdem] wir gegessen hatten. | بعد از اینکه غذا خوردیم، رفتیم قدم بزنیم. | d: nach, danach, nachher | full: Nachdem wir gegessen hatten, sind wir spazieren gegangen.
+[Nachdem] du das Formular ausgefüllt hast, gehst du zum Schalter. | بعد از اینکه فرم را پر کردی، می‌روی پشت باجه. | d: Nach, Danach, Nachher | full: Du gehst zum Schalter, nachdem du das Formular ausgefüllt hast.
+Ich putze mir immer die Zähne, [bevor] ich ins Bett gehe. | همیشه قبل از اینکه بخوابم، دندان‌هایم را مسواک می‌زنم. | d: vor, vorher, zuerst | full: Bevor ich ins Bett gehe, putze ich mir immer die Zähne.
+[Bevor] wir nach Wien fahren, müssen wir ein Hotel buchen. | قبل از اینکه به وین برویم، باید هتل رزرو کنیم. | d: Vor, Vorher, Zuerst | full: Wir müssen ein Hotel buchen, bevor wir nach Wien fahren.
+Ruf mich bitte{bitte} an, bevor du [abfährst]. | لطفاً قبل از اینکه راه بیفتی، به من زنگ بزن. | d: fährst ab, abfahren, abgefahren | hint: (abfahren) | full: Bevor du abfährst, ruf mich bitte an. ; Bitte ruf mich an, bevor du abfährst.
+Nachdem ich [gefrühstückt habe], fahre ich zur Arbeit. | بعد از اینکه صبحانه خوردم، سر کار می‌روم. | d: habe gefrühstückt, gefrühstückt hatte, frühstücke | full: Ich fahre zur Arbeit, nachdem ich gefrühstückt habe.
+Nachdem wir den Vertrag [unterschrieben hatten], bekamen wir die Schlüssel. | بعد از اینکه قرارداد را امضا کردیم، کلیدها را گرفتیم. | d: hatten unterschrieben, unterschrieben haben, unterschrieben waren | full: Wir bekamen die Schlüssel, nachdem wir den Vertrag unterschrieben hatten.
+Nachdem Max die Prüfung bestanden hatte, [feierte er] mit seinen Freunden. | ماکس بعد از اینکه امتحان را قبول شد، با دوستانش جشن گرفت. | d: er feierte, er feiert, feiert er
+[Nach] dem Frühstück lese ich die Zeitung. | بعد از صبحانه روزنامه می‌خوانم. | d: Nachdem, Danach, Nachher | full: Ich lese nach dem Frühstück die Zeitung.
+[Vor] dem Essen wasche ich mir immer die Hände. | قبل از غذا همیشه دست‌هایم را می‌شویم. | d: Bevor, Vorher, Früher | full: Ich wasche mir vor dem Essen immer die Hände. ; Ich wasche mir immer vor dem Essen die Hände.
+Ich gehe noch schnell einkaufen, [danach] koche ich das Abendessen. | سریع می‌روم خرید، بعدش شام درست می‌کنم. | d: nachdem, nach, bevor
+Der Film fängt um acht an, [vorher] gehen wir essen. | فیلم ساعت هشت شروع می‌شود، قبلش می‌رویم غذا بخوریم. | d: bevor, vor, nachdem
+Bevor ich nach Deutschland kam, [hatte] ich schon zwei Jahre Deutsch gelernt. | قبل از اینکه به آلمان بیایم، دو سال آلمانی یاد گرفته بودم. | d: war, hattest, hatten | hint: (haben) | full: Ich hatte schon zwei Jahre Deutsch gelernt, bevor ich nach Deutschland kam.
+Mach bitte{bitte} alle Fenster zu, bevor du [weggehst]. | لطفاً قبل از اینکه بیرون بروی، همه پنجره‌ها را ببند. | d: gehst weg, weggehen, weggegangen | hint: (weggehen) | full: Bevor du weggehst, mach bitte alle Fenster zu. ; Bitte mach alle Fenster zu, bevor du weggehst.
+Nachdem Lena nach Berlin [umgezogen war], fand sie schnell eine neue Stelle. | لنا بعد از اینکه به برلین اسباب‌کشی کرد، زود یک کار جدید پیدا کرد. | d: umgezogen hatte, war umgezogen, umgezogen ist
+Nachdem ich [aufgestanden bin], trinke ich immer zuerst einen Kaffee. | بعد از اینکه از خواب بیدار شدم، همیشه اول یک قهوه می‌خورم. | d: aufgestanden habe, bin aufgestanden, aufgestanden war | full: Ich trinke immer zuerst einen Kaffee, nachdem ich aufgestanden bin.
+Bevor der Kurs [anfängt], trinke ich noch einen Tee. | قبل از اینکه کلاس شروع شود، یک چای می‌خورم. | d: fängt an, anfangen, angefangen | hint: (anfangen) | full: Ich trinke noch einen Tee, bevor der Kurs anfängt.
+[Nachdem] wir den Film gesehen [hatten], gingen wir essen. | بعد از اینکه فیلم را دیدیم، رفتیم غذا بخوریم. | d: Nach, Danach, Nachher / haben, waren, sind | full: Wir gingen essen, nachdem wir den Film gesehen hatten.
+[Bevor] Sara nach Deutschland kam, [hatte] sie in Teheran als Ärztin gearbeitet. | سارا قبل از اینکه به آلمان بیاید، در تهران به‌عنوان پزشک کار کرده بود. | d: Vor, Vorher, Zuerst / war, hatten, hattest
+[Nachdem] die Gäste gegangen waren, [räumten] wir die Küche auf. | بعد از اینکه مهمان‌ها رفتند، آشپزخانه را مرتب کردیم. | d: Nach, Danach, Nachher / räumen, räumt, geräumt | full: Wir räumten die Küche auf, nachdem die Gäste gegangen waren.
+Kurz [bevor] wir ankamen, hatte es angefangen zu regnen. | کمی قبل از اینکه برسیم، باران شروع شده بود. | d: vor, vorher, zuerst | full: Es hatte angefangen zu regnen, kurz bevor wir ankamen. ; Kurz bevor wir ankamen, hatte es zu regnen angefangen. ; Es hatte zu regnen angefangen, kurz bevor wir ankamen.
+Bevor ich etwas [online bestelle], vergleiche ich immer die Preise. | قبل از اینکه چیزی آنلاین سفارش بدهم، همیشه قیمت‌ها را مقایسه می‌کنم. | d: bestelle online, online bestellen, online bestellt | full: Ich vergleiche immer die Preise, bevor ich etwas online bestelle.
+Nachdem Paul sich [verletzt hatte], konnte er drei Wochen nicht Fußball spielen. | پاول بعد از اینکه آسیب دید، سه هفته نتوانست فوتبال بازی کند. | d: hatte verletzt, verletzt war, verletzt hat
+Nachdem wir zwei Stunden [gewartet hatten], kam endlich der Bus. | بعد از اینکه دو ساعت منتظر ماندیم، بالاخره اتوبوس آمد. | d: hatten gewartet, gewartet haben, gewartet waren | full: Der Bus kam endlich, nachdem wir zwei Stunden gewartet hatten. ; Endlich kam der Bus, nachdem wir zwei Stunden gewartet hatten.
+[Bevor] ich eine Entscheidung treffe, möchte ich mit meiner{mein} Familie sprechen. | قبل از اینکه تصمیم بگیرم، می‌خواهم با خانواده‌ام صحبت کنم. | d: Vor, Vorher, Zuerst | full: Ich möchte mit meiner Familie sprechen, bevor ich eine Entscheidung treffe.
+Kannst du mir noch kurz helfen, [bevor] du gehst? | می‌توانی قبل از اینکه بروی، یک لحظه کمکم کنی؟ | d: vor, vorher, zuerst | full: Bevor du gehst, kannst du mir noch kurz helfen?
+Nachdem Anna die Ausbildung [beendet hatte], fand sie sofort eine Stelle. | آنا بعد از اینکه دوره آموزش حرفه‌ای را تمام کرد، فوراً یک کار پیدا کرد. | d: hatte beendet, beendet hat, beendet war | full: Anna fand sofort eine Stelle, nachdem sie die Ausbildung beendet hatte.
+[Vor] der Prüfung war ich sehr nervös. | قبل از امتحان خیلی عصبی بودم. | d: Bevor, Vorher, Früher | full: Ich war vor der Prüfung sehr nervös.
+[Nach] der Arbeit gehe ich oft ins Fitnessstudio. | بعد از کار اغلب به باشگاه می‌روم. | d: Nachdem, Danach, Nachher | full: Ich gehe nach der Arbeit oft ins Fitnessstudio.
+Sie haben geheiratet, [nachdem] sie sich fünf Jahre gekannt hatten. | آن‌ها بعد از اینکه پنج سال همدیگر را می‌شناختند، ازدواج کردند. | d: nach, danach, nachher | full: Nachdem sie sich fünf Jahre gekannt hatten, haben sie geheiratet.
+Nachdem es aufgehört [hatte] zu regnen, gingen die Kinder wieder in den Garten. | بعد از اینکه باران بند آمد، بچه‌ها دوباره به باغچه رفتند. | d: hat, war, ist | hint: (haben) | full: Die Kinder gingen wieder in den Garten, nachdem es aufgehört hatte zu regnen. ; Nachdem es zu regnen aufgehört hatte, gingen die Kinder wieder in den Garten. ; Die Kinder gingen wieder in den Garten, nachdem es zu regnen aufgehört hatte.
+Ich [hatte] schon alles gepackt, [bevor] das Taxi kam. | قبل از اینکه تاکسی بیاید، همه‌چیز را جمع کرده بودم. | d: war, hattest, hatten / vor, vorher, zuerst | full: Bevor das Taxi kam, hatte ich schon alles gepackt.
+[Nachdem] Max angerufen [hatte], fuhr ich sofort ins Krankenhaus. | بعد از اینکه ماکس زنگ زد، فوراً به بیمارستان رفتم. | d: Nach, Danach, Nachher / hat, war, ist | full: Ich fuhr sofort ins Krankenhaus, nachdem Max angerufen hatte.
+Wir müssen die Wohnung putzen, [bevor] der Vermieter [vorbeikommt]. | باید آپارتمان را تمیز کنیم، قبل از اینکه صاحب‌خانه سر بزند. | d: vor, vorher, zuerst / kommt vorbei, vorbeikommen, vorbeigekommen | full: Bevor der Vermieter vorbeikommt, müssen wir die Wohnung putzen.
+Nachdem wir [gegessen haben], spülen wir zusammen das Geschirr. | بعد از اینکه غذا خوردیم، با هم ظرف‌ها را می‌شوییم. | d: haben gegessen, gegessen hatten, essen | full: Wir spülen zusammen das Geschirr, nachdem wir gegessen haben.
+Nachdem der Arzt mich [untersucht hatte], [gab] er mir ein Rezept. | بعد از اینکه دکتر معاینه‌ام کرد، یک نسخه به من داد. | d: hatte untersucht, untersucht hat, untersucht war / gibt, gegeben, geben
+Nachdem ich ein Jahr in Wien [gewohnt hatte], sprach ich ziemlich gut Deutsch. | بعد از اینکه یک سال در وین زندگی کردم، آلمانی را نسبتاً خوب حرف می‌زدم. | d: hatte gewohnt, gewohnt habe, gewohnt war | full: Ich sprach ziemlich gut Deutsch, nachdem ich ein Jahr in Wien gewohnt hatte.
+Nachdem die Kinder eingeschlafen [waren], sahen wir noch einen Film. | بعد از اینکه بچه‌ها خوابشان برد، یک فیلم دیدیم. | d: hatten, sind, haben | hint: (sein) | full: Wir sahen noch einen Film, nachdem die Kinder eingeschlafen waren.
+Er hat lange überlegt, [bevor] er die Stelle angenommen hat. | او قبل از اینکه کار را قبول کند، مدت زیادی فکر کرد. | d: vor, vorher, zuerst | full: Bevor er die Stelle angenommen hat, hat er lange überlegt.
+transforms:
+Ich esse. Dann gehe ich spazieren. => Nachdem ich gegessen habe, gehe ich spazieren. ; Ich gehe spazieren, nachdem ich gegessen habe. | دو جمله را با nachdem یکی کن.
+Wir aßen. Dann gingen wir ins Kino. => Nachdem wir gegessen hatten, gingen wir ins Kino. ; Wir gingen ins Kino, nachdem wir gegessen hatten. | دو جمله را با nachdem یکی کن.
+Er las den Brief. Danach weinte er. => Nachdem er den Brief gelesen hatte, weinte er. ; Er weinte, nachdem er den Brief gelesen hatte. | دو جمله را با nachdem یکی کن.
+Ich gehe ins Bett. Vorher lese ich ein bisschen. => Bevor ich ins Bett gehe, lese ich ein bisschen. ; Ich lese ein bisschen, bevor ich ins Bett gehe. | دو جمله را با bevor یکی کن.
+Wir fahren nach Köln. Vorher tanken wir. => Bevor wir nach Köln fahren, tanken wir. ; Wir tanken, bevor wir nach Köln fahren. | دو جمله را با bevor یکی کن.
+Nach dem Frühstück fahre ich zur Arbeit. => Nachdem ich gefrühstückt habe, fahre ich zur Arbeit. ; Ich fahre zur Arbeit, nachdem ich gefrühstückt habe. | به‌جای «nach dem Frühstück» جمله‌ای با nachdem بساز.
+Vor dem Essen wasche ich mir die Hände. => Bevor ich esse, wasche ich mir die Hände. ; Ich wasche mir die Hände, bevor ich esse. | به‌جای «vor dem Essen» جمله‌ای با bevor بساز.
+Nachdem sie angekommen ist, ruft sie mich an. => Nachdem sie angekommen war, rief sie mich an. ; Sie rief mich an, nachdem sie angekommen war. | جمله را به گذشته ببر (جمله اصلی با Präteritum).
+translations:
+بعد از اینکه غذا خوردیم، به سینما رفتیم. => Nachdem wir gegessen hatten, gingen wir ins Kino. ; Wir gingen ins Kino, nachdem wir gegessen hatten. ; Nachdem wir gegessen hatten, sind wir ins Kino gegangen. ; Wir sind ins Kino gegangen, nachdem wir gegessen hatten.
+قبل از اینکه غذا بخوریم، دست‌هایمان را می‌شوییم. => Bevor wir essen, waschen wir uns die Hände. ; Wir waschen uns die Hände, bevor wir essen.
+بعد از اینکه صبحانه خوردم، می‌روم سر کار. => Nachdem ich gefrühstückt habe, gehe ich zur Arbeit. ; Nachdem ich gefrühstückt habe, fahre ich zur Arbeit. ; Ich gehe zur Arbeit, nachdem ich gefrühstückt habe. ; Ich fahre zur Arbeit, nachdem ich gefrühstückt habe.
+بعد از کار به خانه می‌روم. => Nach der Arbeit gehe ich nach Hause. ; Ich gehe nach der Arbeit nach Hause. ; Nach der Arbeit fahre ich nach Hause. ; Ich fahre nach der Arbeit nach Hause.
+قبل از امتحان خیلی عصبی بودم. => Vor der Prüfung war ich sehr nervös. ; Ich war vor der Prüfung sehr nervös.
+او (زن) بعد از اینکه نامه را خواند، گریه کرد. => Nachdem sie den Brief gelesen hatte, weinte sie. ; Sie weinte, nachdem sie den Brief gelesen hatte. ; Nachdem sie den Brief gelesen hatte, hat sie geweint. ; Sie hat geweint, nachdem sie den Brief gelesen hatte.
+بعد از اینکه رسیدم، به تو زنگ می‌زنم. (با nachdem) => Nachdem ich angekommen bin, rufe ich dich an. ; Ich rufe dich an, nachdem ich angekommen bin.
+قبل از اینکه مهمان‌ها بیایند، آپارتمان را تمیز می‌کنیم. (با bevor) => Bevor die Gäste kommen, putzen wir die Wohnung. ; Wir putzen die Wohnung, bevor die Gäste kommen. ; Bevor die Gäste kommen, machen wir die Wohnung sauber. ; Wir machen die Wohnung sauber, bevor die Gäste kommen.
