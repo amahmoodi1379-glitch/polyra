@@ -1,0 +1,98 @@
+code: de-b1-relativsatz-genitiv
+title: dessen و deren: der Mann, dessen Auto …
+scope: ضمیر موصولی ملکی (که … ـش): dessen برای اسم مذکر و خنثی پیش از آن و deren برای مؤنث و جمع، که فقط از روی صاحب انتخاب می‌شود، نه از روی اسم بعد؛ اسم بعد از dessen و deren بی‌حرف تعریف، با هر نقشی در جمله موصولی (der Mann, dessen Auto kaputt ist؛ die Frau, deren Sohn ich unterrichte)؛ حرف اضافه + dessen / deren (mit deren Hilfe، bei dessen Eltern)؛ فعل صرف‌شده در آخر و ویرگول؛ فرق dessen با sein در جمله اصلی، deren با denen (واحد ۵) و با wessen (کلمه پرسشی، واحد ۲۰). صفت بعد از dessen و deren (dessen neues Auto) و dessen و deren به معنی «این یکی» در B2 می‌آیند.
+can_do: حالا می‌توانی آدم یا چیزی را با چیزی که مال اوست معرفی کنی: «Der Mann, dessen Auto vor dem Haus steht, ist mein Nachbar.» «Ich kenne eine Frau, deren Sohn in Wien studiert.»
+rule: صاحب مذکر یا خنثی ← dessen، صاحب مؤنث یا جمع ← deren؛ بعدش اسم بی‌حرف تعریف و فعل در آخر: der Mann, dessen Auto kaputt ist؛ die Frau, deren Sohn hier wohnt.
+mistake: فارسی می‌گوید «مردی که ماشینش …» و فارسی‌زبان‌ها «ـش» را با sein یا ihr می‌سازند یا حرف تعریف را نگه می‌دارند: «der Mann, der sein Auto kaputt ist» و «der Mann, dessen das Auto …» غلط‌اند؛ درست: der Mann, dessen Auto kaputt ist. ضمیر را هم مثل حرف تعریف از اسم بعد می‌گیرند: «die Frau, dessen Mann Koch ist» غلط است؛ درست: die Frau, deren Mann Koch ist.
+lesson:
+در فارسی می‌گوییم «مردی که ماشینش جلوی خانه است». آلمانی برای «که … ـش» دو کلمه دارد، dessen و deren: Der Mann, dessen Auto vor dem Haus steht, ist mein Nachbar.
+
+dessen برای صاحب مذکر یا خنثی است و deren برای صاحب مؤنث یا جمع:
+der Mann, dessen Auto …؛ das Kind, dessen Fahrrad …؛ die Frau, deren Sohn …؛ die Nachbarn, deren Hund …
+انتخاب فقط از روی اسم پیش از ویرگول است، یعنی صاحب. اسم بعد هیچ اثری ندارد: der Mann, dessen Tochter Ärztin ist؛ die Frau, deren Mann Koch ist.
+
+بعد از dessen و deren حرف تعریف نمی‌آید: dessen Auto، نه «dessen das Auto». خود dessen و deren هم هیچ‌وقت عوض نمی‌شوند، چه اسم بعد فاعل باشد چه مفعول: die Frau, deren Sohn in meiner Klasse ist؛ die Frau, deren Sohn ich unterrichte.
+
+فارسی «ـش» را به آخر اسم می‌چسباند («ماشینش»). در آلمانی این «ـش» همان dessen یا deren است که اول جمله موصولی می‌آید؛ sein یا ihr را دوباره نیاور: «der Mann, der sein Auto kaputt ist» غلط است.
+
+اگر حرف اضافه لازم است، پیش از dessen و deren می‌آید: Das ist die Kollegin, mit deren Hilfe ich das Projekt geschafft habe. Das ist der Freund, bei dessen Eltern ich gewohnt habe.
+فعل صرف‌شده مثل هر جمله موصولی آخر می‌آید و دور جمله موصولی ویرگول می‌گذاری.
+
+در جمله اصلی همان sein و ihr را می‌گویی؛ dessen و deren جمله را به اسم قبل وصل می‌کنند:
+Das ist mein Nachbar. Sein Auto ist ganz neu. ← Das ist mein Nachbar, dessen Auto ganz neu ist.
+
+deren را با denen قاطی نکن: die Leute, denen ich helfe (به آن‌ها کمک می‌کنم)؛ die Leute, deren Kinder hier spielen (بچه‌هایشان). wessen هم فقط کلمه پرسشی است: Wessen Auto ist das?
+table:
+صاحب | ضمیر | مثال
+مذکر | dessen | der Mann, dessen Auto neu ist
+خنثی | dessen | das Kind, dessen Fahrrad weg ist
+مؤنث | deren | die Frau, deren Sohn hier wohnt
+جمع | deren | die Nachbarn, deren Hund laut ist
+sets:
+dessen (صاحب مذکر یا خنثی): der Mann dessen …, der Kollege dessen …, das Kind dessen …, das Hotel dessen …
+deren (صاحب مؤنث یا جمع): die Frau deren …, die Firma deren …, die Leute deren …, die Kinder deren …
+examples:
+Der Mann, dessen Auto vor unserem Haus steht, ist mein Nachbar. | مردی که ماشینش جلوی خانه ما پارک است همسایه‌ام است.
+Ich kenne eine Frau, deren Sohn in Wien Musik studiert. | زنی را می‌شناسم که پسرش در وین موسیقی می‌خواند.
+Das Kind, dessen Fahrrad gestohlen wurde, weint. | بچه‌ای که دوچرخه‌اش را دزدیدند گریه می‌کند.
+Wir haben Freunde, deren Kinder schon studieren. | دوست‌هایی داریم که بچه‌هایشان دیگر دانشجو هستند.
+Das ist die Kollegin, mit deren Hilfe ich das Projekt geschafft habe. | این همکاری است که با کمک او پروژه را تمام کردم.
+targets:
+Der Mann, [dessen] Auto vor unserem Haus steht, ist mein Nachbar. | مردی که ماشینش جلوی خانه ما پارک است همسایه‌ام است. | d: deren, der, sein | full: Mein Nachbar ist der Mann, dessen Auto vor unserem Haus steht.
+Das ist mein Kollege, [dessen] Frau aus Österreich kommt. | این همکارم است که همسرش اهل اتریش است. | d: deren, der, seine
+Ich habe einen Freund, [dessen] Eltern in Teheran wohnen. | دوستی دارم که پدر و مادرش در تهران زندگی می‌کنند. | d: deren, dem, seine
+Kennst du den Schauspieler, [dessen] Film gerade im Kino läuft? | بازیگری را که فیلمش الان روی پرده است می‌شناسی؟ | d: deren, wessen, sein
+Das Kind, [dessen] Fahrrad gestohlen wurde, weint. | بچه‌ای که دوچرخه‌اش را دزدیدند گریه می‌کند. | d: deren, das, sein
+Wir wohnen in einem Haus, [dessen] Garten sehr groß ist. | در خانه‌ای زندگی می‌کنیم که باغش خیلی بزرگ است. | d: deren, dem, sein
+Das ist das Restaurant, [dessen] Koch im Fernsehen war. | این رستورانی است که آشپزش در تلویزیون بود. | d: deren, das, sein
+Die Frau, [deren] Sohn in meiner Klasse ist, arbeitet als Ärztin. | زنی که پسرش در کلاس من است پزشک است. | d: dessen, die, ihr
+Ich kenne eine Lehrerin, [deren] Schüler alle sehr gut Englisch sprechen. | معلمی را می‌شناسم که شاگردهایش همه خیلی خوب انگلیسی حرف می‌زنند. | d: dessen, der, ihre
+Wie heißt die Firma, [deren] Chef gestern im Radio gesprochen hat? | اسم شرکتی که رئیسش دیروز در رادیو صحبت کرد چیست؟ | d: dessen, die, ihr
+Die Nachbarn, [deren] Hund so laut ist, sind gerade im Urlaub. | همسایه‌هایی که سگشان این‌قدر پرسروصداست الان در تعطیلات‌اند. | d: dessen, denen, ihr
+Wir haben Freunde, [deren] Kinder schon studieren. | دوست‌هایی داریم که بچه‌هایشان دیگر دانشجو هستند. | d: dessen, denen, ihre
+Die Gäste, [deren] Zimmer noch nicht fertig ist, warten im Café. | مهمان‌هایی که اتاقشان هنوز آماده نیست در کافه منتظرند. | d: dessen, denen, ihr
+Der Mann, [dessen] Tochter Ärztin ist, wohnt im dritten Stock. | مردی که دخترش پزشک است در طبقه سوم زندگی می‌کند. | d: deren, der, seine
+Die Frau, [deren] Mann Koch ist, hat ein Restaurant eröffnet. | زنی که شوهرش آشپز است یک رستوران باز کرده. | d: dessen, die, ihr
+Die Kinder, [deren] Eltern lange arbeiten, essen in der Schule zu Mittag. | بچه‌هایی که پدر و مادرشان تا دیروقت کار می‌کنند، ناهار را در مدرسه می‌خورند. | d: dessen, denen, ihre
+Das ist der Autor, [dessen Buch] ich gerade lese. | این نویسنده‌ای است که دارم کتابش را می‌خوانم. | d: dessen das Buch, der sein Buch, deren Buch
+Kennst du die Sängerin, [deren Lied] gerade im Radio läuft? | خواننده‌ای را که الان آهنگش از رادیو پخش می‌شود می‌شناسی؟ | d: deren das Lied, die ihr Lied, dessen Lied
+Das ist der Nachbar, [dessen] Katze [jeden Tag in unseren Garten kommt]. | این همسایه‌ای است که گربه‌اش هر روز به باغچه ما می‌آید. | d: deren, der, seine / kommt jeden Tag in unseren Garten, jeden Tag kommt in unseren Garten, kommt in unseren Garten jeden Tag
+Die Frau, [deren] Sohn [ich jeden Montag unterrichte], ist sehr nett. | زنی که هر دوشنبه به پسرش درس می‌دهم خیلی مهربان است. | d: dessen, die, ihr / ich unterrichte jeden Montag, unterrichte ich jeden Montag, jeden Montag ich unterrichte
+Wie heißt der Junge, [dessen] Handy [ich gefunden habe]? | اسم پسری که موبایلش را پیدا کردم چیست؟ | d: deren, der, sein / ich habe gefunden, habe ich gefunden, gefunden ich habe
+Das ist die Kollegin, [mit deren] Hilfe ich das Projekt geschafft habe. | این همکاری است که با کمک او پروژه را تمام کردم. | d: mit dessen, mit der, mit ihrer
+Das ist der Freund, [bei dessen] Eltern ich in Hamburg gewohnt habe. | این دوستی است که در هامبورگ پیش پدر و مادرش زندگی کردم. | d: bei deren, bei dem, bei seinen
+Die Stadt, [in deren] Zentrum unser Hotel liegt, ist sehr schön. | شهری که هتل ما در مرکزش است خیلی زیباست. | d: in dessen, in der, in ihrem
+Herr Weber ist der Chef, [für dessen] Firma ich arbeite. | آقای وبر رئیسی است که برای شرکتش کار می‌کنم. | d: für deren, für den, für seine
+Die Leute, [deren] Wohnung wir gemietet haben, leben jetzt in der Schweiz. | آدم‌هایی که آپارتمانشان را اجاره کردیم حالا در سوئیس زندگی می‌کنند. | d: denen, dessen, die
+Die Kollegen, [denen] ich geholfen habe, haben sich bei mir bedankt. | همکارهایی که به آن‌ها کمک کردم از من تشکر کردند. | d: deren, dessen, den
+Das ist der Arzt, [dessen] Praxis [ich dir empfohlen habe]. | این دکتری است که مطبش را به تو پیشنهاد کردم. | d: deren, der, seine / ich habe dir empfohlen, habe ich dir empfohlen, ich dir habe empfohlen
+Der Kollege, [dessen] Frau Ärztin ist, hat zwei Kinder, [deren] Namen ich vergessen habe. | همکاری که همسرش پزشک است دو بچه دارد که اسمشان را فراموش کرده‌ام. | d: deren, der, seine / dessen, denen, ihre
+Das ist die Firma, [in deren] Büro [ich ein Jahr gearbeitet habe]. | این شرکتی است که یک سال در دفترش کار کردم. | d: in dessen, in der, in ihrem / ich habe ein Jahr gearbeitet, habe ich ein Jahr gearbeitet, ich ein Jahr habe gearbeitet
+Mein Onkel, [dessen] Haus am See liegt, lädt uns jeden Sommer ein. | عمویم که خانه‌اش کنار دریاچه است هر تابستان ما را دعوت می‌کند. | d: deren, der, sein
+Das Hotel, [dessen] Zimmer wir online gebucht haben, war leider schmutzig. | هتلی که اتاقش را اینترنتی رزرو کرده بودیم متأسفانه کثیف بود. | d: deren, das, sein
+Ich suche eine Wohnung, [deren] Miete nicht zu{zu-adv} hoch ist. | دنبال آپارتمانی می‌گردم که اجاره‌اش خیلی بالا نباشد. | d: dessen, die, ihre
+Das ist die Sängerin, [deren] Konzert wir letzte Woche gesehen haben. | این همان خواننده‌ای است که هفته پیش کنسرتش را دیدیم. | d: dessen, die, ihr
+Kennst du jemanden, [dessen] Auto ich mir am Wochenende leihen kann? | کسی را می‌شناسی که بتوانم آخر هفته ماشینش را قرض بگیرم؟ | d: deren, der, sein
+Die Schüler, [deren] Noten schlecht sind, müssen den Test wiederholen. | دانش‌آموزهایی که نمره‌هایشان بد است باید آزمون را دوباره بدهند. | d: dessen, denen, ihre
+Das ist die Ärztin, [deren] Praxis gleich um die Ecke ist. | این دکتری است که مطبش همین سر کوچه است. | d: dessen, die, ihre
+Der Junge, [dessen] Jacke im Flur liegt, wohnt nebenan. | پسری که کاپشنش در راهرو افتاده همسایه بغلی است. | d: deren, den, seine
+Die Familie, [deren] Wohnung über uns liegt, ist sehr laut. | خانواده‌ای که آپارتمانشان بالای ماست خیلی پرسروصداست. | d: dessen, die, ihre
+Ich suche zwei Bücher, [deren] Titel ich leider vergessen habe. | دنبال دو کتاب می‌گردم که متأسفانه اسمشان را فراموش کرده‌ام. | d: dessen, denen, ihre
+transforms:
+Das ist mein Nachbar. Sein Auto ist ganz neu. => Das ist mein Nachbar, dessen Auto ganz neu ist. | دو جمله را با dessen یا deren یکی کن.
+Ich habe eine Freundin. Ihr Bruder wohnt in Wien. => Ich habe eine Freundin, deren Bruder in Wien wohnt. | دو جمله را با dessen یا deren یکی کن.
+Das Kind weint. Sein Fahrrad ist kaputt. => Das Kind, dessen Fahrrad kaputt ist, weint. | دو جمله را با dessen یا deren یکی کن.
+Die Nachbarn sind im Urlaub. Ihr Hund ist sehr laut. => Die Nachbarn, deren Hund sehr laut ist, sind im Urlaub. | دو جمله را با dessen یا deren یکی کن.
+Wie heißt der Autor? Ich lese gerade sein Buch. => Wie heißt der Autor, dessen Buch ich gerade lese? | دو جمله را با dessen یا deren یکی کن.
+Die Frau ist sehr nett. Ich unterrichte ihren Sohn. => Die Frau, deren Sohn ich unterrichte, ist sehr nett. | دو جمله را با dessen یا deren یکی کن.
+Das ist die Kollegin. Mit ihrer Hilfe habe ich das Projekt geschafft. => Das ist die Kollegin, mit deren Hilfe ich das Projekt geschafft habe. | دو جمله را با حرف اضافه و deren یکی کن.
+Wir haben Freunde. Ihre Kinder studieren schon. => Wir haben Freunde, deren Kinder schon studieren. | دو جمله را با dessen یا deren یکی کن.
+translations:
+مردی که ماشینش جلوی خانه است همسایه‌ام است. => Der Mann, dessen Auto vor dem Haus steht, ist mein Nachbar. ; Der Mann, dessen Auto vor dem Haus ist, ist mein Nachbar. ; Mein Nachbar ist der Mann, dessen Auto vor dem Haus steht. ; Mein Nachbar ist der Mann, dessen Auto vor dem Haus ist. ; Der Mann, dessen Auto vor dem Haus parkt, ist mein Nachbar. ; Mein Nachbar ist der Mann, dessen Auto vor dem Haus parkt.
+دوستی دارم که پدر و مادرش در تهران زندگی می‌کنند. => Ich habe einen Freund, dessen Eltern in Teheran wohnen. ; Ich habe einen Freund, dessen Eltern in Teheran leben. ; Ich habe eine Freundin, deren Eltern in Teheran wohnen. ; Ich habe eine Freundin, deren Eltern in Teheran leben.
+زنی که پسرش در کلاس من است پزشک است. => Die Frau, deren Sohn in meiner Klasse ist, ist Ärztin. ; Die Frau, deren Sohn in meinem Kurs ist, ist Ärztin.
+این نویسنده‌ای است که کتابش را می‌خوانم. => Das ist der Autor, dessen Buch ich lese. ; Das ist der Schriftsteller, dessen Buch ich lese. ; Das ist die Schriftstellerin, deren Buch ich lese.
+خانواده‌ای که آپارتمانشان بالای ماست خیلی پرسروصداست. => Die Familie, deren Wohnung über uns ist, ist sehr laut. ; Die Familie, deren Wohnung über uns liegt, ist sehr laut.
+شرکتی که رئیسش را می‌شناسم خیلی بزرگ است. => Die Firma, deren Chef ich kenne, ist sehr groß. ; Die Firma, deren Chefin ich kenne, ist sehr groß.
+بچه‌ای که دوچرخه‌اش را دزدیدند گریه می‌کند. => Das Kind, dessen Fahrrad gestohlen wurde, weint. ; Das Kind, dessen Fahrrad gestohlen worden ist, weint. ; Das Kind, dessen Fahrrad man gestohlen hat, weint.
+هتلی که اتاقش را رزرو کردیم خیلی تمیز بود. => Das Hotel, dessen Zimmer wir gebucht haben, war sehr sauber. ; Das Hotel, dessen Zimmer wir reserviert haben, war sehr sauber. ; Das Hotel, dessen Zimmer wir buchten, war sehr sauber. ; Das Hotel, dessen Zimmer wir reservierten, war sehr sauber.
