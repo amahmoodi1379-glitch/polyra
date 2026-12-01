@@ -65,17 +65,17 @@ Außerhalb [der] Stadt sind die Mieten viel günstiger. | بیرون از شهر
 Wir wohnen etwas außerhalb [des] Zentrums. | ما کمی بیرون از مرکز شهر زندگی می‌کنیم. | d: dem, den, das
 Außerhalb [der] Arbeitszeit lese ich keine E-Mails. | خارج از ساعت کاری ایمیل نمی‌خوانم. | d: die, den, dem | full: Ich lese außerhalb der Arbeitszeit keine E-Mails.
 Ich habe innerhalb [von] zwei Tagen eine Antwort bekommen. | ظرف دو روز جواب گرفتم. | d: des, zu, mit | full: Innerhalb von zwei Tagen habe ich eine Antwort bekommen.
-[Weil] es geregnet hat, sind wir zu Hause geblieben. | چون باران آمد، خانه ماندیم. | d: Wegen, Trotz, Deshalb | full: Wir sind zu Hause geblieben, weil es geregnet hat.
+[Weil] es geregnet hat, sind wir zu Hause geblieben. | چون باران آمد، خانه ماندیم. | d: Wegen, Trotz, Deshalb | ok: Da | full: Wir sind zu Hause geblieben, weil es geregnet hat.
 [Obwohl] es geregnet hat, sind wir spazieren gegangen. | با اینکه باران آمد، قدم زدیم. | d: Trotz, Wegen, Trotzdem | full: Wir sind spazieren gegangen, obwohl es geregnet hat.
 Wegen des [starken] Regens hatte der Zug eine Stunde Verspätung. | به خاطر باران شدید قطار یک ساعت تأخیر داشت. | d: starke, starkem, starker | full: Der Zug hatte wegen des starken Regens eine Stunde Verspätung.
 Trotz der [hohen] Miete wollen wir in der Wohnung bleiben. | با وجود اجاره‌ی بالا می‌خواهیم در این آپارتمان بمانیم. | d: hoche, hohe, hoher | full: Wir wollen trotz der hohen Miete in der Wohnung bleiben.
 Während{während-prep} der [letzten] Woche hatte ich sehr viel Stress. | در طول هفته‌ی گذشته خیلی استرس داشتم. | d: letzte, letztem, letzter | full: Ich hatte während der letzten Woche sehr viel Stress.
 Wegen des [Wetters] wurde der Ausflug abgesagt. | به خاطر هوا گردش لغو شد. | d: Wetter, Wettern, Wetteres | full: Der Ausflug wurde wegen des Wetters abgesagt.
 Trotz des [Lärms] konnte ich gut schlafen. | با وجود سروصدا توانستم خوب بخوابم. | d: Lärm, Lärmen, Lärme | ok: Lärmes | full: Ich konnte trotz des Lärms gut schlafen.
-[Wegen] des Staus bin ich zu spät gekommen, [obwohl] ich früh aufgestanden bin. | به خاطر ترافیک دیر رسیدم، با اینکه زود بیدار شده بودم. | d: Weil, Deshalb, Denn / trotz, trotzdem, wegen | full: Obwohl ich früh aufgestanden bin, bin ich wegen des Staus zu spät gekommen.
-[Trotz] der Kälte war der Ausflug schön, [weil] die Sonne geschienen hat. | با وجود سرما گردش خوب بود، چون آفتاب بود. | d: Obwohl, Trotzdem, Weil / wegen, deshalb, trotz | full: Der Ausflug war trotz der Kälte schön, weil die Sonne geschienen hat.
-Wegen [seiner] Krankheit konnte er [während]{während-prep} des ganzen Monats nicht arbeiten. | به خاطر بیماری‌اش در تمام آن ماه نتوانست کار کند. | d: seine, seinen, seinem / seit, als, bis | full: Er konnte wegen seiner Krankheit während des ganzen Monats nicht arbeiten.
-Statt [eines] Hotels haben wir [während]{während-prep} der Reise eine kleine Wohnung gemietet. | در سفر به‌جای هتل یک آپارتمان کوچک اجاره کردیم. | d: einem, einen, ein / als, bis, wenn | full: Während der Reise haben wir statt eines Hotels eine kleine Wohnung gemietet. ; Wir haben während der Reise statt eines Hotels eine kleine Wohnung gemietet.
+[Wegen] des Staus bin ich zu spät gekommen, [obwohl] ich früh aufgestanden bin. | به خاطر ترافیک دیر رسیدم، با اینکه زود بیدار شده بودم. | d: Weil, Deshalb, Denn / trotz, trotzdem, wegen | full: Obwohl ich früh aufgestanden bin, bin ich wegen des Staus zu spät gekommen. ; Ich bin wegen des Staus zu spät gekommen, obwohl ich früh aufgestanden bin.
+[Trotz] der Kälte war der Ausflug schön, [weil] die Sonne geschienen hat. | با وجود سرما گردش خوب بود، چون آفتاب بود. | d: Obwohl, Trotzdem, Weil / wegen, deshalb, trotz | ok: / da | full: Der Ausflug war trotz der Kälte schön, weil die Sonne geschienen hat. ; Weil die Sonne geschienen hat, war der Ausflug trotz der Kälte schön.
+Wegen [seiner] Krankheit konnte er [während]{während-prep} des ganzen Monats nicht arbeiten. | به خاطر بیماری‌اش در تمام آن ماه نتوانست کار کند. | d: seine, seinen, seinem / seit, als, bis | full: Er konnte wegen seiner Krankheit während des ganzen Monats nicht arbeiten. ; Während des ganzen Monats konnte er wegen seiner Krankheit nicht arbeiten.
+Statt [eines] Hotels haben wir [während]{während-prep} der Reise eine kleine Wohnung gemietet. | در سفر به‌جای هتل یک آپارتمان کوچک اجاره کردیم. | d: einem, einen, ein / als, bis, wenn | full: Während der Reise haben wir statt eines Hotels eine kleine Wohnung gemietet. ; Wir haben während der Reise statt eines Hotels eine kleine Wohnung gemietet. ; Wir haben statt eines Hotels während der Reise eine kleine Wohnung gemietet.
 Innerhalb [der] Stadt fahre ich mit dem Fahrrad, außerhalb [der] Stadt mit dem Auto. | داخل شهر با دوچرخه می‌روم، بیرون از شهر با ماشین. | d: die, den, dem / die, den, dem | full: Ich fahre innerhalb der Stadt mit dem Fahrrad, außerhalb der Stadt mit dem Auto.
 Ich rufe wegen [der] Anzeige an. Ist die Wohnung noch frei? | درباره‌ی آگهی زنگ می‌زنم. آپارتمان هنوز خالی است؟ | d: die, den, dem
 Wegen [eines] Termins beim Arzt kann ich morgen nicht kommen. | به خاطر وقت دکتر فردا نمی‌توانم بیایم. | d: einem, einen, ein | full: Ich kann morgen wegen eines Termins beim Arzt nicht kommen. ; Morgen kann ich wegen eines Termins beim Arzt nicht kommen.
@@ -92,11 +92,11 @@ Wir wohnen nicht in der Stadt. => Wir wohnen außerhalb der Stadt. | با außer
 Weil ich krank war, konnte ich nicht kommen. => Wegen meiner Krankheit konnte ich nicht kommen. ; Ich konnte wegen meiner Krankheit nicht kommen. | با wegen و Krankheit بگو.
 Es ist kalt. Trotzdem gehen wir spazieren. => Trotz der Kälte gehen wir spazieren. ; Wir gehen trotz der Kälte spazieren. | با trotz و Kälte یک جمله بساز.
 translations:
-به خاطر باران دیر آمدم. => Wegen des Regens bin ich zu spät gekommen. ; Ich bin wegen des Regens zu spät gekommen. ; Wegen des Regens kam ich zu spät. ; Ich kam wegen des Regens zu spät.
+به خاطر باران دیر آمدم. => Wegen des Regens bin ich zu spät gekommen. ; Ich bin wegen des Regens zu spät gekommen. ; Wegen des Regens kam ich zu spät. ; Ich kam wegen des Regens zu spät. ; Wegen des Regens bin ich spät gekommen. ; Ich bin wegen des Regens spät gekommen.
 با وجود سرما شنا کردیم. => Trotz der Kälte sind wir geschwommen. ; Wir sind trotz der Kälte geschwommen. ; Trotz der Kälte schwammen wir. ; Wir schwammen trotz der Kälte.
 در طول فیلم خوابیدم. => Während{während-prep} des Films habe ich geschlafen. ; Ich habe während{während-prep} des Films geschlafen. ; Während{während-prep} des Filmes habe ich geschlafen. ; Ich habe während{während-prep} des Filmes geschlafen.
-به‌جای اتوبوس تاکسی گرفتیم. => Statt des Busses haben wir ein Taxi genommen. ; Wir haben statt des Busses ein Taxi genommen. ; Anstatt des Busses haben wir ein Taxi genommen. ; Wir haben anstatt des Busses ein Taxi genommen.
+به‌جای اتوبوس تاکسی گرفتیم. => Statt des Busses haben wir ein Taxi genommen. ; Wir haben statt des Busses ein Taxi genommen. ; Anstatt des Busses haben wir ein Taxi genommen. ; Wir haben anstatt des Busses ein Taxi genommen. ; Wir haben ein Taxi statt des Busses genommen.
 بیرون از شهر زندگی می‌کنیم. => Wir wohnen außerhalb der Stadt. ; Wir leben außerhalb der Stadt.
-ظرف یک هفته جواب می‌دهم. => Ich antworte innerhalb einer Woche. ; Innerhalb einer Woche antworte ich.
+ظرف یک هفته جواب می‌دهم. => Ich antworte innerhalb einer Woche. ; Innerhalb einer Woche antworte ich. ; Ich werde innerhalb einer Woche antworten.
 به خاطر اعتصاب قطار نمی‌رود. => Wegen des Streiks fährt der Zug nicht. ; Der Zug fährt wegen des Streiks nicht.
-درباره‌ی آپارتمان زنگ می‌زنم. => Ich rufe wegen der Wohnung an.
+درباره‌ی آپارتمان زنگ می‌زنم. => Ich rufe wegen der Wohnung an. ; Wegen der Wohnung rufe ich an.
