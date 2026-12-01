@@ -1,0 +1,94 @@
+code: de-b1-relativsatz
+title: جمله موصولی: der Mann, der dort steht
+scope: جمله موصولی با ضمیر موصولی در Nominativ و Akkusativ: der، die، das، den و die برای جمع، که جنس و شمار را از اسم پیش از خود می‌گیرد و حالت را از نقشش در جمله موصولی؛ فعل صرف‌شده در آخر جمله موصولی (با فعل وجهی، Perfekt و فعل جداشدنی)، ویرگول پیش و پس از آن، و جایش (درست بعد از اسم، یا بعد از تکه آخر فعل جمله اصلی). ضمیر موصولی در Dativ (dem، der، denen) در واحد ۵ می‌آید، با حرف اضافه (in der، mit dem) در واحد ۱۴، was و wo در واحد ۲۴ و dessen و deren در واحد ۳۱.
+can_do: حالا می‌توانی آدم‌ها و چیزها را دقیق‌تر معرفی کنی و بگویی منظورت کدام است: «Der Mann, der dort steht, ist mein Nachbar.» «Das ist der Film, den ich dir empfohlen habe.»
+rule: ضمیر موصولی (der، die، das، den) جنس و شمار را از اسم پیش از خود می‌گیرد و حالت را از نقشش در جمله موصولی: فاعل ← der، die، das، die (جمع)؛ مفعول ← den، die، das، die (جمع). فعل صرف‌شده به آخر جمله موصولی می‌رود و دور جمله موصولی ویرگول می‌آید.
+mistake: «که» فارسی هیچ‌وقت عوض نمی‌شود، برای همین فارسی‌زبان‌ها یک شکل را برای همه می‌گذارند یا dass به‌جایش می‌گویند: «der Film, der ich gesehen habe» و «das Buch, dass ich lese» غلط است؛ درست: der Film, den ich gesehen habe، das Buch, das ich lese. فارسی ضمیر را دوباره می‌آورد («کتابی که خواندمش»)، ولی «das Buch, das ich es gelesen habe» غلط است؛ درست: das Buch, das ich gelesen habe. فعل را هم وسط نگذار: «die Frau, die wohnt im Erdgeschoss» غلط است؛ درست: die Frau, die im Erdgeschoss wohnt.
+lesson:
+در فارسی با «که» درباره یک اسم توضیح می‌دهیم: «مردی که آنجا ایستاده همسایه‌ام است». آلمانی هم همین را دارد: Der Mann, der dort steht, ist mein Nachbar. به تکه «der dort steht» جمله موصولی (Relativsatz) می‌گویند.
+
+«که» فارسی هیچ‌وقت عوض نمی‌شود، ولی در آلمانی به‌جایش ضمیر موصولی می‌آید که شکلش مثل حرف تعریف است: der، die، das و برای جمع die.
+ضمیر موصولی جنس و شمار را از اسم پیش از خودش می‌گیرد: der Mann, der …، die Frau, die …، das Kind, das …، die Leute, die …
+
+ولی حالتش را از جمله موصولی می‌گیرد، نه از جمله اصلی. از خودت بپرس: در جمله موصولی این آدم یا چیز فاعل است یا مفعول؟
+فاعل ← Nominativ: der Bus, der zum Bahnhof fährt (der Bus fährt). مفعول ← Akkusativ: der Film, den ich gesehen habe (ich habe den Film gesehen).
+در Akkusativ فقط مذکر عوض می‌شود: der ← den. die، das و die جمع همان می‌مانند: die Jacke, die ich gekauft habe.
+پس Kennst du den Mann, der dort steht? درست است: در جمله اصلی den Mann مفعول است، ولی در جمله موصولی همان مرد فاعل است (er steht dort)، پس der.
+
+فعل صرف‌شده مثل جمله weil و dass به آخر جمله موصولی می‌رود: …, der dort steht؛ …, den ich gestern gekauft habe؛ …, das wir lösen müssen. فعل جداشدنی هم سر هم می‌شود: der Zug, der um acht abfährt.
+پیش از جمله موصولی ویرگول می‌آید و اگر جمله اصلی بعدش ادامه دارد، بعد از آن هم: Das Buch, das du mir geschenkt hast, ist spannend.
+جمله موصولی معمولاً درست بعد از اسمش می‌آید. اگر از جمله اصلی فقط تکه آخر فعل مانده باشد، جمله موصولی می‌تواند بعد از آن بیاید: Ich habe den Film gesehen, den du mir empfohlen hast.
+
+فارسی ضمیر را دوباره می‌آورد («کتابی که خواندمش»)، آلمانی نه: das Buch, das ich gelesen habe، نه «das ich es gelesen habe».
+ضمیر موصولی das را با حرف ربط dass قاطی نکن: das Buch, das ich lese؛ ولی Ich weiß, dass das Buch gut ist.
+table:
+اسم | فاعل در جمله موصولی (Nominativ) | مفعول در جمله موصولی (Akkusativ)
+مذکر | der Mann, der dort steht | der Mann, den ich kenne
+مؤنث | die Frau, die dort steht | die Frau, die ich kenne
+خنثی | das Kind, das dort steht | das Kind, das ich kenne
+جمع | die Leute, die dort stehen | die Leute, die ich kenne
+examples:
+Der Mann, der dort steht, ist mein Nachbar. | مردی که آنجا ایستاده همسایه‌ام است.
+Wie heißt die Frau, die im Erdgeschoss wohnt? | اسم زنی که در طبقه همکف زندگی می‌کند چیست؟
+Das ist der Film, den ich dir empfohlen habe. | این همان فیلمی است که به تو پیشنهاد کردم.
+Das Buch, das du mir geschenkt hast, ist sehr spannend. | کتابی که به من هدیه دادی خیلی هیجان‌انگیز است.
+Ich habe die Schuhe gekauft, die du mir gezeigt hast. | کفش‌هایی را که به من نشان دادی خریدم.
+targets:
+Der Mann, [der] dort an der Haltestelle steht, ist mein Nachbar. | مردی که آنجا در ایستگاه ایستاده همسایه‌ام است. | d: den, die, dass | full: Mein Nachbar ist der Mann, der dort an der Haltestelle steht.
+Wie heißt die Frau, [die] im Erdgeschoss wohnt? | اسم زنی که در طبقه همکف زندگی می‌کند چیست؟ | d: der, das, den
+Das ist der Film, [den] ich dir empfohlen habe. | این همان فیلمی است که به تو پیشنهاد کردم. | d: der, das, dass
+Das Buch, [das] du mir geschenkt hast, ist sehr spannend. | کتابی که به من هدیه دادی خیلی هیجان‌انگیز است. | d: dass, der, den
+Kennst du den Mann, [der] gerade angerufen hat? | مردی را که همین الان زنگ زد می‌شناسی؟ | d: den, die, das
+Ich habe einen Freund, [der] in Wien Musik studiert. | دوستی دارم که در وین موسیقی می‌خواند. | d: den, die, das | full: Ich habe einen Freund, der Musik in Wien studiert.
+Die Kinder, [die] im Hof spielen, wohnen alle in unserem Haus. | بچه‌هایی که در حیاط بازی می‌کنند همه در ساختمان ما زندگی می‌کنند. | d: der, das, den
+Ist das der Bus, [der] zum Bahnhof fährt? | این همان اتوبوسی است که به ایستگاه قطار می‌رود؟ | d: den, das, die
+Wo ist die Jacke, [die] ich gestern gekauft habe? | کاپشنی که دیروز خریدم کجاست؟ | d: der, den, dass
+Der Kuchen, [den] mein Vater backt, schmeckt immer wunderbar. | کیکی که پدرم می‌پزد همیشه فوق‌العاده خوشمزه است. | d: der, das, die
+Die Wohnung, [die] wir gemietet haben, hat einen großen Balkon. | آپارتمانی که اجاره کرده‌ایم یک بالکن بزرگ دارد. | d: der, das, den
+Das Café, [das] an der Ecke liegt, ist am Sonntag geschlossen. | کافه‌ای که سر نبش است یکشنبه بسته است. | d: dass, der, die | full: Am Sonntag ist das Café, das an der Ecke liegt, geschlossen.
+Wer ist das Kind, [das] neben Lena sitzt? | بچه‌ای که کنار لنا نشسته کیست؟ | d: der, den, dass
+Die Schuhe, [die] ich im Internet bestellt habe, sind leider zu{zu-adv} klein. | کفش‌هایی که از اینترنت سفارش دادم متأسفانه کوچک‌اند. | d: der, den, das
+Die Leute, [die] hier wohnen, sind sehr freundlich. | آدم‌هایی که اینجا زندگی می‌کنند خیلی مهربان‌اند. | d: der, den, das
+Ich habe den Schlüssel gefunden, [den] du gesucht hast. | کلیدی را که دنبالش می‌گشتی پیدا کردم. | d: der, die, das | full: Ich habe den Schlüssel, den du gesucht hast, gefunden. ; Den Schlüssel, den du gesucht hast, habe ich gefunden.
+Wir suchen eine Mitarbeiterin, [die] gut Englisch spricht. | دنبال یک کارمند زن هستیم که خوب انگلیسی حرف بزند. | d: der, das, den
+Ist das das neue Fahrrad, das du [gekauft hast]? | این همان دوچرخه نویی است که خریدی؟ | d: es gekauft hast, hast gekauft, gekauft hat | hint: (kaufen)
+Der Zug, der um 8 Uhr [abfährt], ist leider schon voll. | قطاری که ساعت ۸ حرکت می‌کند متأسفانه دیگر پر است. | d: fährt ab, abfahren, abgefahren | hint: (abfahren)
+Hast du die Fotos gesehen, die ich dir [geschickt habe]? | عکس‌هایی را که برایت فرستادم دیدی؟ | d: habe geschickt, geschickt hat, geschickt haben | hint: (schicken) | full: Hast du die Fotos, die ich dir geschickt habe, gesehen?
+Das ist ein Problem, das wir schnell [lösen müssen]. | این مشکلی است که باید زود حلش کنیم. | d: müssen lösen, lösen muss, gelöst müssen | hint: (müssen)
+Wir haben einen Hund, der jeden Morgen um sechs Uhr [aufwacht]. | سگی داریم که هر روز صبح ساعت شش بیدار می‌شود. | d: wacht auf, aufwachen, aufgewacht | hint: (aufwachen)
+Das ist die Ärztin, die mir sehr [geholfen hat]. | این همان دکتری (زن) است که خیلی به من کمک کرد. | d: hat geholfen, geholfen habe, geholft hat | hint: (helfen)
+Mein Bruder hat eine Freundin, [die] in Hamburg wohnt. | برادرم دوست‌دختری دارد که در هامبورگ زندگی می‌کند. | d: der, den, das
+Wie heißt das Restaurant, [das] du mir empfohlen hast? | اسم رستورانی که به من پیشنهاد دادی چیست؟ | d: dass, den, die
+Wir haben einen neuen Chef, [der] sehr nett ist. | رئیس جدیدی داریم که خیلی خوش‌برخورد است. | d: den, das, die
+Die Tomaten, [die] du auf dem Markt gekauft hast, sind sehr lecker. | گوجه‌هایی که از بازار خریدی خیلی خوشمزه‌اند. | d: der, den, das
+Wo ist der Pullover, [den] ich dir geschenkt habe? | پلیوری که به تو هدیه دادم کجاست؟ | d: der, das, dass
+Wir haben eine Nachbarin, [die] jeden Morgen Klavier spielt. | همسایه‌ای (زن) داریم که هر روز صبح پیانو می‌زند. | d: der, den, das
+Ich verstehe das Wort nicht, [das] hier im Text steht. | کلمه‌ای را که اینجا در متن آمده نمی‌فهمم. | d: dass, der, den | full: Ich verstehe das Wort, das hier im Text steht, nicht.
+Die Sachen, [die] du nicht mehr brauchst, kannst du verkaufen. | چیزهایی را که دیگر لازم نداری می‌توانی بفروشی. | d: der, den, das | full: Du kannst die Sachen, die du nicht mehr brauchst, verkaufen. ; Du kannst die Sachen verkaufen, die du nicht mehr brauchst.
+Ich mag Leute, [die] ehrlich ihre Meinung sagen. | از آدم‌هایی که صادقانه نظرشان را می‌گویند خوشم می‌آید. | d: der, den, das | full: Ich mag Leute, die ihre Meinung ehrlich sagen.
+Das Geschenk, [das] wir für Oma gekauft haben, ist im Schrank. | هدیه‌ای که برای مادربزرگ خریدیم توی کمد است. | d: dass, den, die
+Kennst du die Frau, [die] dort steht, und den Mann, [der] mit ihr spricht? | زنی را که آنجا ایستاده و مردی را که با او حرف می‌زند می‌شناسی؟ | d: der, den, das / den, die, das
+Der Film, [den] wir gesehen haben, war besser als das Buch, [das] ich gelesen habe. | فیلمی که دیدیم از کتابی که خواندم بهتر بود. | d: der, das, die / dass, der, den
+Das ist das Hotel, [das] wir im Internet [gebucht haben]. | این همان هتلی است که در اینترنت رزرو کردیم. | d: dass, der, den / haben gebucht, gebucht hat, gebucht hast
+Der Kollege, [der] neben mir sitzt, hat einen Hund, [den] er jeden Tag mitbringt. | همکاری که کنار من می‌نشیند سگی دارد که هر روز با خودش می‌آورد. | d: den, die, das / der, das, die
+Die Frau, [die] uns die Wohnung [gezeigt hat], war sehr nett. | زنی که آپارتمان را به ما نشان داد خیلی مهربان بود. | d: der, den, das / hat gezeigt, gezeigt haben, gezeigt hast
+Wo sind die Schlüssel, [die] ich hier auf den Tisch [gelegt habe]? | کلیدهایی که اینجا روی میز گذاشتم کجا هستند؟ | d: der, den, das / habe gelegt, gelegt hat, sie gelegt habe
+Der Rock, [den] du trägst, passt gut zu der Bluse, [die] du gestern gekauft hast. | دامنی که پوشیده‌ای به بلوزی که دیروز خریدی خیلی می‌آید. | d: der, das, die / der, den, das
+transforms:
+Das ist mein Nachbar. Er wohnt im Erdgeschoss. => Das ist mein Nachbar, der im Erdgeschoss wohnt. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Kennst du die Frau? Sie arbeitet in der Bäckerei. => Kennst du die Frau, die in der Bäckerei arbeitet? | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Ich lese ein Buch. Es ist sehr spannend. => Ich lese ein Buch, das sehr spannend ist. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Wo ist der Schlüssel? Ich habe ihn gestern gefunden. => Wo ist der Schlüssel, den ich gestern gefunden habe? | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Das ist die Jacke. Ich habe sie im Internet bestellt. => Das ist die Jacke, die ich im Internet bestellt habe. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Der Film war lustig. Wir haben ihn gestern gesehen. => Der Film, den wir gestern gesehen haben, war lustig. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Die Kinder sind laut. Sie spielen im Hof. => Die Kinder, die im Hof spielen, sind laut. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Wir haben Nachbarn. Sie sind sehr nett. => Wir haben Nachbarn, die sehr nett sind. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+translations:
+مردی که آنجا ایستاده پدر من است. => Der Mann, der dort steht, ist mein Vater. ; Der Mann, der da steht, ist mein Vater. ; Mein Vater ist der Mann, der dort steht. ; Mein Vater ist der Mann, der da steht.
+کتابی که به من دادی خیلی جالب است. => Das Buch, das du mir gegeben hast, ist sehr interessant. ; Das Buch, das du mir gabst, ist sehr interessant.
+زنی را که در طبقه همکف زندگی می‌کند می‌شناسی؟ => Kennst du die Frau, die im Erdgeschoss wohnt? ; Kennst du die Frau, die im Erdgeschoss lebt?
+این فیلمی است که دیروز دیدیم. => Das ist der Film, den wir gestern gesehen haben. ; Das ist der Film, den wir gestern sahen. ; Das ist der Film, den wir uns gestern angesehen haben.
+دوستی دارم که در وین زندگی می‌کند. => Ich habe einen Freund, der in Wien wohnt. ; Ich habe einen Freund, der in Wien lebt. ; Ich habe eine Freundin, die in Wien wohnt. ; Ich habe eine Freundin, die in Wien lebt.
+کلیدی که دنبالش می‌گردی اینجاست. => Der Schlüssel, den du suchst, ist hier. ; Der Schlüssel, den du suchst, liegt hier. ; Hier ist der Schlüssel, den du suchst. ; Hier liegt der Schlüssel, den du suchst.
+بچه‌هایی که در حیاط بازی می‌کنند خیلی پرسروصدا هستند. => Die Kinder, die im Hof spielen, sind sehr laut. ; Die Kinder, die auf dem Hof spielen, sind sehr laut.
+آپارتمانی که اجاره کردیم یک بالکن دارد. => Die Wohnung, die wir gemietet haben, hat einen Balkon. ; Die Wohnung, die wir mieteten, hat einen Balkon.
