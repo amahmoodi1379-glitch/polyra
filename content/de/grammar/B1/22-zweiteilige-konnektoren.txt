@@ -59,12 +59,12 @@ Entweder du hilfst mir, [oder] ich mache es allein. | یا کمکم می‌کن�
 Ich bezahle entweder bar [oder] mit Kreditkarte. | یا نقدی پرداخت می‌کنم یا با کارت اعتباری. | d: noch, als, und | full: Entweder bezahle ich bar oder mit Kreditkarte.
 Entweder rufst du ihn an, oder [du schreibst] ihm eine Nachricht. | یا به او زنگ می‌زنی، یا برایش پیام می‌نویسی. | d: schreibst du, du schreiben, schreiben du | full: Entweder du rufst ihn an, oder du schreibst ihm eine Nachricht.
 Am Samstag besuchen wir [entweder] meine Eltern, oder wir machen einen Ausflug. | شنبه یا به دیدن پدر و مادرم می‌رویم، یا گردش می‌رویم. | d: weder, sowohl, oder | full: Wir besuchen am Samstag entweder meine Eltern, oder wir machen einen Ausflug. ; Entweder besuchen wir am Samstag meine Eltern, oder wir machen einen Ausflug. ; Entweder wir besuchen am Samstag meine Eltern, oder wir machen einen Ausflug.
-Wir treffen uns entweder vor dem Kino [oder] direkt im Restaurant. | یا جلوی سینما همدیگر را می‌بینیم یا مستقیم در رستوران. | d: noch, und, als
+Wir treffen uns entweder vor dem Kino [oder] direkt im Restaurant. | یا جلوی سینما همدیگر را می‌بینیم یا مستقیم در رستوران. | d: noch, und, als | full: Entweder treffen wir uns vor dem Kino oder direkt im Restaurant.
 Sie spricht nicht nur Deutsch, [sondern] auch Englisch. | او نه فقط آلمانی، بلکه انگلیسی هم حرف می‌زند. | d: oder, als, noch
-Der neue Job ist nicht [nur] interessant, sondern auch gut bezahlt. | کار جدید نه فقط جالب است، بلکه حقوقش هم خوب است. | d: auch, mehr, noch
+Der neue Job ist nicht [nur] interessant, sondern auch gut bezahlt. | کار جدید نه فقط جالب است، بلکه حقوقش هم خوب است. | d: auch, mehr, noch | ok: bloß
 Nicht nur die Kinder, [sondern] auch die Lehrer haben sich auf die Reise gefreut. | نه فقط بچه‌ها، بلکه معلم‌ها هم مشتاق سفر بودند. | d: oder, als, noch
 Sie arbeitet nicht nur in einem Büro, sondern [sie studiert] auch. | او نه فقط در یک دفتر کار می‌کند، بلکه درس هم می‌خواند. | d: studiert sie, sie studierst, studieren sie | ok: studiert
-Sie hat [nicht nur] eine Stelle gefunden, [sondern] auch eine schöne Wohnung. | او نه فقط کار پیدا کرد، بلکه یک آپارتمان قشنگ هم پیدا کرد. | d: nur nicht, kein nur, nicht auch / oder, als, noch
+Sie hat [nicht nur] eine Stelle gefunden, [sondern] auch eine schöne Wohnung. | او نه فقط کار پیدا کرد، بلکه یک آپارتمان قشنگ هم پیدا کرد. | d: nur nicht, kein nur, nicht auch / oder, als, noch | ok: nicht bloß /
 Mein Nachbar ist nicht nur freundlich, sondern [auch] sehr hilfsbereit. | همسایه‌ام نه فقط مهربان است، بلکه خیلی هم اهل کمک است. | d: nur, als, aber | ok: sogar
 Die Küche ist [zwar] klein, aber sie ist sehr praktisch. | درست است که آشپزخانه کوچک است، ولی خیلی به‌دردبخور است. | d: sowohl, weder, entweder | full: Zwar ist die Küche klein, aber sie ist sehr praktisch.
 Das Restaurant ist zwar teuer, [aber] das Essen ist sehr gut. | درست است که رستوران گران است، ولی غذایش خیلی خوب است. | d: sondern, oder, noch | ok: doch | full: Zwar ist das Restaurant teuer, aber das Essen ist sehr gut.
@@ -82,11 +82,11 @@ transforms:
 Ich spreche Deutsch. Ich spreche auch Englisch. => Ich spreche sowohl Deutsch als auch Englisch. ; Ich spreche sowohl Deutsch wie auch Englisch. | دو جمله را با sowohl … als auch یکی کن.
 Ich habe keine Zeit und kein Geld. => Ich habe weder Zeit noch Geld. | با weder … noch بگو.
 Wir fahren mit dem Zug oder mit dem Bus. => Wir fahren entweder mit dem Zug oder mit dem Bus. ; Entweder fahren wir mit dem Zug oder mit dem Bus. | با entweder … oder بگو.
-Das Hotel ist billig. Es ist auch sauber. => Das Hotel ist nicht nur billig, sondern auch sauber. | با nicht nur … sondern auch یک جمله بساز.
+Das Hotel ist billig. Es ist auch sauber. => Das Hotel ist nicht nur billig, sondern auch sauber. ; Das Hotel ist nicht nur billig, sondern es ist auch sauber. | با nicht nur … sondern auch یک جمله بساز.
 Die Küche ist klein, aber praktisch. => Die Küche ist zwar klein, aber praktisch. ; Zwar ist die Küche klein, aber praktisch. | zwar را اضافه کن.
 Der Film war zwar lang, aber er war nicht langweilig. => Zwar war der Film lang, aber er war nicht langweilig. | جمله را با Zwar شروع کن.
 Er hat nicht angerufen. Er hat auch nicht geschrieben. => Er hat weder angerufen noch geschrieben. ; Er hat weder angerufen, noch hat er geschrieben. ; Weder hat er angerufen, noch hat er geschrieben. | با weder … noch یک جمله بساز.
-Kommst du mit, oder bleibst du zu Hause? => Entweder du kommst mit, oder du bleibst zu Hause. ; Entweder kommst du mit, oder du bleibst zu Hause. | سؤال را با entweder … oder به یک جمله‌ی خبری تبدیل کن.
+Kommst du mit, oder bleibst du zu Hause? => Entweder du kommst mit, oder du bleibst zu Hause. ; Entweder kommst du mit, oder du bleibst zu Hause. ; Du kommst entweder mit, oder du bleibst zu Hause. | سؤال را با entweder … oder به یک جمله‌ی خبری تبدیل کن.
 translations:
 هم چای می‌نوشم هم قهوه. => Ich trinke sowohl Tee als auch Kaffee. ; Ich trinke sowohl Tee wie auch Kaffee.
 نه وقت دارم نه پول. => Ich habe weder Zeit noch Geld.
