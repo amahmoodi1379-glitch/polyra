@@ -52,7 +52,7 @@ Du solltest [dir] die Augen untersuchen lassen. | بهتر است بدهی چش�
 Warum lässt du [dir] nicht helfen? | چرا نمی‌گذاری کسی کمکت کند؟ | d: dich, du, dein
 Wir wollen unsere Wohnung im Sommer [renovieren lassen]. | می‌خواهیم تابستان بدهیم آپارتمانمان را نوسازی کنند. | d: lassen renovieren, renovieren zu lassen, renoviert lassen | full: Im Sommer wollen wir unsere Wohnung renovieren lassen.
 Du musst die Bremsen an deinem Fahrrad [prüfen lassen]. | باید بدهی ترمزهای دوچرخه‌ات را بررسی کنند. | d: lassen prüfen, prüfen zu lassen, geprüft lassen
-Kann ich meinen Koffer hier [stehen lassen]? | می‌توانم چمدانم را این‌جا بگذارم؟ | d: lassen stehen, stehen zu lassen, gestanden lassen | ok: lassen
+Kann ich meinen Koffer hier [stehen lassen]? | می‌توانم چمدانم را این‌جا بگذارم؟ | d: lassen stehen, stehen zu lassen, gestanden lassen | ok: lassen | full: Kann ich hier meinen Koffer stehen lassen?
 Ich komme heute später, weil ich mein Auto [reparieren lasse]. | امروز دیرتر می‌آیم، چون ماشینم را می‌دهم تعمیر کنند. | d: lasse reparieren, reparieren lassen, repariert lasse | full: Weil ich mein Auto reparieren lasse, komme ich heute später.
 Sag mir bitte, wann du die Reifen [wechseln lässt]. | لطفاً به من بگو کی می‌دهی لاستیک‌ها را عوض کنند. | d: lässt wechseln, wechseln lassen, gewechselt lässt | full: Bitte sag mir, wann du die Reifen wechseln lässt.
 Ich habe den Bildschirm von meinem Handy [reparieren lassen]. | دادم صفحه‌ی گوشی‌ام را تعمیر کنند. | d: reparieren gelassen, repariert lassen, repariert gelassen
@@ -69,13 +69,13 @@ Mein Chef hat mich heute früher nach Hause [gehen lassen]. | رئیسم امر�
 Der Lehrer lässt uns in der Prüfung kein Wörterbuch [benutzen]. | معلم نمی‌گذارد در امتحان از فرهنگ لغت استفاده کنیم. | d: benutzt, zu benutzen, benutzte | full: In der Prüfung lässt uns der Lehrer kein Wörterbuch benutzen.
 Lass die Kinder noch ein bisschen draußen [spielen]! | بگذار بچه‌ها هنوز کمی بیرون بازی کنند! | d: spielt, zu spielen, gespielt
 Kannst du den Schlüssel bei der Nachbarin [lassen]? | می‌توانی کلید را پیش همسایه بگذاری؟ | d: gelassen, lässt, zu lassen
-Nächste Woche [lasse ich] die Reifen wechseln. | هفته‌ی بعد می‌دهم لاستیک‌ها را عوض کنند. | d: ich lasse, lasse mich, ich lassen | full: Ich lasse nächste Woche die Reifen wechseln.
-Es regnet. Lass uns ein Taxi [nehmen]! | باران می‌آید. بیا تاکسی بگیریم! | d: nehmt, zu nehmen, genommen | ok: rufen
+Nächste Woche [lasse ich] die Reifen wechseln. | هفته‌ی بعد می‌دهم لاستیک‌ها را عوض کنند. | d: ich lasse, lasse mich, ich lassen | full: Ich lasse nächste Woche die Reifen wechseln. ; Ich lasse die Reifen nächste Woche wechseln.
+Es regnet. Lass uns ein Taxi [nehmen]! | باران می‌آید. بیا تاکسی بگیریم! | d: nehmt, zu nehmen, genommen | ok: rufen, bestellen
 Meine Mutter [lässt] mich nicht allein mit dem Zug fahren. | مادرم نمی‌گذارد تنهایی با قطار بروم. | d: lasst, lassen, lässe | hint: (lassen)
 Hast du [dir] die Brille im Geschäft [machen lassen]? | عینکت را دادی در مغازه بسازند؟ | d: dich, du, dein / machen gelassen, gemacht lassen, gemacht gelassen
 Lassen Sie mich kurz [erklären], wie das funktioniert. | بگذارید کوتاه توضیح بدهم که این چطور کار می‌کند. | d: erklärt, zu erklären, erkläre
 Wenn meine Brille kaputt ist, [lasse] ich sie sofort [reparieren]. | وقتی عینکم خراب می‌شود، فوری می‌دهم تعمیرش کنند. | d: lässt, lasst, lassen / repariert, zu reparieren, reparierte | hint: (lassen) | full: Ich lasse meine Brille sofort reparieren, wenn sie kaputt ist.
-Keine Sorge, ich [lasse] dich heute Abend nicht allein. | نگران نباش، امشب تنهایت نمی‌گذارم. | d: lässt, lassen, lässe | hint: (lassen)
+Keine Sorge, ich [lasse] dich heute Abend nicht allein. | نگران نباش، امشب تنهایت نمی‌گذارم. | d: lässt, lassen, lässe | hint: (lassen) | full: Keine Sorge, heute Abend lasse ich dich nicht allein.
 Der Arzt hat [mich] lange warten lassen. | دکتر مدت زیادی منتظرم گذاشت. | d: mir, ich, mein
 transforms:
 Ich repariere mein Fahrrad. => Ich lasse mein Fahrrad reparieren. | بگو کس دیگری این کار را برایت می‌کند.
@@ -90,7 +90,7 @@ translations:
 ماشینم را می‌دهم تعمیر کنند. => Ich lasse mein Auto reparieren. ; Ich lasse meinen Wagen reparieren.
 در آرایشگاه موهایم را کوتاه کردم. => Ich habe mir beim Friseur die Haare schneiden lassen. ; Ich habe mir die Haare beim Friseur schneiden lassen. ; Beim Friseur habe ich mir die Haare schneiden lassen.
 بگذار کمکت کنم! => Lass mich dir helfen! ; Lass mich dir doch helfen!
-بیا برویم سینما! => Lass uns ins Kino gehen!
+بیا برویم سینما! => Lass uns ins Kino gehen! ; Gehen wir ins Kino!
 گوشی‌ام را در خانه گذاشتم. => Ich habe mein Handy zu Hause gelassen. ; Mein Handy habe ich zu Hause gelassen.
 باید ماشینم را بدهم تعمیر کنند. => Ich muss mein Auto reparieren lassen. ; Ich muss meinen Wagen reparieren lassen.
 پیتزا را سفارش می‌دهیم به خانه بیاورند. => Wir lassen uns die Pizza nach Hause liefern. ; Wir lassen die Pizza nach Hause liefern.
