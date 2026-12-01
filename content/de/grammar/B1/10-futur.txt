@@ -46,7 +46,7 @@ Ich bin sicher, dass du die Prüfung bestehen wirst. | مطمئنم که امت�
 Wie lange werden Sie in Wien bleiben? | چه مدت در وین خواهید ماند؟
 targets:
 Ich [werde] dich heute Abend anrufen, versprochen! | امشب به تو زنگ می‌زنم، قول می‌دهم! | d: wirst, wird, werdet | hint: (werden) | full: Heute Abend werde ich dich anrufen, versprochen!
-Morgen [wird] es im Norden stark regnen. | فردا در شمال باران شدیدی خواهد آمد. | d: werde, wirst, werdet | hint: (werden) | full: Es wird morgen im Norden stark regnen. ; Im Norden wird es morgen stark regnen.
+Morgen [wird] es im Norden stark regnen. | فردا در شمال باران شدیدی خواهد آمد. | d: werden, wirst, werdet | hint: (werden) | full: Es wird morgen im Norden stark regnen. ; Im Norden wird es morgen stark regnen.
 [Wirst] du am Samstag zu meiner Party kommen? | شنبه به مهمانی‌ام می‌آیی؟ | d: Wird, Werde, Werdet | hint: (werden)
 Wir [werden] im Sommer heiraten und eine große Hochzeit feiern. | ما تابستان ازدواج می‌کنیم و یک عروسی بزرگ می‌گیریم. | d: werdet, wird, wirst | full: Im Sommer werden wir heiraten und eine große Hochzeit feiern.
 In diesem Kurs [werdet] ihr viel über die deutsche Kultur lernen. | در این دوره چیزهای زیادی درباره فرهنگ آلمان یاد خواهید گرفت. | d: werden, wirst, wird | full: Ihr werdet in diesem Kurs viel über die deutsche Kultur lernen.
@@ -56,7 +56,7 @@ Der Arzt sagt, du wirst dich bald besser [fühlen]. | دکتر می‌گوید �
 Wir werden um fünf Uhr [aufstehen], um den ersten Zug zu nehmen. | ساعت پنج بیدار می‌شویم تا قطار اول را بگیریم. | d: stehen auf, aufgestanden, aufzustehen | hint: (aufstehen) | full: Um fünf Uhr werden wir aufstehen, um den ersten Zug zu nehmen. ; Um den ersten Zug zu nehmen, werden wir um fünf Uhr aufstehen.
 Ich glaube, dass es morgen [regnen wird]. | فکر می‌کنم فردا باران بیاید. | d: wird regnen, regnet wird, regnen werden
 Weißt du schon, wann du [zurückkommen wirst]? | می‌دانی کی برمی‌گردی؟ | d: wirst zurückkommen, zurückkommen wird, zurückkommst wirst
-Das neue Projekt [wird] bestimmt nicht einfach sein. | پروژه جدید حتماً آسان نخواهد بود. | d: werden, wirst, werde | hint: (werden)
+Das neue Projekt [wird] bestimmt nicht einfach sein. | پروژه جدید حتماً آسان نخواهد بود. | d: werden, wirst, werdet | hint: (werden)
 Ab nächster Woche [werde] ich mit dem Fahrrad zur Arbeit fahren. | از هفته بعد با دوچرخه سر کار خواهم رفت. | d: wirst, wird, werden | full: Ich werde ab nächster Woche mit dem Fahrrad zur Arbeit fahren.
 Du [wirst] sehen, das neue Restaurant ist wirklich gut. | خواهی دید، رستوران جدید واقعاً خوب است. | d: wird, werde, werdet | hint: (werden)
 Wann [werdet] ihr endlich euer Zimmer aufräumen? | بالاخره کی اتاقتان را مرتب می‌کنید؟ | d: werden, wirst, wird | hint: (werden)
@@ -64,7 +64,7 @@ Nach der Ausbildung [werde] ich in einer Bank arbeiten. | بعد از دوره �
 In zehn Jahren werden die Autos ganz anders [aussehen]. | ده سال دیگر ماشین‌ها شکل کاملاً دیگری خواهند داشت. | d: sehen aus, ausgesehen, auszusehen | hint: (aussehen) | full: Die Autos werden in zehn Jahren ganz anders aussehen.
 Ich verspreche dir, ich werde nächstes Mal pünktlich [sein]. | به تو قول می‌دهم دفعه بعد سر وقت باشم. | d: bin, gewesen, ist | hint: (sein) | full: Ich verspreche dir, nächstes Mal werde ich pünktlich sein.
 Wie lange [wirst] du in Wien bleiben? | چه مدت در وین می‌مانی؟ | d: wird, werde, werdet | hint: (werden)
-Der Zug [wird] etwa zehn Minuten später ankommen. | قطار حدود ده دقیقه دیرتر خواهد رسید. | d: werden, wirst, werde | hint: (werden)
+Der Zug [wird] etwa zehn Minuten später ankommen. | قطار حدود ده دقیقه دیرتر خواهد رسید. | d: werden, wirst, werdet | hint: (werden)
 Im Dezember wird meine Oma zu uns nach Hamburg [kommen]. | در دسامبر مادربزرگم پیش ما به هامبورگ می‌آید. | d: kommt, gekommen, kam | hint: (kommen) | full: Meine Oma wird im Dezember zu uns nach Hamburg kommen.
 Glaubst du, dass das Wetter am Wochenende schön [sein{sein} wird]? | فکر می‌کنی آخر هفته هوا خوب باشد؟ | d: wird sein, ist wird, sein werden
 Lena hat gesagt, dass sie heute nicht [kommen wird]. | لنا گفت که امروز نمی‌آید. | d: wird kommen, kommt wird, kommen werden
@@ -74,16 +74,16 @@ Nächsten Monat [werden] wir in eine neue Wohnung [umziehen]. | ماه بعد ب
 Ich hoffe, dass du in München schnell eine Wohnung [finden wirst]. | امیدوارم در مونیخ زود یک خانه پیدا کنی. | d: wirst finden, finden wird, findest wirst
 Was [werdet] ihr nach der Schule [machen]? | بعد از تمام شدن مدرسه چه کار خواهید کرد؟ | d: werden, wirst, wird / macht, gemacht, machtet
 Ich werde heute nicht lange [bleiben], ich bin sehr müde. | امروز زیاد نمی‌مانم، خیلی خسته‌ام. | d: bleibe, geblieben, blieb | hint: (bleiben)
-Unsere Mannschaft [wird] am Sonntag sicher [gewinnen]. | تیم ما یکشنبه حتماً می‌برد. | d: werden, wirst, werde / gewinnt, gewonnen, gewann | full: Am Sonntag wird unsere Mannschaft sicher gewinnen.
+Unsere Mannschaft [wird] am Sonntag sicher [gewinnen]. | تیم ما یکشنبه حتماً می‌برد. | d: werden, wirst, werdet / gewinnt, gewonnen, gewann | full: Am Sonntag wird unsere Mannschaft sicher gewinnen.
 Wenn du jetzt nicht gehst, [wirst] du den Bus [verpassen]. | اگر الان نروی، به اتوبوس نمی‌رسی. | d: wird, werde, werdet / verpasst, verpasstest, verpasste | full: Du wirst den Bus verpassen, wenn du jetzt nicht gehst.
 Glaubst du, dass Max die Stelle [bekommen wird]? | فکر می‌کنی ماکس این شغل را بگیرد؟ | d: wird bekommen, bekommt wird, bekommen werden
 Ich weiß noch nicht, ob ich nächstes Jahr in Deutschland [studieren werde]. | هنوز نمی‌دانم سال بعد در آلمان درس خواهم خواند یا نه. | d: werde studieren, studiere werde, studieren wird
-Wann [wird] das Paket [ankommen]? | بسته کی می‌رسد؟ | d: werden, wirst, werde / kommt an, angekommen, ankam
-Keine Angst, die Prüfung [wird] nicht so schwer [sein]. | نترس، امتحان آن‌قدر سخت نخواهد بود. | d: werden, wirst, werde / ist, war, gewesen
+Wann [wird] das Paket [ankommen]? | بسته کی می‌رسد؟ | d: werden, wirst, werdet / kommt an, angekommen, ankam
+Keine Angst, die Prüfung [wird] nicht so schwer [sein]. | نترس، امتحان آن‌قدر سخت نخواهد بود. | d: werden, wirst, werdet / ist, war, gewesen
 Heute Abend [werden] wir zu Hause [bleiben] und einen Film sehen. | امشب خانه می‌مانیم و یک فیلم می‌بینیم. | d: werdet, wird, wirst / bleibt, geblieben, blieben | full: Wir werden heute Abend zu Hause bleiben und einen Film sehen.
 Mein Chef hat gesagt, dass ich ab Mai mehr [verdienen werde]. | رئیسم گفت که از ماه مه بیشتر درمی‌آورم. | d: werde verdienen, verdiene werde, verdienen wird
-Was meinst du, [wird] es morgen [schneien]? | به نظرت فردا برف می‌آید؟ | d: werden, wirst, werde / schneit, geschneit, schneite
-Sie [werden] die Ergebnisse in zwei Wochen per E-Mail [bekommen]. | نتیجه‌ها را دو هفته دیگر با ایمیل دریافت خواهید کرد. | d: wird, werdet, wirst / bekommt, bekamen, bekommst | full: In zwei Wochen werden Sie die Ergebnisse per E-Mail bekommen.
+Was meinst du, [wird] es morgen [schneien]? | به نظرت فردا برف می‌آید؟ | d: werden, wirst, werdet / schneit, geschneit, schneite
+Sie [werden] die Ergebnisse in zwei Wochen per E-Mail [bekommen]. | نتیجه‌ها را دو هفته دیگر با ایمیل دریافت خواهید کرد. | d: werdet, wirst, wurdest / bekommt, bekamen, bekommst | full: In zwei Wochen werden Sie die Ergebnisse per E-Mail bekommen.
 Wir sollten jetzt gehen, weil der Film gleich [anfangen wird]. | بهتر است الان برویم، چون فیلم تا چند دقیقه دیگر شروع می‌شود. | d: wird anfangen, anfängt wird, anfangen werden
 transforms:
 Ich rufe dich morgen an. => Ich werde dich morgen anrufen. | جمله را با Futur I (werden + مصدر) بنویس.
