@@ -35,46 +35,46 @@ Die Reise dürfte etwa tausend Euro kosten. | این سفر احتمالاً ح�
 Der Zug müsste in fünf Minuten ankommen. | قطار قاعدتاً باید پنج دقیقه دیگر برسد.
 Vielleicht ist er krank. Er könnte auch beim Arzt sein. | شاید مریض است. شاید هم پیش دکتر باشد.
 targets:
-Max ist nicht im Büro, er [muss] krank sein. | ماکس در اداره نیست، باید مریض باشد. | d: musst, müsst, müssen | hint: (müssen)
+Max ist nicht im Büro, er [muss] krank sein. | ماکس در اداره نیست، باید مریض باشد. | d: musst, musstest, müssen | hint: (müssen)
 Im Büro brennt noch Licht, Lena [wird] wohl noch arbeiten. | در اداره هنوز چراغ روشن است، لنا لابد هنوز کار می‌کند. | d: werden, wirst, werdet | hint: (werden)
-Der Bus [müsste] gleich kommen, er ist normalerweise pünktlich. | اتوبوس قاعدتاً باید الان بیاید، معمولاً سر وقت است. | d: müssten, müsstest, müsst
-Das neue Handy [dürfte] ziemlich teuer sein. | گوشی جدید احتمالاً خیلی گران است. | d: dürften, dürftest, dürft
-Paul antwortet nicht, er [könnte] im Stau stehen. | پاول جواب نمی‌دهد، شاید در ترافیک گیر کرده باشد. | d: könnten, könntest, könnt
+Der Bus [müsste] gleich kommen, er ist normalerweise pünktlich. | اتوبوس قاعدتاً باید الان بیاید، معمولاً سر وقت است. | d: müssten, müsstest, müsstet
+Das neue Handy [dürfte] ziemlich teuer sein. | گوشی جدید احتمالاً خیلی گران است. | d: dürften, dürftest, dürftet
+Paul antwortet nicht, er [könnte] im Stau stehen. | پاول جواب نمی‌دهد، شاید در ترافیک گیر کرده باشد. | d: könnten, könntest, könntet
 Der Laden [wird] wohl schon geschlossen sein, es ist nach acht. | مغازه لابد دیگر بسته است، ساعت از هشت گذشته. | d: werden, wirst, werdet | hint: (werden)
 Sie ist seit Stunden unterwegs, sie müsste bald hier [sein]. | او ساعت‌هاست در راه است، قاعدتاً باید به‌زودی اینجا باشد. | d: ist, war, gewesen | hint: (sein)
 Hörst du die Musik? Die Nachbarn müssen gerade eine Party [feiern]. | صدای موسیقی را می‌شنوی؟ همسایه‌ها باید الان مهمانی داشته باشند. | d: feiert, gefeiert, feierten | hint: (feiern)
 Das kann nicht [stimmen], ich habe die Rechnung noch einmal kontrolliert. | این نمی‌تواند درست باشد، صورت‌حساب را یک بار دیگر چک کردم. | d: stimmt, gestimmt, stimmte | hint: (stimmen)
-Wo ist mein Schlüssel? Er [könnte] noch im Auto sein. | کلیدم کجاست؟ شاید هنوز توی ماشین باشد. | d: könnten, könntest, könnt
+Wo ist mein Schlüssel? Er [könnte] noch im Auto sein. | کلیدم کجاست؟ شاید هنوز توی ماشین باشد. | d: könnten, könntest, könntet
 Bei diesem Wetter [dürften] viele Leute im Park sein. | با این هوا احتمالاً آدم‌های زیادی در پارک هستند. | d: dürfte, dürftest, dürft | full: Viele Leute dürften bei diesem Wetter im Park sein.
-Ihr [müsst] nach der langen Reise sehr müde sein. | بعد از این سفر طولانی باید خیلی خسته باشید. | d: musst, müssen, müsste | full: Nach der langen Reise müsst ihr sehr müde sein.
+Ihr [müsst] nach der langen Reise sehr müde sein. | بعد از این سفر طولانی باید خیلی خسته باشید. | d: musst, müssen, müsste | ok: müsstet | full: Nach der langen Reise müsst ihr sehr müde sein.
 Du [wirst] wohl Hunger haben, oder? | لابد گرسنه‌ای، نه؟ | d: wird, werdet, werde | hint: (werden)
-Wem gehört die Jacke? Sie [könnte] Anna gehören. | این کاپشن مال کیست؟ شاید مال آنا باشد. | d: könntest, könnt, könntet
-Sara sagt, dass es heute Abend [regnen könnte]. | سارا می‌گوید شاید امشب باران بیاید. | d: könnte regnen, regnen könnten, regnen könntest
+Wem gehört die Jacke? Sie [könnte] Anna gehören. | این کاپشن مال کیست؟ شاید مال آنا باشد. | d: könntest, kannst, könntet
+Sara sagt, dass es heute Abend [regnen könnte]. | سارا می‌گوید شاید امشب باران بیاید. | d: könnte regnen, regnen könnten, regnen könntest | ok: regnen kann
 Wahrscheinlich [ist] er schon zu Hause. | احتمالاً او دیگر خانه است. | d: sein, wird, bist | hint: (sein) | full: Er ist wahrscheinlich schon zu Hause.
-Er hat den ganzen{ganz} Tag nichts gegessen, er [muss] großen Hunger haben. | او تمام روز چیزی نخورده، باید خیلی گرسنه باشد. | d: musst, müsst, müssen | hint: (müssen)
-Die Prüfung [dürfte] für dich kein Problem sein. | امتحان احتمالاً برای تو مشکلی نیست. | d: dürften, dürftest, dürft | full: Für dich dürfte die Prüfung kein Problem sein.
+Er hat den ganzen{ganz} Tag nichts gegessen, er [muss] großen Hunger haben. | او تمام روز چیزی نخورده، باید خیلی گرسنه باشد. | d: musst, musstest, müssen | hint: (müssen)
+Die Prüfung [dürfte] für dich kein Problem sein. | امتحان احتمالاً برای تو مشکلی نیست. | d: dürften, dürftest, dürftet | full: Für dich dürfte die Prüfung kein Problem sein.
 Hast du Lena gesehen? – Nein, aber sie [wird] wohl in der Bibliothek sein. | لنا را دیدی؟ – نه، ولی لابد در کتابخانه است. | d: wirst, werdet, wurdest | hint: (werden)
-Der Kuchen [müsste] in zehn Minuten fertig [sein]. | کیک قاعدتاً باید ده دقیقه دیگر آماده باشد. | d: müssten, müsstest, müsst / ist, war, gewesen | full: In zehn Minuten müsste der Kuchen fertig sein.
-Das [kann] nicht [sein], ich habe ihn gestern noch gesehen. | امکان ندارد، همین دیروز دیدمش. | d: könnt, kannst, können / ist, war, gewesen
-Du [könntest] Recht haben. | شاید حق با تو باشد. | d: könntet, könnten, könnte | hint: (können)
+Der Kuchen [müsste] in zehn Minuten fertig [sein]. | کیک قاعدتاً باید ده دقیقه دیگر آماده باشد. | d: müssten, müsstest, müsstet / ist, war, gewesen | full: In zehn Minuten müsste der Kuchen fertig sein.
+Das [kann] nicht [sein], ich habe ihn gestern noch gesehen. | امکان ندارد، همین دیروز دیدمش. | d: kannst, können, konnten / ist, war, gewesen
+Du [könntest] Recht haben, ich bin mir nicht sicher. | شاید حق با تو باشد، مطمئن نیستم. | d: könntet, könnten, könnte | hint: (können)
 Die Kinder [werden] wohl schon [schlafen]. | بچه‌ها لابد دیگر خواب‌اند. | d: wird, werdet, wirst / schläft, geschlafen, schliefen
-Max [dürfte] jetzt schon in Berlin [sein]. | ماکس احتمالاً الان دیگر در برلین است. | d: dürften, dürftest, dürft / ist, war, gewesen | full: Jetzt dürfte Max schon in Berlin sein.
-Wo ist Tim? – Keine Ahnung, er [könnte] beim Sport sein. | تیم کجاست؟ – نمی‌دانم، شاید سر ورزش باشد. | d: könnten, könntest, könnt
-Das Restaurant ist immer voll, das Essen [muss] sehr gut sein. | رستوران همیشه پر است، غذایش باید خیلی خوب باشد. | d: musst, müsst, müssen | hint: (müssen)
+Max [dürfte] jetzt schon in Berlin [sein]. | ماکس احتمالاً الان دیگر در برلین است. | d: dürften, dürftest, dürftet / ist, war, gewesen | full: Jetzt dürfte Max schon in Berlin sein.
+Wo ist Tim? – Keine Ahnung, er [könnte] beim Sport sein. | تیم کجاست؟ – نمی‌دانم، شاید سر ورزش باشد. | d: könnten, könntest, könntet
+Das Restaurant ist immer voll, das Essen [muss] sehr gut sein. | رستوران همیشه پر است، غذایش باید خیلی خوب باشد. | d: musst, musstest, müssen | hint: (müssen)
 Es ist schon zehn Uhr, die Geschäfte [müssten] jetzt offen sein. | ساعت ده است، مغازه‌ها قاعدتاً باید الان باز باشند. | d: müsste, müsstest, müsst
-Vermutlich [kommt] der Handwerker erst morgen. | احتمالاً استادکار تازه فردا می‌آید. | d: kommen, komme, kommst | full: Der Handwerker kommt vermutlich erst morgen.
-Anscheinend [hat] Max eine neue Freundin. | ظاهراً ماکس دوست‌دختر جدیدی دارد. | d: haben, habe, hast | full: Max hat anscheinend eine neue Freundin.
+Vermutlich [kommt] der Handwerker erst morgen. | احتمالاً استادکار تازه فردا می‌آید. | d: kommen, kommst, gekommen | full: Der Handwerker kommt vermutlich erst morgen.
+Anscheinend [hat] Max eine neue Freundin. | ظاهراً ماکس دوست‌دختر جدیدی دارد. | d: haben, hast, habt | full: Max hat anscheinend eine neue Freundin.
 Das Paket wird wohl erst morgen [ankommen]. | بسته لابد تازه فردا می‌رسد. | d: kommt an, angekommen, ankam | hint: (ankommen)
 Herr Müller dürfte das Problem schon [kennen]. | آقای مولر احتمالاً این مشکل را می‌شناسد. | d: kennt, gekannt, kannte | hint: (kennen)
 Es ist so ruhig. Die Kinder könnten im Garten [spielen]. | چقدر ساکت است. شاید بچه‌ها در باغچه بازی می‌کنند. | d: spielt, gespielt, spielten | hint: (spielen)
 Der Chef meint, dass das Projekt etwa zwei Monate [dauern dürfte]. | رئیس فکر می‌کند پروژه احتمالاً حدود دو ماه طول بکشد. | d: dürfte dauern, dauern dürften, dauern dürftest
 Niemand macht die Tür auf. Die Nachbarn [werden] wohl nicht zu Hause sein. | کسی در را باز نمی‌کند. همسایه‌ها لابد خانه نیستند. | d: wird, werdet, wirst | hint: (werden)
-Ich kann meine Brille nicht finden. Sie [muss] irgendwo hier sein. | عینکم را پیدا نمی‌کنم. باید همین‌جاها باشد. | d: musst, müsst, musstest | hint: (müssen)
-Wie alt ist der Lehrer? – Er [dürfte] etwa fünfzig sein. | معلم چند سالش است؟ – احتمالاً حدود پنجاه سال. | d: dürften, dürftest, dürft
-Es [könnte] heute Nachmittag regnen, nimm lieber eine Jacke mit. | شاید امروز بعدازظهر باران بیاید، بهتر است یک کاپشن با خودت ببری. | d: könnten, könntest, könnt | full: Heute Nachmittag könnte es regnen, nimm lieber eine Jacke mit.
+Ich kann meine Brille nicht finden. Sie [muss] irgendwo hier sein. | عینکم را پیدا نمی‌کنم. باید همین‌جاها باشد. | d: musst, müsstest, musstest | ok: müsste | hint: (müssen)
+Wie alt ist der Lehrer? – Er [dürfte] etwa fünfzig sein. | معلم چند سالش است؟ – احتمالاً حدود پنجاه سال. | d: dürften, dürftest, dürftet
+Es [könnte] heute Nachmittag regnen, nimm lieber eine Jacke mit. | شاید امروز بعدازظهر باران بیاید، بهتر است یک کاپشن با خودت ببری. | d: könnten, könntest, könntet | full: Heute Nachmittag könnte es regnen, nimm lieber eine Jacke mit.
 Seine Eltern [müssen] sehr stolz auf ihn [sein]. | پدر و مادرش باید خیلی به او افتخار کنند. | d: musst, muss, müsst / sind, waren, gewesen
 Mit dem Auto [dürften] wir in zwei Stunden in Köln sein. | با ماشین احتمالاً دو ساعت دیگر در کلن هستیم. | d: dürfte, dürftest, dürft | full: Wir dürften mit dem Auto in zwei Stunden in Köln sein. ; In zwei Stunden dürften wir mit dem Auto in Köln sein.
-Das [muss] ein Fehler sein, ich habe nichts bestellt. | این باید اشتباه باشد، من چیزی سفارش نداده‌ام. | d: musst, müssen, müsst | hint: (müssen)
+Das [muss] ein Fehler sein, ich habe nichts bestellt. | این باید اشتباه باشد، من چیزی سفارش نداده‌ام. | d: musst, müssen, musstest | hint: (müssen)
 transforms:
 Vielleicht ist er krank. => Er könnte krank sein. | با könnte بگو.
 Wahrscheinlich ist sie im Büro. => Sie wird wohl im Büro sein. | با «wird wohl» بگو.
