@@ -1,3 +1,4 @@
+import { timingTokens } from "./timing";
 import { appSettingDefaults } from "@/server/settings/app-catalog";
 import { checkQuestionSets } from "../text-check";
 import { describeProblem } from "../problems";
@@ -96,7 +97,7 @@ export function buildTexts(analyzer: Analyzer, files: { file: string; text: stri
       }
       out.exceptions.push(...formExceptions(analysis.tokens, (code) => analyzer.word(code)?.word.lemma));
       codes.push(...analysis.tokens.map((token) => token.code).filter((code): code is string => code !== null));
-      read.push({ line: item.line, text: analysis.text, tokens: analysis.tokens.map((token) => ({ surface: token.surface, code: token.code, inGap: false })) });
+      read.push({ line: item.line, text: analysis.text, tokens: timingTokens(analysis.text, analysis.tokens, false) });
       const tts = rest.find((cell) => cell.startsWith("tts:"));
       records.push({ speaker, text: analysis.text, tts_text: tts ? tts.slice(4).trim() : null, translation_fa: translation, tokens: tokensOf(analysis.tokens) });
     }

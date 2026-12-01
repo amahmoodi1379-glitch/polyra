@@ -1,3 +1,4 @@
+import { timingTokens } from "./timing";
 import { fold } from "@/engine/tokens";
 import { dialogueRecord, dialogueTurn } from "@/schemas/speaking";
 import { describeProblem, zodProblems } from "../problems";
@@ -61,7 +62,7 @@ export function buildDialogues(analyzer: Analyzer, files: { file: string; text: 
       out.exceptions.push(...formExceptions(analysis.tokens, (code) => analyzer.word(code)?.word.lemma));
       codes.push(...analysis.tokens.map((token) => token.code).filter((code): code is string => code !== null));
       // A wrong choice may be wrong on purpose: only the lines a learner takes as a model count.
-      if (!wrong) read.push({ line, text: analysis.text, tokens: analysis.tokens.map((token) => ({ surface: token.surface, code: token.code, inGap: false })) });
+      if (!wrong) read.push({ line, text: analysis.text, tokens: timingTokens(analysis.text, analysis.tokens, false) });
       const tts = rest.find((cell) => cell.startsWith("tts:"));
       return { ...(speaker === undefined ? {} : { speaker }), text: analysis.text, tts_text: tts ? tts.slice(4).trim() : null, translation_fa: translation, tokens: tokensOf(analysis.tokens) };
     };

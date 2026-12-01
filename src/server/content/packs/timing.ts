@@ -15,7 +15,17 @@
 import type { LanguageCode } from "../languages";
 import type { PackWord } from "./words";
 
-export type TimingToken = { surface: string; code: string | null; inGap: boolean };
+/** `stop`: a full stop, comma or other clause mark stands between this token and the one before it. */
+export type TimingToken = { surface: string; code: string | null; inGap: boolean; stop?: boolean };
+
+/** The timing tokens of an analysed line, with the clause marks between them. */
+export const timingTokens = (text: string, tokens: { surface: string; code: string | null; start: number; end: number; inGap: number | null }[], withGaps: boolean): TimingToken[] =>
+  tokens.map((token, index) => ({
+    surface: token.surface,
+    code: token.code,
+    inGap: withGaps && token.inGap !== null,
+    stop: index > 0 && /[.,;:!?…–—]/u.test(text.slice(tokens[index - 1].end, token.start)),
+  }));
 export type TimingLine = { file: string; line: number; target: PackWord; text: string; tokens: TimingToken[] };
 export type TimingUnit = { unit_code: string; level: string; order: number };
 export type TimingNote = { file: string; line: number; word: string; wordIndex: number; unit: string; arrives: number; text: string };
@@ -89,10 +99,10 @@ const zuInfinitive = (tokens: TimingToken[], index: number, context: TimingConte
   (isVerb(tokens[index], context) && /.zu./u.test(lower(tokens[index])) && lower(tokens[index]).replace("zu", "") === tokens[index].code?.toLowerCase());
 /** A later token in the sentence that matches. */
 const later = (tokens: TimingToken[], index: number, test: (at: number) => boolean) => tokens.some((_, at) => at > index && test(at));
-/** A later token of the same clause that matches: the search stops at a conjunction (und, weil, dass …). */
+/** A later token of the same clause that matches: the search stops at a conjunction (und, weil, dass …) or a comma or full stop. */
 const laterInClause = (tokens: TimingToken[], index: number, context: TimingContext, test: (at: number) => boolean) => {
   for (let at = index + 1; at < tokens.length; at++) {
-    if (posOf(tokens[at], context) === "conj" || /^(und|aber|oder|denn|sondern)$/u.test(lower(tokens[at]))) return false;
+    if (tokens[at].stop || posOf(tokens[at], context) === "conj" || /^(und|aber|oder|denn|sondern)$/u.test(lower(tokens[at]))) return false;
     if (test(at)) return true;
   }
   return false;
@@ -100,7 +110,7 @@ const laterInClause = (tokens: TimingToken[], index: number, context: TimingCont
 /** A relative pronoun: der/die/das … after a noun (or after a preposition after a noun) and not before a noun or adjective of its own. */
 const relativeAfter = (tokens: TimingToken[], index: number, context: TimingContext, forms: string[]) => {
   // A capital opens a sentence (Den trinke ich gern): a demonstrative, as is «das ist» after a comma.
-  if (!forms.includes(tokens[index].surface) || tokens[index].inGap) return false;
+  if (!tokens[index] || !forms.includes(tokens[index].surface) || tokens[index].inGap) return false;
   if (tokens[index].surface === "das" && tokens[index + 1]?.code === "sein") return false;
   const next = posOf(tokens[index + 1], context);
   if (next === "noun" || next === "adj" || next === "num" || /^\p{Lu}/u.test(tokens[index + 1]?.surface ?? "")) return false;

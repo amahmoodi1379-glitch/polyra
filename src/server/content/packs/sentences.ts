@@ -2,7 +2,7 @@ import { fold, plausibleForm } from "@/engine/tokens";
 import type { Analyzer, MappedToken, Token } from "./analyze";
 import { autoDistractors, fitsAfter, neverOption } from "./distractors";
 import type { PackWord } from "./words";
-import type { TimingLine } from "./timing";
+import { timingTokens, type TimingLine } from "./timing";
 
 /**
  * A word's fill-the-gap sentences (P-S, PRD §5.5 and §14.4), written in a short form:
@@ -191,7 +191,7 @@ export function buildSentences(analyzer: Analyzer, files: { file: string; text: 
         out.errors.push({ ...at, text: `the wrong option «${sameMeaning.join("», «")}» means what «${target_.word.lemma}» means, so the import refuses it: write ${given.length ? "another" : "d: with three other wrong options"}` });
         continue;
       }
-      out.lines.push({ ...at, target, text: analysis.text, tokens: analysis.tokens.map((token) => ({ surface: token.surface, code: token.code, inGap: token.inGap !== null })) });
+      out.lines.push({ ...at, target, text: analysis.text, tokens: timingTokens(analysis.text, analysis.tokens, true) });
       const markedText = `${analysis.text.slice(0, gap.start)}{{${surface}}}${analysis.text.slice(gap.end)}`;
       const targetRecord = { type: "word" as const, target: target.word.code, marked_text: markedText, blanks: 1 as const, accepted: [surface, ...list(cell(more, "ok"))], distractors, hint, accepted_full: null };
       const existing = byText.get(analysis.text);

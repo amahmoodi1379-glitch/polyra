@@ -91,15 +91,13 @@ Sie können den Termin absagen, [indem] Sie uns eine E-Mail schreiben. | می‌
 Mein Bruder hält sich fit, [indem] er jeden Morgen joggt. | برادرم با دویدن هر روز صبح، خودش را سرحال نگه می‌دارد. | d: obwohl, ob, bis
 Wir helfen der Umwelt, [indem] wir den Müll trennen. | ما با جدا کردن زباله‌ها به محیط زیست کمک می‌کنیم. | d: obwohl, ob, bis
 Lena hat Deutsch gelernt, [indem] sie jeden Tag deutsche Filme gesehen hat. | لنا با تماشای هر روزه‌ی فیلم‌های آلمانی، آلمانی یاد گرفت. | d: obwohl, ob, bis
-// # je
-// je needs desto in every sentence, and desto (card 15) comes after je (card 14), so the checker refuses these
-// sentences («desto is taught after je»). They are ready: remove the «// » once desto counts as known for je.
-// [Je] mehr ich lese, desto besser verstehe ich die Grammatik. | هر چه بیشتر می‌خوانم، دستور زبان را بهتر می‌فهمم. | d: Desto, Wie, So
-// [Je] länger wir warten, desto teurer werden die Flüge. | هر چه بیشتر صبر کنیم، پروازها گران‌تر می‌شوند. | d: Desto, Wie, So
-// [Je] älter mein Opa wird, desto weniger schläft er. | پدربزرگم هر چه پیرتر می‌شود، کمتر می‌خوابد. | d: Desto, Wie, So
-// Wann sollen wir losgehen? – [Je] früher{früh}, desto besser! | کی راه بیفتیم؟ – هر چه زودتر، بهتر! | d: Desto, Wie, So
-// [Je] mehr Sport ich mache, desto besser schlafe ich. | هر چه بیشتر ورزش می‌کنم، بهتر می‌خوابم. | d: Desto, Wie, So
-// [Je] näher die Wohnung am Zentrum liegt, desto höher ist die Miete. | آپارتمان هر چه به مرکز شهر نزدیک‌تر باشد، اجاره‌اش بالاتر است. | d: Desto, Wie, So
+# je
+[Je] mehr ich lese, desto besser verstehe ich die Grammatik. | هر چه بیشتر می‌خوانم، دستور زبان را بهتر می‌فهمم. | d: Desto, Wie, So
+[Je] länger wir warten, desto teurer werden die Flüge. | هر چه بیشتر صبر کنیم، پروازها گران‌تر می‌شوند. | d: Desto, Wie, So
+[Je] älter mein Opa wird, desto weniger schläft er. | پدربزرگم هر چه پیرتر می‌شود، کمتر می‌خوابد. | d: Desto, Wie, So
+Wann sollen wir morgen fahren? – [Je] früher{früh}, desto besser! | فردا کی راه بیفتیم؟ – هر چه زودتر، بهتر! | d: Desto, Wie, So
+[Je] mehr Sport ich mache, desto besser schlafe ich. | هر چه بیشتر ورزش می‌کنم، بهتر می‌خوابم. | d: Desto, Wie, So
+[Je] näher die Wohnung am Zentrum liegt, desto höher ist die Miete. | آپارتمان هر چه به مرکز شهر نزدیک‌تر باشد، اجاره‌اش بالاتر است. | d: Desto, Wie, So
 # desto
 Je länger ich in Deutschland wohne, [desto] besser gefällt es mir hier. | هر چه بیشتر در آلمان زندگی می‌کنم، بیشتر از این‌جا خوشم می‌آید. | ok: umso | d: so, dann, als
 Je früher{früh} wir abfahren, [desto] weniger Stau gibt es. | هر چه زودتر راه بیفتیم، ترافیک کمتری هست. | ok: umso | d: so, dann, als

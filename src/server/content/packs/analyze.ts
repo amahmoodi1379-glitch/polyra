@@ -20,6 +20,8 @@ export type Parsed = { text: string; gaps: Gap[]; marks: { start: number; end: n
 export type Analysis = { text: string; tokens: MappedToken[]; gaps: Gap[]; errors: string[]; notes: string[] };
 
 const APOSTROPHE = /['’]/u;
+/** Cards a sentence of either may use before the other is taught, because one never comes without the other. */
+const TAUGHT_TOGETHER: Record<string, string[][]> = { de: [["je", "desto"]] };
 const PERSIAN_DIGITS = "۰۱۲۳۴۵۶۷۸۹";
 const persianNumber = (text: string) => text.replace(/\d/g, (digit) => PERSIAN_DIGITS[Number(digit)]);
 
@@ -396,6 +398,8 @@ export class Analyzer {
   knownBefore(item: PackWord, scope: Scope): boolean {
     const target = scope.target;
     if (!target || item === target || item.word.no_card) return true;
+    // Two cards that only ever come together (je … desto) count as known for each other's sentences.
+    if ((TAUGHT_TOGETHER[this.language] ?? []).some((group) => group.includes(target.word.code) && group.includes(item.word.code))) return true;
     if (scope.firstWords?.has(target) && scope.firstWords.has(item)) return true;
     return orderKey(item) < orderKey(target);
   }
