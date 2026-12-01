@@ -44,29 +44,29 @@ Die Kinder [wurden] von ihrer{ihr-det} Oma vom Kindergarten abgeholt. | مادر
 Gestern [wurde] im Büro Lenas Geburtstag gefeiert. | دیروز در اداره تولد لنا را جشن گرفتند. | d: wurden, wurdest, wurdet | hint: (werden) | full: Lenas Geburtstag wurde gestern im Büro gefeiert. ; Im Büro wurde gestern Lenas Geburtstag gefeiert.
 Das Auto wurde in der Werkstatt schnell [repariert]. | ماشین در تعمیرگاه زود تعمیر شد. | d: reparierte, reparieren, gerepariert | hint: (reparieren)
 Der Brief wurde auf Deutsch [geschrieben]. | نامه به آلمانی نوشته شد. | d: geschreibt, schrieb, schreiben | hint: (schreiben)
-Die Fenster wurden gestern [geputzt]. | پنجره‌ها دیروز تمیز شدند. | d: putzten, putzen, putzt | hint: (putzen)
+Die Fenster wurden gestern von einer Firma [geputzt]. | پنجره‌ها دیروز توسط یک شرکت تمیز شدند. | d: putzten, putzen, putzt | hint: (putzen) | full: Gestern wurden die Fenster von einer Firma geputzt.
 Das Fahrrad wurde vor der Bibliothek [gefunden]. | دوچرخه جلوی کتابخانه پیدا شد. | d: gefindet, fand, finden | hint: (finden)
 Das Essen wurde von [meinem] Vater gekocht. | غذا را پدرم پخت. | d: meinen, mein, meines
-Die Patientin wurde [vom] Notarzt sofort ins Krankenhaus gebracht. | پزشک اورژانس بیمار را فوراً به بیمارستان برد. | d: von den, von der, von das
+Die Patientin wurde [vom] Notarzt sofort ins Krankenhaus gebracht. | پزشک اورژانس بیمار را فوراً به بیمارستان برد. | d: von den, von der, von das | ok: von dem
 Die Heizung ist endlich repariert [worden]. | شوفاژ بالاخره تعمیر شده است. | d: geworden, wurde, werden
 Der Termin [ist] leider abgesagt worden. | متأسفانه قرار لغو شده است. | d: hat, wird, wurde | hint: (sein)
 Bist du schon zur Party eingeladen [worden]? | به مهمانی دعوت شده‌ای؟ | d: geworden, wurde, werden
 [Sind] die Gäste schon informiert worden? | به مهمان‌ها خبر داده‌اند؟ | d: Haben, Werden, Wurden | hint: (sein)
-Das Museum [wurde] 1990 [renoviert]. | موزه سال ۱۹۹۰ نوسازی شد. | d: wurden, wurdest, wurdet / renovierte, renovieren, gerenoviert | full: 1990 wurde das Museum renoviert.
+Das alte Museum [wurde] im Jahr 1990 [renoviert]. | موزه قدیمی سال ۱۹۹۰ نوسازی شد. | d: wurden, wurdest, wurdet / renovierte, renovieren, gerenoviert | full: Im Jahr 1990 wurde das alte Museum renoviert.
 Die Gäste [wurden] am Flughafen von einem Fahrer [abgeholt]. | یک راننده مهمان‌ها را از فرودگاه آورد. | d: wurde, wurdet, wurdest / holten ab, abholen, abholte | full: Am Flughafen wurden die Gäste von einem Fahrer abgeholt.
 Wann [ist] die Rechnung [bezahlt worden]? | صورت‌حساب کی پرداخت شده است؟ | d: hat, wird, wurde / bezahlt geworden, bezahlt wurde, worden bezahlt
 Mein Opa [wurde] letzte Woche am Knie [operiert]. | پدربزرگم هفته پیش از ناحیه زانو عمل شد. | d: wurden, wurdest, wurdet / operierte, operieren, geoperiert | full: Letzte Woche wurde mein Opa am Knie operiert.
 Früher [wurden] Briefe mit der Hand geschrieben. | قبلاً نامه‌ها با دست نوشته می‌شدند. | d: wurde, wurdet, wurdest | hint: (werden) | full: Briefe wurden früher mit der Hand geschrieben.
 Das Spiel [wurde] wegen Regen abgesagt. | بازی به خاطر باران لغو شد. | d: wurden, wurdest, wurdet | hint: (werden)
 Die Polizei hat gesagt, dass das Auto im Wald gefunden [wurde]. | پلیس گفت که ماشین در جنگل پیدا شد. | d: wurden, wurdest, worden
-Ich habe gehört, dass die Fabrik [geschlossen worden ist]. | شنیده‌ام که کارخانه تعطیل شده است. | d: ist geschlossen worden, geschlossen geworden ist, geschlossen worden hat
+Ich habe gehört, dass die Fabrik [geschlossen worden ist]. | شنیده‌ام که کارخانه تعطیل شده است. | d: ist geschlossen worden, geschlossen geworden ist, geschlossen worden hat | ok: geschlossen wurde
 Die ersten Fotos [wurden] vor fast 200 Jahren gemacht. | اولین عکس‌ها تقریباً ۲۰۰ سال پیش گرفته شدند. | d: wurde, wurdet, wurdest | hint: (werden) | full: Vor fast 200 Jahren wurden die ersten Fotos gemacht.
 Die Zimmer [wurden] jeden Tag sauber gemacht. | اتاق‌ها هر روز تمیز می‌شدند. | d: wurde, wurdest, wurdet | hint: (werden) | full: Jeden Tag wurden die Zimmer sauber gemacht.
 Die Schüler [wurden] vom Lehrer für ihre{ihr-det} gute Arbeit gelobt. | معلم از شاگردها برای کار خوبشان تعریف کرد. | d: wurde, wurdest, wurdet | hint: (werden)
 Das Paket wurde gestern an die falsche Adresse [geliefert]. | بسته دیروز به آدرس اشتباه تحویل داده شد. | d: lieferte, liefern, gelieft | hint: (liefern) | full: Gestern wurde das Paket an die falsche Adresse geliefert.
 Dieses Buch wurde in viele Sprachen [übersetzt]. | این کتاب به زبان‌های زیادی ترجمه شد. | d: geübersetzt, übersetzte, übersetzen | hint: (übersetzen)
 Die Wohnung wurde letzten Monat [verkauft]. | آپارتمان ماه پیش فروخته شد. | d: verkaufte, verkaufen, geverkauft | hint: (verkaufen) | full: Letzten Monat wurde die Wohnung verkauft.
-Wir wurden zum Essen [eingeladen]. | ما به غذا دعوت شدیم. | d: eingeladet, luden ein, einladen | hint: (einladen)
+Wir wurden von unseren Nachbarn zum Essen [eingeladen]. | ما از طرف همسایه‌هایمان به غذا دعوت شدیم. | d: eingeladet, luden ein, einladen | hint: (einladen) | full: Von unseren Nachbarn wurden wir zum Essen eingeladen.
 Der Kuchen wurde von [den] Kindern gebacken. | کیک را بچه‌ها پختند. | d: die, der, dem
 Die neue Brücke [ist] letztes Jahr gebaut worden. | پل جدید پارسال ساخته شده است. | d: hat, wird, wurde | hint: (sein) | full: Letztes Jahr ist die neue Brücke gebaut worden.
 Das Auto [wurde] von Max repariert, nicht von der Werkstatt. | ماشین را ماکس تعمیر کرد، نه تعمیرگاه. | d: hat, hatte, wurden | hint: (werden)
@@ -74,7 +74,7 @@ Ich [wurde] 1995 in Teheran geboren. | من سال ۱۹۹۵ در تهران به
 Die Teilnehmer [wurden] über die neuen Regeln informiert. | به شرکت‌کننده‌ها درباره قانون‌های جدید اطلاع داده شد. | d: wurde, wurdest, wurdet | hint: (werden)
 Der Flug [wurde] auf morgen verschoben. | پرواز به فردا موکول شد. | d: wurden, wurdest, wurdet | hint: (werden)
 Ist das Paket schon [abgeholt] [worden]? | بسته را تحویل گرفته‌اند؟ | d: abholt, abholen, holt ab / geworden, wurde, werden
-Weißt du, wann das Schloss [gebaut wurde]? | می‌دانی این قصر کی ساخته شد؟ | d: wurde gebaut, gebaut wurden, gebaut worden
+Weißt du, wann das Schloss [gebaut wurde]? | می‌دانی این قصر کی ساخته شد؟ | d: wurde gebaut, gebaut wurden, gebaut worden | ok: gebaut worden ist
 Ich war traurig, weil mein Antrag abgelehnt [wurde]. | ناراحت بودم، چون درخواستم رد شد. | d: wurden, worden, wurdest | full: Weil mein Antrag abgelehnt wurde, war ich traurig.
 transforms:
 Man baute das Haus 1950. => Das Haus wurde 1950 gebaut. ; 1950 wurde das Haus gebaut. | جمله را مجهول کن (Präteritum).
@@ -89,7 +89,7 @@ translations:
 دوچرخه‌ام دزدیده شد. => Mein Fahrrad wurde gestohlen. ; Mein Fahrrad ist gestohlen worden.
 این خانه سال ۱۹۵۰ ساخته شد. => Dieses Haus wurde 1950 gebaut. ; Das Haus wurde 1950 gebaut. ; Dieses Haus ist 1950 gebaut worden. ; Das Haus ist 1950 gebaut worden.
 ما به عروسی دعوت شدیم. => Wir wurden zur Hochzeit eingeladen. ; Wir sind zur Hochzeit eingeladen worden.
-ماشین تعمیر شده است. => Das Auto ist repariert worden. ; Das Auto wurde repariert.
+ماشین تعمیر شده است. => Das Auto ist repariert worden. ; Das Auto wurde repariert. ; Das Auto ist repariert.
 نامه‌ها دیروز فرستاده شدند. => Die Briefe wurden gestern geschickt. ; Die Briefe sind gestern geschickt worden. ; Gestern wurden die Briefe geschickt. ; Gestern sind die Briefe geschickt worden.
 من در تهران به دنیا آمدم. => Ich wurde in Teheran geboren. ; Ich bin in Teheran geboren.
 کیک را بچه‌ها پختند. (با مجهول) => Der Kuchen wurde von den Kindern gebacken. ; Der Kuchen ist von den Kindern gebacken worden.
