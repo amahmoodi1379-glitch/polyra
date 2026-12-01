@@ -1,0 +1,100 @@
+code: de-b1-temporale-nebensaetze
+title: während، seit، bis، sobald، solange: Sobald ich zu Hause bin, rufe ich dich an.
+scope: جمله پیرو زمانی با während (در حالی که، هم‌زمان)، seit و seitdem (از وقتی که، با زمان حال برای چیزی که هنوز ادامه دارد)، bis (تا وقتی که)، sobald (به محض اینکه) و solange (تا وقتی که، در تمام مدتی که)؛ فعل در آخر، جمله پیرو اول یا دوم، فرق bis و seit حرف ربط با bis و seit حرف اضافه (bis Montag، seit zwei Jahren)، و سه معنی «تا»ی فارسی (bis، damit یا um … zu، sobald). als و wenn در A2 آمدند، nachdem و bevor در واحد قبل، و während با اسم (حرف اضافه Genitiv) در واحد ۲۱ می‌آید.
+can_do: حالا می‌توانی بگویی دو کار با هم انجام می‌شوند، کاری از کی ادامه دارد، تا کی صبر می‌کنی و به محض چه کاری چیزی را انجام می‌دهی: Während ich koche, höre ich Radio. Seit ich hier wohne, fahre ich Rad. Sobald ich zu Hause bin, rufe ich dich an.
+rule: während، seit/seitdem، bis، sobald و solange جمله پیرو می‌سازند و فعل صرف‌شده آخر جمله می‌رود: …, bis der Regen aufhört؛ کاری که از گذشته شروع شده و هنوز ادامه دارد با seit در زمان حال می‌آید: Seit ich hier wohne, fahre ich Rad.
+mistake: «تا»ی فارسی هم یعنی «تا وقتی که» و هم «برای اینکه»، برای همین فارسی‌زبان‌ها bis را برای هدف می‌گذارند: «Ich spare, bis ich ein Auto kaufe» یعنی «پس‌انداز می‌کنم تا روزی که ماشین بخرم»، نه «برای اینکه»؛ برای هدف درست: Ich spare, damit ich ein Auto kaufen kann. با seit هم مثل فارسی («از وقتی اینجا آمده‌ام …») Perfekt می‌گذارند: «Seit ich hier wohne, habe ich Rad gefahren» غلط است؛ درست: Seit ich hier wohne, fahre ich Rad.
+lesson:
+این واحد پنج حرف ربط زمانی تازه دارد. همه جمله پیرو می‌سازند و فعل صرف‌شده به آخر جمله می‌رود، درست مثل weil و wenn: …, während ich koche. …, bis der Regen aufhört.
+
+während یعنی «در حالی که، وقتی که» و برای دو کار هم‌زمان است: Während ich koche, höre ich Radio.
+
+seit و seitdem هر دو یعنی «از وقتی که» و فرقی ندارند. کاری که در گذشته شروع شده و هنوز ادامه دارد در آلمانی زمان حال می‌گیرد: Seit ich in Hamburg wohne, fahre ich jeden Tag Rad. فارسی اینجا ماضی نقلی می‌گوید («از وقتی به هامبورگ آمده‌ام …»)، ولی آلمانی زمان حال.
+
+bis یعنی «تا (وقتی که)»: Ich warte, bis du kommst. فارسی گاهی بعد از «تا» فعل منفی می‌آورد («تا نیاید، نمی‌رویم»)؛ آلمانی بعد از bis هیچ‌وقت nicht نمی‌گذارد: Wir warten, bis er kommt.
+
+sobald یعنی «به محض اینکه»: Sobald ich zu Hause bin, rufe ich dich an. برای کاری که باید اول تمام شود، Perfekt هم می‌آید: Sobald ich die E-Mail geschrieben habe, schicke ich sie dir.
+
+solange یعنی «تا وقتی که، مادامی که»، یعنی در تمام مدتی که چیزی ادامه دارد: Solange du Fieber hast, musst du im Bett bleiben.
+
+«تا»ی فارسی سه معنی دارد و آلمانی برای هر کدام کلمه جدا دارد: «صبر کن تا بیایم» ← bis؛ «پس‌انداز می‌کنم تا ماشین بخرم» ← damit یا um … zu؛ «تا رسیدم، زنگ زدم» ← sobald یا als.
+
+جمله پیرو اول یا دوم می‌آید؛ اگر اول بیاید، جمله اصلی با فعل شروع می‌شود: Sobald ich zu Hause bin, rufe ich dich an.
+
+bis و seit حرف اضافه هم هستند: با یک اسم حرف اضافه‌اند (bis Montag، seit zwei Jahren) و با یک جمله حرف ربط (bis du kommst، seit ich hier wohne).
+table:
+حرف ربط | معنی | مثال
+während | در حالی که (هم‌زمان) | Während ich koche, höre ich Radio.
+seit، seitdem | از وقتی که | Seit ich hier wohne, fahre ich Rad.
+bis | تا (وقتی که) | Ich warte, bis du kommst.
+sobald | به محض اینکه | Sobald ich zu Hause bin, rufe ich an.
+solange | تا وقتی که، مادامی که | Solange es regnet, bleiben wir hier.
+sets:
+«تا» یعنی bis: bis ich komme, bis es dunkel wird, bis der Regen aufhört
+«تا» یعنی damit یا um … zu: damit ich reisen kann, um ein Auto zu kaufen
+«تا» یعنی sobald: sobald ich ankomme, sobald ich zu Hause bin
+examples:
+Während ich koche, höre ich gern Radio. | وقتی آشپزی می‌کنم، دوست دارم رادیو گوش کنم.
+Seit ich in Deutschland bin, lerne ich jeden Tag neue Wörter. | از وقتی در آلمان هستم، هر روز کلمه‌های تازه یاد می‌گیرم.
+Bitte{bitte} warte, bis{bis-conj} ich zurückkomme. | لطفاً صبر کن تا برگردم.
+Sobald ich die Ergebnisse habe, schreibe ich Ihnen. | به محض اینکه نتیجه‌ها به دستم برسد، برایتان می‌نویسم.
+Solange es regnet, bleiben wir zu Hause. | تا وقتی باران می‌آید، در خانه می‌مانیم.
+targets:
+[Während] ich dusche, singe ich immer laut. | وقتی دوش می‌گیرم، همیشه بلند آواز می‌خوانم. | d: Gleichzeitig, Inzwischen, Beim | full: Ich singe immer laut, während ich dusche.
+Wir haben eine Stunde gewartet, [während] Max telefoniert hat. | ما یک ساعت منتظر ماندیم، در حالی که ماکس تلفنی حرف می‌زد. | d: gleichzeitig, inzwischen, beim | full: Während Max telefoniert hat, haben wir eine Stunde gewartet.
+[Seitdem] ich in Hamburg wohne, fahre ich jeden Tag Fahrrad. | از وقتی در هامبورگ زندگی می‌کنم، هر روز دوچرخه‌سواری می‌کنم. | d: Ab, Von, Damals | ok: Seit | full: Ich fahre jeden Tag Fahrrad, seitdem ich in Hamburg wohne.
+Ich warte hier, [bis]{bis-conj} du zurückkommst. | اینجا منتظر می‌مانم تا برگردی. | d: um, dann, zuerst | full: Bis du zurückkommst, warte ich hier.
+[Sobald] ich zu Hause bin, rufe ich dich an. | به محض اینکه به خانه رسیدم، به تو زنگ می‌زنم. | d: Sofort, Bald, Gleich | full: Ich rufe dich an, sobald ich zu Hause bin.
+[Solange] du Fieber hast, musst du im Bett bleiben. | تا وقتی تب داری، باید در رختخواب بمانی. | d: Lange, Wie lange, Bald | full: Du musst im Bett bleiben, solange du Fieber hast.
+Wir bleiben im Café, bis{bis-conj} der Regen [aufhört]. | در کافه می‌مانیم تا باران بند بیاید. | d: hört auf, aufhören, aufgehört | hint: (aufhören) | full: Bis der Regen aufhört, bleiben wir im Café.
+Während die Kinder schlafen, [räume ich] schnell die Küche auf. | در حالی که بچه‌ها خواب‌اند، سریع آشپزخانه را مرتب می‌کنم. | d: ich räume, räumen ich, ich aufräume | full: Ich räume schnell die Küche auf, während die Kinder schlafen.
+Sobald du [ankommst], schreib mir bitte{bitte} eine Nachricht. | به محض اینکه رسیدی، لطفاً برایم پیام بفرست. | d: kommst an, ankommen, angekommen | hint: (ankommen) | full: Schreib mir bitte eine Nachricht, sobald du ankommst. ; Bitte schreib mir eine Nachricht, sobald du ankommst.
+Solange es [regnet], spielen die Kinder drinnen. | تا وقتی باران می‌آید، بچه‌ها داخل خانه بازی می‌کنند. | d: regnet es, regnen, geregnet | full: Die Kinder spielen drinnen, solange es regnet.
+Seit ich jeden Morgen [schwimme], fühle ich mich viel besser. | از وقتی هر روز صبح شنا می‌کنم، حالم خیلی بهتر است. | d: schwimme ich, schwimmen, geschwommen | full: Ich fühle mich viel besser, seit ich jeden Morgen schwimme.
+[Seitdem] Anna in Köln [arbeitet], sehen wir uns nur noch selten. | از وقتی آنا در کلن کار می‌کند، فقط گاهی همدیگر را می‌بینیم. | d: Ab, Von, Damals / arbeiten, gearbeitet, arbeitete | ok: Seit | full: Wir sehen uns nur noch selten, seitdem Anna in Köln arbeitet.
+Ich lese ein Buch, [während] mein Mann [kocht]. | من کتاب می‌خوانم، در حالی که شوهرم آشپزی می‌کند. | d: gleichzeitig, inzwischen, beim / kochen, gekocht, kochst | full: Während mein Mann kocht, lese ich ein Buch.
+[Bis]{bis-conj} der Bus kommt, dauert es noch zehn Minuten. | تا اتوبوس بیاید، ده دقیقه دیگر طول می‌کشد. | d: Um, Dann, Zuerst | full: Es dauert noch zehn Minuten, bis der Bus kommt.
+[Sobald] ich eine Stelle [finde], miete ich eine eigene Wohnung. | به محض اینکه کار پیدا کنم، یک آپارتمان برای خودم اجاره می‌کنم. | d: Sofort, Bald, Gleich / finde ich, finden, gefunden | full: Ich miete eine eigene Wohnung, sobald ich eine Stelle finde.
+Solange ich [lebe], werde ich diesen Tag nicht vergessen. | تا زنده‌ام، این روز را فراموش نخواهم کرد. | d: lebe ich, leben, gelebt | full: Ich werde diesen Tag nicht vergessen, solange ich lebe.
+Wie lange dauert es noch, [bis]{bis-conj} wir da sind? | چقدر دیگر طول می‌کشد تا برسیم؟ | d: um, dann, zuerst
+Mein Vater liest immer Zeitung, [während] er frühstückt. | پدرم همیشه موقع صبحانه خوردن روزنامه می‌خواند. | d: gleichzeitig, inzwischen, beim | full: Während er frühstückt, liest mein Vater immer Zeitung.
+Wir können nicht anfangen, solange Herr Müller nicht [da ist]. | تا وقتی آقای مولر اینجا نیست، نمی‌توانیم شروع کنیم. | d: ist da, da sein, da war | full: Solange Herr Müller nicht da ist, können wir nicht anfangen.
+Warte bitte{bitte}, bis{bis-conj} ich [fertig bin]. | لطفاً صبر کن تا کارم تمام شود. | d: bin fertig, fertig sein, fertig ist | full: Bitte warte, bis ich fertig bin.
+Seit [wir uns kennen], streiten wir uns nie. | از وقتی همدیگر را می‌شناسیم، هیچ‌وقت دعوا نمی‌کنیم. | d: kennen wir uns, wir kennen uns, uns wir kennen | full: Wir streiten uns nie, seit wir uns kennen.
+Sobald ich die E-Mail [geschrieben habe], schicke ich sie dir. | به محض اینکه ایمیل را نوشتم، برایت می‌فرستمش. | d: habe geschrieben, geschrieben hatte, geschrieben haben
+Während der Lehrer spricht, [dürft ihr] nicht telefonieren. | وقتی معلم صحبت می‌کند، حق ندارید با تلفن حرف بزنید. | d: ihr dürft, dürfen ihr, ihr dürfen | full: Ihr dürft nicht telefonieren, während der Lehrer spricht.
+[Solange] das Wetter so schön ist, sollten wir draußen sitzen. | تا وقتی هوا این‌قدر خوب است، بهتر است بیرون بنشینیم. | d: Lange, Wie lange, Bald | full: Wir sollten draußen sitzen, solange das Wetter so schön ist.
+Wir sind am Strand geblieben, [bis]{bis-conj} es dunkel wurde. | تا هوا تاریک شد، در ساحل ماندیم. | d: um, dann, zuerst | full: Bis es dunkel wurde, sind wir am Strand geblieben.
+Ich lerne heute, bis{bis-conj} ich alles [verstanden habe]. | امروز درس می‌خوانم تا همه‌چیز را بفهمم. | d: habe verstanden, verstanden hatte, verstanden haben | full: Bis ich alles verstanden habe, lerne ich heute.
+Kannst du auf meine Tasche aufpassen, [während] ich auf der Toilette bin? | می‌توانی وقتی دستشویی هستم، مراقب کیفم باشی؟ | d: gleichzeitig, inzwischen, beim | full: Während ich auf der Toilette bin, kannst du auf meine Tasche aufpassen?
+[Bis]{bis-conj} das Essen [fertig ist], trinken wir einen Tee. | تا غذا آماده شود، یک چای می‌خوریم. | d: Um, Dann, Zuerst / ist fertig, fertig sein, fertig war | full: Wir trinken einen Tee, bis das Essen fertig ist.
+[Solange] du noch nicht achtzehn [bist], darfst du nicht Auto fahren. | تا وقتی هنوز هجده سالت نشده، اجازه نداری رانندگی کنی. | d: Lange, Wie lange, Bald / bist du, sein, warst | full: Du darfst nicht Auto fahren, solange du noch nicht achtzehn bist.
+[Sobald] die Ampel grün [wird], darfst du fahren. | به محض اینکه چراغ سبز شد، می‌توانی حرکت کنی. | d: Sofort, Bald, Gleich / wird es, werden, geworden | ok:  / ist | full: Du darfst fahren, sobald die Ampel grün wird.
+[Seit] ich die neue Brille habe, sehe ich alles viel besser. | از وقتی عینک جدید دارم، همه‌چیز را خیلی بهتر می‌بینم. | d: Ab, Von, Damals | ok: Seitdem | full: Ich sehe alles viel besser, seit ich die neue Brille habe.
+[Während] wir im Urlaub waren, hat unsere Nachbarin die Blumen gegossen. | وقتی ما در تعطیلات بودیم، همسایه‌مان به گل‌ها آب داد. | d: Gleichzeitig, Inzwischen, Beim | full: Unsere Nachbarin hat die Blumen gegossen, während wir im Urlaub waren.
+Sag mir bitte{bitte} Bescheid, [sobald] du etwas hörst. | به محض اینکه چیزی شنیدی، لطفاً به من خبر بده. | d: sofort, bald, gleich | full: Sobald du etwas hörst, sag mir bitte Bescheid. ; Bitte sag mir Bescheid, sobald du etwas hörst.
+Die Kinder durften fernsehen, [bis]{bis-conj} die Eltern nach Hause kamen. | بچه‌ها تا وقتی پدر و مادرشان به خانه برگردند، اجازه داشتند تلویزیون ببینند. | d: um, dann, zuerst | full: Bis die Eltern nach Hause kamen, durften die Kinder fernsehen.
+Seit meine Eltern wieder in Teheran [sind], telefonieren wir jeden Abend. | از وقتی پدر و مادرم دوباره در تهران هستند، هر شب تلفنی حرف می‌زنیم. | d: waren, sind sie, gewesen | full: Wir telefonieren jeden Abend, seit meine Eltern wieder in Teheran sind.
+Wir haben zusammen gekocht, [während] die Kinder im Garten spielten. | ما با هم آشپزی کردیم، در حالی که بچه‌ها در باغچه بازی می‌کردند. | d: gleichzeitig, inzwischen, beim | full: Während die Kinder im Garten spielten, haben wir zusammen gekocht.
+Du kannst bei uns wohnen, [bis]{bis-conj} du eine Wohnung findest. | می‌توانی پیش ما زندگی کنی تا یک آپارتمان پیدا کنی. | d: um, dann, zuerst | full: Bis du eine Wohnung findest, kannst du bei uns wohnen.
+[Während] ich [arbeite], trinke ich viel Wasser. | وقتی کار می‌کنم، آب زیادی می‌نوشم. | d: Gleichzeitig, Inzwischen, Beim / arbeite ich, arbeiten, gearbeitet | full: Ich trinke viel Wasser, während ich arbeite.
+[Solange] ich kein Auto habe, fahre ich mit dem Bus zur Arbeit. | تا وقتی ماشین ندارم، با اتوبوس سر کار می‌روم. | d: Lange, Wie lange, Bald | full: Ich fahre mit dem Bus zur Arbeit, solange ich kein Auto habe.
+Sobald es wärmer wird, [fahren wir] ans Meer. | به محض اینکه هوا گرم‌تر شد، به کنار دریا می‌رویم. | d: wir fahren, wir fahrt, fahrt wir | full: Wir fahren ans Meer, sobald es wärmer wird.
+transforms:
+Ich koche. Gleichzeitig höre ich Musik. => Während ich koche, höre ich Musik. ; Ich höre Musik, während ich koche. | دو جمله را با während یکی کن.
+Ich habe ein Fahrrad. Seitdem fahre ich nicht mehr mit dem Bus. => Seitdem ich ein Fahrrad habe, fahre ich nicht mehr mit dem Bus. ; Seit ich ein Fahrrad habe, fahre ich nicht mehr mit dem Bus. ; Ich fahre nicht mehr mit dem Bus, seitdem ich ein Fahrrad habe. ; Ich fahre nicht mehr mit dem Bus, seit ich ein Fahrrad habe. | دو جمله را با seitdem یا seit یکی کن.
+Wir bleiben hier. Der Regen hört auf. => Wir bleiben hier, bis{bis-conj} der Regen aufhört. ; Bis{bis-conj} der Regen aufhört, bleiben wir hier. | دو جمله را با bis یکی کن.
+Ich bin zu Hause. Dann rufe ich dich an. => Sobald ich zu Hause bin, rufe ich dich an. ; Ich rufe dich an, sobald ich zu Hause bin. | دو جمله را با sobald یکی کن.
+Du hast Fieber. Du musst im Bett bleiben. => Solange du Fieber hast, musst du im Bett bleiben. ; Du musst im Bett bleiben, solange du Fieber hast. | دو جمله را با solange یکی کن.
+Ich lerne Deutsch. Gleichzeitig arbeite ich in einem Café. => Während ich Deutsch lerne, arbeite ich in einem Café. ; Ich arbeite in einem Café, während ich Deutsch lerne. | دو جمله را با während یکی کن.
+Die Kinder spielen draußen, solange es hell ist. => Solange es hell ist, spielen die Kinder draußen. | جمله پیرو را اول بیاور.
+Wir warten, bis{bis-conj} der Bus kommt. => Bis{bis-conj} der Bus kommt, warten wir. | جمله پیرو را اول بیاور.
+translations:
+از وقتی در آلمان هستم، هر روز آلمانی حرف می‌زنم. => Seit ich in Deutschland bin, spreche ich jeden Tag Deutsch. ; Seitdem ich in Deutschland bin, spreche ich jeden Tag Deutsch. ; Ich spreche jeden Tag Deutsch, seit ich in Deutschland bin. ; Ich spreche jeden Tag Deutsch, seitdem ich in Deutschland bin.
+صبر کن تا برگردم. => Warte, bis{bis-conj} ich zurückkomme. ; Warte, bis{bis-conj} ich zurück bin.
+به محض اینکه رسیدم، به تو زنگ می‌زنم. => Sobald ich ankomme, rufe ich dich an. ; Ich rufe dich an, sobald ich ankomme. ; Sobald ich angekommen bin, rufe ich dich an. ; Ich rufe dich an, sobald ich angekommen bin.
+تا وقتی تب داری، باید در خانه بمانی. => Solange du Fieber hast, musst du zu Hause bleiben. ; Du musst zu Hause bleiben, solange du Fieber hast.
+وقتی آشپزی می‌کنم، رادیو گوش می‌دهم. (با während) => Während ich koche, höre ich Radio. ; Ich höre Radio, während ich koche.
+تا باران بند بیاید، اینجا می‌مانیم. => Bis{bis-conj} der Regen aufhört, bleiben wir hier. ; Wir bleiben hier, bis{bis-conj} der Regen aufhört. ; Bis{bis-conj} es aufhört zu regnen, bleiben wir hier. ; Wir bleiben hier, bis{bis-conj} es aufhört zu regnen. ; Bis{bis-conj} es zu regnen aufhört, bleiben wir hier. ; Wir bleiben hier, bis{bis-conj} es zu regnen aufhört. ; Bis{bis-conj} es nicht mehr regnet, bleiben wir hier. ; Wir bleiben hier, bis{bis-conj} es nicht mehr regnet.
+می‌توانی پیش ما بمانی تا یک آپارتمان پیدا کنی. => Du kannst bei uns bleiben, bis{bis-conj} du eine Wohnung findest. ; Bis{bis-conj} du eine Wohnung findest, kannst du bei uns bleiben. ; Du kannst bei uns bleiben, bis{bis-conj} du eine Wohnung gefunden hast. ; Bis{bis-conj} du eine Wohnung gefunden hast, kannst du bei uns bleiben.
+از وقتی همدیگر را می‌شناسیم، دوستیم. => Seit wir uns kennen, sind wir Freunde. ; Seitdem wir uns kennen, sind wir Freunde. ; Wir sind Freunde, seit wir uns kennen. ; Wir sind Freunde, seitdem wir uns kennen.
