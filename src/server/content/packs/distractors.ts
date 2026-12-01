@@ -304,6 +304,17 @@ function matchingForm(morph: Morph, language: string, target: PackWord, surface:
 }
 
 /**
+ * Words of faith are never another word's wrong option (DECISIONS.md 29 Nov 2026): «une religion très drôle»
+ * or «Mein Gott ist teuer» can read as mockery. Places of worship stay, as any other building, and so do
+ * soul and paradise (âme, Seele, paradis), which everyday speech uses without faith.
+ */
+const NEVER_OPTION: Record<string, Set<string>> = {
+  fr: new Set(["dieu", "religion", "religieux", "prière", "prier", "foi", "prêtre", "enfer", "diable", "ange", "péché", "saint", "messe", "bible"]),
+  de: new Set(["gott", "gott sei dank", "religion", "religiös", "gebet", "beten", "glaube", "pfarrer", "priester", "hölle", "teufel", "engel", "sünde", "bibel", "heilig"]),
+};
+export const neverOption = (language: string, lemma: string) => NEVER_OPTION[language]?.has(fold(bareLemma(lemma))) ?? false;
+
+/**
  * Three wrong options for the gap holding `surface` (a form of `target`), or an explanation of why
  * the author must write them.
  */
@@ -343,7 +354,7 @@ export function autoDistractors(morph: Morph, words: PackWord[], target: PackWor
   for (const item of words) {
     const other = item.word;
     if (item === target || other.pos !== word.pos || other.no_card || !isCardRegister(other.register)) continue;
-    if (levelRank(item.level) > levelRank(context.level) || context.used.has(item)) continue;
+    if (levelRank(item.level) > levelRank(context.level) || context.used.has(item) || neverOption(language, other.lemma)) continue;
     if (other.concept_fa === word.concept_fa || fold(other.lemma) === fold(word.lemma) || homophones.has(fold(other.lemma)) || other.homophones.map(fold).includes(fold(word.lemma))) continue;
     if (nearMeaning(other.meaning_fa, word.meaning_fa)) continue;
     if (word.pos === "noun" && other.gender !== word.gender) continue;

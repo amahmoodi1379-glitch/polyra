@@ -292,6 +292,35 @@ describe("verb phrases of a pack", () => {
     expect(deOptions[4].distractors).toEqual(["löste", "löstest", "lösten"]);
     expect(deOptions[5].distractors).toEqual(["Nimmst", "Nahm", "Nahmst"]);
   });
+
+  it("never offers a word of faith as a wrong option, made or written (DECISIONS.md, 29 Nov 2026)", () => {
+    const de = words("de", [
+      "der\tdet\t\t\tحرف تعریف (مذکر)\tder: حرف تعریف\tfunction\tno_card:1",
+      "sein\tverb\t\t\tبودن\tبودن\tactions",
+      "neu\tadj\t\t\tنو، تازه\tنو\tqualities",
+      "Gott\tnoun\tder\tGötter\tخدا\tخدا\tabstract",
+      "Tisch\tnoun\tder\tTische\tمیز\tمیز\thome",
+      "Stuhl\tnoun\tder\tStühle\tصندلی\tصندلی\thome",
+      "Schrank\tnoun\tder\tSchränke\tکمد\tکمد\thome",
+      "Teppich\tnoun\tder\tTeppiche\tفرش\tفرش\thome",
+    ]);
+    const made = buildSentences(analyzerOf("de", de), [{ file: "s.txt", text: "# Tisch\nDer [Tisch] ist neu. | میز نو است." }], "A1", new Set(de));
+    expect(made.errors).toEqual([]);
+    expect(made.records[0].targets[0].distractors.sort()).toEqual(["Schrank", "Stuhl", "Teppich"]);
+    const written = buildSentences(analyzerOf("de", de), [{ file: "s.txt", text: "# Tisch\nDer [Tisch] ist neu. | میز نو است. | d: Gott, Stuhl, Schrank" }], "A1", new Set(de));
+    expect(written.errors.map((error) => error.text)).toEqual(["the wrong option «Gott» is a word of faith, never a wrong option: write another"]);
+    // «fois» is also the plural of «foi», but it is a word of its own and stays.
+    const fr = words("fr", [
+      "une\tdet\t\t\tیک\tune: یک\tfunction\tno_card:1",
+      "semaine\tnoun\tf\t\tهفته\tهفته\ttime",
+      "fois\tnoun\tf\tfois\tبار، دفعه\tبار\ttime",
+      "foi\tnoun\tf\t\tایمان\tایمان\tculture",
+      "heure\tnoun\tf\t\tساعت\tساعت\ttime",
+      "minute\tnoun\tf\t\tدقیقه\tدقیقه\ttime",
+    ]);
+    const french = buildSentences(analyzerOf("fr", fr), [{ file: "s.txt", text: "# semaine\nUne [semaine]. | یک هفته. | d: fois, heure, minute" }], "A1", new Set(fr));
+    expect(french.errors).toEqual([]);
+  });
 });
 
 describe("a gap that opens a sentence inside a line", () => {

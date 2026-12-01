@@ -1,6 +1,6 @@
 import { fold, plausibleForm } from "@/engine/tokens";
 import type { Analyzer, MappedToken, Token } from "./analyze";
-import { autoDistractors, fitsAfter } from "./distractors";
+import { autoDistractors, fitsAfter, neverOption } from "./distractors";
 import type { PackWord } from "./words";
 import type { TimingLine } from "./timing";
 
@@ -152,6 +152,16 @@ export function buildSentences(analyzer: Analyzer, files: { file: string; text: 
       const byForm = given.filter((item) => !fitsAfter(analyzer.language, beforeWord, item, target!.word));
       if (byForm.length > 0) {
         out.errors.push({ ...at, text: `the wrong option «${byForm.join("», «")}» cannot follow «${beforeWord}», so its form gives the answer away: write another` });
+        continue;
+      }
+      // A written option is held to the builder's rule too: no word of faith as a wrong option (DECISIONS.md 29 Nov 2026).
+      // Only an option that is nothing but such a word: «fois» is also the plural of «foi», and stays.
+      const faith = given.filter((item) => {
+        const words = [...(byLemma.get(fold(item)) ?? []), ...analyzer.morph.candidates(item).map((candidate) => candidate.word)].filter((word) => word !== target);
+        return words.length > 0 && words.every((word) => neverOption(analyzer.language, word.word.lemma));
+      });
+      if (faith.length > 0) {
+        out.errors.push({ ...at, text: `the wrong option «${faith.join("», «")}» is a word of faith, never a wrong option: write another` });
         continue;
       }
       const okAnswers = new Set([surface, ...list(cell(more, "ok"))].map((item) => item.toLowerCase()));
