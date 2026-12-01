@@ -1,0 +1,683 @@
+// German B1, card words 1–97: linking words of purpose, time, condition and contrast (damit … sodass, sowohl, entweder, weder, zwar, trotz, statt), sentence adverbs (daher … immerhin), adverbs of time, amount, place and direction (irgend-, her, hin, drüben …), manche, solche, mehrere, derselbe.
+// Grammar: no B1 unit before word 1; unit 1 (relative clause, Nominativ and Akkusativ) arrives at word 20 (trotz) and unit 2 (Konjunktiv II) at word 69 (zunächst). A linking word's own block uses its own structure (nachdem with Perfekt before a Präsens, never the Plusquamperfekt); no zu-infinitive, passive, Futur, «des» or da-/wo- word anywhere.
+# damit-conj
+Ich spare jeden Monat 100 Euro, [damit] wir im Sommer nach Österreich fahren können. | هر ماه صد یورو پس‌انداز می‌کنم تا تابستان بتوانیم به اتریش برویم. | d: ob, als, denn
+Sprich bitte etwas langsamer, [damit] dich alle verstehen{verstehen}. | لطفاً کمی آهسته‌تر حرف بزن تا همه حرفت را بفهمند. | d: ob, denn, sondern
+Der Vermieter repariert die Heizung, [damit] es im Winter in der Wohnung warm ist. | صاحبخانه شوفاژ را تعمیر می‌کند تا زمستان خانه گرم باشد. | d: ob, als, denn
+Wir stehen früh auf, [damit] wir den Zug um sieben Uhr nicht verpassen. | زود بیدار می‌شویم تا قطار ساعت هفت را از دست ندهیم. | d: ob, als, sondern
+Mama schaltet nachts im Flur das Licht ein, [damit] die Kinder keine Angst haben. | مامان شب‌ها چراغ راهرو را روشن می‌کند تا بچه‌ها نترسند. | d: ob, als, denn
+Ich nehme meinen Laptop mit, [damit] ich im Zug arbeiten kann. | لپ‌تاپم را با خودم می‌برم تا بتوانم توی قطار کار کنم. | d: ob, als, sondern
+# bevor
+[Bevor] ich schlafen gehe, mache{zumachen} ich alle Fenster zu{zumachen}. | قبل از اینکه بخوابم، همه‌ی پنجره‌ها را می‌بندم. | d: Ob, Denn, Sondern
+Wasch dir bitte die Hände, [bevor] du mit dem Essen anfängst. | لطفاً قبل از اینکه غذا خوردن را شروع کنی، دست‌هایت را بشوی. | d: ob, denn, sondern
+Ich rufe dich kurz an, [bevor] ich zum Bahnhof fahre. | قبل از اینکه به ایستگاه قطار بروم، یک زنگ کوتاه به تو می‌زنم. | d: ob, denn, sondern
+[Bevor] Sie das Formular unterschreiben, lesen Sie bitte alles genau. | پیش از اینکه فرم را امضا کنید، لطفاً همه‌اش را با دقت بخوانید. | d: Ob, Denn, Sondern
+Wir müssen noch tanken, [bevor] wir auf die Autobahn fahren. | قبل از اینکه وارد اتوبان شویم، باید بنزین بزنیم. | d: ob, denn, sondern
+Kurz [bevor] der Zug abgefahren ist, ist Anna noch eingestiegen. | آنا درست چند لحظه قبل از حرکت قطار سوار شد. | d: ob, denn, damit
+# nachdem
+[Nachdem] die Kinder eingeschlafen sind, sehen wir noch einen Film. | بعد از اینکه بچه‌ها خوابشان برد، یک فیلم تماشا می‌کنیم. | d: Bevor, Ob, Denn
+Ich rufe dich an, [nachdem] ich mit dem Arzt gesprochen habe. | بعد از اینکه با دکتر صحبت کردم، به تو زنگ می‌زنم. | d: bevor, ob, denn
+[Nachdem] Sie das Formular ausgefüllt haben, gehen Sie bitte zum Schalter 3. | بعد از اینکه فرم را پر کردید، لطفاً به باجه‌ی ۳ بروید. | d: Bevor, Ob, Damit
+[Nachdem] wir die Wohnung geputzt haben, trinken wir zusammen ein Bier auf dem Balkon. | بعد از اینکه خانه را تمیز کردیم، با هم روی بالکن یک آبجو می‌خوریم. | d: Bevor, Ob, Denn
+Meine Oma macht immer einen Spaziergang, [nachdem] sie zu Mittag gegessen hat. | مادربزرگم همیشه بعد از اینکه ناهارش را می‌خورد، کمی قدم می‌زند. | d: bevor, ob, damit
+[Nachdem] du die Prüfung bestanden hast, feiern wir eine große Party! | بعد از اینکه امتحانت را قبول شدی، یک مهمانی بزرگ می‌گیریم! | d: Bevor, Ob, Damit
+# während
+[Während] ich koche, kann Lukas den Tisch decken. | در حالی که من آشپزی می‌کنم، لوکاس می‌تواند میز را بچیند. | d: Ob, Damit, Denn
+Kannst du bitte auf meine Tasche aufpassen, [während] ich kurz auf die Toilette gehe? | می‌شود تا من یک لحظه به دستشویی می‌روم، حواست به کیفم باشد؟ | d: ob, denn, sondern
+Mein Handy hat laut geklingelt, [während] der Lehrer etwas erklärt hat. | در حالی که معلم داشت چیزی توضیح می‌داد، موبایلم بلند زنگ خورد. | ok: als | d: ob, damit, sondern
+[Während] die Kinder schlafen, räumen wir schnell die Küche auf. | در حالی که بچه‌ها خوابند، زود آشپزخانه را مرتب می‌کنیم. | d: Ob, Damit, Denn
+[Während] du im Bad bist, mache ich schon mal Kaffee. | در همان حال که تو توی حمامی، من قهوه را درست می‌کنم. | d: Ob, Damit, Denn
+Jemand hat an der Tür geklingelt, [während] wir beim Abendessen waren. | در حالی که داشتیم شام می‌خوردیم، کسی زنگ در را زد. | ok: als | d: ob, damit, sondern
+# während-prep
+[Während]{während-prep} der Fahrt hat mein Sohn die ganze Zeit geschlafen. | پسرم در تمام طول سفر خواب بود. | d: Durch, Gegen, Ohne
+[Während]{während-prep} der Ferien ist die Bibliothek nur morgens offen. | در طول تعطیلات، کتابخانه فقط صبح‌ها باز است. | d: Seit, Nach, Ohne
+[Während]{während-prep} der Feiertage fahren viele Leute zu ihren Eltern. | در روزهای تعطیل خیلی‌ها پیش پدر و مادرشان می‌روند. | d: Seit, Mit, Gegen
+[Während]{während-prep} der Pause trinken die Kollegen Kaffee in der Küche. | همکارها در وقت استراحت در آشپزخانه قهوه می‌خورند. | ok: In | d: Durch, Gegen, Ohne
+Bitte schalten Sie [während]{während-prep} der Prüfung Ihr Handy aus. | لطفاً در طول امتحان موبایلتان را خاموش کنید. | ok: in, bei | d: durch, gegen, ohne
+Bitte rufen Sie nur [während]{während-prep} der Sprechstunde an. | لطفاً فقط در ساعت‌های پذیرش تماس بگیرید. | ok: in | d: durch, gegen, ohne
+# obwohl
+[Obwohl] es stark regnet, gehen wir mit dem Hund spazieren. | با اینکه باران شدیدی می‌آید، سگ را بیرون می‌بریم. | d: Weil, Damit, Ob
+Er geht zur Arbeit, [obwohl] er Fieber hat. | با اینکه تب دارد، سر کار می‌رود. | d: weil, damit, ob
+[Obwohl] die Wohnung klein ist, gefällt sie uns sehr gut. | با اینکه آپارتمان کوچک است، خیلی از آن خوشمان می‌آید. | d: Denn, Damit, Ob
+Ich habe die Prüfung nicht bestanden, [obwohl] ich viel gelernt habe. | با اینکه خیلی درس خواندم، امتحان را قبول نشدم. | d: weil, damit, ob
+Meine Oma fährt noch Fahrrad, [obwohl] sie schon 85 Jahre alt ist. | مادربزرگم با اینکه هشتاد و پنج سالش است، هنوز دوچرخه‌سواری می‌کند. | d: weil, damit, ob
+Wir haben den Anschluss noch erreicht, [obwohl] unser Zug Verspätung hatte. | با اینکه قطارمان تأخیر داشت، باز هم به قطار بعدی رسیدیم. | d: weil, damit, ob
+# falls
+[Falls] du Hilfe brauchst, ruf mich einfach an. | اگر کمک لازم داشتی، فقط به من زنگ بزن. | ok: Wenn | d: Obwohl, Ob, Damit
+Nimm lieber eine Jacke mit, [falls] es am Abend kalt wird. | بهتر است یک کاپشن با خودت ببری، در صورتی که شب هوا سرد شد. | ok: wenn | d: obwohl, nachdem, ob
+[Falls] Sie noch Fragen haben, schreiben Sie mir bitte eine E-Mail. | اگر باز هم سؤالی داشتید، لطفاً به من ایمیل بزنید. | ok: Wenn | d: Obwohl, Ob, Damit
+Ich bringe noch einen Kuchen mit, [falls] mehr Gäste kommen. | یک کیک دیگر هم می‌آورم، در صورتی که مهمان‌های بیشتری بیایند. | ok: wenn | d: obwohl, nachdem, ob
+[Falls] ich heute später komme, fangt bitte ohne mich an. | اگر امروز دیرتر آمدم، لطفاً بدون من شروع کنید. | ok: Wenn | d: Obwohl, Ob, Damit
+Schreiben Sie bitte Ihre Telefonnummer auf das Formular, [falls] wir Sie anrufen müssen. | لطفاً شماره تلفنتان را روی فرم بنویسید، در صورتی که لازم شد با شما تماس بگیریم. | ok: wenn | d: obwohl, nachdem, ob
+# seitdem
+[Seitdem] ich in Berlin wohne, fahre ich viel Fahrrad. | از وقتی در برلین زندگی می‌کنم، زیاد دوچرخه‌سواری می‌کنم. | ok: Seit | d: Damit, Ob, Denn
+Mein Vater ist viel ruhiger, [seitdem] er in Rente ist. | پدرم از وقتی بازنشسته شده، خیلی آرام‌تر است. | ok: seit | d: damit, ob, denn
+[Seitdem] wir einen Hund haben, gehen wir jeden Tag spazieren. | از وقتی سگ داریم، هر روز قدم می‌زنیم. | ok: Seit | d: Damit, Ob, Denn
+Ich habe nichts mehr von Lena gehört, [seitdem] sie nach Wien umgezogen ist. | از وقتی لنا به وین اسباب‌کشی کرده، دیگر هیچ خبری از او نشنیده‌ام. | ok: seit | d: damit, ob, denn
+[Seitdem] Max die neue Stelle hat, kommt er jeden Abend spät nach Hause. | ماکس از وقتی کار جدید را گرفته، هر شب دیر به خانه می‌آید. | ok: Seit | d: Damit, Ob, Denn
+Im Haus ist es viel ruhiger, [seitdem] die laute Familie ausgezogen ist. | از وقتی آن خانواده‌ی پرسروصدا از این‌جا رفته، ساختمان خیلی آرام‌تر شده است. | ok: seit | d: damit, ob, denn
+# bis-conj
+Warte bitte hier, [bis]{bis-conj} ich zurückkomme. | لطفاً همین‌جا منتظر بمان تا برگردم. | d: ob, denn, sondern
+Wir bleiben im Café, [bis]{bis-conj} der Regen aufhört. | تا باران بند بیاید، در کافه می‌مانیم. | d: ob, damit, denn
+Es dauert noch zwei Wochen, [bis]{bis-conj} die neuen Möbel kommen. | دو هفته‌ی دیگر طول می‌کشد تا مبل‌های جدید برسند. | d: ob, obwohl, damit
+Du darfst fernsehen, [bis]{bis-conj} Papa nach Hause kommt. | تا بابا به خانه بیاید، می‌توانی تلویزیون تماشا کنی. | d: ob, denn, sondern
+Wir müssen noch eine Stunde fahren, [bis]{bis-conj} wir in Hamburg sind. | باید یک ساعت دیگر رانندگی کنیم تا به هامبورگ برسیم. | d: ob, denn, damit
+Bleib bitte im Bett, [bis]{bis-conj} das Fieber weg ist. | لطفاً تا وقتی تبت قطع شود، در رختخواب بمان. | d: ob, denn, sondern
+# sobald
+[Sobald] ich zu Hause bin, schicke ich dir die Fotos. | به محض اینکه به خانه برسم، عکس‌ها را برایت می‌فرستم. | d: Obwohl, Ob, Damit
+Ruf mich bitte an, [sobald] du in Frankfurt angekommen bist. | لطفاً به محض اینکه به فرانکفورت رسیدی، به من زنگ بزن. | d: obwohl, ob, damit
+[Sobald] die Sonne scheint, sitzen alle Leute draußen vor den Cafés. | به محض اینکه آفتاب درمی‌آید، همه بیرونِ کافه‌ها می‌نشینند. | d: Obwohl, Ob, Damit
+Die Ärztin kommt zu Ihnen, [sobald] sie Zeit hat. | خانم دکتر به محض اینکه وقتش آزاد شود، پیش شما می‌آید. | d: obwohl, ob, damit
+[Sobald] der Kaffee fertig ist, frühstücken wir. | به محض اینکه قهوه آماده شد، صبحانه می‌خوریم. | d: Obwohl, Ob, Damit
+Ich sage Ihnen Bescheid, [sobald] die Unterlagen da sind. | به محض اینکه مدارک برسد، به شما خبر می‌دهم. | d: obwohl, ob, damit
+# solange
+[Solange] du Fieber hast, bleibst du zu Hause. | تا وقتی تب داری، خانه می‌مانی. | d: Obwohl, Damit, Ob
+Du kannst bei uns wohnen, [solange] du keine Wohnung findest. | تا وقتی آپارتمان پیدا نکرده‌ای، می‌توانی پیش ما زندگی کنی. | d: denn, damit, ob
+[Solange] das Wetter gut ist, essen wir im Garten. | تا وقتی هوا خوب است، در باغچه غذا می‌خوریم. | d: Obwohl, Damit, Ob
+Ich bleibe bei dir, [solange] du mich brauchst. | تا وقتی به من احتیاج داری، پیشت می‌مانم. | d: obwohl, damit, ob
+[Solange] die Kinder klein sind, arbeitet Sara nur am Vormittag. | تا وقتی بچه‌ها کوچک‌اند، سارا فقط صبح‌ها کار می‌کند. | d: Obwohl, Damit, Ob
+Bitte sprechen Sie nicht, [solange] der Film läuft. | لطفاً تا وقتی فیلم پخش می‌شود، صحبت نکنید. | ok: während | d: obwohl, damit, ob
+# sodass
+Es hat die ganze Nacht geschneit, [sodass] die Straßen heute ganz weiß sind. | تمام شب برف آمد، طوری که امروز خیابان‌ها یکدست سفیدند. | ok: so dass | d: obwohl, ob, damit
+Der Bus kam zu spät, [sodass] ich den Zug verpasst habe. | اتوبوس دیر آمد، طوری که قطار را از دست دادم. | ok: so dass | d: obwohl, ob, damit
+Mein Nachbar hört sehr laut Musik, [sodass] ich nicht schlafen kann. | همسایه‌ام موسیقی را خیلی بلند گوش می‌دهد، طوری که نمی‌توانم بخوابم. | ok: so dass | d: obwohl, ob, bevor
+Ich habe den Wecker nicht gehört, [sodass] ich zu spät zur Arbeit gekommen bin. | صدای ساعت زنگ‌دار را نشنیدم، طوری که دیر سر کار رسیدم. | ok: so dass | d: obwohl, ob, damit
+Die Wohnung liegt direkt am Bahnhof, [sodass] wir kein Auto brauchen. | آپارتمان درست کنار ایستگاه قطار است، طوری که به ماشین احتیاج نداریم. | ok: so dass | d: obwohl, ob, bevor
+Das Restaurant war voll, [sodass] wir eine Stunde warten mussten. | رستوران پر بود، طوری که مجبور شدیم یک ساعت منتظر بمانیم. | ok: so dass | d: obwohl, ob, damit
+# indem
+Man lernt eine Sprache am besten, [indem] man viel mit Leuten spricht. | آدم زبان را از همه بهتر این‌طور یاد می‌گیرد که زیاد با مردم حرف بزند. | d: obwohl, ob, bis
+Ich spare Geld, [indem] ich mein Essen selbst koche. | من از این راه پول پس‌انداز می‌کنم که غذایم را خودم می‌پزم. | d: obwohl, ob, bis
+Sie können den Termin absagen, [indem] Sie uns eine E-Mail schreiben. | می‌توانید با فرستادن یک ایمیل برای ما، وقتتان را لغو کنید. | d: obwohl, ob, bis
+Mein Bruder hält sich fit, [indem] er jeden Morgen joggt. | برادرم با دویدن هر روز صبح، خودش را سرحال نگه می‌دارد. | d: obwohl, ob, bis
+Wir helfen der Umwelt, [indem] wir den Müll trennen. | ما با جدا کردن زباله‌ها به محیط زیست کمک می‌کنیم. | d: obwohl, ob, bis
+Lena hat Deutsch gelernt, [indem] sie jeden Tag deutsche Filme gesehen hat. | لنا با تماشای هر روزه‌ی فیلم‌های آلمانی، آلمانی یاد گرفت. | d: obwohl, ob, bis
+// # je
+// je needs desto in every sentence, and desto (card 15) comes after je (card 14), so the checker refuses these
+// sentences («desto is taught after je»). They are ready: remove the «// » once desto counts as known for je.
+// [Je] mehr ich lese, desto besser verstehe ich die Grammatik. | هر چه بیشتر می‌خوانم، دستور زبان را بهتر می‌فهمم. | d: Desto, Wie, So
+// [Je] länger wir warten, desto teurer werden die Flüge. | هر چه بیشتر صبر کنیم، پروازها گران‌تر می‌شوند. | d: Desto, Wie, So
+// [Je] älter mein Opa wird, desto weniger schläft er. | پدربزرگم هر چه پیرتر می‌شود، کمتر می‌خوابد. | d: Desto, Wie, So
+// Wann sollen wir losgehen? – [Je] früher{früh}, desto besser! | کی راه بیفتیم؟ – هر چه زودتر، بهتر! | d: Desto, Wie, So
+// [Je] mehr Sport ich mache, desto besser schlafe ich. | هر چه بیشتر ورزش می‌کنم، بهتر می‌خوابم. | d: Desto, Wie, So
+// [Je] näher die Wohnung am Zentrum liegt, desto höher ist die Miete. | آپارتمان هر چه به مرکز شهر نزدیک‌تر باشد، اجاره‌اش بالاتر است. | d: Desto, Wie, So
+# desto
+Je länger ich in Deutschland wohne, [desto] besser gefällt es mir hier. | هر چه بیشتر در آلمان زندگی می‌کنم، بیشتر از این‌جا خوشم می‌آید. | ok: umso | d: so, dann, als
+Je früher{früh} wir abfahren, [desto] weniger Stau gibt es. | هر چه زودتر راه بیفتیم، ترافیک کمتری هست. | ok: umso | d: so, dann, als
+Je müder ich bin, [desto] mehr Fehler mache ich. | هر چه خسته‌تر باشم، اشتباه بیشتری می‌کنم. | ok: umso | d: so, dann, als
+Wie viele Gäste dürfen wir einladen? – Je mehr, [desto] besser! | چند تا مهمان می‌توانیم دعوت کنیم؟ – هر چه بیشتر، بهتر! | ok: umso | d: so, dann, als
+Je näher die Wohnung am Zentrum liegt, [desto] teurer ist sie. | آپارتمان هر چه به مرکز شهر نزدیک‌تر باشد، گران‌تر است. | ok: umso | d: so, dann, als
+Je mehr Kaffee ich trinke, [desto] schlechter schlafe ich. | هر چه قهوه‌ی بیشتری بخورم، بدتر می‌خوابم. | ok: umso | d: so, dann, als
+# sowohl
+Ich spreche [sowohl] Deutsch als auch Englisch. | هم آلمانی حرف می‌زنم و هم انگلیسی. | d: auch, so, sogar
+Die Wohnung hat [sowohl] einen Balkon als auch einen kleinen Garten. | آپارتمان هم بالکن دارد و هم یک باغچه‌ی کوچک. | d: auch, so, sogar
+[Sowohl] meine Mutter als auch mein Vater arbeiten im Krankenhaus. | هم مادرم و هم پدرم در بیمارستان کار می‌کنند. | d: Auch, So, Sogar
+Man kann hier [sowohl] bar als auch mit Karte bezahlen. | این‌جا هم می‌شود نقد پرداخت کرد و هم با کارت. | d: auch, so, sogar
+Das Hotel ist [sowohl] im Sommer als auch im Winter offen. | هتل هم تابستان باز است و هم زمستان. | d: auch, so, sogar
+Mein Chef will [sowohl] die Rechnung als auch den Vertrag sehen. | رئیسم می‌خواهد هم فاکتور را ببیند و هم قرارداد را. | d: auch, so, sogar
+# entweder
+Wir fahren [entweder] mit dem Zug oder mit dem Bus. | یا با قطار می‌رویم یا با اتوبوس. | d: sowohl, sondern, als
+[Entweder] du räumst jetzt dein Zimmer auf, oder du darfst heute nicht fernsehen. | یا همین حالا اتاقت را مرتب می‌کنی، یا امروز حق نداری تلویزیون تماشا کنی. | d: Sowohl, Sondern, Als
+Ich nehme [entweder] die Suppe oder den Salat. | یا سوپ را سفارش می‌دهم یا سالاد را. | d: sowohl, sondern, als
+Am Wochenende gehen wir [entweder] ins Kino oder ins Theater. | آخر هفته یا به سینما می‌رویم یا به تئاتر. | d: sowohl, sondern, als
+Der Termin ist [entweder] am Montag oder am Dienstag. | وقت ملاقات یا دوشنبه است یا سه‌شنبه. | d: sowohl, sondern, als
+Er ist [entweder] krank, oder er hat keine Lust. | او یا مریض است یا حوصله ندارد. | d: sowohl, sondern, als
+# weder
+Ich habe [weder] Zeit noch Geld für einen Urlaub. | برای مسافرت نه وقت دارم نه پول. | d: sowohl, entweder, sondern
+Mein Opa trinkt [weder] Kaffee noch Tee. | پدربزرگم نه قهوه می‌خورد نه چای. | d: sowohl, entweder, sondern
+Im Dorf gibt es [weder] einen Supermarkt noch eine Apotheke. | در روستا نه سوپرمارکت هست نه داروخانه. | d: sowohl, entweder, sondern
+[Weder] Anna noch Paul haben die Hausaufgaben gemacht. | نه آنا تکلیفش را انجام داده نه پل. | d: Sowohl, Entweder, Sondern
+Das Hotel war [weder] sauber noch ruhig. | هتل نه تمیز بود نه آرام. | d: sowohl, entweder, sondern
+Leider kann ich [weder] am Samstag noch am Sonntag kommen. | متأسفانه نه شنبه می‌توانم بیایم نه یکشنبه. | d: sowohl, entweder, sondern
+# zwar
+Die Wohnung ist [zwar] klein, aber sehr hell. | آپارتمان درست است که کوچک است، ولی خیلی روشن است. | d: sowohl, weder, entweder
+Das Essen war [zwar] teuer, aber es hat sehr gut geschmeckt. | غذا البته گران بود، ولی خیلی خوشمزه بود. | d: sowohl, weder, entweder
+Ich habe [zwar] wenig Zeit, aber ich helfe dir gern. | درست است که وقت کمی دارم، ولی با کمال میل کمکت می‌کنم. | d: sowohl, weder, entweder
+Mein Auto ist [zwar] alt, aber es fährt noch gut. | ماشینم البته قدیمی است، اما هنوز خوب کار می‌کند. | d: sowohl, weder, entweder
+Der Deutschkurs kostet [zwar] viel Geld, aber er ist wirklich gut. | کلاس آلمانی درست است که پول زیادی می‌برد، اما واقعاً خوب است. | d: sowohl, weder, entweder
+Es regnet [zwar], aber es ist nicht kalt. | درست است که باران می‌آید، ولی هوا سرد نیست. | d: sowohl, weder, entweder
+# trotz
+[Trotz] der Schmerzen ist Tim heute zur Arbeit gegangen. | تیم با وجود درد، امروز سر کار رفت. | d: Wegen, Ohne, Seit
+Wir haben [trotz] der Verspätung den Anschluss erreicht. | با وجود تأخیر، به قطار بعدی رسیدیم. | d: wegen, ohne, gegen
+[Trotz] der hohen Miete möchten wir im Zentrum wohnen. | با وجود اجاره‌ی بالا، دلمان می‌خواهد در مرکز شهر زندگی کنیم. | d: Wegen, Ohne, Für
+Die Kinder spielen [trotz] Regen und Wind draußen im Garten. | بچه‌ها با وجود باد و باران بیرون در باغچه بازی می‌کنند. | d: wegen, seit, für
+Das ist der Kollege, der [trotz] Fieber zur Arbeit gekommen ist. | این همان همکاری است که با وجود تب سر کار آمد. | d: wegen, seit, für
+[Trotz] der vielen Arbeit hat Mina jeden Abend Zeit für ihre Kinder. | مینا با وجود کار زیاد، هر شب برای بچه‌هایش وقت دارد. | d: Wegen, Ohne, Gegen
+# statt
+Ich trinke heute Tee [statt] Kaffee. | امروز به‌جای قهوه چای می‌خورم. | ok: anstatt | d: trotz, wegen, seit
+Wir fahren heute mit dem Fahrrad [statt] mit dem Auto. | امروز به‌جای ماشین با دوچرخه می‌رویم. | ok: anstatt | d: trotz, ohne, wegen
+[Statt] einer Party machen wir dieses Jahr ein Picknick im Park. | امسال به‌جای مهمانی، در پارک پیک‌نیک می‌گیریم. | ok: Anstatt | d: Trotz, Wegen, Während
+Kannst du mir [statt] Brot ein paar Brötchen mitbringen? | می‌توانی به‌جای نان، چند تا نان صبحانه برایم بیاوری؟ | ok: anstatt | d: trotz, wegen, seit
+[Statt] der Chefin ist heute ihr{ihr-det} Kollege zur Besprechung gekommen. | امروز به‌جای خانم رئیس، همکارش به جلسه آمد. | ok: Anstatt | d: Gegen, Seit, Ohne
+Bitte schicken Sie mir eine E-Mail [statt] eines Briefes. | لطفاً به‌جای نامه برایم ایمیل بفرستید. | ok: anstatt | d: ohne, gegen, seit
+# daher
+Der Zug hat eine Stunde Verspätung, [daher] kommen wir erst um zehn Uhr an. | قطار یک ساعت تأخیر دارد، از این رو تازه ساعت ده می‌رسیم. | ok: deshalb, deswegen, darum, also | d: trotzdem, sonst, zwar
+Unser Büro ist am Freitag geschlossen. [Daher] können wir Ihre E-Mail erst am Montag beantworten. | دفتر ما جمعه بسته است. از این رو فقط دوشنبه می‌توانیم به ایمیلتان جواب بدهیم. | ok: Deshalb, Deswegen, Darum, Also | d: Trotzdem, Sonst, Zwar
+Mein Mann isst kein Fleisch, [daher] koche ich oft vegetarisch. | شوهرم گوشت نمی‌خورد، به همین دلیل اغلب غذای گیاهی می‌پزم. | ok: deshalb, deswegen, darum, also | d: trotzdem, sonst, zwar
+Die Heizung ist kaputt. Wir haben [daher] den Hausmeister angerufen. | شوفاژ خراب است. به همین دلیل به سرایدار زنگ زدیم. | ok: deshalb, deswegen, darum, also | d: trotzdem, sonst, zwar
+In der Innenstadt gibt es nur wenige Parkplätze, [daher] fahren viele Leute mit der S-Bahn. | در مرکز شهر جای پارک کم است، به همین دلیل خیلی‌ها با قطار شهری می‌روند. | ok: deshalb, deswegen, darum, also | d: trotzdem, sonst, zwar
+Es hat lange nicht geregnet, [daher] ist der Garten ganz trocken. | مدت زیادی باران نیامده، از این رو باغچه کاملاً خشک است. | ok: deshalb, deswegen, darum, also | d: trotzdem, sonst, zwar
+# deswegen
+Ich habe schlecht geschlafen, [deswegen] bin ich heute so müde. | بد خوابیدم، برای همین امروز این‌قدر خسته‌ام. | ok: deshalb, darum, daher, also | d: trotzdem, sonst, zwar
+Mein Handy ist kaputt, [deswegen] kann ich dich nicht anrufen. | موبایلم خراب است، برای همین نمی‌توانم به تو زنگ بزنم. | ok: deshalb, darum, daher, also | d: trotzdem, sonst, zwar
+Am Sonntag sind die Geschäfte geschlossen. [Deswegen] kaufen wir am Samstag ein. | یکشنبه‌ها مغازه‌ها بسته‌اند. برای همین شنبه خرید می‌کنیم. | ok: Deshalb, Darum, Daher, Also | d: Trotzdem, Sonst, Zwar
+Lena hat morgen Geburtstag, [deswegen] backe ich heute einen Kuchen. | فردا تولد لنا است، برای همین امروز یک کیک می‌پزم. | ok: deshalb, darum, daher, also | d: trotzdem, sonst, zwar
+Ich bin neu in der Stadt. [Deswegen] kenne ich noch nicht viele Leute. | در این شهر تازه‌واردم. برای همین هنوز آدم‌های زیادی را نمی‌شناسم. | ok: Deshalb, Darum, Daher, Also | d: Trotzdem, Sonst, Zwar
+Der Aufzug funktioniert nicht, [deswegen] müssen wir die Treppe nehmen. | آسانسور کار نمی‌کند، برای همین باید از پله‌ها برویم. | ok: deshalb, darum, daher, also | d: trotzdem, sonst, zwar
+# darum
+Es ist schon spät, [darum] nehmen wir ein Taxi. | دیگر دیر است، برای همین تاکسی می‌گیریم. | ok: deshalb, deswegen, daher, also | d: trotzdem, sonst, zwar
+Meine Eltern wohnen in Bremen. [Darum] fahre ich oft in den Norden. | پدر و مادرم در برمن زندگی می‌کنند. برای همین اغلب به شمال می‌روم. | ok: Deshalb, Deswegen, Daher, Also | d: Trotzdem, Zwar, Kaum
+Ich möchte in Deutschland studieren, [darum] lerne ich Deutsch. | می‌خواهم در آلمان درس بخوانم، به همین دلیل آلمانی یاد می‌گیرم. | ok: deshalb, deswegen, daher, also | d: trotzdem, sonst, zwar
+Wir haben keine Milch mehr, [darum] gehe ich schnell zum Supermarkt. | دیگر شیر نداریم، برای همین زود می‌روم سوپرمارکت. | ok: deshalb, deswegen, daher, also | d: trotzdem, sonst, zwar
+Er hat den Bus verpasst, [darum] ist er zu spät gekommen. | اتوبوس را از دست داد، برای همین دیر رسید. | ok: deshalb, deswegen, daher, also | d: trotzdem, sonst, zwar
+Ach, [darum] hast du heute so gute Laune! | آهان، برای همین امروز این‌قدر سرحالی! | ok: deshalb, deswegen, daher | d: trotzdem, sonst, zwar
+# allerdings
+Die Wohnung ist schön, [allerdings] ist die Miete sehr hoch. | آپارتمان قشنگ است، البته اجاره‌اش خیلی بالاست. | ok: jedoch | d: aber, denn, sondern
+Ich komme gern mit, [allerdings] muss ich um zehn Uhr zu Hause sein. | با کمال میل می‌آیم، البته باید ساعت ده خانه باشم. | ok: jedoch | d: aber, denn, und
+Der Test war nicht schwer. [Allerdings] hatte ich nur wenig Zeit. | امتحان سخت نبود. با این حال وقت خیلی کمی داشتم. | ok: Jedoch | d: Aber, Denn, Sondern
+Das Hotel liegt direkt am Meer, [allerdings] ist es ziemlich laut. | هتل درست کنار دریاست، البته نسبتاً پرسروصداست. | ok: jedoch | d: aber, denn, und
+Das Konzert hat mir gut gefallen. [Allerdings] waren die Karten sehr teuer. | کنسرت را خیلی دوست داشتم. البته بلیت‌ها خیلی گران بودند. | ok: Jedoch | d: Aber, Denn, Sondern
+Mein neuer Job gefällt mir, [allerdings] muss ich jeden Tag sehr früh aufstehen. | کار جدیدم را دوست دارم، البته باید هر روز خیلی زود بیدار شوم. | ok: jedoch | d: aber, denn, und
+# nämlich
+Ich kann heute nicht kommen, ich bin [nämlich] krank. | امروز نمی‌توانم بیایم، آخر مریضم. | d: deshalb, trotzdem, zwar
+Wir essen heute im Garten, das Wetter ist [nämlich] wunderbar. | امروز در باغچه غذا می‌خوریم، آخر هوا فوق‌العاده است. | d: deshalb, trotzdem, zwar
+Lukas ist heute sehr müde. Er hat [nämlich] die ganze Nacht gearbeitet. | لوکاس امروز خیلی خسته است. آخر تمام شب کار کرده. | d: deshalb, trotzdem, zwar
+Ich muss jetzt gehen, mein Zug fährt [nämlich] in zehn Minuten ab. | الان باید بروم، آخر قطارم ده دقیقه‌ی دیگر حرکت می‌کند. | d: deshalb, trotzdem, zwar
+Wir kaufen ein neues Sofa. Das alte ist [nämlich] kaputt. | یک مبل جدید می‌خریم. آخر مبل قدیمی خراب است. | d: deshalb, trotzdem, zwar
+Sprich bitte leise, das Baby schläft [nämlich] gerade. | لطفاً آهسته حرف بزن، آخر بچه الان خواب است. | d: deshalb, trotzdem, zwar
+# übrigens
+[Übrigens], hast du schon gehört? Anna bekommt ein Baby. | راستی، شنیده‌ای؟ آنا دارد بچه‌دار می‌شود. | d: Zwar, Sowohl, Weder
+Ich habe [übrigens] deinen Schlüssel gefunden. Er war im Auto. | راستی، کلیدت را پیدا کردم. توی ماشین بود. | d: zwar, sowohl, weder
+Der neue Kollege kommt [übrigens] aus Teheran. | راستی، همکار جدید اهل تهران است. | d: zwar, sowohl, entweder
+Das Essen schmeckt super. Wo hast du [übrigens] diesen Käse gekauft? | غذا خیلی خوشمزه است. راستی، این پنیر را از کجا خریدی؟ | d: zwar, sowohl, weder
+Morgen ist [übrigens] ein Feiertag, die Geschäfte sind alle geschlossen. | راستی، فردا تعطیل رسمی است و همه‌ی مغازه‌ها بسته‌اند. | d: zwar, sowohl, entweder
+[Übrigens], Herr Becker hat heute Morgen für dich angerufen. | راستی، آقای بکر امروز صبح زنگ زد و سراغ تو را گرفت. | d: Zwar, Sowohl, Weder
+# schließlich
+Wir haben lange gesucht und [schließlich] eine schöne Wohnung gefunden. | مدت زیادی گشتیم و بالاخره یک آپارتمان قشنگ پیدا کردیم. | ok: endlich | d: sofort, damals, vorher
+Zuerst waren wir im Museum, dann im Park und [schließlich] in einem Café. | اول به موزه رفتیم، بعد به پارک و آخر سر به یک کافه. | ok: zuletzt | d: damals, selten, sofort
+Nach drei Stunden ist der Zug [schließlich] angekommen. | بعد از سه ساعت قطار بالاخره رسید. | ok: endlich | d: sofort, damals, vorher
+Er hat lange überlegt und [schließlich] Ja gesagt. | مدت زیادی فکر کرد و آخر سر قبول کرد. | ok: endlich | d: sofort, damals, vorher
+Ich habe drei Mal angerufen, und [schließlich] hat mich der Arzt zurückgerufen. | سه بار زنگ زدم و بالاخره دکتر به من زنگ زد. | ok: endlich | d: sofort, damals, selten
+Den ganzen Tag war es grau, am Abend kam [schließlich] die Sonne. | تمام روز هوا ابری بود، عصر بالاخره آفتاب درآمد. | ok: endlich | d: sofort, damals, vorher
+# nun
+Was machen wir [nun]? Der letzte Bus ist schon weg. | حالا چه کار کنیم؟ آخرین اتوبوس رفته. | ok: jetzt | d: gestern, damals, vorgestern
+Wir haben lange in Hamburg gewohnt, [nun] leben wir in München. | مدت زیادی در هامبورگ زندگی کردیم، حالا در مونیخ زندگی می‌کنیم. | ok: jetzt | d: gestern, damals, vorgestern
+[Nun] ist das Essen kalt geworden! | حالا دیگر غذا سرد شد! | ok: Jetzt | d: Morgen, Bald, Übermorgen
+Der Kurs ist [nun] zu Ende. Viel Erfolg bei der Prüfung! | کلاس حالا تمام شد. در امتحان موفق باشید! | ok: jetzt | d: gestern, damals, vorgestern
+Unser Sohn ist [nun] auch in der Schule. | پسرمان حالا دیگر به مدرسه می‌رود. | ok: jetzt | d: gestern, damals, vorgestern
+Und [nun] das Wetter für morgen. | و حالا هواشناسی فردا. | ok: jetzt | d: gestern, damals, vorgestern
+# wohl
+Anna ist nicht da. Sie ist [wohl] krank. | آنا نیامده. لابد مریض است. | ok: wahrscheinlich | d: gern, gestern, damals
+Der Zug kommt nicht. Es gibt [wohl] ein Problem. | قطار نمی‌آید. احتمالاً مشکلی پیش آمده. | ok: wahrscheinlich | d: gern, gestern, damals
+Das Paket ist [wohl] bei den Nachbarn. | احتمالاً بسته پیش همسایه‌هاست. | ok: wahrscheinlich | d: gern, gestern, damals
+Der Chef ist [wohl] noch im Urlaub. | رئیس لابد هنوز در مرخصی است. | ok: wahrscheinlich | d: gern, gestern, damals
+Es ist schon dunkel. Es ist [wohl] schon nach acht Uhr. | هوا تاریک شده. احتمالاً ساعت از هشت گذشته. | ok: wahrscheinlich | d: gern, gestern, damals
+Hier wohnt [wohl] niemand mehr. Der Briefkasten ist ganz voll. | لابد دیگر کسی این‌جا زندگی نمی‌کند. صندوق پستش پر است. | ok: wahrscheinlich | d: gern, gestern, damals
+# eben
+Paul hat [eben] angerufen. Er kommt etwas später. | پل همین الان زنگ زد. کمی دیرتر می‌آید. | ok: gerade, vorhin | d: morgen, bald, übermorgen
+Der Bus ist [eben] abgefahren. Der nächste kommt in 20 Minuten. | اتوبوس همین الان رفت. بعدی بیست دقیقه‌ی دیگر می‌آید. | ok: gerade, vorhin | d: morgen, bald, übermorgen
+Ich bin [eben] erst nach Hause gekommen. | تازه همین الان رسیدم خانه. | ok: gerade, vorhin | d: morgen, bald, übermorgen
+Das ist [eben] das Problem: Wir haben kein Geld. | مشکل درست همین است: پول نداریم. | ok: genau | d: gestern, bald, damals
+Ich habe deine Schwester [eben] im Supermarkt gesehen. | همین الان خواهرت را در سوپرمارکت دیدم. | ok: gerade, vorhin | d: morgen, bald, übermorgen
+Wer hat [eben] an der Tür geklingelt? | کی همین الان زنگ در را زد؟ | ok: gerade, vorhin | d: morgen, bald, übermorgen
+# etwa
+Die Fahrt nach Hamburg dauert [etwa] drei Stunden. | سفر به هامبورگ حدوداً سه ساعت طول می‌کشد. | ok: ungefähr | d: genau, sehr, ganz
+In unserem Dorf wohnen [etwa] 500 Menschen. | در روستای ما حدود پانصد نفر زندگی می‌کنند. | ok: ungefähr | d: genau, sehr, ganz
+Die Wohnung hat [etwa] 60 Quadratmeter. | آپارتمان حدوداً شصت متر مربع است. | ok: ungefähr | d: genau, sehr, ganz
+Wir kommen [etwa] um acht Uhr am Bahnhof an. | ما حدود ساعت هشت به ایستگاه قطار می‌رسیم. | ok: ungefähr, gegen | d: genau, sehr, ganz
+Ein Kaffee kostet hier [etwa] drei Euro. | این‌جا یک قهوه حدوداً سه یورو قیمت دارد. | ok: ungefähr | d: genau, sehr, ganz
+Ich brauche noch [etwa] zehn Minuten, dann bin ich fertig. | حدوداً ده دقیقه‌ی دیگر وقت لازم دارم، بعد کارم تمام است. | ok: ungefähr | d: genau, sehr, ganz
+# kaum
+Ich habe heute Nacht [kaum] geschlafen. | دیشب تقریباً نخوابیدم. | d: gut, lange, gern
+Es ist so laut hier, ich kann dich [kaum] verstehen{verstehen}. | این‌جا این‌قدر شلوغ است که به‌سختی صدایت را می‌فهمم. | d: gut, sehr, gern
+Am Sonntag sind [kaum] Leute auf der Straße. | یکشنبه‌ها تقریباً کسی توی خیابان نیست. | d: viele, alle, mehr
+Mein Opa hört [kaum] noch etwas. | پدربزرگم دیگر تقریباً هیچ‌چیز نمی‌شنود. | d: gut, sehr, gern
+Wir haben [kaum] Zeit, der Zug fährt gleich ab. | تقریباً هیچ وقتی نداریم، قطار الان حرکت می‌کند. | d: viel, genug, mehr
+Das Wasser war so kalt, ich konnte [kaum] schwimmen. | آب آن‌قدر سرد بود که به‌سختی می‌توانستم شنا کنم. | d: gut, lange, gern
+# bereits
+Beeil dich, der Film hat [bereits] angefangen. | عجله کن، فیلم دیگر شروع شده. | ok: schon | d: noch, bald, morgen
+Ich habe die Rechnung [bereits] bezahlt. | فاکتور را قبلاً پرداخت کرده‌ام. | ok: schon | d: morgen, bald, übermorgen
+Es ist [bereits] zehn Uhr, und Max ist noch nicht da. | ساعت دیگر ده شده و ماکس هنوز نیامده. | ok: schon | d: gestern, morgen, nie
+Meine Tochter kann [bereits] lesen, sie ist erst fünf. | دخترم دیگر می‌تواند بخواند، تازه پنج سالش است. | ok: schon | d: nie, gestern, damals
+Wir haben [bereits] im Januar unseren Urlaub gebucht. | ما همان ژانویه مرخصی‌مان را رزرو کردیم. | ok: schon | d: morgen, bald, übermorgen
+Sind Sie [bereits] Kunde bei uns? | آیا از قبل مشتری ما هستید؟ | ok: schon | d: gestern, morgen, damals
+# überhaupt
+Ich habe heute [überhaupt] keine Lust. | امروز اصلاً حوصله ندارم. | ok: gar | d: sehr, viel, ziemlich
+Das Konzert hat mir [überhaupt] nicht gefallen. | کنسرت اصلاً به دلم ننشست. | ok: gar | d: sehr, viel, ziemlich
+Hast du am Wochenende [überhaupt] Zeit? | اصلاً آخر هفته وقت داری؟ | ok: eigentlich, denn | d: sehr, ganz, ziemlich
+Mein Bruder isst [überhaupt] kein Gemüse. | برادرم اصلاً سبزیجات نمی‌خورد. | ok: gar | d: sehr, viel, ziemlich
+Ich verstehe [überhaupt] nichts. Kannst du das noch einmal erklären? | اصلاً هیچ‌چیز نمی‌فهمم. می‌توانی دوباره توضیح بدهی؟ | ok: gar | d: sehr, viel, ziemlich
+Warum hast du [überhaupt] so ein teures Auto gekauft? | اصلاً چرا چنین ماشین گرانی خریدی؟ | ok: eigentlich, denn | d: sehr, ziemlich, genug
+# sowieso
+Du musst mich nicht abholen, ich fahre [sowieso] in die Stadt. | لازم نیست دنبالم بیایی، من به هر حال به شهر می‌روم. | ok: ohnehin | d: zwar, kaum, selten
+Nimm den Kuchen ruhig mit, ich esse ihn [sowieso] nicht. | کیک را با خیال راحت ببر، من به هر حال آن را نمی‌خورم. | ok: ohnehin | d: zwar, kaum, selten
+Es ist egal, wann du kommst. Ich bin [sowieso] den ganzen Tag zu Hause. | فرقی نمی‌کند کی بیایی. من به هر حال تمام روز خانه‌ام. | ok: ohnehin | d: zwar, kaum, selten
+Ich kaufe das Kleid nicht, es ist [sowieso] zu{zu-adv} teuer. | این لباس را نمی‌خرم، به هر حال خیلی گران است. | ok: ohnehin | d: zwar, kaum, etwa
+Wir müssen nicht reservieren, das Restaurant ist [sowieso] fast leer. | لازم نیست رزرو کنیم، رستوران به هر حال تقریباً خالی است. | ok: ohnehin | d: zwar, kaum, etwa
+Mach dir keine Sorgen, der Test zählt [sowieso] nicht für die Note. | نگران نباش، این امتحان به هر حال در نمره حساب نمی‌شود. | ok: ohnehin | d: zwar, kaum, selten
+# tatsächlich
+Das Restaurant ist [tatsächlich] so gut, wie alle sagen. | رستوران واقعاً همان‌قدر خوب است که همه می‌گویند. | ok: wirklich | d: gern, bereits, gestern
+Ich konnte es nicht glauben, aber es war [tatsächlich] mein alter Lehrer. | باورم نمی‌شد، ولی واقعاً معلم قدیمی‌ام بود. | ok: wirklich | d: kaum, sowieso, bereits
+Hat Paul [tatsächlich] die Prüfung bestanden? | پل واقعاً امتحان را قبول شد؟ | ok: wirklich | d: kaum, sowieso, gern
+Es hat [tatsächlich] geschneit! Die Kinder sind ganz aufgeregt. | واقعاً برف آمد! بچه‌ها حسابی هیجان‌زده‌اند. | ok: wirklich | d: gern, selten, nie
+Viele denken, Deutsch ist schwer. [Tatsächlich] ist die Aussprache ziemlich einfach. | خیلی‌ها فکر می‌کنند آلمانی سخت است. در واقع تلفظش نسبتاً ساده است. | ok: Eigentlich | d: Deshalb, Zwar, Kaum
+Du hast [tatsächlich] den ganzen Kuchen gegessen? | واقعاً تمام کیک را خوردی؟ | ok: wirklich | d: kaum, sowieso, gern
+# vermutlich
+Das Paket kommt [vermutlich] am Dienstag. | بسته احتمالاً سه‌شنبه می‌رسد. | ok: wahrscheinlich, wohl | d: gestern, damals, gern
+Herr Weber ist [vermutlich] noch in der Besprechung. | آقای وبر احتمالاً هنوز در جلسه است. | ok: wahrscheinlich, wohl | d: gestern, damals, gern
+Morgen regnet es [vermutlich] den ganzen Tag. | احتمالاً فردا تمام روز باران می‌آید. | ok: wahrscheinlich, wohl | d: gestern, damals, gern
+Der Schlüssel liegt [vermutlich] noch im Auto. | کلید احتمالاً هنوز توی ماشین است. | ok: wahrscheinlich, wohl | d: gestern, damals, gern
+Die neue Heizung kostet [vermutlich] etwa 3000 Euro. | شوفاژ جدید احتمالاً حدود سه هزار یورو خرج دارد. | ok: wahrscheinlich, wohl | d: gestern, damals, gern
+Die Kinder haben [vermutlich] schon Hunger. | بچه‌ها احتمالاً دیگر گرسنه‌اند. | ok: wahrscheinlich, wohl | d: gestern, damals, gern
+# anscheinend
+Der Laden ist [anscheinend] geschlossen, es ist ganz dunkel. | ظاهراً مغازه بسته است، همه‌جا تاریک است. | ok: offenbar, wohl, wahrscheinlich, vermutlich | d: gestern, gern, damals
+Unser Nachbar ist [anscheinend] umgezogen, die Wohnung ist leer. | ظاهراً همسایه‌مان اسباب‌کشی کرده، آپارتمانش خالی است. | ok: offenbar, wohl, wahrscheinlich, vermutlich | d: kaum, selten, etwa
+Der Drucker funktioniert [anscheinend] nicht, das Licht ist rot. | ظاهراً پرینتر کار نمی‌کند، چراغش قرمز است. | ok: offenbar, wohl, wahrscheinlich, vermutlich | d: gestern, gern, damals
+Es hat [anscheinend] in der Nacht geregnet, die Straße ist nass. | ظاهراً شب باران آمده، خیابان خیس است. | ok: offenbar, wohl, wahrscheinlich, vermutlich | d: gern, etwa, selten
+Der Zug hat [anscheinend] Verspätung, es gibt gerade eine Durchsage. | ظاهراً قطار تأخیر دارد، الان دارند از بلندگو اعلام می‌کنند. | ok: offenbar, wohl, wahrscheinlich, vermutlich | d: gestern, gern, damals
+Lisa ist [anscheinend] nicht zu Hause, sie macht die Tür nicht auf. | ظاهراً لیزا خانه نیست، در را باز نمی‌کند. | ok: offenbar, wohl, wahrscheinlich, vermutlich | d: gestern, gern, damals
+# wenigstens
+Es regnet, aber [wenigstens] ist es nicht kalt. | باران می‌آید، ولی دست‌کم هوا سرد نیست. | ok: zumindest, immerhin | d: deshalb, sowieso, kaum
+Ruf mich [wenigstens] an, wenn du später kommst! | اگر دیرتر می‌آیی، دست‌کم به من زنگ بزن! | ok: zumindest | d: kaum, bereits, etwa
+Du musst [wenigstens] ein bisschen essen. | باید دست‌کم کمی غذا بخوری. | ok: zumindest | d: kaum, bereits, etwa
+Der Urlaub war kurz, aber [wenigstens] hatten wir gutes Wetter. | مرخصی کوتاه بود، ولی دست‌کم هوا خوب بود. | ok: zumindest, immerhin | d: deshalb, sowieso, kaum
+Ich möchte [wenigstens] einmal im Jahr meine Familie in Iran besuchen. | می‌خواهم دست‌کم سالی یک بار به خانواده‌ام در ایران سر بزنم. | ok: mindestens, zumindest | d: kaum, nie, bereits
+Das Essen war nicht gut, aber [wenigstens] billig. | غذا خوب نبود، ولی حداقل ارزان بود. | ok: zumindest, immerhin | d: deshalb, sowieso, kaum
+# mindestens
+Der Flug nach Teheran dauert [mindestens] sechs Stunden. | پرواز به تهران حداقل شش ساعت طول می‌کشد. | ok: wenigstens | d: genau, sehr, ganz
+Für diesen Kurs muss man [mindestens] 18 Jahre alt sein. | برای این کلاس آدم باید حداقل هجده سالش باشد. | ok: wenigstens | d: genau, sehr, ganz
+Ich habe dich [mindestens] fünf Mal angerufen! | حداقل پنج بار به تو زنگ زدم! | ok: wenigstens | d: genau, sehr, ganz
+Für diese Stelle braucht man [mindestens] drei Jahre Erfahrung. | برای این شغل حداقل سه سال سابقه لازم است. | ok: wenigstens | d: genau, sehr, ganz
+Trinken Sie [mindestens] zwei Liter Wasser am Tag. | روزی حداقل دو لیتر آب بنوشید. | ok: wenigstens | d: genau, sehr, ganz
+Eine Wohnung im Zentrum kostet [mindestens] 1000 Euro im Monat. | یک آپارتمان در مرکز شهر دست‌کم ماهی هزار یورو خرج دارد. | ok: wenigstens | d: genau, sehr, ganz
+# höchstens
+Wir bleiben [höchstens] eine Woche in Wien. | ما حداکثر یک هفته در وین می‌مانیم. | d: mindestens, sehr, ganz
+Im Kurs sind [höchstens] zwölf Teilnehmer. | در این کلاس حداکثر دوازده شرکت‌کننده هست. | d: mindestens, sehr, ganz
+Bis zum Bahnhof sind es [höchstens] zehn Minuten zu Fuß. | تا ایستگاه قطار پیاده حداکثر ده دقیقه راه است. | d: mindestens, sehr, ganz
+Ich trinke [höchstens] zwei Tassen Kaffee am Tag. | روزی حداکثر دو فنجان قهوه می‌خورم. | d: mindestens, sehr, ganz
+Der Arzt sagt, ich darf [höchstens] eine Tablette am Tag nehmen. | دکتر می‌گوید روزی حداکثر یک قرص می‌توانم بخورم. | d: mindestens, sehr, ganz
+Das Zimmer darf [höchstens] 100 Euro pro Nacht kosten. | اتاق حداکثر می‌تواند شبی صد یورو قیمت داشته باشد. | d: mindestens, sehr, ganz
+# jedenfalls
+Ich weiß nicht, ob Paul mitkommt. Ich komme [jedenfalls]. | نمی‌دانم پل هم می‌آید یا نه. من در هر حال می‌آیم. | ok: auf jeden Fall, sowieso | d: zwar, sowohl, weder
+Morgen soll es regnen. Wir fahren [jedenfalls] ans Meer. | قرار است فردا باران بیاید. ما در هر حال به دریا می‌رویم. | ok: auf jeden Fall, trotzdem, sowieso | d: zwar, sowohl, weder
+Ob das Hotel gut ist, weiß ich nicht. Es ist [jedenfalls] billig. | نمی‌دانم هتل خوب است یا نه. در هر حال ارزان است. | ok: auf jeden Fall, wenigstens, zumindest | d: zwar, sowohl, weder
+Vielleicht kommt der Handwerker heute. Ich bleibe [jedenfalls] zu Hause. | شاید استادکار امروز بیاید. من در هر صورت خانه می‌مانم. | ok: auf jeden Fall, sowieso | d: zwar, sowohl, weder
+Ich weiß nicht, wann ich Zeit habe. Ich rufe dich [jedenfalls] morgen an. | نمی‌دانم کی وقت دارم. به هر حال فردا به تو زنگ می‌زنم. | ok: auf jeden Fall | d: zwar, sowohl, weder
+Ich weiß nicht genau, was passiert ist. [Jedenfalls] ist das Auto jetzt kaputt. | دقیقاً نمی‌دانم چه اتفاقی افتاد. به هر حال ماشین الان خراب است. | ok: Auf jeden Fall | d: Zwar, Sowohl, Weder
+# ebenfalls
+Schönes Wochenende, Frau Weber! – Danke{danke}, [ebenfalls]! | آخر هفته‌ی خوبی داشته باشید، خانم وبر! – ممنون، همچنین! | ok: gleichfalls | d: sowieso, bereits, kaum
+Meine Schwester wohnt [ebenfalls] in Köln. | خواهرم هم در کلن زندگی می‌کند. | ok: auch | d: sowohl, weder, zwar
+Der Zug nach Bremen hat [ebenfalls] Verspätung. | قطار برمن هم تأخیر دارد. | ok: auch | d: sowohl, weder, zwar
+Herr Schulz war [ebenfalls] in der Besprechung. | آقای شولتز هم در جلسه بود. | ok: auch | d: sowohl, weder, zwar
+Ich wünsche Ihnen [ebenfalls] frohe Weihnachten! | من هم برای شما کریسمس شادی آرزو می‌کنم! | ok: auch | d: sowohl, weder, zwar
+Die Kinder waren müde, und die Eltern [ebenfalls]. | بچه‌ها خسته بودند و پدر و مادرها هم همین‌طور. | ok: auch | d: sowohl, weder, zwar
+# genauso
+Mein Sohn ist schon [genauso] groß wie ich. | پسرم دیگر هم‌قد من شده. | ok: so, ebenso | d: mehr, sehr, viel
+Ich sehe das [genauso] wie du. | من هم درست مثل تو فکر می‌کنم. | ok: so, ebenso | d: sehr, viel, gern
+Das neue Handy ist [genauso] teuer wie das alte. | گوشی جدید به همان اندازه‌ی گوشی قدیمی گران است. | ok: so, ebenso | d: mehr, sehr, viel
+Hier ist es [genauso] schön wie am Meer. | این‌جا به همان قشنگیِ کنار دریاست. | ok: so, ebenso | d: mehr, sehr, viel
+Mach es [genauso] wie ich, dann ist es ganz einfach. | دقیقاً مثل من انجامش بده، آن‌وقت خیلی ساده است. | ok: so, ebenso | d: sehr, viel, kaum
+Bei uns ist es [genauso]: Die Kinder wollen nie ins Bett. | پیش ما هم همین‌طور است: بچه‌ها هیچ‌وقت نمی‌خواهند بخوابند. | ok: so, ebenso | d: mehr, sehr, viel
+# eher
+Kannst du morgen ein bisschen [eher] kommen? | می‌توانی فردا کمی زودتر بیایی؟ | ok: früher | d: später, sehr, ganz
+Ich bin [eher] ein ruhiger Mensch. | من بیشتر آدم آرامی هستم. | ok: mehr | d: sehr, viel, ganz
+Das Kleid ist [eher] blau als grün. | این لباس بیشتر آبی است تا سبز. | ok: mehr | d: sehr, viel, ganz
+Ich trinke abends [eher] Tee als Kaffee. | شب‌ها بیشتر چای می‌خورم تا قهوه. | ok: mehr, lieber | d: sehr, viel, ganz
+Warum hast du mir das nicht [eher] gesagt? | چرا زودتر این را به من نگفتی؟ | ok: früher | d: später, sehr, ganz
+Der Bus kam zehn Minuten [eher] als sonst. | اتوبوس ده دقیقه زودتر از همیشه آمد. | ok: früher | d: später, sehr, ganz
+# unbedingt
+Du musst diesen Film [unbedingt] sehen! | حتماً باید این فیلم را ببینی! | ok: auf jeden Fall | d: damals, gestern, vorgestern
+Ich will [unbedingt] einmal nach Wien fahren. | دلم می‌خواهد هر طور شده یک بار به وین بروم. | ok: auf jeden Fall | d: damals, gestern, vorgestern
+Nehmen Sie das Medikament [unbedingt] vor dem Essen. | این دارو را حتماً قبل از غذا بخورید. | ok: auf jeden Fall | d: damals, gestern, vorgestern
+Wir müssen [unbedingt] noch Milch kaufen. | حتماً باید شیر هم بخریم. | ok: auf jeden Fall | d: damals, gestern, vorgestern
+Bring für die Prüfung [unbedingt] deinen Ausweis mit! | برای امتحان حتماً کارت شناسایی‌ات را با خودت بیاور! | ok: auf jeden Fall | d: damals, gestern, vorgestern
+Ich muss dir [unbedingt] etwas erzählen! | حتماً باید یک چیزی برایت تعریف کنم! | ok: auf jeden Fall | d: damals, gestern, vorgestern
+# selbstverständlich
+Sie können [selbstverständlich] auch mit Karte bezahlen. | البته می‌توانید با کارت هم پرداخت کنید. | ok: natürlich | d: damals, gestern, vorgestern
+Wir helfen dir [selbstverständlich] beim Umzug. | البته در اسباب‌کشی کمکت می‌کنیم. | ok: natürlich | d: damals, gestern, vorgestern
+Für Kinder ist der Eintritt [selbstverständlich] kostenlos. | ورود برای بچه‌ها البته رایگان است. | ok: natürlich | d: damals, gestern, vorgestern
+Ich habe [selbstverständlich] alle Formulare unterschrieben. | البته همه‌ی فرم‌ها را امضا کرده‌ام. | ok: natürlich | d: morgen, bald, übermorgen
+Darf ich das Fenster öffnen? – Ja, [selbstverständlich]. | اجازه هست پنجره را باز کنم؟ – بله، البته. | ok: natürlich, klar, sicher, gern | d: kaum, selten, nie
+Es ist für mich [selbstverständlich], dass ich meinen Eltern helfe. | برای من بدیهی است که به پدر و مادرم کمک کنم. | ok: klar | d: kaum, selten, nie
+# gleichzeitig
+Ich höre Musik und mache [gleichzeitig] meine Hausaufgaben. | موسیقی گوش می‌دهم و هم‌زمان تکالیفم را انجام می‌دهم. | ok: dabei | d: gestern, damals, vorgestern
+Wir sind [gleichzeitig] am Bahnhof angekommen. | هم‌زمان به ایستگاه قطار رسیدیم. | d: morgen, bald, übermorgen
+Die beiden Züge fahren [gleichzeitig] ab. | هر دو قطار هم‌زمان حرکت می‌کنند. | d: gestern, damals, vorgestern
+Viele Studenten arbeiten und studieren [gleichzeitig]. | خیلی از دانشجوها هم‌زمان کار می‌کنند و درس می‌خوانند. | d: gestern, damals, vorgestern
+Das Telefon und die Klingel haben [gleichzeitig] geklingelt. | تلفن و زنگ در هم‌زمان زنگ زدند. | d: morgen, bald, übermorgen
+Ich kann nicht drei Sachen [gleichzeitig] machen! | نمی‌توانم سه کار را هم‌زمان انجام بدهم! | d: gestern, damals, vorgestern
+# zufällig
+Ich habe meinen alten Lehrer [zufällig] im Zug getroffen. | معلم قدیمی‌ام را اتفاقی در قطار دیدم. | d: morgen, bald, übermorgen
+Weißt du [zufällig], wo mein Schlüssel ist? | تو اتفاقاً نمی‌دانی کلیدم کجاست؟ | ok: vielleicht | d: pünktlich, selten, gleichzeitig
+Wir haben das Restaurant ganz [zufällig] gefunden. | رستوران را کاملاً اتفاقی پیدا کردیم. | d: morgen, bald, übermorgen
+Hast du [zufällig] einen Kuli dabei? | اتفاقاً خودکار همراهت نیست؟ | ok: vielleicht | d: pünktlich, selten, gleichzeitig
+Wir wohnen [zufällig] in der gleichen Straße. | اتفاقاً ما در یک خیابان زندگی می‌کنیم. | d: pünktlich, selten, gleichzeitig
+Ich war [zufällig] in der Nähe und wollte kurz Hallo sagen. | اتفاقاً همین نزدیکی‌ها بودم و خواستم یک سلام کوتاه بکنم. | d: morgen, bald, übermorgen
+# völlig
+Nach der Arbeit bin ich [völlig] kaputt. | بعد از کار کاملاً از پا افتاده‌ام. | ok: ganz, total | d: kaum, gestern, damals
+Das ist [völlig] normal, mach dir keine Sorgen. | این کاملاً طبیعی است، نگران نباش. | ok: ganz, total, absolut | d: kaum, gestern, damals
+Ich habe den Termin [völlig] vergessen! | وقت ملاقات را به‌کلی فراموش کردم! | ok: ganz, total | d: kaum, morgen, bald
+Deine Antwort war leider [völlig] falsch. | جوابت متأسفانه کاملاً اشتباه بود. | ok: ganz, total, absolut | d: kaum, morgen, bald
+Am Sonntag war das Kino [völlig] leer. | یکشنبه سینما کاملاً خالی بود. | ok: ganz, total | d: kaum, morgen, bald
+Nach dem Regen waren wir [völlig] nass. | بعد از باران حسابی خیس شده بودیم. | ok: ganz, total | d: kaum, morgen, bald
+# absolut
+Ihre Antwort ist [absolut] richtig, Herr Schulz. | جواب شما کاملاً درست است، آقای شولتس. | ok: völlig, ganz, total | d: kaum, gestern, damals
+Ich habe [absolut] keine Ahnung, wo mein Handy ist. | اصلاً نمی‌دانم موبایلم کجاست. | ok: überhaupt, gar | d: kaum, gestern, damals
+Der Urlaub am Meer war [absolut] perfekt. | تعطیلات کنار دریا کاملاً بی‌نقص بود. | ok: völlig, ganz, total | d: kaum, morgen, bald
+Handys sind in der Prüfung [absolut] verboten. | موبایل در امتحان مطلقاً ممنوع است. | ok: völlig, total, streng | d: kaum, gestern, damals
+Das ist [absolut] kein Problem, ich helfe dir gern. | این اصلاً مشکلی نیست، با کمال میل کمکت می‌کنم. | ok: überhaupt, gar | d: kaum, gestern, damals
+Mein Sohn will heute [absolut] nicht ins Bett gehen. | پسرم امروز به هیچ وجه نمی‌خواهد بخوابد. | ok: überhaupt, gar | d: kaum, gestern, damals
+# irgendwie
+Keine Sorge, wir schaffen das schon [irgendwie]. | نگران نباش، بالاخره یک‌جوری از پسش برمی‌آییم. | d: kaum, gestern, damals
+Der Film gestern Abend war [irgendwie] komisch. | فیلم دیشب یک‌جوری عجیب بود. | d: morgen, bald, übermorgen
+Ich muss [irgendwie] nach Hause kommen, der letzte Bus ist weg. | باید یک‌جوری به خانه برسم، آخرین اتوبوس رفته. | d: gestern, damals, vorgestern
+Er sieht heute [irgendwie] traurig aus. | امروز یک‌جوری غمگین به نظر می‌رسد. | d: gestern, damals, vorgestern
+[Irgendwie] habe ich heute keine Lust auf Arbeit. | نمی‌دانم چرا، امروز اصلاً حوصله‌ی کار ندارم. | d: Gestern, Damals, Vorgestern
+Kannst du das Fahrrad [irgendwie] reparieren? | می‌توانی یک‌جوری دوچرخه را تعمیر کنی؟ | d: gestern, damals, vorgestern
+# irgendwo
+Mein Handy muss [irgendwo] im Auto sein. | موبایلم باید یک جایی توی ماشین باشد. | d: woher, wohin, warum
+Ich habe diese Frau schon [irgendwo] gesehen. | این خانم را قبلاً یک جایی دیده‌ام. | d: woher, wohin, warum
+Lass uns [irgendwo] einen Kaffee trinken. | بیا یک جایی یک قهوه بخوریم. | d: woher, wohin, warum
+Gibt es hier [irgendwo] eine Apotheke? | این اطراف جایی داروخانه هست؟ | d: woher, wohin, warum
+Wir wollen am Wochenende [irgendwo] am Meer zelten. | می‌خواهیم آخر هفته یک جایی کنار دریا چادر بزنیم. | d: woher, wohin, warum
+Den Schlüssel habe ich [irgendwo] in meiner Tasche. | کلید را یک جایی توی کیفم دارم. | d: woher, wohin, warum
+# irgendwann
+[Irgendwann] möchte ich eine Weltreise machen. | بالاخره یک روز می‌خواهم دور دنیا را بگردم. | d: Woher, Wohin, Gestern
+Besuch{besuchen} uns doch [irgendwann] in Hamburg! | یک وقتی به ما در هامبورگ سر بزن! | ok: mal, einmal | d: woher, wohin, warum
+Ich habe den Film nicht zu Ende gesehen, ich bin [irgendwann] eingeschlafen. | فیلم را تا آخر ندیدم، یک وقتی وسطش خوابم برد. | d: woher, wohin, warum
+[Irgendwann] verstehst du das auch, keine Sorge. | بالاخره یک روز تو هم این را می‌فهمی، نگران نباش. | d: Woher, Wohin, Gestern
+Wir müssen [irgendwann] eine neue Waschmaschine kaufen. | بالاخره یک وقتی باید ماشین لباسشویی جدید بخریم. | d: woher, wohin, gestern
+Ruf mich [irgendwann] heute Abend an. | امشب یک وقتی به من زنگ بزن. | d: woher, wohin, gestern
+# irgendetwas
+Hast du in der Nacht [irgendetwas] gehört? | شب چیزی شنیدی؟ | ok: etwas, irgendwas | d: irgendwo, irgendwie, irgendwann
+Kann ich [irgendetwas] für dich tun? | کاری از دستم برایت برمی‌آید؟ | ok: etwas, irgendwas | d: irgendwo, irgendwie, irgendwann
+Wenn du [irgendetwas] brauchst, ruf mich an. | اگر چیزی لازم داشتی، به من زنگ بزن. | ok: etwas, irgendwas | d: irgendwo, irgendwie, irgendwann
+Er hat [irgendetwas] gesagt, aber ich habe es nicht verstanden. | یک چیزی گفت، ولی نفهمیدم. | ok: etwas, irgendwas | d: irgendwo, irgendwie, irgendwann
+Stimmt [irgendetwas] nicht? Du bist heute so still. | چیزی شده؟ امروز خیلی ساکتی. | ok: etwas, irgendwas | d: irgendwo, irgendwann, woher
+Ich muss für die Party noch [irgendetwas] kaufen, vielleicht Blumen. | باید برای مهمانی هنوز یک چیزی بخرم، شاید گل. | ok: etwas, irgendwas | d: irgendwo, irgendwie, irgendwann
+# irgendjemand
+Hat [irgendjemand] meine Brille gesehen? Ich finde sie nicht. | کسی عینکم را ندیده؟ پیدایش نمی‌کنم. | ok: jemand | d: irgendwo, irgendwann, irgendwie
+[Irgendjemand] hat an der Tür geklingelt. | یک کسی زنگ در را زد. | ok: Jemand | d: Irgendwo, Irgendwann, Irgendwie
+Kann mir [irgendjemand] mit dem Koffer helfen? | کسی می‌تواند با این چمدان کمکم کند؟ | ok: jemand | d: irgendwo, irgendwann, irgendwie
+Wenn [irgendjemand] anruft, sag bitte, ich bin nicht da. | اگر کسی زنگ زد، لطفاً بگو نیستم. | ok: jemand | d: irgendwo, irgendwann, irgendwie
+Hat [irgendjemand] eine Idee für das Wochenende? | کسی برای آخر هفته ایده‌ای دارد؟ | ok: jemand | d: irgendwo, irgendwann, irgendwie
+Spricht hier [irgendjemand] Persisch oder Englisch? | این‌جا کسی فارسی یا انگلیسی بلد است؟ | ok: jemand | d: irgendwo, irgendwann, irgendwie
+# irgendein
+Hast du [irgendeine]{irgendein} Idee für das Geschenk? | هیچ ایده‌ای برای کادو داری؟ | ok: eine | d: jede, welche, alle
+Ich brauche [irgendein] Buch für den Zug. Egal, welches. | برای توی قطار یک کتابی لازم دارم، فرقی نمی‌کند کدام. | ok: ein | d: jedes, welches, alle
+Gibt es hier in der Nähe [irgendeinen]{irgendein} Supermarkt? | همین نزدیکی سوپرمارکتی هست؟ | ok: einen | d: jeden, welchen, alle
+Er wohnt jetzt in [irgendeinem]{irgendein} Dorf bei München. | حالا در یک روستایی نزدیک مونیخ زندگی می‌کند. | ok: einem | d: jedem, welchem, allen
+Nimm dir [irgendeinen]{irgendein} Stuhl und setz dich. | یک صندلی بردار و بنشین. | ok: einen | d: jeden, welchen, alle
+Ruf mich an, wenn es [irgendein] Problem gibt. | اگر هر مشکلی پیش آمد، به من زنگ بزن. | ok: ein | d: jedes, welches, alle
+# nirgends
+Ich finde meinen Schlüssel [nirgends], hast du ihn gesehen? | کلیدم را هیچ‌جا پیدا نمی‌کنم، تو ندیدی‌اش؟ | ok: nirgendwo | d: irgendwo, überall, irgendwie
+Am Sonntag ist [nirgends] etwas offen. | یکشنبه‌ها هیچ‌جا چیزی باز نیست. | ok: nirgendwo | d: irgendwo, überall, irgendwie
+So guten Kaffee gibt es [nirgends] in der Stadt. | چنین قهوه‌ی خوبی هیچ‌جای شهر پیدا نمی‌شود. | ok: nirgendwo | d: irgendwo, überall, irgendwie
+Hier gibt es [nirgends] einen Parkplatz. | این‌جا هیچ‌جا جای پارک نیست. | ok: nirgendwo | d: irgendwo, überall, irgendwie
+Wir haben überall gesucht, aber die Katze war [nirgends]. | همه‌جا را گشتیم، ولی گربه هیچ‌جا نبود. | ok: nirgendwo | d: irgendwo, irgendwie, irgendwann
+[Nirgends] ist es so schön wie zu Hause. | هیچ‌جا مثل خانه‌ی خود آدم خوب نیست. | ok: Nirgendwo | d: Irgendwo, Irgendwie, Irgendwann
+# niemals
+Herr Müller ist [niemals] krank, er arbeitet jeden Tag. | آقای مولر هیچ‌وقت مریض نمی‌شود، هر روز کار می‌کند. | ok: nie | d: oft, manchmal, immer
+Diesen schönen Tag vergesse ich [niemals]! | این روز قشنگ را هیچ‌وقت فراموش نمی‌کنم! | ok: nie | d: oft, manchmal, immer
+Sag [niemals] jemandem dein Passwort, auch nicht deinen Freunden! | رمز عبورت را هیچ‌وقت به کسی نگو، حتی به دوست‌هایت! | ok: nie | d: oft, manchmal, immer
+Er kommt [niemals] pünktlich, wir warten immer auf ihn. | او هیچ‌وقت سر وقت نمی‌آید، ما همیشه منتظرش می‌مانیم. | ok: nie | d: oft, manchmal, immer
+So ein gutes Essen habe ich noch [niemals] gegessen. | تا حالا هیچ‌وقت چنین غذای خوبی نخورده‌ام. | ok: nie | d: oft, manchmal, immer
+Meine Mutter trinkt [niemals] Kaffee am Abend. | مادرم هیچ‌وقت شب‌ها قهوه نمی‌خورد. | ok: nie | d: oft, manchmal, immer
+# jemals
+Warst du [jemals] in Wien im Urlaub? | تا حالا برای تعطیلات به وین رفته‌ای؟ | ok: je, schon einmal, schon mal | d: morgen, bald, übermorgen
+Hast du [jemals] so viel Schnee gesehen? | تا حالا این‌قدر برف دیده‌ای؟ | ok: je, schon einmal, schon mal | d: morgen, bald, übermorgen
+Ich glaube nicht, dass er [jemals] pünktlich kommt. | فکر نمی‌کنم او هیچ‌وقت سر وقت بیاید. | ok: je | d: gestern, damals, vorgestern
+Hat dir [jemals] jemand gesagt, dass du toll singst? | تا حالا کسی به تو گفته که فوق‌العاده آواز می‌خوانی؟ | ok: je, schon einmal, schon mal | d: morgen, bald, übermorgen
+Bist du [jemals] mit dem Schiff gefahren? | تا حالا با کشتی سفر کرده‌ای؟ | ok: je, schon einmal, schon mal | d: morgen, bald, übermorgen
+Hast du [jemals] in einer WG gewohnt? | تا حالا در خانه‌ی اشتراکی زندگی کرده‌ای؟ | ok: je, schon einmal, schon mal | d: morgen, bald, übermorgen
+# ständig
+Mein Chef ruft mich [ständig] an, auch am Wochenende. | رئیسم مدام به من زنگ می‌زند، حتی آخر هفته‌ها. | ok: dauernd, immer | d: selten, niemals, gleichzeitig
+Der Drucker im Büro ist [ständig] kaputt. | پرینتر دفتر مدام خراب است. | ok: dauernd, immer | d: selten, niemals, gleichzeitig
+Warum kommst du [ständig] zu spät? | چرا مدام دیر می‌آیی؟ | ok: dauernd, immer | d: selten, niemals, gleichzeitig
+Das Baby weint [ständig], vielleicht hat es Hunger. | بچه مدام گریه می‌کند، شاید گرسنه است. | ok: dauernd, immer | d: selten, niemals, gleichzeitig
+Ich muss [ständig] an die Prüfung denken. | مدام به امتحان فکر می‌کنم. | ok: dauernd, immer | d: selten, niemals, gleichzeitig
+In diesem Sommer regnet es [ständig]. | این تابستان مدام باران می‌آید. | ok: dauernd, immer | d: selten, niemals, gleichzeitig
+# dauernd
+Das Telefon im Büro klingelt heute [dauernd]. | امروز تلفن دفتر پشت سر هم زنگ می‌زند. | ok: ständig, immer | d: selten, niemals, gleichzeitig
+Mein kleiner Bruder stellt [dauernd] Fragen. | برادر کوچکم مدام سؤال می‌پرسد. | ok: ständig, immer | d: selten, niemals, gleichzeitig
+Du schaust [dauernd] auf dein Handy! | مدام به موبایلت نگاه می‌کنی! | ok: ständig, immer | d: selten, niemals, gleichzeitig
+Unser Nachbar repariert [dauernd] sein altes Auto. | همسایه‌مان مدام دارد ماشین قدیمی‌اش را تعمیر می‌کند. | ok: ständig, immer | d: selten, niemals, gleichzeitig
+Ich vergesse [dauernd] meinen Schlüssel im Büro. | مدام کلیدم را در دفتر جا می‌گذارم. | ok: ständig, immer | d: selten, niemals, gleichzeitig
+Im Büro gibt es [dauernd] Probleme mit dem Internet. | در دفتر مدام با اینترنت مشکل داریم. | ok: ständig, immer | d: selten, niemals, gleichzeitig
+# längst
+Das musst du mir nicht sagen, das weiß{wissen} ich [längst]. | لازم نیست این را به من بگویی، خیلی وقت است که می‌دانم. | ok: schon lange | d: morgen, übermorgen, bald
+Beeil dich nicht, der Zug ist [längst] weg. | عجله نکن، قطار خیلی وقت است رفته. | ok: schon lange | d: morgen, übermorgen, damals
+Es ist elf Uhr, die Kinder schlafen [längst]. | ساعت یازده است، بچه‌ها خیلی وقت است خوابیده‌اند. | ok: schon lange | d: gestern, damals, vorgestern
+Ich habe die Rechnung [längst] bezahlt. | فاکتور را خیلی وقت پیش پرداخت کرده‌ام. | ok: schon lange | d: morgen, bald, übermorgen
+Max wohnt [längst] nicht mehr hier. | ماکس خیلی وقت است که دیگر این‌جا زندگی نمی‌کند. | ok: schon lange | d: gestern, damals, vorgestern
+Komm schnell, die Party hat [längst] angefangen. | زود بیا، مهمانی خیلی وقت است شروع شده. | ok: schon lange | d: morgen, bald, übermorgen
+# neulich
+Ich habe [neulich] einen tollen Film gesehen. | چند وقت پیش یک فیلم فوق‌العاده دیدم. | ok: kürzlich | d: morgen, bald, übermorgen
+Wir waren [neulich] in dem neuen Restaurant am Markt. | چند وقت پیش به آن رستوران جدیدِ کنار بازار رفتیم. | ok: kürzlich | d: morgen, bald, übermorgen
+[Neulich] hat mich ein alter Freund aus der Schule angerufen. | چند وقت پیش یک دوست قدیمی از دوران مدرسه به من زنگ زد. | ok: Kürzlich | d: Morgen, Bald, Übermorgen
+Erinnerst du dich an die Frau, die wir [neulich] im Park getroffen haben? | آن خانمی را که چند وقت پیش در پارک دیدیم یادت هست؟ | ok: kürzlich | d: morgen, bald, übermorgen
+Ich habe [neulich] gelesen, dass Kaffee gesund ist. | چند وقت پیش خواندم که قهوه سالم است. | ok: kürzlich | d: morgen, bald, übermorgen
+Mein Auto war [neulich] zwei Tage in der Werkstatt. | ماشینم چند وقت پیش دو روز در تعمیرگاه بود. | ok: kürzlich | d: morgen, bald, übermorgen
+# vorhin
+Du hast [vorhin] einen Anruf bekommen. | همین چند لحظه پیش یک تلفن داشتی. | ok: eben, gerade | d: morgen, bald, übermorgen
+Ich habe [vorhin] mit deiner Mutter telefoniert. | همین چند دقیقه پیش با مادرت تلفنی صحبت کردم. | ok: eben, gerade | d: morgen, bald, übermorgen
+Wo ist die Zeitung? [Vorhin] lag sie noch auf dem Tisch. | روزنامه کجاست؟ همین چند لحظه پیش روی میز بود. | ok: Eben, Gerade | d: Morgen, Bald, Übermorgen
+Wie ich [vorhin] gesagt habe, beginnt der Kurs um neun Uhr. | همان‌طور که چند لحظه پیش گفتم، کلاس ساعت نه شروع می‌شود. | ok: eben, gerade | d: morgen, bald, übermorgen
+Der Mann, der [vorhin] angerufen hat, möchte mit dir sprechen. | مردی که چند لحظه پیش زنگ زد، می‌خواهد با تو صحبت کند. | ok: eben, gerade | d: morgen, bald, übermorgen
+Es hat [vorhin] kurz geregnet, die Stühle sind noch nass. | چند لحظه پیش کمی باران آمد، صندلی‌ها هنوز خیس‌اند. | ok: eben, gerade | d: morgen, bald, übermorgen
+# inzwischen
+Wir wohnen [inzwischen] in Leipzig, nicht mehr in Berlin. | ما حالا دیگر در لایپزیگ زندگی می‌کنیم، نه در برلین. | ok: mittlerweile, jetzt, nun | d: damals, gestern, vorgestern
+Ich gehe kurz einkaufen. Du kannst [inzwischen] den Tisch decken. | من یک سر می‌روم خرید. تو در این فاصله میز را بچین. | ok: solange | d: damals, gestern, vorgestern
+Mein Deutsch ist [inzwischen] viel besser. | آلمانی‌ام تا حالا خیلی بهتر شده. | ok: mittlerweile, jetzt, nun | d: damals, gestern, vorgestern
+Es ist [inzwischen] dunkel geworden, lass uns nach Hause gehen. | در این فاصله هوا تاریک شده، بیا برویم خانه. | ok: mittlerweile, jetzt | d: morgen, bald, übermorgen
+Die Kinder sind [inzwischen] groß und wohnen nicht mehr bei uns. | بچه‌ها حالا دیگر بزرگ شده‌اند و دیگر با ما زندگی نمی‌کنند. | ok: mittlerweile, jetzt, nun | d: damals, gestern, vorgestern
+Hast du [inzwischen] eine Antwort von der Firma bekommen? | تا حالا از شرکت جوابی گرفته‌ای؟ | ok: mittlerweile, schon | d: morgen, bald, übermorgen
+# zuletzt
+Wann warst du [zuletzt] beim Zahnarzt? | آخرین بار کی دندانپزشکی رفتی؟ | ok: das letzte Mal, zum letzten Mal | d: bald, gleich, morgen
+Ich habe Paul [zuletzt] im Sommer gesehen. | آخرین بار پل را تابستان دیدم. | ok: das letzte Mal, zum letzten Mal | d: bald, gleich, morgen
+Wer [zuletzt] geht, schaltet bitte das Licht aus. | هر کس آخر از همه می‌رود، لطفاً چراغ را خاموش کند. | d: neulich, gestern, damals
+[Zuletzt] möchte ich Ihnen allen danken. | در آخر می‌خواهم از همه‌ی شما تشکر کنم. | ok: Zum Schluss, Schließlich | d: Neulich, Gestern, Damals
+Bei uns kommt der Nachtisch immer [zuletzt]. | پیش ما دسر همیشه آخر از همه می‌آید. | ok: am Ende, zum Schluss | d: neulich, gestern, damals
+Wann hast du [zuletzt] Urlaub gemacht? | آخرین بار کی به مرخصی رفتی؟ | ok: das letzte Mal, zum letzten Mal | d: bald, gleich, morgen
+# zunächst
+[Zunächst] müssen Sie das Formular ausfüllen. | ابتدا باید فرم را پر کنید. | ok: Zuerst | d: Neulich, Längst, Gestern
+[Zunächst] möchte ich mich kurz vorstellen. | اول می‌خواهم خودم را کوتاه معرفی کنم. | ok: Zuerst | d: Neulich, Längst, Gestern
+Ich dachte [zunächst], das ist ein Witz. | اول فکر کردم این یک شوخی است. | ok: zuerst | d: längst, morgen, bald
+Wir fahren [zunächst] nach Wien und dann weiter nach Zürich. | اول به وین می‌رویم و بعد به زوریخ ادامه می‌دهیم. | ok: zuerst | d: zuletzt, neulich, längst
+Ich würde [zunächst] mit dem Vermieter sprechen. | من اول با صاحبخانه صحبت می‌کردم. | ok: zuerst | d: neulich, längst, gestern
+Bitte warten Sie [zunächst] im Wartezimmer. | لطفاً اول در اتاق انتظار منتظر بمانید. | ok: zuerst | d: neulich, längst, gestern
+# anschließend
+Wir essen zu Abend und gehen [anschließend] ins Kino. | شام می‌خوریم و بعد از آن به سینما می‌رویم. | ok: danach, dann | d: neulich, gestern, damals
+Zuerst gibt es eine Führung, [anschließend] können Sie das Museum allein besichtigen. | اول یک بازدید با راهنما هست، بعد از آن می‌توانید موزه را خودتان ببینید. | ok: danach, dann | d: Neulich, Gestern, Damals
+Die Besprechung dauert bis elf Uhr, [anschließend] essen wir zusammen. | جلسه تا ساعت یازده طول می‌کشد، بعدش با هم غذا می‌خوریم. | ok: danach, dann | d: neulich, gestern, damals
+Ich dusche schnell und komme [anschließend] zu dir. | سریع دوش می‌گیرم و بعد پیش تو می‌آیم. | ok: danach, dann, gleich | d: neulich, gestern, damals
+Er hat in Köln studiert und [anschließend] in Berlin gearbeitet. | او در کلن درس خواند و بعد از آن در برلین کار کرد. | ok: danach, dann | d: morgen, bald, übermorgen
+Schneiden Sie die Zwiebeln und braten Sie sie [anschließend] in Öl. | پیازها را خرد کنید و سپس آن‌ها را در روغن سرخ کنید. | ok: danach, dann | d: neulich, gestern, damals
+# manche
+[Manche] Leute essen kein Fleisch und keinen Fisch. | بعضی‌ها نه گوشت می‌خورند نه ماهی. | ok: Einige
+[Manche] Geschäfte haben auch am Sonntag offen. | بعضی از مغازه‌ها یکشنبه هم بازند. | ok: Einige
+Ich verstehe [manche] Wörter noch nicht. | بعضی از کلمه‌ها را هنوز نمی‌فهمم. | ok: einige
+In [manchen] Städten ist die Miete sehr hoch. | در بعضی شهرها اجاره خیلی بالاست. | ok: einigen
+[Manche] Kollegen arbeiten lieber von zu Hause. | بعضی از همکارها ترجیح می‌دهند از خانه کار کنند. | ok: Einige
+[Manche] Kinder haben Angst vor Hunden. | بعضی بچه‌ها از سگ می‌ترسند. | ok: Einige
+# solche
+[Solche] Schuhe trage ich nicht gern. | من از این‌جور کفش‌ها خوشم نمی‌آید. | ok: So
+Bei [solchem]{solche} Wetter bleibe ich lieber zu Hause. | در چنین هوایی ترجیح می‌دهم خانه بمانم. | ok: so einem | d: jedes, allem, keinem
+Ich habe noch nie [solche] Angst gehabt. | تا حالا هیچ‌وقت این‌قدر نترسیده‌ام. | ok: so eine, so viel
+Keine Sorge, [solche] Probleme hat jeder mal. | نگران نباش، این‌جور مشکل‌ها برای همه پیش می‌آید. | d: jeder, welcher, irgendein
+Mit [solchen]{solche} Fragen gehen Sie bitte zum Schalter 2. | با این‌جور سؤال‌ها لطفاً به باجه‌ی ۲ بروید. | d: jeden, irgendein, was für ein
+In [solchen]{solche} Momenten bin ich froh, dass ich gute Freunde habe. | در چنین لحظه‌هایی خوشحالم که دوست‌های خوبی دارم. | d: jeden, irgendein, was für ein
+# mehrere
+Ich habe [mehrere] Male angerufen, aber niemand war da. | چند بار زنگ زدم، ولی کسی نبود. | ok: einige | d: jedes, irgendein, was für ein
+In unserer Straße gibt es [mehrere] Bäckereien. | در خیابان ما چندین نانوایی هست. | ok: einige | d: jede, irgendein, was für ein
+Wir haben [mehrere] Wohnungen angesehen, aber keine war gut. | چندین آپارتمان دیدیم، ولی هیچ‌کدام خوب نبود. | ok: einige, ein paar | d: jede, irgendein, was für ein
+Heute haben [mehrere] Züge nach Hamburg Verspätung. | امروز چندین قطار به مقصد هامبورگ تأخیر دارند. | ok: einige | d: jeder, irgendein, was für ein
+Mein Kollege spricht [mehrere] Sprachen, auch Persisch. | همکارم چند زبان بلد است، از جمله فارسی. | ok: einige | d: jede, irgendein, was für ein
+Für die Stelle gibt es [mehrere] Bewerbungen. | برای این شغل چندین درخواست رسیده است. | ok: einige | d: jede, irgendein, was für ein
+# einzige
+Max ist der [einzige] Kollege, der Persisch spricht. | ماکس تنها همکاری است که فارسی حرف می‌زند. | d: leere, runde, volle
+Das ist meine [einzige] Chance, ich darf sie nicht verpassen. | این تنها شانس من است، نباید از دستش بدهم. | d: runde, volle, nasse
+Ich bin das [einzige] Kind in meiner Familie. | من تنها بچه‌ی خانواده‌ام هستم. | d: leere, volle, kaputte
+Der Sonntag ist mein [einziger] freier Tag. | یکشنبه تنها روز تعطیل من است. | d: leerer, kaputter, nasser
+Kein [einziger] Gast ist pünktlich gekommen. | حتی یک مهمان هم سر وقت نیامد. | d: leerer, kaputter, runder
+Das [einzige] Problem ist die hohe Miete. | تنها مشکل، اجاره‌ی بالاست. | d: leere, runde, nasse
+# eigen
+Ich habe jetzt endlich ein [eigenes] Zimmer. | بالاخره حالا یک اتاق مال خودم دارم. | d: fleißiges, ehrliches, höfliches
+Meine Eltern haben ein [eigenes] Haus mit Garten. | پدر و مادرم یک خانه‌ی شخصی با باغچه دارند. | d: fleißiges, ehrliches, höfliches
+Bringen Sie bitte Ihr [eigenes] Handtuch mit. | لطفاً حوله‌ی خودتان را همراه بیاورید. | d: fleißiges, ehrliches, höfliches
+Jeder Mitarbeiter hat seinen [eigenen] Schreibtisch. | هر کارمند میز تحریر مخصوص خودش را دارد. | d: fleißigen, ehrlichen, höflichen
+Das ist nicht die Idee von meinem Chef, sondern meine [eigene] Idee. | این ایده‌ی رئیسم نیست، ایده‌ی خودم است. | d: fleißige, pünktliche, höfliche
+Mit 18 möchte ich in eine [eigene] Wohnung ziehen. | دلم می‌خواهد در هجده سالگی به آپارتمانی مال خودم بروم. | d: fleißige, ehrliche, höfliche
+# derselbe
+Meine Freundin und ich wohnen in [derselben]{derselbe} Straße. | من و دوستم در یک خیابان زندگی می‌کنیم. | ok: der gleichen | d: welcher, jeder, keiner
+Sie trägt heute [dasselbe]{derselbe} Kleid wie gestern. | امروز همان لباس دیروز را پوشیده. | ok: das gleiche | d: welches, jedes, alles
+Jeden Morgen nehme ich [denselben]{derselbe} Bus. | هر روز صبح همان اتوبوس را سوار می‌شوم. | ok: den gleichen | d: welchen, jeden, allen
+Das ist [dieselbe]{derselbe} Frau, die gestern hier war. | این همان خانمی است که دیروز این‌جا بود. | ok: die gleiche | d: welche, jede, alle
+Mein Bruder und ich gehen in [dieselbe]{derselbe} Klasse. | من و برادرم در یک کلاسیم. | ok: die gleiche | d: welche, jede, alle
+Immer [dasselbe]{derselbe} mit dir! Du kommst schon wieder zu{zu-adv} spät. | با تو همیشه همین بساط است! باز هم دیر کردی. | ok: das Gleiche | d: welches, jedes, keines
+# miteinander
+Die Nachbarn sprechen nicht mehr [miteinander]. | همسایه‌ها دیگر با هم حرف نمی‌زنند. | ok: zusammen | d: allein, überall, damals
+Die Kinder spielen im Garten schön [miteinander]. | بچه‌ها در باغچه با هم قشنگ بازی می‌کنند. | ok: zusammen | d: allein, überall, damals
+Ihr zwei müsst endlich [miteinander] reden! | شما دو تا بالاخره باید با هم حرف بزنید! | ok: zusammen | d: allein, überall, damals
+Die beiden Kollegen arbeiten gut [miteinander]. | این دو همکار با هم خوب کار می‌کنند. | ok: zusammen | d: allein, überall, damals
+Lena und Max sind seit zwei Jahren [miteinander] verheiratet. | لنا و ماکس دو سال است با هم ازدواج کرده‌اند. | d: allein, überall, damals
+Wir haben den ganzen Abend [miteinander] gelacht. | تمام شب با همدیگر خندیدیم. | ok: zusammen | d: allein, überall, morgen
+# gegenseitig
+In unserer Familie helfen wir uns [gegenseitig]. | در خانواده‌ی ما به همدیگر کمک می‌کنیم. | d: allein, damals, vorgestern
+Die Studenten korrigieren [gegenseitig] ihre Texte. | دانشجوها متن‌های همدیگر را تصحیح می‌کنند. | d: allein, damals, vorgestern
+Zu Weihnachten schenken wir uns [gegenseitig] Bücher. | کریسمس به همدیگر کتاب هدیه می‌دهیم. | d: allein, damals, vorgestern
+Die Nachbarn passen [gegenseitig] auf ihre Kinder auf. | همسایه‌ها مراقب بچه‌های همدیگر هستند. | d: allein, damals, vorgestern
+Wir schreiben uns [gegenseitig] jede Woche eine E-Mail. | ما هر هفته برای همدیگر ایمیل می‌نویسیم. | d: allein, damals, vorgestern
+Wir rufen uns [gegenseitig] an, wenn es Probleme gibt. | وقتی مشکلی پیش می‌آید، به همدیگر زنگ می‌زنیم. | d: allein, damals, vorgestern
+# her
+Komm mal [her], ich zeige dir etwas! | بیا این‌جا، یک چیزی نشانت می‌دهم! | d: draußen, oben, drinnen
+Wo kommst du denn so spät [her]? | این وقت شب از کجا می‌آیی؟ | d: draußen, oben, drinnen
+Schau mal [her], das ist das Foto von unserer Hochzeit. | این‌جا را نگاه کن، این عکس عروسی ماست. | d: woher, wohin, warum
+Wo hast du denn das viele Geld [her]? | این همه پول را از کجا آورده‌ای؟ | d: draußen, gestern, damals
+Der Hund kommt sofort [her], wenn ich ihn rufe. | سگ وقتی صدایش می‌کنم، فوری می‌آید این‌جا. | d: draußen, oben, drinnen
+Gib mal den Kuli [her], ich brauche ihn kurz. | آن خودکار را بده این‌جا، یک لحظه لازمش دارم. | d: draußen, oben, drinnen
+# hin
+Wo gehst du denn so früh [hin]? | این وقت صبح کجا داری می‌روی؟ | d: her, draußen, oben
+Die Party ist am Samstag. Gehst du [hin]? | مهمانی شنبه است. تو می‌روی؟ | d: her, draußen, oben
+Das Museum ist toll. Wir fahren am Sonntag [hin]. | موزه خیلی خوب است. یکشنبه می‌رویم آن‌جا. | ok: dahin, dorthin | d: draußen, oben, drinnen
+Wo willst du denn mit dem großen Koffer [hin]? | با این چمدان بزرگ کجا می‌خواهی بروی؟ | d: her, draußen, oben
+Eine Fahrkarte nach Berlin, [hin] und zurück, bitte. | یک بلیت رفت و برگشت به برلین، لطفاً. | d: her, draußen, oben
+Zum Bahnhof? Kein Problem, ich bringe dich [hin]. | تا ایستگاه قطار؟ مشکلی نیست، تو را می‌رسانم. | ok: dahin, dorthin | d: draußen, oben, drinnen
+# heraus
+Die Katze kommt nicht aus dem Schrank [heraus]. | گربه از کمد بیرون نمی‌آید. | ok: raus | d: hin, drinnen, oben
+Komm sofort aus dem Wasser [heraus], es ist zu{zu-adv} kalt! | فوراً از آب بیا بیرون، خیلی سرد است! | ok: raus | d: hin, drinnen, oben
+Der Schlüssel ist in der Tasche, aber ich bekomme ihn nicht [heraus]. | کلید توی کیف است، ولی نمی‌توانم درش بیاورم. | ok: raus | d: her, drinnen, oben
+Er nimmt das Handy aus der Tasche [heraus] und macht ein Foto. | موبایل را از کیفش بیرون می‌آورد و یک عکس می‌گیرد. | ok: raus | d: hin, drinnen, oben
+Um zwölf Uhr laufen die Kinder aus der Schule [heraus]. | ساعت دوازده بچه‌ها از مدرسه بیرون می‌دوند. | ok: raus | d: hin, drinnen, oben
+Hol bitte die Milch aus dem Kühlschrank [heraus]. | لطفاً شیر را از یخچال بیرون بیاور. | ok: raus | d: hin, drinnen, oben
+# herein
+[Herein]! Die Tür ist offen, Frau Weber. | بفرمایید تو! در باز است، خانم وبر. | ok: Rein | d: Hin, Her, Drinnen
+Kommen Sie doch [herein], draußen ist es so kalt! | بفرمایید داخل، بیرون خیلی سرد است! | ok: rein | d: heraus, hin, oben
+Mach{zumachen} die Tür zu{zumachen}, sonst kommt die Katze [herein]. | در را ببند، وگرنه گربه می‌آید تو. | ok: rein | d: hin, oben, drinnen
+Entschuldigung, darf ich kurz [herein]? Ich habe eine Frage. | ببخشید، اجازه هست یک لحظه بیایم تو؟ یک سؤال دارم. | ok: rein | d: drinnen, oben, unten
+Durch das offene Fenster kommt kalte Luft [herein]. | از پنجره‌ی باز، هوای سرد می‌آید داخل. | ok: rein | d: hin, oben, drinnen
+Die Lehrerin ruft die Schüler aus dem Hof [herein]. | خانم معلم دانش‌آموزان را از حیاط صدا می‌زند که بیایند تو. | ok: rein | d: hin, oben, drinnen
+# herunter
+Komm sofort vom Baum [herunter], das ist gefährlich! | فوراً از درخت بیا پایین، خطرناک است! | ok: runter | d: heraus, herein, hin
+Die Katze kommt nicht vom Dach [herunter]. | گربه از پشت‌بام پایین نمی‌آید. | ok: runter | d: heraus, herein, hin
+Ich hole dir den Koffer vom Schrank [herunter]. | چمدان را از روی کمد برایت پایین می‌آورم. | ok: runter | d: heraus, herein, hin
+Er läuft schnell die Treppe [herunter]. | او سریع از پله‌ها پایین می‌دود. | ok: runter | d: heraus, herein, hin
+Im Winter fällt oft Schnee vom Dach [herunter]. | زمستان‌ها اغلب برف از پشت‌بام پایین می‌ریزد. | ok: runter | d: heraus, herein, hin
+Wir warten unten vor dem Haus. Kommst du [herunter]? | ما پایین جلوی خانه منتظریم. می‌آیی پایین؟ | ok: runter | d: herein, oben, drinnen
+# drüben
+Die Apotheke ist da [drüben], neben der Bank. | داروخانه آن‌جاست، آن طرف، کنار بانک. | d: her, hin, herein
+Siehst du das kleine Café [drüben] an der Ecke? | آن کافه‌ی کوچکِ آن طرف، سر نبش را می‌بینی؟ | d: her, hin, herunter
+Unsere Freunde wohnen gleich [drüben], gegenüber vom Park. | دوست‌هایمان همین آن طرف، روبه‌روی پارک زندگی می‌کنند. | d: her, hin, herein
+Da [drüben] ist noch ein Tisch frei. | آن‌جا، آن طرف، هنوز یک میز خالی هست. | d: her, hin, herein
+Wer ist der Mann da [drüben]? | آن مردی که آن طرف است کیست؟ | d: her, hin, herein
+Die Haltestelle ist [drüben], auf der anderen Seite. | ایستگاه اتوبوس آن طرف است، سمت مقابل. | d: her, hin, herunter
+# hierher
+Komm bitte [hierher], ich brauche deine Hilfe! | لطفاً بیا این‌جا، به کمکت احتیاج دارم! | ok: her | d: drüben, dort, oben
+Wie lange fährt man von Köln [hierher]? | از کلن تا این‌جا چقدر راه است؟ | d: drüben, dort, oben
+Warum seid ihr vor zwei Jahren [hierher] gezogen? | چرا دو سال پیش به این‌جا اسباب‌کشی کردید؟ | d: drüben, dort, oben
+Bring die Teller bitte [hierher], das Essen ist fertig. | لطفاً بشقاب‌ها را بیاور این‌جا، غذا آماده است. | ok: her | d: drüben, dort, oben
+Ich komme jeden Sommer [hierher] in den Urlaub. | هر تابستان برای تعطیلات به این‌جا می‌آیم. | d: drüben, dort, oben
+Wie bist du [hierher] gekommen? Mit dem Bus? | چطور تا این‌جا آمدی؟ با اتوبوس؟ | d: drüben, dort, oben
+# dorthin
+Das Museum ist neu. Wir gehen morgen [dorthin]. | موزه تازه باز شده. فردا به آن‌جا می‌رویم. | ok: dahin, hin | d: dort, drüben, draußen
+Wie komme ich am besten [dorthin]? | بهترین راه برای رفتن به آن‌جا چیست؟ | ok: dahin, hin | d: dort, drüben, draußen
+Kennst du Hamburg? Ich ziehe im Mai [dorthin]. | هامبورگ را می‌شناسی؟ ماه مه به آن‌جا اسباب‌کشی می‌کنم. | ok: dahin | d: dort, drüben, draußen
+Stell die Flasche bitte [dorthin], neben den Kühlschrank. | لطفاً بطری را بگذار آن‌جا، کنار یخچال. | ok: dahin | d: dort, drüben, draußen
+Fahren Sie mit der U-Bahn [dorthin], das ist am schnellsten. | با مترو به آن‌جا بروید، از همه سریع‌تر است. | ok: dahin, hin | d: dort, drüben, draußen
+Meine Oma lebt in Isfahan. Wir fliegen jedes Jahr [dorthin]. | مادربزرگم در اصفهان زندگی می‌کند. ما هر سال به آن‌جا پرواز می‌کنیم. | ok: dahin, hin | d: dort, drüben, draußen
+# woanders
+Hier ist es zu{zu-adv} laut. Lass uns [woanders] essen. | این‌جا خیلی شلوغ است. بیا یک جای دیگر غذا بخوریم. | d: dorthin, hierher, her
+Der Schlüssel ist nicht in der Tasche. Er muss [woanders] sein. | کلید توی کیف نیست. باید یک جای دیگر باشد. | d: dorthin, hierher, her
+Viele junge Leute ziehen weg und suchen [woanders] Arbeit. | خیلی از جوان‌ها از این‌جا می‌روند و یک جای دیگر دنبال کار می‌گردند. | d: dorthin, hierher, her
+Dieser Parkplatz ist voll, wir müssen [woanders] parken. | این پارکینگ پر است، باید یک جای دیگر پارک کنیم. | d: dorthin, hierher, her
+Das Kleid gibt es [woanders] viel billiger. | این لباس یک جای دیگر خیلی ارزان‌تر پیدا می‌شود. | d: dorthin, hierher, her
+In diesem Laden ist alles teuer. Ich kaufe lieber [woanders] ein. | در این مغازه همه‌چیز گران است. ترجیح می‌دهم یک جای دیگر خرید کنم. | d: dorthin, hierher, her
+# vorwärts
+Fahren Sie bitte noch ein bisschen [vorwärts]. | لطفاً کمی جلوتر بروید. | d: hinten, unten, drüben
+Der Stau ist schlimm, wir kommen kaum [vorwärts]. | ترافیک بد است، به‌سختی جلو می‌رویم. | d: hinten, unten, drüben
+Mit meinem Deutsch geht es langsam [vorwärts]. | آلمانی‌ام آرام‌آرام پیشرفت می‌کند. | d: hinten, unten, drüben
+Im Stau fahren wir immer nur ein paar Meter [vorwärts]. | در ترافیک هر بار فقط چند متر جلو می‌رویم. | d: hinten, unten, drüben
+Die Arbeit am Projekt geht gut [vorwärts]. | کار پروژه خوب جلو می‌رود. | d: hinten, unten, drüben
+Nach dem Unfall ging nichts mehr [vorwärts]. Wir standen zwei Stunden auf der Autobahn. | بعد از تصادف دیگر هیچ‌چیز جلو نمی‌رفت. دو ساعت در اتوبان ایستاده بودیم. | d: hinten, unten, drüben
+# rückwärts
+Fahr bitte langsam [rückwärts], hinter dir steht ein Kind! | آرام دنده‌عقب برو، پشت سرت یک بچه ایستاده! | d: drinnen, oben, drüben
+Er ist [rückwärts] aus der Garage gefahren. | او دنده‌عقب از پارکینگ بیرون آمد. | d: drinnen, morgen, bald
+Kannst du von 10 bis 1 [rückwärts] zählen? | می‌توانی از ده تا یک برعکس بشماری؟ | d: vorwärts, oben, drüben
+Der Zug fährt plötzlich ein paar Meter [rückwärts]. | قطار ناگهان چند متر به عقب حرکت می‌کند. | d: drinnen, oben, drüben
+Geh nicht [rückwärts] die Treppe herunter! | از پله‌ها عقب‌عقب پایین نرو! | d: drinnen, oben, drüben
+Unser Hund kann sogar [rückwärts] laufen. | سگمان حتی می‌تواند عقب‌عقب راه برود. | d: vorwärts, gestern, damals
+# außerhalb
+Wir wohnen etwas [außerhalb] der Stadt. | ما کمی بیرون از شهر زندگی می‌کنیم. | d: während, trotz, statt
+[Außerhalb] der Ferien ist der Strand fast leer. | خارج از فصل تعطیلات، ساحل تقریباً خالی است. | d: Gegen, Statt, Seit
+Unser Büro ist [außerhalb] der Innenstadt. | دفتر ما بیرون از مرکز شهر است. | d: während, trotz, statt
+[Außerhalb] der Arbeitszeit lese ich keine E-Mails. | خارج از ساعت کاری ایمیل نمی‌خوانم. | d: Trotz, Statt, Seit
+Viele Familien wohnen lieber [außerhalb] der großen Städte. | خیلی از خانواده‌ها ترجیح می‌دهند بیرون از شهرهای بزرگ زندگی کنند. | d: während, trotz, statt
+Die Kinder dürfen [außerhalb] der Schule ihr{ihr-det} Handy benutzen. | بچه‌ها بیرون از مدرسه اجازه دارند از موبایلشان استفاده کنند. | d: statt, gegen, ohne
+# innerhalb
+Bitte bezahlen Sie die Rechnung [innerhalb] einer Woche. | لطفاً فاکتور را ظرف یک هفته پرداخت کنید. | d: außerhalb, trotz, statt
+Das Paket kommt [innerhalb] von drei Tagen. | بسته ظرف سه روز می‌رسد. | d: außerhalb, trotz, statt
+[Innerhalb] der Stadt fahren viele Leute mit dem Fahrrad. | در داخل شهر خیلی‌ها با دوچرخه رفت‌وآمد می‌کنند. | ok: In | d: Trotz, Statt, Seit
+Ich habe [innerhalb] einer Stunde drei Anrufe bekommen. | ظرف یک ساعت سه تا تلفن داشتم. | d: außerhalb, trotz, statt
+Der Arzt sagt, das Fieber geht [innerhalb] von zwei Tagen weg. | دکتر می‌گوید تب ظرف دو روز قطع می‌شود. | d: außerhalb, trotz, statt
+[Innerhalb] der Firma sprechen alle Englisch. | داخل شرکت همه انگلیسی حرف می‌زنند. | ok: In | d: Trotz, Statt, Seit
+# entlang
+Wir gehen jeden Abend den Fluss [entlang] bis zur Brücke. | هر شب کنار رودخانه تا پل قدم می‌زنیم. | d: vorbei, drüben, hierher
+Gehen Sie die Straße [entlang] bis zur Ampel. | این خیابان را مستقیم بروید تا چراغ راهنمایی. | d: vorbei, drüben, hierher
+[Entlang] der Straße stehen viele alte Bäume. | در امتداد خیابان درخت‌های قدیمی زیادی هست. | d: Trotz, Statt, Während
+Mit dem Fahrrad fahren wir oft den See [entlang] bis zum Wald. | اغلب با دوچرخه کنار دریاچه تا جنگل رکاب می‌زنیم. | d: vorbei, drüben, hierher
+Morgens laufe ich gern am Strand [entlang], dann ist es noch ruhig. | صبح‌ها دوست دارم کنار ساحل بدوم، آن موقع هنوز خلوت است. | d: hierher, dorthin, herein
+Kinder, geht bitte immer den Weg [entlang] und nicht über die Wiese! | بچه‌ها، لطفاً همیشه از مسیر بروید و نه از روی چمن! | d: vorbei, drüben, hierher
+# bloß
+Keine Sorge, das ist [bloß] eine Erkältung. | نگران نباش، فقط یک سرماخوردگی است. | ok: nur | d: mindestens, gestern, damals
+Ich habe [bloß] zehn Euro dabei. | فقط ده یورو همراهم دارم. | ok: nur | d: mindestens, gestern, damals
+Er hat [bloß] eine Frage gestellt. | او فقط یک سؤال پرسید. | ok: nur | d: mindestens, morgen, bald
+Wir bleiben [bloß] eine Nacht in München. | فقط یک شب در مونیخ می‌مانیم. | ok: nur | d: mindestens, gestern, damals
+Nicht [bloß] die Kinder, auch die Eltern hatten viel Spaß. | نه فقط بچه‌ها، پدر و مادرها هم حسابی خوش گذراندند. | ok: nur | d: mindestens, morgen, bald
+Mach dir keine Sorgen, ich bin [bloß] ein bisschen müde. | نگران نباش، فقط کمی خسته‌ام. | ok: nur | d: mindestens, gestern, damals
+# dennoch
+Es ist kalt, [dennoch] gehen wir schwimmen. | هوا سرد است، با این حال می‌رویم شنا. | ok: trotzdem | d: deshalb, nämlich, zwar
+Er hatte Fieber und ist [dennoch] zur Arbeit gegangen. | تب داشت و با این حال سر کار رفت. | ok: trotzdem | d: deshalb, nämlich, zwar
+Die Wohnung ist klein und [dennoch] gemütlich. | آپارتمان کوچک است و با این حال دنج. | ok: trotzdem | d: nämlich, bereits, sowohl
+Der Test war schwer, und [dennoch] haben fast alle bestanden. | امتحان سخت بود و با این حال تقریباً همه قبول شدند. | ok: trotzdem | d: deshalb, nämlich, zwar
+Ich habe wenig Geld. [Dennoch] möchte ich im Sommer ans Meer fahren. | پول کمی دارم. با این حال می‌خواهم تابستان به دریا بروم. | ok: Trotzdem | d: Deshalb, Nämlich, Zwar
+Er hat viel gegessen und hat [dennoch] Hunger. | زیاد غذا خورده و با این حال گرسنه است. | ok: trotzdem | d: deshalb, nämlich, zwar
+# jedoch
+Das Hotel ist modern, das Frühstück ist [jedoch] nicht gut. | هتل مدرن است، اما صبحانه‌اش خوب نیست. | ok: aber, allerdings | d: deshalb, sogar, ebenfalls
+Die Prüfung ist um 9 Uhr. Sie müssen [jedoch] schon um 8:30 Uhr da sein. | امتحان ساعت نه است. اما شما باید ساعت هشت و نیم آن‌جا باشید. | ok: aber, allerdings | d: deshalb, sogar, ebenfalls
+Vielen Dank für Ihre Bewerbung. Im Moment haben wir [jedoch] keine Stelle frei. | از درخواست شما سپاسگزاریم. اما در حال حاضر هیچ شغل خالی‌ای نداریم. | ok: aber, allerdings | d: deshalb, sogar, ebenfalls
+Der Kurs ist kostenlos, die Bücher müssen Sie [jedoch] selbst bezahlen. | کلاس رایگان است، اما کتاب‌ها را باید خودتان بخرید. | ok: aber, allerdings | d: deshalb, sogar, ebenfalls
+Die Wohnung ist schön, [jedoch] sehr teuer. | آپارتمان قشنگ است، اما خیلی گران. | ok: aber, allerdings | d: deshalb, sogar, ebenfalls
+Am Wochenende soll es regnen. Am Montag wird es [jedoch] wieder sonnig. | قرار است آخر هفته باران بیاید. اما دوشنبه دوباره هوا آفتابی می‌شود. | ok: aber, allerdings | d: deshalb, sogar, ebenfalls
+# zumindest
+Ich habe dir geholfen. Du könntest [zumindest] Danke{danke} sagen! | من کمکت کردم. دست‌کم می‌توانستی یک تشکر بکنی! | ok: wenigstens | d: kaum, niemals, gestern
+Das Hotel war alt, aber [zumindest] sauber. | هتل قدیمی بود، ولی دست‌کم تمیز بود. | ok: wenigstens, immerhin | d: deshalb, bereits, morgen
+Für den Umzug brauchen wir [zumindest] drei Leute. | برای اسباب‌کشی دست‌کم سه نفر لازم داریم. | ok: mindestens, wenigstens | d: höchstens, sehr, ganz
+[Zumindest] hat es heute nicht geregnet. | دست‌کم امروز باران نیامد. | ok: Wenigstens, Immerhin | d: Kaum, Deshalb, Bereits
+Ich glaube, er ist krank. [Zumindest] hat er das gesagt. | فکر می‌کنم مریض است. دست‌کم خودش این را گفته. | ok: Jedenfalls | d: Kaum, Sowohl, Weder
+Kannst du mir [zumindest] sagen, wann du kommst? | دست‌کم می‌توانی به من بگویی کی می‌آیی؟ | ok: wenigstens | d: kaum, niemals, gestern
+# immerhin
+Wir haben das Spiel verloren, aber [immerhin] haben wir viel Spaß gehabt. | بازی را باختیم، ولی باز هم خوب است که حسابی خوش گذشت. | ok: wenigstens, zumindest | d: kaum, zwar, nämlich
+Der Zug hat Verspätung, aber [immerhin] fährt er. | قطار تأخیر دارد، ولی باز هم خوب است که حرکت می‌کند. | ok: wenigstens, zumindest | d: kaum, zwar, nämlich
+Sei nicht traurig. [Immerhin] hast du es versucht! | ناراحت نباش. به هر حال تلاشت را کردی! | ok: Wenigstens, Zumindest | d: Kaum, Zwar, Nämlich
+Die Wohnung ist klein, aber [immerhin] hat sie einen Balkon. | آپارتمان کوچک است، ولی باز هم خوب است که بالکن دارد. | ok: wenigstens, zumindest | d: kaum, zwar, nämlich
+Ich habe keine gute Note, aber [immerhin] habe ich die Prüfung bestanden. | نمره‌ی خوبی نگرفتم، ولی به هر حال امتحان را قبول شدم. | ok: wenigstens, zumindest | d: kaum, zwar, nämlich
+Das Essen war teuer, aber [immerhin] sehr lecker. | غذا گران بود، ولی باز هم خوب است که خیلی خوشمزه بود. | ok: wenigstens, zumindest | d: kaum, zwar, nämlich
