@@ -15,16 +15,36 @@ and for every finished part to be committed and pushed at once.
 
 ## Still to do, in this order
 1. **Finish the independent review of the grammar units.**
-   - Units 01–05 and 18 are fully reviewed.
-   - Units 06, 09, 10, 11, 19 and 20 got only some fixes.
-   - Review 06–17 and 19–34 whole, with the same checks as the first review. The writers' brief is
-     `de-b1-grammar.md`. The checks are on every wrong option:
-     - wrong in every reading: Konjunktiv I, sie/Sie, other word orders, colloquial speech;
-     - every right answer in `ok:`, every right word order in `full:`;
-     - no `{code}` inside ok:/full:/d:/hint:;
-     - the Persian is correct.
+   - Units 01–11 and 18 are fully reviewed and fixed.
+   - Units 19 and 20 got only some fixes.
+   - Units 12–17 were read, but the fixes were not applied yet. Apply this list, then check the rest of each unit:
+     - **12:** ok: dann, nachher for the danach gap; ok: davor for the vorher gap; full: «Lena fand schnell eine neue
+       Stelle, nachdem sie nach Berlin umgezogen war.»
+     - **13:**
+       - Target 12: the wrong option «arbeitete» is right in one reading, so use «arbeitest».
+       - The `mistake` example «Seit ich hier wohne, habe ich Rad gefahren» has two errors, and its Persian claim is
+         doubtful. Use the real Persian-speaker mistake «bis er nicht kommt».
+       - Target 26: ok: verstehe.
+       - Targets 1, 18, 32, 35 and 37: ok: wenn or als where the Persian says «وقتی».
+     - **14:** ok: von dem (target 20), ok: über das (target 31), full: orders for target 38.
+     - **15:**
+       - ok: von dem (target 12), ok: geschlossen wurde (target 24), ok: gebaut worden ist (target 39).
+       - Translation 4 also accepts «Das Auto ist repariert.»
+       - Three targets have only 5 words.
+     - **16:**
+       - With a singular subject, «müsst/könnt/dürft» are the spoken short forms of müsste/könnte/dürfte, so they are
+         right. Use müsstet, könntet, dürftet in targets 1, 3, 4, 5, 10, 14, 17, 18, 20, 21, 24, 25, 26, 35, 36, 37
+         and 40.
+       - The Konjunktiv I options «komme» (target 28) and «habe» (target 29) are right in reported speech: replace them.
+       - Target 22 has 4 words.
+       - ok: müsstet (target 12), ok: regnen kann (target 15).
+     - **17:** no problem found.
+   - Review 19–34 whole. The writers' brief is `de-b1-grammar.md`. Check every wrong option:
+     - It is wrong in every reading: Konjunktiv I, sie/Sie, other word orders, colloquial and spoken short forms.
+     - Every right answer is in `ok:`, and every right word order is in `full:`.
+     - No `{code}` appears inside ok:, full:, d: or hint:.
+     - The Persian is right.
    - Commit each unit as «German B1 grammar unit NN: fixes from the independent review».
-   - Unit 11 may have 41 targets: check it against the 40 of the brief.
 2. **Word sentences.**
    - Follow `de-b1-sentences.md` exactly. It holds the 17 file ranges, the unit arrival numbers and the reading marks.
    - The card list is `de-b1-cards.tsv`, regenerated after the list change.
