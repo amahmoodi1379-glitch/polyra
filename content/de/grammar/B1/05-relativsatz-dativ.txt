@@ -1,0 +1,93 @@
+code: de-b1-relativsatz-dativ
+title: جمله موصولی با Dativ: der Freund, dem ich helfe
+scope: ضمیر موصولی در Dativ: dem (مذکر و خنثی)، der (مؤنث) و denen (جمع)، وقتی در جمله موصولی مفعول Dativ است: بعد از فعل‌های Dativ (helfen، danken، gehören، gefallen، schmecken، passen، zuhören، vertrauen، es geht …) و برای کسی که چیزی به او داده، نشان داده، گفته یا فرستاده می‌شود (geben، zeigen، schenken، schicken، erklären، erzählen، leihen)؛ و انتخاب میان der، den و dem از روی نقش در جمله موصولی. ضمیر موصولی بعد از حرف اضافه (mit dem، in der) در واحد ۱۴ می‌آید و dessen و deren در واحد ۳۱.
+can_do: حالا می‌توانی درباره کسی حرف بزنی که کمکش می‌کنی، چیزی به او می‌دهی یا چیزی مال اوست: «Das ist der Freund, dem ich oft helfe.» «Die Frau, der das Auto gehört, wohnt hier.»
+rule: اگر در جمله موصولی Dativ لازم است (Ich helfe dem Freund، das Auto gehört der Frau)، ضمیر موصولی هم Dativ است: dem (مذکر و خنثی)، der (مؤنث)، denen (جمع). فعل صرف‌شده باز هم آخر است.
+mistake: در فارسی «به او» و «را» هر دو با همان «که» می‌آیند، برای همین فارسی‌زبان‌ها بعد از helfen و danken شکل Akkusativ را می‌گذارند: «der Freund, den ich helfe» غلط است؛ درست: der Freund, dem ich helfe. در جمع هم den را از حرف تعریف می‌آورند: «die Kinder, den ich helfe» غلط است؛ درست: die Kinder, denen ich helfe. «به او»ی فارسی را هم دوباره نیاور: «dem ich ihm helfe» غلط است. و anrufen در آلمانی Akkusativ می‌گیرد، با آنکه در فارسی «به او زنگ زدم» می‌گوییم: der Mann, den ich angerufen habe.
+lesson:
+در واحد ۱ ضمیر موصولی را در Nominativ و Akkusativ دیدی: der Mann, der …؛ der Film, den … حالا حالت سوم: Dativ.
+اگر در جمله موصولی آن آدم یا چیز Dativ لازم دارد، ضمیر موصولی هم Dativ می‌شود: Ich helfe dem Freund. ← der Freund, dem ich helfe.
+شکل‌ها مثل حرف تعریف Dativ است، جز جمع: dem (مذکر و خنثی)، der (مؤنث)، و برای جمع denen، نه den: die Kinder, denen ich helfe.
+
+Dativ دو جای اصلی دارد:
+بعد از فعل‌های Dativ: helfen، danken، gehören، gefallen، schmecken، passen، zuhören، gratulieren، vertrauen و es geht (… gut): die Frau, der das Auto gehört؛ der Nachbar, dem es nicht gut geht.
+برای کسی که چیزی به او داده، نشان داده، گفته یا فرستاده می‌شود (geben، zeigen، schenken، schicken، erklären، erzählen، leihen): der Kollege, dem ich die E-Mail geschickt habe.
+فارسی این‌جاها «به او» یا «برایش» می‌گوید: «همکاری که برایش ایمیل فرستادم». ولی دقت کن: «زنگ زدن» در آلمانی Akkusativ است: der Mann, den ich angerufen habe.
+
+مثل واحد ۱، حالت را از جمله موصولی بگیر، نه از جمله اصلی: Der Pullover, der mir gefällt, … (در جمله موصولی Pullover فاعل است، پس der). Ich danke allen, die mir geholfen haben (در جمله اصلی Dativ است، ولی در جمله موصولی فاعل).
+فعل صرف‌شده باز هم آخر جمله موصولی می‌آید و دور آن ویرگول است.
+«به او»ی فارسی را دوباره نیاور: der Freund, dem ich helfe، نه «dem ich ihm helfe».
+table:
+اسم | Nominativ | Akkusativ | Dativ
+مذکر | der | den | dem
+مؤنث | die | die | der
+خنثی | das | das | dem
+جمع | die | die | denen
+sets:
+فعل‌های Dativ: helfen, danken, gehören, gefallen, schmecken, passen, zuhören, vertrauen
+به کسی چیزی …: geben, zeigen, schenken, schicken, erklären, erzählen, leihen
+examples:
+Der Mann, dem das Restaurant gehört, kommt aus Isfahan. | مردی که رستوران مال اوست اهل اصفهان است.
+Die Kollegin, der ich die Wohnung gezeigt habe, will sie mieten. | همکاری (زن) که آپارتمان را به او نشان دادم می‌خواهد اجاره‌اش کند.
+Die Kinder, denen{die} wir helfen, gehen in die Grundschule. | بچه‌هایی که کمکشان می‌کنیم به دبستان می‌روند.
+Das Kind, dem ich das Fahrrad geschenkt habe, ist mein Neffe. | بچه‌ای که دوچرخه را به او هدیه دادم برادرزاده‌ام است.
+Der Kuchen, der dir so gut geschmeckt hat, ist von meiner Mutter. | کیکی که آن‌قدر به دهانت مزه کرد کار مادرم است.
+targets:
+Das ist der Freund, [dem] ich beim Umzug geholfen habe. | این همان دوستی است که در اسباب‌کشی کمکش کردم. | d: den, der, denen
+Die Frau, [der] das Auto gehört, wohnt im dritten Stock. | زنی که ماشین مال اوست در طبقه سوم زندگی می‌کند. | d: die, dem, denen
+Die Kinder, [denen]{die} ich jeden Samstag Mathe erkläre, sind sehr fleißig. | بچه‌هایی که هر شنبه برایشان ریاضی توضیح می‌دهم خیلی پرتلاش‌اند. | d: den, die, dem
+Wie heißt der Kollege, [dem] du die E-Mail geschickt hast? | اسم همکاری که برایش ایمیل فرستادی چیست؟ | d: den, der, denen
+Ist das die Nachbarin, [der] du jede Woche hilfst? | این همان همسایه‌ای است که هر هفته کمکش می‌کنی؟ | d: die, dem, den
+Der Pullover, [der] mir so gut gefällt, ist leider zu{zu-adv} teuer. | پلیوری که خیلی از آن خوشم می‌آید متأسفانه زیادی گران است. | d: dem, den, denen
+Die Gäste, [denen]{die} das Essen nicht geschmeckt hat, sind früh gegangen. | مهمان‌هایی که غذا به دهانشان مزه نکرد زود رفتند. | d: den, die, dem
+Das Kind, [dem] der Hund gehört, sucht ihn überall. | بچه‌ای که سگ مال اوست همه‌جا دنبالش می‌گردد. | d: das, den, der
+Mein Opa ist ein Mensch, [dem] man alles erzählen kann. | پدربزرگم آدمی است که می‌شود همه‌چیز را برایش تعریف کرد. | d: den, der, denen
+Anna ist die einzige Kollegin, [der] ich wirklich vertraue. | آنا تنها همکاری است که واقعاً به او اعتماد دارم. | d: die, dem, den
+Die Touristen, [denen]{die} ich den Weg gezeigt habe, kamen aus Österreich. | گردشگرهایی که راه را نشانشان دادم اهل اتریش بودند. | d: den, die, dem
+Der Arzt, [dem] ich meine Probleme erklärt habe, war sehr geduldig. | دکتری که مشکلاتم را برایش توضیح دادم خیلی صبور بود. | d: den, der, denen
+Der Arzt, [den] ich gestern angerufen habe, hat heute keine Sprechstunde. | دکتری که دیروز به او زنگ زدم امروز ساعت ویزیت ندارد. | d: dem, der, denen
+Die Frau, [der] ich im Zug meinen Platz gegeben habe, war sehr alt. | زنی که در قطار جایم را به او دادم خیلی پیر بود. | d: die, dem, denen
+Das sind die Nachbarn, [denen]{die} wir im Urlaub unseren Schlüssel geben. | این‌ها همسایه‌هایی هستند که در تعطیلات کلیدمان را به آن‌ها می‌دهیم. | d: den, die, dem
+Der Film, [der] dir nicht gefallen hat, war im Kino sehr beliebt. | فیلمی که از آن خوشت نیامد در سینما خیلی پرطرفدار بود. | d: dem, den, denen
+Kennst du jemanden, [dem] ich mein altes Fahrrad verkaufen kann? | کسی را می‌شناسی که بتوانم دوچرخه قدیمی‌ام را به او بفروشم؟ | d: den, der, denen
+Das ist die Lehrerin, [der] alle Schüler gern zuhören. | این همان معلمی است که همه شاگردها دوست دارند به حرفش گوش بدهند. | d: die, dem, denen
+Die Leute, [denen]{die} ich meine alte Waschmaschine verkauft habe, sind sehr zufrieden. | آدم‌هایی که ماشین لباس‌شویی قدیمی‌ام را به آن‌ها فروختم خیلی راضی‌اند. | d: den, die, dem
+Wer ist die Frau, [der] du gerade die Hand gegeben hast? | زنی که همین الان با او دست دادی کیست؟ | d: die, dem, den
+Der Kunde, [dem] wir das falsche Paket geschickt haben, hat sich beschwert. | مشتری‌ای که بسته اشتباه را برایش فرستادیم شکایت کرد. | d: den, der, denen
+Die Großeltern, [denen]{die} wir zu Weihnachten Fotos schicken, freuen sich immer sehr. | پدربزرگ و مادربزرگی که کریسمس برایشان عکس می‌فرستیم همیشه خیلی خوشحال می‌شوند. | d: den, die, dem
+Das ist der Kollege, [der] mir immer hilft. | این همان همکاری است که همیشه به من کمک می‌کند. | d: dem, den, denen
+Ich suche eine Ärztin, [der] ich meine Fragen auf Persisch stellen kann. | دنبال یک دکتر زن می‌گردم که بتوانم سؤال‌هایم را به فارسی از او بپرسم. | d: die, dem, den
+Es gibt Menschen, [denen]{die} Sport keinen Spaß macht. | آدم‌هایی هستند که ورزش برایشان هیچ لذتی ندارد. | d: den, die, dem
+Der Nachbar, [dem] es nicht gut geht, liegt im Krankenhaus. | همسایه‌ای که حالش خوب نیست در بیمارستان بستری است. | d: den, der, denen
+Der Kollege, dem ich das Buch [geliehen habe], hat es verloren. | همکاری که کتاب را به او قرض دادم آن را گم کرده. | d: habe geliehen, geliehen hat, geleiht habe | hint: (leihen)
+Das ist der Nachbar, dem ich oft [helfe]. | این همان همسایه‌ای است که اغلب کمکش می‌کنم. | d: ihm helfe, helfe ihm, hilft | hint: (helfen)
+Wie heißt das Kind, [dem] du das Eis gekauft hast? | اسم بچه‌ای که برایش بستنی خریدی چیست؟ | d: das, den, denen
+Die Schuhe, [die] mir passen, sind leider sehr teuer. | کفش‌هایی که اندازه‌ام هستند متأسفانه خیلی گران‌اند. | d: denen, den, dem
+Die Studenten, [denen]{die} der Kurs gefallen hat, kommen nächstes Jahr wieder. | دانشجوهایی که از کلاس خوششان آمد سال بعد دوباره می‌آیند. | d: den, die, dem
+Ich danke allen, [die] mir geholfen haben. | از همه کسانی که کمکم کردند تشکر می‌کنم. | d: denen, den, dem
+Der Mann, [der] mir hilft, und die Frau, [der] ich helfe, sind Nachbarn. | مردی که به من کمک می‌کند و زنی که من به او کمک می‌کنم همسایه‌اند. | d: dem, den, denen / die, dem, den
+Die Kinder, [denen]{die} ich helfe, und die Eltern, [die] ich kenne, sind alle sehr nett. | بچه‌هایی که کمکشان می‌کنم و پدر و مادرهایی که می‌شناسم همه خیلی مهربان‌اند. | d: den, die, dem / denen, der, den
+Wo wohnt die alte Frau, [der] du jeden Tag das Essen [bringst]? | آن خانم پیری که هر روز برایش غذا می‌بری کجا زندگی می‌کند؟ | d: die, dem, den / bringen, gebracht, bringt
+Kennst du jemanden, [dem] diese schwarze Jacke hier [gehört]? | کسی را می‌شناسی که این کاپشن مشکی مال او باشد؟ | d: den, der, denen / gehören, gehöre, gehörst
+Ist das der Kollege, [dem] du die Wohnung gezeigt hast, oder der, [den] du angerufen hast? | این همکاری است که آپارتمان را نشانش دادی یا آنی که به او زنگ زدی؟ | d: den, der, denen / dem, der, denen
+Meine Eltern, [denen]{die} ich alles [erzähle], wissen schon von meinem neuen Job. | پدر و مادرم که همه‌چیز را برایشان تعریف می‌کنم از کار جدیدم خبر دارند. | d: den, die, dem / erzählen, erzählt, erzählst
+Das Geschenk, [das] du mir gegeben hast, gefällt allen, [denen]{die} ich es zeige. | همه کسانی که هدیه‌ات را نشانشان می‌دهم از آن خوششان می‌آید. | d: dass, den, dem / den, die, dem
+Der Kellner, [dem] wir das Trinkgeld [gegeben haben], hat sich sehr gefreut. | پیشخدمتی که به او انعام دادیم خیلی خوشحال شد. | d: den, der, denen / haben gegeben, gegeben hat, gegebt haben
+transforms:
+Das ist mein Freund. Ich helfe ihm oft. => Das ist mein Freund, dem ich oft helfe. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Die Frau ist sehr nett. Ich habe ihr den Weg gezeigt. => Die Frau, der ich den Weg gezeigt habe, ist sehr nett. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Die Kinder sind laut. Das Fahrrad gehört ihnen. => Die Kinder, denen{die} das Fahrrad gehört, sind laut. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Kennst du den Mann? Das Auto gehört ihm. => Kennst du den Mann, dem das Auto gehört? | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Das ist meine Oma. Ich schreibe ihr jede Woche. => Das ist meine Oma, der ich jede Woche schreibe. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Die Gäste kommen morgen. Wir haben ihnen eine Einladung geschickt. => Die Gäste, denen{die} wir eine Einladung geschickt haben, kommen morgen. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Das Kind lacht. Ich habe ihm ein Eis gekauft. => Das Kind, dem ich ein Eis gekauft habe, lacht. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+Wir haben Nachbarn. Wir vertrauen ihnen. => Wir haben Nachbarn, denen{die} wir vertrauen. | جمله دوم را جمله موصولی کن و دو جمله را یکی کن.
+translations:
+این همان دوستی است که همیشه کمکش می‌کنم. => Das ist der Freund, dem ich immer helfe. ; Das ist die Freundin, der ich immer helfe.
+زنی که ماشین مال اوست اینجا زندگی نمی‌کند. => Die Frau, der das Auto gehört, wohnt nicht hier. ; Die Frau, der das Auto gehört, wohnt hier nicht. ; Die Frau, der das Auto gehört, lebt nicht hier. ; Die Frau, der das Auto gehört, lebt hier nicht.
+بچه‌هایی که کمکشان می‌کنم خیلی پرتلاش‌اند. => Die Kinder, denen{die} ich helfe, sind sehr fleißig.
+مردی که به او زنگ زدم جواب نداد. => Der Mann, den ich angerufen habe, hat nicht geantwortet. ; Der Mann, den ich anrief, antwortete nicht. ; Der Mann, den ich angerufen habe, antwortete nicht. ; Der Mann, den ich anrief, hat nicht geantwortet.
+همسایه‌هایی که کلیدمان را به آن‌ها می‌دهیم خیلی مهربان‌اند. => Die Nachbarn, denen{die} wir unseren Schlüssel geben, sind sehr nett. ; Die Nachbarn, denen{die} wir unseren Schlüssel geben, sind sehr freundlich.
+دکتری که مشکلم را به او گفتم خیلی صبور بود. => Der Arzt, dem ich mein Problem gesagt habe, war sehr geduldig. ; Die Ärztin, der ich mein Problem gesagt habe, war sehr geduldig. ; Der Arzt, dem ich mein Problem erzählt habe, war sehr geduldig. ; Die Ärztin, der ich mein Problem erzählt habe, war sehr geduldig.
+پلیوری که از آن خوشم می‌آید خیلی گران است. => Der Pullover, der mir gefällt, ist sehr teuer.
+مهمان‌هایی که غذا به دهانشان مزه کرد دوباره می‌آیند. => Die Gäste, denen{die} das Essen geschmeckt hat, kommen wieder. ; Die Gäste, denen{die} das Essen schmeckte, kommen wieder.
