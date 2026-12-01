@@ -1,0 +1,97 @@
+code: de-b1-passiv-modal
+title: مجهول با فعل وجهی: Das Auto muss repariert werden.
+scope: فعل وجهی (müssen، können، dürfen، sollen) + اسم مفعول + werden در آخر جمله: Das Auto muss repariert werden. Hier kann mit Karte bezahlt werden. Die Tür darf nicht geöffnet werden.؛ فعل وجهی با فاعل جمله‌ی مجهول صرف می‌شود (muss / müssen) و werden این‌جا مصدر است و صرف نمی‌شود؛ darf nicht (نباید) در برابر muss nicht (لازم نیست)؛ مجهول بدون فاعل (Hier darf nicht geraucht werden) و es در اول جمله؛ سؤال و جمله‌ی فرعی (…, weil die Waschmaschine repariert werden muss)؛ Präteritum فعل وجهی (musste، konnte … werden)؛ man به‌جای آن؛ sollte … werden برای شناختن. مجهول زمان حال و گذشته در واحدهای ۹ و ۱۵ آمدند و lassen + مصدر در واحد ۲۳؛ Perfekt مجهول با فعل وجهی (hat … werden müssen) در سطح B2 می‌آید.
+can_do: حالا می‌توانی بگویی چه کاری باید، می‌شود یا نباید انجام شود، بدون اینکه بگویی چه کسی، مثل تابلوها، نامه‌ها و قانون‌های خانه: Das Formular muss bis Freitag abgegeben werden. Hier kann mit Karte bezahlt werden. In der Wohnung darf nicht geraucht werden.
+rule: فعل وجهی (صرف‌شده، جای دوم) + اسم مفعول + werden در آخر: Das Auto muss repariert werden. werden مصدر است و صرف نمی‌شود. در جمله‌ی فرعی فعل وجهی آخر از همه می‌آید: …, weil das Auto repariert werden muss. گذشته: Das Auto musste repariert werden.
+mistake: فارسی‌زبان‌ها werden را هم صرف می‌کنند یا به‌جای اسم مفعول مصدر می‌گذارند: «Das Auto muss repariert wird» و «Das Auto muss reparieren werden» غلط‌اند؛ درست: Das Auto muss repariert werden. ترتیب فارسی («باید تعمیر شود») این‌جا با آلمانی یکی است؛ فقط در جمله‌ی فرعی فعل وجهی به آخر می‌رود: …, weil das Auto repariert werden muss، نه «weil das Auto muss repariert werden».
+lesson:
+در واحد ۹ دیدی: Das Auto wird repariert. حالا اگر بخواهی بگویی «باید تعمیر شود» یا «می‌شود پرداخت کرد»، فعل وجهی جای دوم را می‌گیرد و werden به شکل مصدر به آخر جمله می‌رود، بعد از اسم مفعول: Das Auto muss repariert werden.
+
+ترتیبش مثل فارسی است: «باید + تعمیر + شود» ← muss + repariert + werden. فعل وجهی با فاعل صرف می‌شود: Das Formular muss … / Die Fenster müssen …؛ ولی werden همیشه همین شکل werden می‌ماند.
+
+معنی فعل‌های وجهی همان است که بلدی: muss (باید)، kann (می‌شود)، darf (اجازه هست)، soll (قرار است، باید). با nicht حواست باشد: darf nicht یعنی «نباید، ممنوع است» (Die Tür darf nicht geöffnet werden)، ولی muss nicht یعنی «لازم نیست» (Die Rechnung muss nicht sofort bezahlt werden).
+
+وقتی فاعلی نیست و فقط خود کار مهم است، جمله بی‌فاعل می‌آید: Hier darf nicht geraucht werden. In der Bibliothek darf nicht laut gesprochen werden. اگر چیز دیگری اول جمله نباشد، es جای اول را پر می‌کند: Es darf hier nicht geraucht werden.
+
+سؤال: Kann hier mit Karte bezahlt werden? Muss der Antrag persönlich abgegeben werden? در جمله‌ی فرعی فعل وجهی صرف‌شده آخر از همه می‌آید، بعد از اسم مفعول و werden: …, weil die Waschmaschine repariert werden muss. …, ob hier mit Karte bezahlt werden kann.
+
+برای گذشته فقط فعل وجهی به Präteritum می‌رود: Das Konzert musste abgesagt werden. Die Tür konnte nicht geöffnet werden. در نامه‌ها و توصیه‌ها sollte هم زیاد می‌بینی: Das Fenster sollte geschlossen werden («بهتر است بسته شود»).
+
+در گفتار به‌جای این ساختار اغلب man می‌گویند: Man muss das Auto reparieren. Hier kann man mit Karte bezahlen. معنی یکی است؛ مجهول در تابلوها، نامه‌ها و متن‌های رسمی بیشتر است.
+table:
+ساختار | معنی | مثال
+muss … werden | باید … شود | Das Auto muss repariert werden.
+kann … werden | می‌شود … | Hier kann mit Karte bezahlt werden.
+darf nicht … werden | نباید … شود | Die Tür darf nicht geöffnet werden.
+muss nicht … werden | لازم نیست … شود | Die Rechnung muss nicht sofort bezahlt werden.
+musste / konnte … werden | گذشته | Das Konzert musste abgesagt werden.
+…, weil … werden muss | جمله‌ی فرعی | …, weil das Auto repariert werden muss.
+sets:
+جمله‌ی اصلی (فعل وجهی دوم): muss repariert werden, kann bezahlt werden, darf nicht geöffnet werden
+جمله‌ی فرعی (فعل وجهی آخر): repariert werden muss, bezahlt werden kann, geöffnet werden darf
+با man: man muss reparieren, man kann bezahlen, man darf nicht öffnen
+examples:
+Mein Fahrrad muss repariert werden. | دوچرخه‌ام باید تعمیر شود.
+Kann hier mit Karte bezahlt werden? | این‌جا می‌شود با کارت پرداخت کرد؟
+Im Zug darf nicht geraucht werden. | در قطار نباید سیگار کشید.
+Die Miete muss nicht bar bezahlt werden. | لازم نیست اجاره نقدی پرداخت شود.
+Ich bleibe zu Hause, weil die Heizung repariert werden muss. | خانه می‌مانم، چون شوفاژ باید تعمیر شود.
+targets:
+Das Formular [muss] bis Freitag abgegeben werden. | فرم باید تا جمعه تحویل داده شود. | d: müssen, musst, müsst | hint: (müssen) | full: Bis Freitag muss das Formular abgegeben werden.
+Die Fenster [müssen] dringend geputzt werden. | پنجره‌ها باید فوراً تمیز شوند. | d: muss, musst, müsst | hint: (müssen)
+Hier [kann] auch mit Karte bezahlt werden. | این‌جا با کارت هم می‌شود پرداخت کرد. | d: können, kannst, könnt | hint: (können) | full: Mit Karte kann hier auch bezahlt werden.
+In der Bibliothek [darf] nicht laut gesprochen werden. | در کتابخانه نباید بلند حرف زد. | d: dürfen, darfst, dürft | hint: (dürfen) | full: Es darf in der Bibliothek nicht laut gesprochen werden.
+Die Pakete [können] ab Montag abgeholt werden. | بسته‌ها را از دوشنبه می‌شود تحویل گرفت. | d: kann, kannst, könnt | hint: (können) | full: Ab Montag können die Pakete abgeholt werden.
+[Muss] der Antrag persönlich abgegeben werden? | درخواست باید حضوری تحویل داده شود؟ | d: Müssen, Musst, Müsst | hint: (müssen)
+Die Dusche im Bad muss dringend repariert [werden]. | دوش حمام باید فوراً تعمیر شود. | d: wird, worden, geworden
+Der Fehler kann leider nicht sofort korrigiert [werden]. | متأسفانه این اشتباه را نمی‌شود فوراً درست کرد. | d: wird, worden, geworden
+Die Kartoffeln müssen zwanzig Minuten gekocht [werden]. | سیب‌زمینی‌ها باید بیست دقیقه پخته شوند. | d: wird, worden, wurden
+Der Termin musste leider verschoben [werden]. | متأسفانه مجبور شدند وقت را عقب بیندازند. | d: wurde, worden, geworden
+Die Rechnung muss bis Ende des Monats [bezahlt] werden. | صورت‌حساب باید تا آخر ماه پرداخت شود. | d: bezahlen, bezahlte, gebezahlt | hint: (bezahlen) | full: Bis Ende des Monats muss die Rechnung bezahlt werden.
+Das Formular muss mit einem Kugelschreiber [ausgefüllt] werden. | فرم باید با خودکار پر شود. | d: ausfüllen, ausgefüllen, geausfüllt | hint: (ausfüllen)
+Der Vertrag muss noch vom Vermieter [unterschrieben] werden. | قرارداد هنوز باید توسط صاحب‌خانه امضا شود. | d: unterschreiben, unterschreibt, geunterschrieben | hint: (unterschreiben)
+Der Hund muss jedes Jahr [geimpft] werden. | سگ باید هر سال واکسن بزند. | d: impfen, geimpfen, impft | hint: (impfen) | full: Jedes Jahr muss der Hund geimpft werden.
+Der Müll muss richtig [getrennt]{trennen} werden. | زباله باید درست تفکیک شود. | d: trennen, getrennen, trennt | hint: (trennen)
+Das Medikament darf nur nach dem Essen [genommen] werden. | این دارو را فقط باید بعد از غذا خورد. | d: nehmen, genehmt, nimmt | hint: (nehmen)
+Das Paket muss bis morgen [abgeholt werden]. | بسته باید تا فردا تحویل گرفته شود. | d: werden abgeholt, abholen werden, abgeholt wird | full: Bis morgen muss das Paket abgeholt werden.
+Die Bewerbung kann auch per E-Mail [geschickt werden]. | درخواست کار را با ایمیل هم می‌شود فرستاد. | d: werden geschickt, schicken werden, geschickt wird
+Die Wohnung muss vor dem Umzug noch [renoviert werden]. | آپارتمان باید پیش از اسباب‌کشی نوسازی شود. | d: werden renoviert, renovieren werden, renoviert wird | full: Vor dem Umzug muss die Wohnung noch renoviert werden.
+In der Wohnung darf nicht [geraucht werden]. | در آپارتمان نباید سیگار کشید. | d: werden geraucht, rauchen werden, geraucht wird | full: Es darf in der Wohnung nicht geraucht werden.
+Ich bleibe heute zu Hause, weil die Waschmaschine [repariert werden muss]. | امروز خانه می‌مانم، چون ماشین لباس‌شویی باید تعمیر شود. | d: muss repariert werden, repariert muss werden, werden repariert muss | full: Weil die Waschmaschine repariert werden muss, bleibe ich heute zu Hause.
+Weißt du, ob hier mit Karte [bezahlt werden kann]? | می‌دانی این‌جا می‌شود با کارت پرداخت کرد؟ | d: kann bezahlt werden, bezahlt kann werden, werden bezahlt kann
+Der Chef hat gesagt, dass der Bericht bis Montag [geschrieben werden muss]. | رئیس گفت که گزارش باید تا دوشنبه نوشته شود. | d: muss geschrieben werden, geschrieben muss werden, werden geschrieben muss
+Der Arzt sagt, dass mein Knie nicht [operiert werden muss]. | دکتر می‌گوید لازم نیست زانویم عمل شود. | d: muss operiert werden, operiert muss werden, werden operiert muss
+Das Konzert [musste] wegen des Regens abgesagt werden. | به خاطر باران مجبور شدند کنسرت را لغو کنند. | d: musstet, mussten, gemusst | hint: (müssen) | full: Wegen des Regens musste das Konzert abgesagt werden.
+Die Tür [konnte] leider nicht geöffnet werden. | متأسفانه نمی‌شد در را باز کرد. | d: konnten, konntest, gekonnt | hint: (können)
+Vor dem Haus [darf] nicht geparkt werden. | جلوی خانه نباید پارک کرد. | d: dürfen, darfst, dürft | hint: (dürfen) | full: Es darf vor dem Haus nicht geparkt werden.
+Das Fenster in meinem Büro [kann] nicht [geöffnet] werden. | پنجره‌ی دفترم را نمی‌شود باز کرد. | d: können, kannst, könnt / öffnen, geöffnen, öffnet | hint: (können, öffnen)
+Die Hausaufgaben [müssen] bis Freitag [gemacht] werden. | تکلیف‌ها باید تا جمعه انجام شوند. | d: muss, musst, müsst / machen, gemachen, macht | hint: (müssen, machen) | full: Bis Freitag müssen die Hausaufgaben gemacht werden.
+Diese E-Mail [muss] heute noch [beantwortet] werden. | به این ایمیل باید همین امروز جواب داده شود. | d: müssen, musst, müsst / beantworten, gebeantwortet, beantwortest | hint: (müssen, beantworten)
+Kann das Kleid noch [umgetauscht] werden? | پیراهن را هنوز می‌شود عوض کرد؟ | d: umtauschen, geumtauscht, umgetauschen | hint: (umtauschen)
+Diese Datei darf nicht [gelöscht] werden. | این فایل نباید پاک شود. | d: löschen, gelöschen, löscht | hint: (löschen)
+Das Wohnzimmer muss vor der Party noch [aufgeräumt] werden. | اتاق نشیمن باید پیش از مهمانی مرتب شود. | d: aufräumen, geaufräumt, aufgeräumen | hint: (aufräumen) | full: Vor der Party muss das Wohnzimmer noch aufgeräumt werden.
+Das Auto muss nächste Woche in die Werkstatt [gebracht] werden. | ماشین باید هفته‌ی بعد به تعمیرگاه برده شود. | d: gebringt, bringen, brachte | hint: (bringen) | full: Nächste Woche muss das Auto in die Werkstatt gebracht werden.
+Kinder unter sechs Jahren müssen von den Eltern [abgeholt] werden. | بچه‌های زیر شش سال را باید پدر و مادرشان ببرند. | d: abholen, abgeholen, geabholt | hint: (abholen)
+Muss die Miete am Anfang des Monats [überwiesen] werden? | اجاره باید اول ماه واریز شود؟ | d: überweisen, geüberwiesen, überweist | hint: (überweisen)
+Leider [konnte] das Problem nicht [gelöst] werden. | متأسفانه نشد مشکل را حل کرد. | d: konnten, konntest, gekonnt / lösen, gelösen, löst | hint: (können, lösen) | full: Das Problem konnte leider nicht gelöst werden.
+Bis wann [muss] die Wohnung [gekündigt] werden? | تا کی باید قرارداد آپارتمان فسخ شود؟ | d: müssen, musst, müsst / kündigen, gekündigen, kündigt | hint: (müssen, kündigen)
+Frag bitte den Vermieter, ob die Wände [gestrichen werden dürfen]. | لطفاً از صاحب‌خانه بپرس که آیا می‌شود دیوارها را رنگ کرد. | d: dürfen gestrichen werden, gestrichen dürfen werden, werden gestrichen dürfen | full: Bitte frag den Vermieter, ob die Wände gestrichen werden dürfen.
+Die Pflanzen [müssen] im Sommer jeden Abend [gegossen] werden. | گیاه‌ها باید تابستان هر شب آب داده شوند. | d: muss, musst, müsst / gießen, gegießt, gießt | hint: (müssen, gießen) | full: Im Sommer müssen die Pflanzen jeden Abend gegossen werden.
+transforms:
+Man muss das Auto reparieren. => Das Auto muss repariert werden. | جمله را مجهول کن.
+Man kann hier mit Karte bezahlen. => Hier kann mit Karte bezahlt werden. ; Mit Karte kann hier bezahlt werden. ; Es kann hier mit Karte bezahlt werden. | جمله را مجهول کن.
+Man darf die Tür nicht öffnen. => Die Tür darf nicht geöffnet werden. | جمله را مجهول کن.
+Das Paket wird abgeholt. => Das Paket kann abgeholt werden. | با können بگو.
+Das Formular wird ausgefüllt. => Das Formular muss ausgefüllt werden. | با müssen بگو.
+Ich gehe zur Bank. Die Rechnung muss bezahlt werden. => Ich gehe zur Bank, weil die Rechnung bezahlt werden muss. ; Weil die Rechnung bezahlt werden muss, gehe ich zur Bank. | جمله‌ی دوم را با weil بگو.
+Man musste das Konzert absagen. => Das Konzert musste abgesagt werden. | جمله را مجهول کن.
+Die Wohnung muss gestrichen werden. => Man muss die Wohnung streichen. | با man بگو.
+translations:
+این ماشین باید تعمیر شود. => Dieses Auto muss repariert werden. ; Dieser Wagen muss repariert werden.
+این‌جا نباید سیگار کشید. => Hier darf nicht geraucht werden. ; Es darf hier nicht geraucht werden. ; Hier darf man nicht rauchen. ; Man darf hier nicht rauchen.
+این‌جا می‌شود با کارت پرداخت کرد؟ => Kann hier mit Karte bezahlt werden? ; Kann hier mit Karte gezahlt werden? ; Kann man hier mit Karte bezahlen? ; Kann man hier mit Karte zahlen?
+فرم باید تا جمعه تحویل داده شود. => Das Formular muss bis Freitag abgegeben werden. ; Bis Freitag muss das Formular abgegeben werden.
+لازم نیست صورت‌حساب فوراً پرداخت شود. => Die Rechnung muss nicht sofort bezahlt werden. ; Die Rechnung muss nicht sofort gezahlt werden.
+مجبور شدند کنسرت را لغو کنند. => Das Konzert musste abgesagt werden. ; Sie mussten das Konzert absagen. ; Man musste das Konzert absagen.
+نمی‌شد در را باز کرد. => Die Tür konnte nicht geöffnet werden. ; Man konnte die Tür nicht öffnen.
+گل‌ها باید هر روز آب داده شوند. => Die Blumen müssen jeden Tag gegossen werden. ; Jeden Tag müssen die Blumen gegossen werden.
