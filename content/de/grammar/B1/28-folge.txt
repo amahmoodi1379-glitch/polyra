@@ -1,0 +1,94 @@
+code: de-b1-folge
+title: sodass و so … dass: به‌طوری که، آن‌قدر … که
+scope: گفتن نتیجه در یک جمله پیرو: sodass (به‌طوری که) و so … dass (آن‌قدر … که)، با فعل صرف‌شده در آخر جمله نتیجه (با فعل وجهی، Perfekt و فعل جداشدنی سر هم)؛ جای جمله نتیجه که همیشه بعد از جمله اصلی است؛ املای جدا so dass؛ so درست پیش از صفت یا قید (so kalt، so schnell، so oft)، so viel و so viele پیش از اسم و so کنار فعل (sich so freuen)؛ این‌که فقط so جمله dass را می‌آورد، نه sehr، ganz یا wirklich؛ فرق sodass با deshalb (فعل بلافاصله بعدش، A2) و با damit (هدف، واحد ۴). zu …, als dass در B2 می‌آید.
+can_do: حالا می‌توانی نتیجه یک اتفاق را در یک جمله بگویی: «Der Zug hatte Verspätung, sodass ich zu spät gekommen bin.» «Es war so kalt, dass wir zu Hause geblieben sind.»
+rule: جمله اصلی، sodass + … + فعل در آخر (Es regnete, sodass wir zu Hause blieben)؛ so + صفت یا قید در جمله اصلی، dass + … + فعل در آخر (Es war so kalt, dass wir zu Hause blieben).
+mistake: فارسی می‌گوید «خیلی سرد بود که در خانه ماندیم»، برای همین فارسی‌زبان‌ها sehr را با dass می‌آورند: «Es war sehr kalt, dass wir zu Hause geblieben sind» غلط است؛ درست: Es war so kalt, dass wir zu Hause geblieben sind. بعد از sodass هم مثل deshalb فعل را جای دوم می‌گذارند: «sodass wir sind zu Hause geblieben» غلط است؛ درست: sodass wir zu Hause geblieben sind.
+lesson:
+در A2 نتیجه را با deshalb گفتی: Es hat geregnet, deshalb sind wir zu Hause geblieben. حالا دو راه دیگر یاد می‌گیری که نتیجه را در یک جمله پیرو می‌گویند: sodass و so … dass.
+
+sodass یعنی «به‌طوری که، در نتیجه». جمله‌ای را شروع می‌کند که نتیجه را می‌گوید و مثل weil و dass فعل صرف‌شده آخر آن می‌آید: Der Zug hatte Verspätung, sodass ich den Anschluss verpasst habe.
+جمله sodass همیشه بعد از جمله اصلی می‌آید، چون نتیجه بعد از علت است؛ اول جمله نمی‌آید. sodass را جدا هم می‌نویسند: so dass. هر دو درست است.
+
+so … dass یعنی «آن‌قدر … که». so در جمله اصلی درست پیش از صفت یا قید می‌آید و dass جمله نتیجه را شروع می‌کند: Es war so kalt, dass wir zu Hause geblieben sind. Er spricht so schnell, dass ich ihn kaum verstehe.
+پیش از اسم so viel و so viele می‌آید: Es waren so viele Leute da, dass wir keinen Platz gefunden haben. so کنار فعل هم می‌آید: Ich habe mich so gefreut, dass ich fast geweint habe.
+
+در فارسی «خیلی … که» هم می‌گوییم، ولی در آلمانی فقط so جمله dass را می‌آورد: «Es war sehr kalt, dass …»، «ganz kalt, dass …» و «wirklich kalt, dass …» غلط‌اند.
+
+فرق sodass با deshalb در جای فعل است، نه در معنی: بعد از deshalb فعل بلافاصله می‌آید، بعد از sodass فعل آخر است.
+Es hat geregnet, deshalb sind wir zu Hause geblieben. = Es hat geregnet, sodass wir zu Hause geblieben sind.
+sodass نتیجه را می‌گوید (چیزی که پیش آمد)، damit هدف را (چیزی که می‌خواهیم پیش بیاید): Ich bin früh aufgestanden, damit ich den Zug nicht verpasse. ولی: Ich bin früh aufgestanden, sodass ich viel Zeit hatte.
+table:
+ساخت | ترتیب | مثال
+…, sodass | فاعل … فعل آخر | Der Zug hatte Verspätung, sodass ich zu spät kam.
+so + صفت …, dass | فاعل … فعل آخر | Es war so kalt, dass wir zu Hause blieben.
+…, deshalb | فعل بلافاصله بعدش | Es war kalt, deshalb blieben wir zu Hause.
+sets:
+نتیجه با فعل آخر: sodass, so dass, so … dass
+نتیجه با فعل بلافاصله بعدش: deshalb, deswegen, darum, also
+فقط با so (نه sehr): so kalt, so schnell, so viel, so viele, so oft
+examples:
+Der Zug hatte Verspätung, sodass ich zu spät zur Arbeit gekommen bin. | قطار تأخیر داشت، به‌طوری که دیر سر کار رسیدم.
+Es war so kalt, dass wir zu Hause geblieben sind. | آن‌قدر سرد بود که در خانه ماندیم.
+Er spricht so schnell, dass ich ihn kaum verstehe. | آن‌قدر تند حرف می‌زند که به‌زحمت می‌فهممش.
+Es waren so viele Leute da, dass wir keinen Platz{Platz-2} gefunden haben. | آن‌قدر آدم آنجا بود که جا پیدا نکردیم.
+Ich habe mich so gefreut, dass ich fast geweint habe. | آن‌قدر خوشحال شدم که نزدیک بود گریه کنم.
+targets:
+Der Zug hatte Verspätung, [sodass] ich den Anschluss verpasst habe. | قطار تأخیر داشت، به‌طوری که به قطار بعدی‌ام نرسیدم. | d: deshalb, denn, trotzdem | ok: so dass
+Es war [so] kalt, dass wir zu Hause geblieben sind. | آن‌قدر سرد بود که در خانه ماندیم. | d: sehr, ganz, wirklich
+Die Suppe war so heiß, [dass] ich sie nicht essen konnte. | سوپ آن‌قدر داغ بود که نمی‌توانستم بخورمش. | d: deshalb, denn, das
+Ich war so müde, dass [ich sofort eingeschlafen bin]. | آن‌قدر خسته بودم که فوراً خوابم برد. | d: ich bin sofort eingeschlafen, bin ich sofort eingeschlafen, ich sofort bin eingeschlafen
+Es hat stark geregnet, [sodass] wir nicht Fußball spielen konnten. | باران شدیدی آمد، به‌طوری که نتوانستیم فوتبال بازی کنیم. | d: deshalb, also, denn | ok: so dass
+Mein Akku war leer, sodass [ich dich nicht anrufen konnte]. | باتری موبایلم تمام شده بود، به‌طوری که نتوانستم به تو زنگ بزنم. | d: ich konnte dich nicht anrufen, konnte ich dich nicht anrufen, ich dich nicht konnte anrufen
+Das Konzert war [so] gut, dass wir noch lange darüber gesprochen haben. | کنسرت آن‌قدر خوب بود که تا مدت‌ها درباره‌اش حرف زدیم. | d: sehr, ganz, wirklich
+Er spricht [so] schnell, dass ich ihn kaum verstehe. | آن‌قدر تند حرف می‌زند که به‌زحمت می‌فهممش. | d: sehr, ziemlich, besonders
+Wir hatten kein Auto, [sodass wir mit dem Bus fahren mussten]. | ماشین نداشتیم، به‌طوری که مجبور شدیم با اتوبوس برویم. | d: deshalb wir mit dem Bus fahren mussten, sodass wir mussten mit dem Bus fahren, sodass mussten wir mit dem Bus fahren | ok: so dass wir mit dem Bus fahren mussten
+Wir hatten kein Auto, [deshalb] mussten wir mit dem Bus fahren. | ماشین نداشتیم، برای همین مجبور شدیم با اتوبوس برویم. | d: sodass, weil, dass | ok: deswegen, darum, daher, also | full: Wir hatten kein Auto, wir mussten deshalb mit dem Bus fahren.
+Im Sommer ist es [so] heiß, [dass] wir kaum schlafen können. | تابستان‌ها آن‌قدر گرم است که به‌زحمت می‌توانیم بخوابیم. | d: sehr, ganz, wirklich / deshalb, denn, das | full: Es ist im Sommer so heiß, dass wir kaum schlafen können.
+Die Wohnung war [so] teuer, dass wir sie nicht genommen haben. | آپارتمان آن‌قدر گران بود که آن را نگرفتیم. | d: sehr, ganz, ziemlich
+Der Film war so langweilig, dass [ich eingeschlafen bin]. | فیلم آن‌قدر خسته‌کننده بود که خوابم برد. | d: ich bin eingeschlafen, bin ich eingeschlafen, eingeschlafen ich bin
+Lena hat lange gespart, [sodass] sie sich jetzt ein Auto kaufen kann. | لنا مدت زیادی پس‌انداز کرده، به‌طوری که حالا می‌تواند برای خودش ماشین بخرد. | d: deshalb, denn, trotzdem | ok: so dass
+Es waren [so] viele Leute da, dass wir keinen Platz{Platz-2} gefunden haben. | آن‌قدر آدم آنجا بود که جا پیدا نکردیم. | d: sehr, ganz, wirklich | full: Da waren so viele Leute, dass wir keinen Platz gefunden haben.
+Ich hatte [so] viel Arbeit, dass ich nicht zum Mittagessen gegangen bin. | آن‌قدر کار داشتم که برای ناهار نرفتم. | d: sehr, ziemlich, wirklich
+Die Kinder haben so laut gespielt, [dass] sich die Nachbarn beschwert haben. | بچه‌ها آن‌قدر پرسروصدا بازی کردند که همسایه‌ها شکایت کردند. | d: deshalb, denn, das | full: Die Kinder haben so laut gespielt, dass die Nachbarn sich beschwert haben.
+Der Service war sehr schlecht, [sodass] wir kein Trinkgeld gegeben haben. | سرویس خیلی بد بود، به‌طوری که انعام ندادیم. | d: deshalb, also, denn | ok: so dass
+Ich habe mich so gefreut, dass [ich fast geweint habe]. | آن‌قدر خوشحال شدم که نزدیک بود گریه کنم. | d: ich habe fast geweint, habe ich fast geweint, ich fast habe geweint
+Der Weg war [so] weit, dass wir ein Taxi genommen haben. | راه آن‌قدر دور بود که تاکسی گرفتیم. | d: sehr, ganz, besonders
+Unser Flug hatte drei Stunden Verspätung, sodass [wir erst um Mitternacht angekommen sind]. | پروازمان سه ساعت تأخیر داشت، به‌طوری که تازه نیمه‌شب رسیدیم. | d: wir sind erst um Mitternacht angekommen, sind wir erst um Mitternacht angekommen, wir erst um Mitternacht sind angekommen
+Das Wasser war so kalt, [dass] niemand schwimmen wollte. | آب آن‌قدر سرد بود که هیچ‌کس نمی‌خواست شنا کند. | d: deshalb, denn, das
+Mein Kollege ist krank, [sodass] ich heute länger arbeiten muss. | همکارم مریض است، به‌طوری که امروز باید بیشتر کار کنم. | d: deshalb, denn, trotzdem | ok: so dass
+Paul hat [so] laut gesprochen, dass alle ihn gehört haben. | پاول آن‌قدر بلند حرف زد که همه صدایش را شنیدند. | d: sehr, ganz, ziemlich | full: Paul hat so laut gesprochen, dass ihn alle gehört haben.
+Das Essen war [so] lecker, [dass] wir noch eine Portion bestellt haben. | غذا آن‌قدر خوشمزه بود که یک پرس دیگر هم سفارش دادیم. | d: sehr, wirklich, ganz / deshalb, denn, das
+Der Bus fährt heute nicht, sodass [wir zu Fuß gehen müssen]. | اتوبوس امروز کار نمی‌کند، به‌طوری که باید پیاده برویم. | d: wir müssen zu Fuß gehen, müssen wir zu Fuß gehen, wir zu Fuß müssen gehen
+Ich bin heute sehr früh aufgestanden, [sodass] ich jetzt ziemlich müde bin. | امروز خیلی زود بیدار شدم، به‌طوری که الان نسبتاً خسته‌ام. | d: deshalb, denn, trotzdem | ok: so dass | full: Heute bin ich sehr früh aufgestanden, sodass ich jetzt ziemlich müde bin.
+Die Heizung ist kaputt, [deshalb] ist es in der Wohnung kalt. | شوفاژ خراب است، برای همین آپارتمان سرد است. | d: sodass, weil, dass | ok: deswegen, darum, daher, also | full: Die Heizung ist kaputt, es ist deshalb in der Wohnung kalt. ; Die Heizung ist kaputt, in der Wohnung ist es deshalb kalt.
+Wir haben das Lied [so] oft geübt, dass wir es jetzt auswendig können. | آهنگ را آن‌قدر زیاد تمرین کردیم که حالا از حفظیم. | d: sehr, ganz, ziemlich
+Es hat so stark geschneit, dass [die Schule geschlossen blieb]. | آن‌قدر برف آمد که مدرسه تعطیل ماند. | d: die Schule blieb geschlossen, blieb die Schule geschlossen, geschlossen die Schule blieb
+Ich hatte meinen Schlüssel vergessen, [sodass] ich vor der Tür warten musste. | کلیدم را جا گذاشته بودم، به‌طوری که مجبور شدم پشت در منتظر بمانم. | d: deshalb, also, denn | ok: so dass
+Er war [so] nervös, dass [er seinen Namen vergessen hat]. | آن‌قدر مضطرب بود که اسم خودش را فراموش کرد. | d: sehr, ganz, wirklich / er hat seinen Namen vergessen, hat er seinen Namen vergessen, er seinen Namen hat vergessen
+Die Prüfung war so schwer, dass [nur drei Leute bestanden haben]. | امتحان آن‌قدر سخت بود که فقط سه نفر قبول شدند. | d: nur drei Leute haben bestanden, haben nur drei Leute bestanden, bestanden nur drei Leute haben
+Es gab einen Stau, [sodass] wir [zu spät gekommen sind]. | ترافیک بود، به‌طوری که دیر رسیدیم. | d: deshalb, denn, trotzdem / sind zu spät gekommen, zu spät sind gekommen, gekommen zu spät sind | ok: so dass /
+Die Jacke war [so] billig, dass ich sie sofort gekauft habe. | کاپشن آن‌قدر ارزان بود که فوراً خریدمش. | d: sehr, ziemlich, besonders
+Ich habe so lange gewartet, [dass] mein Kaffee kalt geworden ist. | آن‌قدر منتظر ماندم که قهوه‌ام سرد شد. | d: deshalb, denn, das
+Anna hat sich gut vorbereitet, [sodass] sie die Prüfung leicht bestanden hat. | آنا خوب آماده شده بود، به‌طوری که امتحان را راحت قبول شد. | d: deshalb, denn, trotzdem | ok: so dass
+Der Laden war schon geschlossen, sodass [wir nichts mehr kaufen konnten]. | مغازه دیگر بسته بود، به‌طوری که نتوانستیم چیزی بخریم. | d: wir konnten nichts mehr kaufen, konnten wir nichts mehr kaufen, wir nichts mehr konnten kaufen
+Meine Nachbarin ist [so] nett, dass sie oft für mich einkauft. | همسایه‌ام آن‌قدر مهربان است که اغلب برایم خرید می‌کند. | d: sehr, ganz, wirklich
+Ich war [so] aufgeregt, [dass] ich nicht schlafen konnte. | آن‌قدر هیجان‌زده بودم که نمی‌توانستم بخوابم. | d: sehr, ganz, ziemlich / deshalb, denn, das
+transforms:
+Es regnete stark. Deshalb blieben wir zu Hause. => Es regnete stark, sodass wir zu Hause blieben. ; Es regnete stark, so dass wir zu Hause blieben. | دو جمله را با sodass یکی کن.
+Der Bus kam nicht. Deshalb mussten wir zu Fuß gehen. => Der Bus kam nicht, sodass wir zu Fuß gehen mussten. ; Der Bus kam nicht, so dass wir zu Fuß gehen mussten. | دو جمله را با sodass یکی کن.
+Mein Akku war leer, deshalb konnte ich nicht anrufen. => Mein Akku war leer, sodass ich nicht anrufen konnte. ; Mein Akku war leer, so dass ich nicht anrufen konnte. | جمله را با sodass بگو.
+Wir hatten keine Zeit. Wir haben nur kurz gegessen. => Wir hatten keine Zeit, sodass wir nur kurz gegessen haben. ; Wir hatten keine Zeit, so dass wir nur kurz gegessen haben. | دو جمله را با sodass یکی کن.
+Es war sehr kalt. Wir sind zu Hause geblieben. => Es war so kalt, dass wir zu Hause geblieben sind. | دو جمله را با so … dass یکی کن.
+Der Film war sehr langweilig. Ich bin eingeschlafen. => Der Film war so langweilig, dass ich eingeschlafen bin. | دو جمله را با so … dass یکی کن.
+Er spricht sehr schnell. Ich verstehe ihn nicht. => Er spricht so schnell, dass ich ihn nicht verstehe. | دو جمله را با so … dass یکی کن.
+Die Wohnung ist sehr klein. Wir brauchen eine größere. => Die Wohnung ist so klein, dass wir eine größere brauchen. | دو جمله را با so … dass یکی کن.
+translations:
+آن‌قدر خسته بودم که فوراً خوابم برد. => Ich war so müde, dass ich sofort eingeschlafen bin. ; Ich war so müde, dass ich sofort einschlief.
+قطار تأخیر داشت، به‌طوری که دیر رسیدم. => Der Zug hatte Verspätung, sodass ich zu spät gekommen bin. ; Der Zug hatte Verspätung, so dass ich zu spät gekommen bin. ; Der Zug hatte Verspätung, sodass ich zu spät angekommen bin. ; Der Zug hatte Verspätung, so dass ich zu spät angekommen bin. ; Der Zug hatte Verspätung, sodass ich zu spät kam. ; Der Zug hatte Verspätung, so dass ich zu spät kam. ; Der Zug hatte Verspätung, sodass ich zu spät ankam. ; Der Zug hatte Verspätung, so dass ich zu spät ankam.
+آن‌قدر تند حرف می‌زند که نمی‌فهممش. => Er spricht so schnell, dass ich ihn nicht verstehe. ; Sie spricht so schnell, dass ich sie nicht verstehe.
+آن‌قدر سرد بود که در خانه ماندیم. => Es war so kalt, dass wir zu Hause geblieben sind. ; Es war so kalt, dass wir zu Hause blieben.
+غذا آن‌قدر خوشمزه بود که همه‌اش را خوردم. => Das Essen war so lecker, dass ich alles gegessen habe. ; Das Essen war so lecker, dass ich alles aß. ; Das Essen war so gut, dass ich alles gegessen habe. ; Das Essen war so gut, dass ich alles aß.
+ماشین نداشتیم، به‌طوری که با اتوبوس رفتیم. => Wir hatten kein Auto, sodass wir mit dem Bus gefahren sind. ; Wir hatten kein Auto, so dass wir mit dem Bus gefahren sind. ; Wir hatten kein Auto, sodass wir mit dem Bus fuhren. ; Wir hatten kein Auto, so dass wir mit dem Bus fuhren.
+آپارتمان آن‌قدر گران بود که آن را نگرفتیم. => Die Wohnung war so teuer, dass wir sie nicht genommen haben. ; Die Wohnung war so teuer, dass wir sie nicht nahmen. ; Die Wohnung war so teuer, dass wir sie nicht gemietet haben. ; Die Wohnung war so teuer, dass wir sie nicht mieteten.
+کلیدم را جا گذاشته بودم، به‌طوری که مجبور شدم منتظر بمانم. => Ich hatte meinen Schlüssel vergessen, sodass ich warten musste. ; Ich hatte meinen Schlüssel vergessen, so dass ich warten musste. ; Ich habe meinen Schlüssel vergessen, sodass ich warten musste. ; Ich habe meinen Schlüssel vergessen, so dass ich warten musste.
