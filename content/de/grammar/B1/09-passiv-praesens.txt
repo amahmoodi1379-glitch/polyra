@@ -46,8 +46,8 @@ In diesem Geschäft [wird] auch Persisch gesprochen. | در این مغازه ف
 Ich [werde] morgen um acht vom Bahnhof abgeholt. | فردا ساعت هشت از ایستگاه قطار دنبالم می‌آیند. | d: wird, wirst, werden | full: Morgen um acht werde ich vom Bahnhof abgeholt.
 [Wirst] du auch zur Hochzeit eingeladen? | تو هم به عروسی دعوت می‌شوی؟ | d: Wird, Werdet, Werden
 Die Briefe [werden] jeden Tag um zehn gebracht. | نامه‌ها هر روز ساعت ده آورده می‌شوند. | d: wird, wirst, werdet | full: Jeden Tag werden die Briefe um zehn gebracht.
-Das Paket wird morgen [gebracht]. | بسته فردا آورده می‌شود. | d: gebringt, bringen, bringt | hint: (bringen) | full: Morgen wird das Paket gebracht.
-Die Kartoffeln werden zuerst [geschält]. | اول سیب‌زمینی‌ها پوست کنده می‌شوند. | d: geschälen, schälen, schält | hint: (schälen) | full: Zuerst werden die Kartoffeln geschält.
+Das Paket wird morgen früh [gebracht]. | بسته فردا صبح آورده می‌شود. | d: gebringt, bringen, bringt | hint: (bringen) | full: Morgen früh wird das Paket gebracht.
+Für den Salat werden die Kartoffeln zuerst [geschält]. | برای سالاد، اول سیب‌زمینی‌ها پوست کنده می‌شوند. | d: geschälen, schälen, schält | hint: (schälen) | full: Die Kartoffeln werden für den Salat zuerst geschält. ; Zuerst werden die Kartoffeln für den Salat geschält.
 Die Zwiebeln werden in kleine Stücke [geschnitten]. | پیازها تکه‌های کوچک خرد می‌شوند. | d: geschneidet, schneiden, geschnitt | hint: (schneiden)
 Im Sommer wird oft im Garten [gegrillt]. | تابستان‌ها اغلب در باغچه کباب درست می‌شود. | d: gegrillen, grillen, grillt | hint: (grillen) | full: Im Garten wird im Sommer oft gegrillt.
 Die Fenster werden jeden Monat [geputzt]. | پنجره‌ها هر ماه تمیز می‌شوند. | d: geputzen, putzen, putzt | hint: (putzen) | full: Jeden Monat werden die Fenster geputzt.
@@ -55,21 +55,21 @@ Der Müll wird bei uns am Dienstag [abgeholt]. | زباله‌های ما سه�
 Die Hausaufgaben werden von der Lehrerin [korrigiert]. | تکلیف‌ها توسط معلم تصحیح می‌شوند. | d: gekorrigiert, korrigieren, korrigierte | hint: (korrigieren)
 Bei der Anmeldung wird ein Formular [ausgefüllt]. | موقع ثبت‌نام یک فرم پر می‌شود. | d: ausgefüllen, geausfüllt, ausfüllen | hint: (ausfüllen)
 In unserer Straße wird gerade ein neues Haus [gebaut]. | در خیابان ما الان یک خانه جدید ساخته می‌شود. | d: gebaun, bauen, gebauen | hint: (bauen) | full: Gerade wird in unserer Straße ein neues Haus gebaut.
-Die Heizung wird [vom] Hausmeister repariert. | شوفاژ را سرایدار تعمیر می‌کند. | d: von den, von der, von das
+Die Heizung wird [vom] Hausmeister repariert. | شوفاژ را سرایدار تعمیر می‌کند. | d: von den, von der, von das | ok: von dem
 Die Kinder werden [von ihrer] Oma abgeholt. | مادربزرگ بچه‌ها دنبالشان می‌آید. | d: von ihre, von ihren, von ihrem
 Der Brief wird [von meinem] Bruder übersetzt. | نامه توسط برادرم ترجمه می‌شود. | d: vom meinem, von mein, von meinen
-[Der] Fernseher wird morgen repariert. | تلویزیون فردا تعمیر می‌شود. | d: Den, Dem, Die | full: Morgen wird der Fernseher repariert.
+[Der] Fernseher im Wohnzimmer wird morgen repariert. | تلویزیون اتاق نشیمن فردا تعمیر می‌شود. | d: Den, Dem, Die | full: Morgen wird der Fernseher im Wohnzimmer repariert.
 [Der] Termin wird per E-Mail bestätigt. | وقت ملاقات با ایمیل تأیید می‌شود. | d: Den, Dem, Die
 Ich weiß nicht, wann das Paket [gebracht wird]. | نمی‌دانم بسته کی آورده می‌شود. | d: wird gebracht, gebracht werden, gebracht wirst
 Ich bleibe heute zu Hause, weil die Waschmaschine [repariert wird]. | امروز خانه می‌مانم، چون ماشین لباس‌شویی تعمیر می‌شود. | d: wird repariert, repariert werden, repariert wirst | full: Weil die Waschmaschine repariert wird, bleibe ich heute zu Hause.
 Weißt du, wo hier Fahrräder [verkauft werden]? | می‌دانی اینجا کجا دوچرخه فروخته می‌شود؟ | d: werden verkauft, verkauft wird, verkauft werdet
 Bei uns [wird] viel Tee getrunken. | پیش ما زیاد چای خورده می‌شود. | d: trinkt, werden, wirst | full: Viel Tee wird bei uns getrunken.
-Im Iran [wird] Neujahr im März gefeiert. | در ایران سال نو در ماه مارس جشن گرفته می‌شود. | d: werden, wirst, werdet | full: Neujahr wird im Iran im März gefeiert.
+Im Iran [wird] Neujahr im März gefeiert. | در ایران سال نو در ماه مارس جشن گرفته می‌شود. | d: werden, wirst, werdet | full: Neujahr wird im Iran im März gefeiert. ; Im März wird im Iran Neujahr gefeiert.
 Das Museum [wird] um zehn Uhr geöffnet. | موزه ساعت ده باز می‌شود. | d: öffnet, werden, wirst | full: Um zehn Uhr wird das Museum geöffnet.
 In dieser Werkstatt [repariert] man auch alte Fahrräder. | در این تعمیرگاه دوچرخه‌های قدیمی را هم تعمیر می‌کنند. | d: wird repariert, repariert werden, reparieren | hint: (reparieren) | full: Man repariert in dieser Werkstatt auch alte Fahrräder.
 In Deutschland [werden] viele Kartoffeln gegessen. | در آلمان سیب‌زمینی زیادی خورده می‌شود. | d: wird, wirst, werdet | full: Viele Kartoffeln werden in Deutschland gegessen.
-Die Wäsche [wird] bei 40 Grad gewaschen. | لباس‌ها در ۴۰ درجه شسته می‌شوند. | d: werden, wirst, werdet
-Wie [werden] diese Wörter ausgesprochen? | این کلمه‌ها چطور تلفظ می‌شوند؟ | d: wird, wirst, werdet
+Die Wäsche [wird] bei 40 Grad gewaschen. | لباس‌ها در ۴۰ درجه شسته می‌شوند. | d: werden, wirst, werdet | full: Bei 40 Grad wird die Wäsche gewaschen.
+Wie [werden] diese Wörter auf Deutsch ausgesprochen? | این کلمه‌ها در آلمانی چطور تلفظ می‌شوند؟ | d: wird, wirst, werdet
 Am Flughafen [werden] alle Koffer kontrolliert. | در فرودگاه همه چمدان‌ها بازرسی می‌شوند. | d: wird, wirst, werdet | full: Alle Koffer werden am Flughafen kontrolliert.
 Ihr [werdet] nach der Schule von Oma [abgeholt]. | بعد از مدرسه مادربزرگ دنبالتان می‌آید. | d: werden, wird, wirst / abholen, abgeholen, geabholt | full: Nach der Schule werdet ihr von Oma abgeholt.
 [Der] neue Kollege wird heute allen [vorgestellt]. | همکار جدید امروز به همه معرفی می‌شود. | d: Den, Dem, Die / vorstellt, gevorstellt, vorstellen | full: Heute wird der neue Kollege allen vorgestellt.
@@ -77,7 +77,7 @@ Das Frühstück [wird] ab sieben Uhr im Restaurant [angeboten]. | صبحانه �
 In Deutschland [wird] der Müll [getrennt]. | در آلمان زباله‌ها جدا می‌شوند. | d: werden, wirst, werdet / trennt, getrennen, trennen | full: Der Müll wird in Deutschland getrennt.
 Die Blumen [werden] jeden Morgen [gegossen]. | گل‌ها هر روز صبح آب داده می‌شوند. | d: wird, wirst, werdet / gegießt, gießen, gegießen | full: Jeden Morgen werden die Blumen gegossen.
 Im Restaurant [wird] die Rechnung am Tisch [bezahlt]. | در رستوران صورت‌حساب سر میز پرداخت می‌شود. | d: werden, wirst, werdet / gebezahlt, bezahlen, bezahlte | full: Die Rechnung wird im Restaurant am Tisch bezahlt.
-Wie [wird] dein Name [geschrieben]? | اسمت چطور نوشته می‌شود؟ | d: werden, wirst, werdet / geschreibt, schreiben, geschriebt
+Entschuldigung, wie [wird] Ihr Name [geschrieben]? | ببخشید، اسم شما چطور نوشته می‌شود؟ | d: werden, wirst, werdet / geschreibt, schreiben, geschriebt
 Zuerst untersucht mich der Arzt, dann [werde] ich ins Krankenhaus [gebracht]. | اول دکتر معاینه‌ام می‌کند، بعد مرا به بیمارستان می‌برند. | d: wird, wirst, werden / bringen, gebringt, brachte
 transforms:
 Der Mechaniker repariert das Auto. => Das Auto wird vom Mechaniker repariert. ; Das Auto wird von dem Mechaniker repariert. | جمله را مجهول کن و کننده کار را با von بگو.
