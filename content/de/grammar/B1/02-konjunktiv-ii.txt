@@ -42,7 +42,7 @@ Schade, dass du nicht kommst. Mit dir [wäre] die Party viel lustiger. | حیف 
 Es ist schon spät. Ich [wäre] jetzt am liebsten im Bett. | دیر وقت است. از همه بیشتر دلم می‌خواست الان توی رختخواب بودم. | d: wären, wärst, wärt | hint: (sein) | full: Es ist schon spät. Am liebsten wäre ich jetzt im Bett. ; Es ist schon spät. Jetzt wäre ich am liebsten im Bett. ; Es ist schon spät. Ich wäre am liebsten jetzt im Bett.
 Du bist Ingenieurin, aber du [wärst] auch eine tolle Lehrerin. | تو مهندسی، ولی معلم فوق‌العاده‌ای هم می‌شدی. | d: wäre, wären, wärt | hint: (sein)
 Ihr seid so still heute. [Wärt] ihr lieber woanders? | امروز خیلی ساکتید. ترجیح می‌دادید جای دیگری باشید؟ | d: Wäre, Wärst, Wären | hint: (sein) | full: Ihr seid heute so still. Wärt ihr lieber woanders?
-Frau Weber, [wären] Sie morgen um zehn im Büro? | خانم وبر، فردا ساعت ده در دفتر هستید؟ | d: wäre, wärst, wärt | ok: sind
+Frau Weber, [wären] Sie morgen um zehn im Büro? | خانم وبر، فردا ساعت ده در دفتر هستید؟ | d: waren, wärst, wärt | ok: sind
 Ich habe Durst. Ein kaltes Getränk [wäre] jetzt perfekt. | تشنه‌ام. یک نوشیدنی خنک الان عالی می‌شد. | d: wären, wärst, wärt | hint: (sein) | full: Ich habe Durst. Jetzt wäre ein kaltes Getränk perfekt.
 Wie [wäre] es mit einem Spaziergang am See? | یک قدم زدن کنار دریاچه چطور است؟ | d: wären, würde, wärst
 Ich [hätte] gern mehr Zeit für meine Familie, aber ich arbeite zu{zu-adv} viel. | دلم می‌خواست وقت بیشتری برای خانواده‌ام داشتم، ولی زیادی کار می‌کنم. | d: würde, hättest, hätten | ok: möchte | hint: (haben)
@@ -50,7 +50,7 @@ Wir [hätten] so gern einen Hund, aber in unserer Wohnung sind Tiere verboten. |
 [Hättest] du vielleicht einen Kuli für mich? | احیاناً یک خودکار برای من داری؟ | d: Hätte, Hätten, Hättet | ok: Hast
 Max [hätte] gern ein eigenes Zimmer, aber die Wohnung ist zu{zu-adv} klein. | ماکس دلش می‌خواست یک اتاق مال خودش داشت، ولی آپارتمان زیادی کوچک است. | d: würde, hättest, hätten | ok: möchte | hint: (haben)
 Mein Sohn [hätte] gern ein Fahrrad zum Geburtstag. | پسرم برای تولدش دلش یک دوچرخه می‌خواهد. | d: würde, hättest, hätten | ok: möchte | hint: (haben) | full: Zum Geburtstag hätte mein Sohn gern ein Fahrrad.
-Mein Vater sagt oft, dass er gern mehr Freizeit [hätte]. | پدرم اغلب می‌گوید که دلش می‌خواست وقت آزاد بیشتری داشت. | d: würde haben, hättest, hätten | ok: haben würde, möchte | hint: (haben) | full: Oft sagt mein Vater, dass er gern mehr Freizeit hätte.
+Mein Vater sagt oft, dass er gern mehr Freizeit [hätte]. | پدرم اغلب می‌گوید که دلش می‌خواست وقت آزاد بیشتری داشت. | d: wäre, hättest, hätten | ok: haben würde, möchte | hint: (haben) | full: Oft sagt mein Vater, dass er gern mehr Freizeit hätte.
 Ich [würde] gern in einer großen Stadt wohnen. | دلم می‌خواهد در یک شهر بزرگ زندگی کنم. | d: wurde, würdest, würden | ok: möchte | hint: (werden) | full: In einer großen Stadt würde ich gern wohnen.
 Was [würdest] du mit einer Million Euro machen? | با یک میلیون یورو چه کار می‌کردی؟ | d: wurdest, würde, würdet | hint: (werden)
 Am liebsten würde ich jetzt am Strand [liegen]. | از همه بیشتر دلم می‌خواهد الان در ساحل دراز بکشم. | d: liege, lag, gelegen | hint: (liegen) | full: Ich würde jetzt am liebsten am Strand liegen. ; Jetzt würde ich am liebsten am Strand liegen. ; Ich würde am liebsten jetzt am Strand liegen.
@@ -67,7 +67,7 @@ Eigentlich [dürfte] ich keinen Kuchen essen, aber er ist so lecker! | راست�
 Er [käme] so gern zu deiner Party, aber er liegt mit Fieber im Bett. | خیلی دلش می‌خواست به مهمانی‌ات بیاید، ولی با تب در رختخواب افتاده. | d: kommte, kämst, kämen | hint: (kommen)
 Es ist so schön draußen! Ich [ginge] jetzt so gern in den Park, aber ich muss arbeiten. | بیرون خیلی قشنگ است! الان خیلی دلم می‌خواست بروم پارک، ولی باید کار کنم. | d: gehte, gingst, gingen | hint: (gehen) | full: Draußen ist es so schön! Ich ginge jetzt so gern in den Park, aber ich muss arbeiten.
 Weißt du, wann der Laden aufmacht? – Nein, das [wüsste] ich auch gern. | می‌دانی مغازه کی باز می‌کند؟ – نه، من هم دلم می‌خواهد بدانم. | d: wisste, wüsstest, wüssten | hint: (wissen) | full: Weißt du, wann der Laden aufmacht? – Nein, ich wüsste das auch gern.
-[Wüssten] Sie, wann der nächste Zug nach Köln fährt? | می‌دانید قطار بعدی به کلن کی حرکت می‌کند؟ | d: Wüsste, Wüsstest, Wüsstet | ok: Wissen | hint: (wissen)
+[Wüssten] Sie, wann der nächste Zug nach Köln fährt? | می‌دانید قطار بعدی به کلن کی حرکت می‌کند؟ | d: Wisst, Wüsstest, Wüsstet | ok: Wissen | hint: (wissen)
 Leider haben wir keinen Park. Mit einem Park [gäbe] es mehr Platz für Kinder. | متأسفانه پارک نداریم. با یک پارک جای بیشتری برای بچه‌ها بود. | d: gebte, gäben, gäbst | hint: (geben)
 [Gäbe] es noch ein Zimmer für heute Nacht? | برای امشب هنوز یک اتاق هست؟ | d: Gebte, Gäben, Gäbst | ok: Gibt | hint: (geben)
 Ich [hätte] gern viel Geld, dann [würde] ich um die Welt reisen. | دلم می‌خواست پول زیادی داشتم، آن‌وقت دور دنیا سفر می‌کردم. | d: würde, hättest, hätten / wurde, würdest, würden | ok: möchte /
@@ -77,7 +77,7 @@ Wir [hätten] gern ein größeres Haus, dann [hätte] jedes Kind ein eigenes Zim
 [Könntest] du mir das Wort erklären? Ich [wüsste] gern, was es bedeutet. | می‌شود این کلمه را برایم توضیح بدهی؟ دلم می‌خواهد بدانم چه معنی‌ای دارد. | d: Könnte, Könnten, Könntet / wisste, wüsstest, wüssten | ok: Kannst, Würdest
 Ohne Brille [würde] ich nichts sehen und [könnte] nicht Auto fahren. | بدون عینک هیچ چیز نمی‌دیدم و نمی‌توانستم رانندگی کنم. | d: wurde, würdest, würden / könntest, könnten, könntet
 Wir [wären] gern dabei, aber wir [sind] am Samstag in Köln. | دلمان می‌خواست آنجا باشیم، ولی شنبه در کلن هستیم. | d: wäre, wärst, wärt / seid, bist, ist | full: Wir wären gern dabei, aber am Samstag sind wir in Köln.
-Herr Schmidt, [hätten] Sie morgen Zeit? Ich [könnte] um zehn zu Ihnen kommen. | آقای اشمیت، فردا وقت دارید؟ می‌توانم ساعت ده پیش شما بیایم. | d: hätte, hättest, hättet / könnten, könntest, könntet | ok: haben / kann, würde | full: Herr Schmidt, hätten Sie morgen Zeit? Um zehn könnte ich zu Ihnen kommen.
+Herr Schmidt, [hätten] Sie morgen Zeit? Ich [könnte] um zehn zu Ihnen kommen. | آقای اشمیت، فردا وقت دارید؟ می‌توانم ساعت ده پیش شما بیایم. | d: hatten, hättest, hättet / könnten, könntest, könntet | ok: haben / kann, würde | full: Herr Schmidt, hätten Sie morgen Zeit? Um zehn könnte ich zu Ihnen kommen.
 transforms:
 Ich komme gern mit. => Ich würde gern mitkommen. ; Ich käme gern mit. | فعل را به Konjunktiv II ببر.
 Das ist schön. => Das wäre schön. | فعل را به Konjunktiv II ببر.
