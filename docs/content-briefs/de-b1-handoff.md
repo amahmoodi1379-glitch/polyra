@@ -15,7 +15,7 @@ and for every finished part to be committed and pushed at once.
 
 ## Still to do, in this order
 1. ~~Independent review of the grammar units~~: done for all 34 units (1 Dec 2026).
-2. **Word sentences.**
+2. **Word sentences.** File 01 (cards 1–97, 582 sentences) is done (1 Dec 2026); continue with 02-098-195.
    - Follow `de-b1-sentences.md` exactly. It holds the 17 file ranges, the unit arrival numbers and the reading marks.
    - The card list is `de-b1-cards.tsv`, regenerated after the list change.
    - Use two writers at a time, about two files per writer run.

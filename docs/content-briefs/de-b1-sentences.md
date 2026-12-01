@@ -65,10 +65,12 @@ The checker reads most forms alone; these needed a mark in the sentence text (ne
 `bis{bis-conj}` and `während{während-prep}` by their use, `weiß{wissen}` at the end of a sentence (else the
 colour), `getrennt{trennen}`, dative `ihr{sie}`, `ihre{ihr-det}`, `früher{früh}` for «earlier», `Platz{Platz-2}`,
 `Stelle{Stelle-2}` (An deiner Stelle), `zu{zu-adv}` before an adjective, `Beamter{Beamte}`, `neuesten{neu}`,
-`fühle{sich fühlen} … mich`, and both parts of a separable verb far apart: `komme{vorbeikommen} … vorbei{vorbeikommen}`.
+`fühle{sich fühlen} … mich`, the inflected forms of irgendein, solche and derselbe (`irgendeinen{irgendein}`, `solchen{solche}`, `denselben{derselbe}`), `Danke` at a sentence start (else Dank), `verstehen{verstehen}` beside dich/mich (else sich verstehen), `zu{zu-adv}` in «zu teuer», and both parts of a separable verb far apart: `komme{vorbeikommen} … vorbei{vorbeikommen}`.
 B1 has no-card words a sentence may use freely: the da-/wo- words (darauf, worüber, wovor …), dessen/deren,
 Französisch, Spanisch, Italienisch, Deutschkurs, Sprachschule, Hausarzt, Weltreise, Computerspiel, Fußballspiel,
 Arbeitszimmer, Passfoto (the list's top). Their own `# code` never gets a block.
+
+A gap never stands inside a phrase of the list (Recht haben, den Tisch decken): the reader cannot find the phrase then.
 
 ## Checking and saving
 - Check a file: `npm run content:check -- de --only=sentences/B1/NN --options > <your scratch log> 2>&1`
