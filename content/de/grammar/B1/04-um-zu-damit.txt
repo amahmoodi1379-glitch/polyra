@@ -1,0 +1,94 @@
+code: de-b1-um-zu-damit
+title: هدف با um … zu و damit: Ich lerne Deutsch, um in Wien zu studieren.
+scope: گفتن هدف (برای اینکه، تا): um … zu + مصدر وقتی فاعل دو جمله یکی است (Ich spare Geld, um ein Auto zu kaufen)، با zu وسط فعل جداشدنی (um Oma abzuholen)، و damit + جمله با فعل در آخر وقتی فاعل‌ها فرق دارند (Ich spreche langsam, damit du mich verstehst)؛ ویرگول، جمله هدف در اول جمله، جواب کوتاه به Warum? با Um … zu، فرق هدف (um، damit) با دلیل (weil)، و این‌که für با فعل نمی‌آید. کلمه damit به معنی «با آن» در واحد ۱۹ می‌آید و ohne … zu و statt … zu در واحد ۳۰.
+can_do: حالا می‌توانی بگویی کاری را برای چه می‌کنی: «Ich gehe in die Bibliothek, um in Ruhe zu lernen.» «Ich spreche langsam, damit du mich verstehst.»
+rule: فاعل یکی ← um … zu + مصدر در آخر: Ich spare Geld, um ein Auto zu kaufen. فاعل‌ها فرق دارند ← damit + فاعل + فعل در آخر: Ich gebe dir meine Nummer, damit du mich anrufen kannst. پیش از um و damit ویرگول می‌آید.
+mistake: فارسی برای هر دو حالت «تا» یا «برای اینکه» می‌گوید، برای همین فارسی‌زبان‌ها für را با فعل می‌گذارند («Ich spare Geld für ein Auto kaufen») یا um را با فعل صرف‌شده («um ich ein Auto kaufe»)؛ درست: Ich spare Geld, um ein Auto zu kaufen. وقتی فاعل‌ها فرق دارند um … zu نمی‌شود: «Ich spreche langsam, um du mich verstehst» غلط است؛ درست: Ich spreche langsam, damit du mich verstehst.
+lesson:
+برای گفتن هدف («برای اینکه»، «تا») فارسی همیشه یک ساخت دارد: «پول جمع می‌کنم تا ماشین بخرم»، «آهسته حرف می‌زنم تا بفهمی». آلمانی دو راه دارد و انتخابش به فاعل بستگی دارد.
+
+اگر کسی که کار را می‌کند و کسی که به هدف می‌رسد یکی است، um … zu بگو: Ich spare Geld, um ein Auto zu kaufen. (من پس‌انداز می‌کنم و من می‌خرم.)
+um درست بعد از ویرگول می‌آید، zu + مصدر آخرِ آخر، و بقیه کلمه‌ها وسط: …, um in Ruhe zu lernen؛ …, um den Zug nicht zu verpassen. این تکه فاعل ندارد.
+در فعل جداشدنی zu وسط می‌رود، مثل واحد قبل: …, um Oma abzuholen؛ …, um pünktlich anzukommen.
+
+اگر فاعل‌ها فرق دارند، damit بگو. بعد از damit فاعل خودش را دارد و فعل صرف‌شده به آخر می‌رود: Ich spreche langsam, damit du mich verstehst. (من حرف می‌زنم، تو می‌فهمی.)
+با damit اغلب können هم می‌آید: Ich gebe dir meine Nummer, damit du mich anrufen kannst.
+وقتی فاعل‌ها یکی است، damit هم درست است (Ich lerne viel, damit ich die Prüfung bestehe)، ولی um … zu کوتاه‌تر و طبیعی‌تر است.
+
+جمله هدف می‌تواند اول بیاید؛ آن‌وقت جمله اصلی با فعل شروع می‌شود: Um fit zu bleiben, geht Lena jeden Morgen joggen. Damit du mich verstehst, spreche ich langsam.
+به سؤال Warum? می‌شود کوتاه با Um … zu جواب داد: Warum lernst du Deutsch? – Um in Wien zu studieren.
+für فقط پیش از اسم می‌آید، نه پیش از فعل: Ich spare für ein Auto. ولی: Ich spare, um ein Auto zu kaufen.
+weil دلیل را می‌گوید (چیزی که هست یا پیش آمده)، um و damit هدف را (چیزی که می‌خواهیم بشود): Ich gehe zum Arzt, weil ich krank bin. Ich gehe zum Arzt, um gesund zu werden.
+table:
+فاعل‌ها | ساخت | مثال
+یکی | um … zu + مصدر | Ich spare Geld, um ein Auto zu kaufen.
+یکی، فعل جداشدنی | um … zu وسط فعل | Wir fahren zum Bahnhof, um Oma abzuholen.
+فرق دارند | damit + فاعل + فعل در آخر | Ich spreche langsam, damit du mich verstehst.
+sets:
+هدف: um … zu, damit
+دلیل: weil, denn
+examples:
+Ich gehe in die Bibliothek, um in Ruhe zu lernen. | به کتابخانه می‌روم تا با آرامش درس بخوانم.
+Wir fahren zum Bahnhof, um Oma abzuholen. | به ایستگاه قطار می‌رویم تا مادربزرگ را بیاوریم.
+Ich spreche langsam, damit du mich verstehst. | آهسته حرف می‌زنم تا مرا بفهمی.
+Die Eltern sparen Geld, damit ihre Kinder studieren können. | پدر و مادر پول پس‌انداز می‌کنند تا بچه‌هایشان بتوانند دانشگاه بروند.
+Warum lernst du Deutsch? – Um in Wien zu studieren. | چرا آلمانی یاد می‌گیری؟ – برای اینکه در وین درس بخوانم.
+targets:
+Ich spare Geld, [um] mir ein neues Fahrrad zu kaufen. | پول پس‌انداز می‌کنم تا یک دوچرخه نو برای خودم بخرم. | d: damit, für, weil | full: Um mir ein neues Fahrrad zu kaufen, spare ich Geld.
+Lena geht jeden Morgen joggen, [um] fit zu bleiben. | لنا هر روز صبح می‌دود تا سرحال بماند. | d: damit, für, dass | full: Um fit zu bleiben, geht Lena jeden Morgen joggen.
+Wir fahren zum Bahnhof, [um] Oma abzuholen. | به ایستگاه قطار می‌رویم تا مادربزرگ را بیاوریم. | d: damit, für, weil | full: Um Oma abzuholen, fahren wir zum Bahnhof.
+Ich brauche deine Adresse, [um] dir eine Postkarte zu schicken. | آدرست را لازم دارم تا برایت یک کارت پستال بفرستم. | d: damit, für, dass | full: Um dir eine Postkarte zu schicken, brauche ich deine Adresse.
+Viele Leute kommen nach Deutschland, [um] hier zu arbeiten. | خیلی‌ها به آلمان می‌آیند تا اینجا کار کنند. | d: damit, für, weil | full: Um hier zu arbeiten, kommen viele Leute nach Deutschland.
+Warum lernst du Deutsch? – [Um] in Wien zu studieren. | چرا آلمانی یاد می‌گیری؟ – برای اینکه در وین درس بخوانم. | d: Damit, Für, Weil
+Ich trinke morgens einen starken Kaffee, [um] wach zu werden. | صبح‌ها یک قهوه غلیظ می‌نوشم تا بیدار شوم. | d: damit, für, weil | full: Um wach zu werden, trinke ich morgens einen starken Kaffee. ; Morgens trinke ich einen starken Kaffee, um wach zu werden.
+Ich kaufe Blumen, [um] meiner Mutter eine Freude zu machen. | گل می‌خرم تا مادرم را خوشحال کنم. | d: damit, für, weil | full: Um meiner Mutter eine Freude zu machen, kaufe ich Blumen.
+Wir sind nach Hamburg gezogen, [um] näher bei meinen Eltern zu wohnen. | به هامبورگ اسباب‌کشی کردیم تا نزدیک‌تر به پدر و مادرم زندگی کنیم. | d: damit, für, weil | full: Um näher bei meinen Eltern zu wohnen, sind wir nach Hamburg gezogen.
+Ich gehe in die Bibliothek, um in Ruhe [zu lernen]. | به کتابخانه می‌روم تا با آرامش درس بخوانم. | d: lernen, zu lerne, gelernt | hint: (lernen) | full: Um in Ruhe zu lernen, gehe ich in die Bibliothek.
+Ich rufe im Restaurant an, um einen Tisch [zu reservieren]. | به رستوران زنگ می‌زنم تا یک میز رزرو کنم. | d: reservieren, zu reserviere, reserviert | hint: (reservieren) | full: Um einen Tisch zu reservieren, rufe ich im Restaurant an.
+Wir stehen früh auf, um den Zug nicht [zu verpassen]. | زود بیدار می‌شویم تا قطار را از دست ندهیم. | d: verpassen, zu verpasst, verpasst | hint: (verpassen) | full: Um den Zug nicht zu verpassen, stehen wir früh auf.
+Er geht in die Stadt, um ein Geschenk für seine Frau [auszusuchen]. | به شهر می‌رود تا برای همسرش یک هدیه انتخاب کند. | d: zu aussuchen, aussuchen, ausgesucht | hint: (aussuchen) | full: Um ein Geschenk für seine Frau auszusuchen, geht er in die Stadt.
+Ich brauche einen Laptop, um von zu Hause [zu arbeiten]. | یک لپ‌تاپ لازم دارم تا از خانه کار کنم. | d: arbeiten, zu arbeite, gearbeitet | hint: (arbeiten) | full: Um von zu Hause zu arbeiten, brauche ich einen Laptop.
+Sara nimmt ein Taxi, um pünktlich am Flughafen [anzukommen]. | سارا تاکسی می‌گیرد تا به‌موقع به فرودگاه برسد. | d: zu ankommen, ankommen, angekommen | hint: (ankommen) | full: Um pünktlich am Flughafen anzukommen, nimmt Sara ein Taxi.
+Ich gehe kurz zum Supermarkt, um noch schnell etwas [einzukaufen]. | یک سر به سوپرمارکت می‌روم تا زود چیزی بخرم. | d: zu einkaufen, einkaufen, eingekauft | hint: (einkaufen) | full: Um noch schnell etwas einzukaufen, gehe ich kurz zum Supermarkt.
+Ich mache ein Foto, um mich später an den Tag [zu erinnern]. | یک عکس می‌گیرم تا بعداً آن روز را به یاد بیاورم. | d: erinnern, zu erinnere, erinnert | hint: (sich erinnern) | full: Um mich später an den Tag zu erinnern, mache ich ein Foto.
+Ich spreche langsam, [damit] du mich verstehst. | آهسته حرف می‌زنم تا مرا بفهمی. | d: um, für, denn | full: Damit du mich verstehst, spreche ich langsam.
+Mach bitte das Fenster zu, [damit] das Baby schlafen kann. | لطفاً پنجره را ببند تا بچه بتواند بخوابد. | d: um, für, deshalb | full: Mach das Fenster bitte zu, damit das Baby schlafen kann.
+Die Eltern sparen Geld, [damit] ihre Kinder studieren können. | پدر و مادر پول پس‌انداز می‌کنند تا بچه‌هایشان بتوانند دانشگاه بروند. | d: um, für, denn | full: Damit ihre Kinder studieren können, sparen die Eltern Geld.
+Ich gebe dir meine Nummer, [damit] du mich anrufen kannst. | شماره‌ام را به تو می‌دهم تا بتوانی به من زنگ بزنی. | d: um, für, deshalb | full: Damit du mich anrufen kannst, gebe ich dir meine Nummer.
+Der Lehrer erklärt die Regel noch einmal, [damit] alle sie verstehen. | معلم قاعده را یک بار دیگر توضیح می‌دهد تا همه آن را بفهمند. | d: um, für, denn | full: Damit alle sie verstehen, erklärt der Lehrer die Regel noch einmal.
+Nimm eine warme Jacke mit, [damit] du nicht frierst. | یک کاپشن گرم با خودت ببر تا سردت نشود. | d: um, für, deshalb | full: Damit du nicht frierst, nimm eine warme Jacke mit.
+Mein Mann bringt die Kinder zur Schule, [damit] ich früher ins Büro fahren kann. | شوهرم بچه‌ها را به مدرسه می‌برد تا من بتوانم زودتر به دفتر بروم. | d: um, für, denn | full: Damit ich früher ins Büro fahren kann, bringt mein Mann die Kinder zur Schule.
+Ich reserviere früh, [damit] wir einen Tisch am Fenster bekommen. | زود رزرو می‌کنم تا یک میز کنار پنجره گیرمان بیاید. | d: um, für, deshalb | full: Damit wir einen Tisch am Fenster bekommen, reserviere ich früh.
+Ich schalte das Licht ein, damit du etwas [siehst]. | چراغ را روشن می‌کنم تا چیزی ببینی. | d: sehen, zu sehen, gesehen | hint: (sehen) | full: Damit du etwas siehst, schalte ich das Licht ein.
+Sprich lauter, damit dich alle [hören]! | بلندتر حرف بزن تا همه صدایت را بشنوند! | d: zu hören, hört, gehört | hint: (hören) | full: Sprich lauter, damit alle dich hören!
+Ich koche heute, damit du dich [ausruhen kannst]. | امروز من آشپزی می‌کنم تا تو بتوانی استراحت کنی. | d: kannst ausruhen, ausruhen kann, auszuruhen kannst | hint: (können) | full: Heute koche ich, damit du dich ausruhen kannst. ; Damit du dich ausruhen kannst, koche ich heute.
+Ich schreibe dir eine Liste, damit du nichts [vergisst]. | برایت یک فهرست می‌نویسم تا چیزی یادت نرود. | d: vergessen, zu vergessen, vergesst | hint: (vergessen) | full: Damit du nichts vergisst, schreibe ich dir eine Liste.
+Schalte bitte den Fernseher aus, damit ich mich [konzentrieren kann]. | لطفاً تلویزیون را خاموش کن تا بتوانم تمرکز کنم. | d: kann konzentrieren, konzentrieren können, zu konzentrieren kann | hint: (können) | full: Schalte den Fernseher bitte aus, damit ich mich konzentrieren kann.
+Die Stadt baut einen neuen Spielplatz, damit die Kinder draußen spielen [können]. | شهرداری یک زمین بازی جدید می‌سازد تا بچه‌ها بتوانند بیرون بازی کنند. | d: kann, zu können, könnt | hint: (können) | full: Damit die Kinder draußen spielen können, baut die Stadt einen neuen Spielplatz.
+Ich gehe zum Arzt, [weil] ich Kopfschmerzen habe. | پیش دکتر می‌روم، چون سرم درد می‌کند. | d: um, für, deshalb | full: Weil ich Kopfschmerzen habe, gehe ich zum Arzt.
+Ich gehe in die Stadt, [um] eine neue Hose [zu kaufen]. | به شهر می‌روم تا یک شلوار نو بخرم. | d: damit, für, weil / kaufen, zu kaufe, gekauft | full: Um eine neue Hose zu kaufen, gehe ich in die Stadt.
+Wir sprechen leise, [damit] die Kinder nicht [aufwachen]. | یواش حرف می‌زنیم تا بچه‌ها بیدار نشوند. | d: um, für, denn / aufzuwachen, wachen auf, aufwacht | full: Damit die Kinder nicht aufwachen, sprechen wir leise.
+Max lernt jeden Abend, [um] die Prüfung [zu bestehen]. | ماکس هر شب درس می‌خواند تا امتحان را قبول شود. | d: damit, für, weil / bestehen, zu besteht, bestanden | full: Um die Prüfung zu bestehen, lernt Max jeden Abend.
+Am Samstag fahre ich zu meiner Schwester, [um] ihr im Garten [zu helfen]. | شنبه پیش خواهرم می‌روم تا در باغچه کمکش کنم. | d: damit, für, weil / helfen, zu hilft, geholfen | full: Ich fahre am Samstag zu meiner Schwester, um ihr im Garten zu helfen.
+Ich wecke dich um sieben, [damit] du den Bus nicht [verpasst]. | ساعت هفت بیدارت می‌کنم تا اتوبوس را از دست ندهی. | d: um, für, denn / verpassen, zu verpassen, verpasse | full: Damit du den Bus nicht verpasst, wecke ich dich um sieben.
+Wir nehmen das Auto, [um] schneller in Köln [zu sein]. | با ماشین می‌رویم تا زودتر در کلن باشیم. | d: damit, für, weil / sein, zu sind, gewesen | full: Um schneller in Köln zu sein, nehmen wir das Auto.
+Ich spreche mit dem Chef, [damit] du mehr Urlaub [bekommst]. | با رئیس صحبت می‌کنم تا تو مرخصی بیشتری بگیری. | d: um, für, deshalb / bekommen, zu bekommen, bekommt | full: Damit du mehr Urlaub bekommst, spreche ich mit dem Chef.
+Ich schreibe die neuen Wörter auf Karten, [um] sie mir besser [zu merken]. | کلمه‌های جدید را روی کارت می‌نویسم تا بهتر یادم بمانند. | d: damit, für, weil / merken, zu merke, gemerkt | full: Um sie mir besser zu merken, schreibe ich die neuen Wörter auf Karten.
+transforms:
+Ich lerne Deutsch. Ich will in Wien studieren. => Ich lerne Deutsch, um in Wien zu studieren. ; Um in Wien zu studieren, lerne ich Deutsch. | دو جمله را با um … zu یکی کن.
+Wir fahren zum Bahnhof. Wir wollen Oma abholen. => Wir fahren zum Bahnhof, um Oma abzuholen. ; Um Oma abzuholen, fahren wir zum Bahnhof. | دو جمله را با um … zu یکی کن.
+Ich spare Geld. Ich will ein Auto kaufen. => Ich spare Geld, um ein Auto zu kaufen. ; Um ein Auto zu kaufen, spare ich Geld. | دو جمله را با um … zu یکی کن.
+Er nimmt ein Taxi. Er will pünktlich ankommen. => Er nimmt ein Taxi, um pünktlich anzukommen. ; Um pünktlich anzukommen, nimmt er ein Taxi. | دو جمله را با um … zu یکی کن.
+Ich spreche langsam. Du sollst mich verstehen. => Ich spreche langsam, damit du mich verstehst. ; Damit du mich verstehst, spreche ich langsam. | دو جمله را با damit یکی کن (بدون sollen).
+Mach das Fenster zu. Das Baby soll schlafen. => Mach das Fenster zu, damit das Baby schläft. ; Damit das Baby schläft, mach das Fenster zu. | دو جمله را با damit یکی کن (بدون sollen).
+Ich gebe dir meine Nummer. Du sollst mich anrufen. => Ich gebe dir meine Nummer, damit du mich anrufst. ; Damit du mich anrufst, gebe ich dir meine Nummer. | دو جمله را با damit یکی کن (بدون sollen).
+Ich lerne viel, damit ich die Prüfung bestehe. => Ich lerne viel, um die Prüfung zu bestehen. ; Um die Prüfung zu bestehen, lerne ich viel. | فاعل یکی است: damit را به um … zu تبدیل کن.
+translations:
+پول پس‌انداز می‌کنم تا یک ماشین بخرم. => Ich spare Geld, um ein Auto zu kaufen. ; Um ein Auto zu kaufen, spare ich Geld. ; Ich spare Geld, damit ich ein Auto kaufen kann. ; Damit ich ein Auto kaufen kann, spare ich Geld. ; Ich spare Geld, damit ich ein Auto kaufe. ; Damit ich ein Auto kaufe, spare ich Geld.
+آهسته حرف می‌زنم تا مرا بفهمی. => Ich spreche langsam, damit du mich verstehst. ; Damit du mich verstehst, spreche ich langsam. ; Ich spreche langsam, damit du mich verstehen kannst. ; Damit du mich verstehen kannst, spreche ich langsam. ; Ich rede langsam, damit du mich verstehst. ; Damit du mich verstehst, rede ich langsam. ; Ich rede langsam, damit du mich verstehen kannst. ; Damit du mich verstehen kannst, rede ich langsam.
+به کتابخانه می‌روم تا با آرامش درس بخوانم. => Ich gehe in die Bibliothek, um in Ruhe zu lernen. ; Um in Ruhe zu lernen, gehe ich in die Bibliothek. ; Ich gehe in die Bibliothek, damit ich in Ruhe lernen kann. ; Damit ich in Ruhe lernen kann, gehe ich in die Bibliothek. ; Ich gehe zur Bibliothek, um in Ruhe zu lernen. ; Um in Ruhe zu lernen, gehe ich zur Bibliothek. ; Ich gehe zur Bibliothek, damit ich in Ruhe lernen kann. ; Damit ich in Ruhe lernen kann, gehe ich zur Bibliothek.
+پدر و مادر پول پس‌انداز می‌کنند تا بچه‌هایشان بتوانند درس بخوانند. => Die Eltern sparen Geld, damit ihre Kinder studieren können. ; Damit ihre Kinder studieren können, sparen die Eltern Geld. ; Die Eltern sparen Geld, damit ihre Kinder lernen können. ; Damit ihre Kinder lernen können, sparen die Eltern Geld.
+ماکس هر شب درس می‌خواند تا امتحان را قبول شود. => Max lernt jeden Abend, um die Prüfung zu bestehen. ; Um die Prüfung zu bestehen, lernt Max jeden Abend. ; Max lernt jeden Abend, damit er die Prüfung besteht. ; Damit er die Prüfung besteht, lernt Max jeden Abend.
+یواش حرف می‌زنیم تا بچه‌ها بیدار نشوند. => Wir sprechen leise, damit die Kinder nicht aufwachen. ; Damit die Kinder nicht aufwachen, sprechen wir leise. ; Wir reden leise, damit die Kinder nicht aufwachen. ; Damit die Kinder nicht aufwachen, reden wir leise.
+تاکسی می‌گیرم تا به‌موقع برسم. => Ich nehme ein Taxi, um pünktlich anzukommen. ; Um pünktlich anzukommen, nehme ich ein Taxi. ; Ich nehme ein Taxi, damit ich pünktlich ankomme. ; Damit ich pünktlich ankomme, nehme ich ein Taxi.
+امروز من آشپزی می‌کنم تا تو بتوانی استراحت کنی. => Ich koche heute, damit du dich ausruhen kannst. ; Heute koche ich, damit du dich ausruhen kannst. ; Damit du dich ausruhen kannst, koche ich heute. ; Ich koche heute, damit du dich erholen kannst. ; Heute koche ich, damit du dich erholen kannst. ; Damit du dich erholen kannst, koche ich heute.
