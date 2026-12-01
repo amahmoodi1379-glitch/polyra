@@ -1,0 +1,105 @@
+code: de-b1-futur
+title: آینده با werden (Futur I): Ich werde dich anrufen.
+scope: Futur I: صرف حال werden + مصدر در آخر جمله (ich werde kommen، du wirst sehen، es wird regnen)، با فعل جداشدنی (Ich werde dich anrufen)، منفی، سؤال و جمله پیرو (…, dass es morgen regnen wird)؛ کاربردش برای قول، تصمیم، برنامه و پیش‌بینی، و این‌که زمان حال با یک کلمه زمانی (morgen، nächste Woche) هنوز معمول‌ترین راه گفتن آینده است؛ فرق werden + مصدر (آینده) با werden + اسم یا صفت (شدن، A2) و werden + اسم مفعول (مجهول، واحد ۹). حدس زدن با wird wohl در واحد ۱۶ می‌آید و Futur II و Futur با فعل وجهی در B2.
+can_do: حالا می‌توانی قول بدهی، از تصمیم‌ها و برنامه‌هایت بگویی و پیش‌بینی کنی: Ich werde dich anrufen. Wir werden im Sommer umziehen. Morgen wird es regnen.
+rule: صرف حال werden در جای فعل + مصدر در آخر جمله: Ich werde dich morgen anrufen؛ در جمله پیرو werden بعد از مصدر، آخرِ آخر می‌آید: …, dass ich dich morgen anrufen werde.
+mistake: کسی که انگلیسی بلد است will را با werden قاطی می‌کند: «Ich will dich morgen anrufen» یعنی «می‌خواهم فردا به تو زنگ بزنم»، نه «زنگ خواهم زد»؛ درست: Ich werde dich morgen anrufen. فعل دوم هم صرف نمی‌شود و به آخر جمله می‌رود: «Ich werde rufe dich an» و «Ich werde anrufen dich» غلط‌اند؛ درست: Ich werde dich anrufen.
+tables: Futur I
+lesson:
+فارسی برای آینده دو راه دارد: «فردا می‌روم» و «فردا خواهم رفت». آلمانی هم همین‌طور است: Morgen fahre ich nach Köln. یا Morgen werde ich nach Köln fahren.
+
+Futur I دو تکه دارد: صرف حال werden، که جای فعل (جای دوم جمله) می‌نشیند، و مصدر فعل اصلی، که به آخر جمله می‌رود؛ درست مثل فعل‌های وجهی: Ich werde dich morgen anrufen. (مثل Ich kann dich morgen anrufen.)
+
+صرف werden را از A2 بلدی: ich werde، du wirst، er/sie/es wird، wir werden، ihr werdet، sie و Sie werden. فعل دوم همیشه مصدر می‌ماند: Er wird kommen، نه «Er wird kommt».
+
+فعل جداشدنی در مصدر سرهم است: Wir werden um sechs aufstehen. Ich werde dich anrufen.
+
+nicht معمولاً درست پیش از مصدر می‌آید: Ich werde das nicht vergessen. Das wird nicht lange dauern.
+
+در سؤال بله و نه werden اول جمله می‌آید: Wirst du morgen kommen? و با کلمه پرسشی بعد از آن: Wann wirst du zurückkommen?
+
+در جمله پیرو (بعد از dass، weil، wenn، ob یا کلمه پرسشی) werden صرف‌شده آخرِ آخر می‌آید، بعد از مصدر: Ich glaube, dass es morgen regnen wird. Weißt du, wann du zurückkommen wirst?
+
+کی Futur بگوییم؟ برای آینده، زمان حال با یک کلمه زمانی کاملاً معمول است، مخصوصاً در گفتگو: Ich komme morgen. Futur بیشتر برای این‌هاست: قول (Ich werde dir helfen)، تصمیم جدی (Ich werde mehr Sport machen) و پیش‌بینی (Morgen wird es regnen. Das wird nicht einfach sein.).
+
+مواظب will باش: wollen یعنی «خواستن»، نه آینده: Ich will Ärztin werden یعنی «می‌خواهم پزشک بشوم».
+
+werden سه کار دارد و کلمه آخر جمله معلومش می‌کند: با اسم یا صفت یعنی «شدن» (Es wird kalt)، با مصدر یعنی آینده (Ich werde das Auto reparieren) و با اسم مفعول یعنی مجهول (Das Auto wird repariert).
+table:
+ضمیر | werden | مثال (مصدر آخر جمله)
+ich | werde | Ich werde dich morgen anrufen.
+du | wirst | Du wirst die Prüfung bestehen.
+er، sie، es | wird | Morgen wird es regnen.
+wir | werden | Wir werden im Sommer umziehen.
+ihr | werdet | Ihr werdet viel lernen.
+sie، Sie | werden | Werden Sie morgen kommen?
+جمله پیرو | … werden آخر | …, dass es morgen regnen wird.
+sets:
+شدن (werden + اسم یا صفت): Es wird kalt., Er wird Arzt., Ich werde müde.
+آینده (werden + مصدر): Ich werde dich anrufen., Es wird regnen., Wir werden umziehen.
+مجهول (werden + اسم مفعول): Das Auto wird repariert., Die Briefe werden geschickt.
+examples:
+Keine Sorge, ich werde dich heute Abend anrufen. | نگران نباش، امشب به تو زنگ خواهم زد.
+Morgen wird es in ganz{ganz} Deutschland regnen. | فردا در تمام آلمان باران خواهد آمد.
+Nächstes Jahr werden wir nach Hamburg umziehen. | سال آینده به هامبورگ اسباب‌کشی خواهیم کرد.
+Ich bin sicher, dass du die Prüfung bestehen wirst. | مطمئنم که امتحان را قبول خواهی شد.
+Wie lange werden Sie in Wien bleiben? | چه مدت در وین خواهید ماند؟
+targets:
+Ich [werde] dich heute Abend anrufen, versprochen! | امشب به تو زنگ می‌زنم، قول می‌دهم! | d: wirst, wird, werdet | hint: (werden) | full: Heute Abend werde ich dich anrufen, versprochen!
+Morgen [wird] es im Norden stark regnen. | فردا در شمال باران شدیدی خواهد آمد. | d: werde, wirst, werdet | hint: (werden) | full: Es wird morgen im Norden stark regnen. ; Im Norden wird es morgen stark regnen.
+[Wirst] du am Samstag zu meiner Party kommen? | شنبه به مهمانی‌ام می‌آیی؟ | d: Wird, Werde, Werdet | hint: (werden)
+Wir [werden] im Sommer heiraten und eine große Hochzeit feiern. | ما تابستان ازدواج می‌کنیم و یک عروسی بزرگ می‌گیریم. | d: werdet, wird, wirst | full: Im Sommer werden wir heiraten und eine große Hochzeit feiern.
+In diesem Kurs [werdet] ihr viel über die deutsche Kultur lernen. | در این دوره چیزهای زیادی درباره فرهنگ آلمان یاد خواهید گرفت. | d: werden, wirst, wird | full: Ihr werdet in diesem Kurs viel über die deutsche Kultur lernen.
+Am Wochenende [werden] meine Eltern uns besuchen. | آخر هفته پدر و مادرم به دیدنمان می‌آیند. | d: wird, werdet, wirst | full: Meine Eltern werden uns am Wochenende besuchen. ; Am Wochenende werden uns meine Eltern besuchen.
+Keine Sorge, ich werde deinen Geburtstag nicht [vergessen]. | نگران نباش، تولدت را فراموش نمی‌کنم. | d: vergesse, vergisst, vergaß | hint: (vergessen)
+Der Arzt sagt, du wirst dich bald besser [fühlen]. | دکتر می‌گوید به‌زودی حالت بهتر می‌شود. | d: fühlst, gefühlt, fühltest | hint: (sich fühlen)
+Wir werden um fünf Uhr [aufstehen], um den ersten Zug zu nehmen. | ساعت پنج بیدار می‌شویم تا قطار اول را بگیریم. | d: stehen auf, aufgestanden, aufzustehen | hint: (aufstehen) | full: Um fünf Uhr werden wir aufstehen, um den ersten Zug zu nehmen. ; Um den ersten Zug zu nehmen, werden wir um fünf Uhr aufstehen.
+Ich glaube, dass es morgen [regnen wird]. | فکر می‌کنم فردا باران بیاید. | d: wird regnen, regnet wird, regnen werden
+Weißt du schon, wann du [zurückkommen wirst]? | می‌دانی کی برمی‌گردی؟ | d: wirst zurückkommen, zurückkommen wird, zurückkommst wirst
+Das neue Projekt [wird] bestimmt nicht einfach sein. | پروژه جدید حتماً آسان نخواهد بود. | d: werden, wirst, werde | hint: (werden)
+Ab nächster Woche [werde] ich mit dem Fahrrad zur Arbeit fahren. | از هفته بعد با دوچرخه سر کار خواهم رفت. | d: wirst, wird, werden | full: Ich werde ab nächster Woche mit dem Fahrrad zur Arbeit fahren.
+Du [wirst] sehen, das neue Restaurant ist wirklich gut. | خواهی دید، رستوران جدید واقعاً خوب است. | d: wird, werde, werdet | hint: (werden)
+Wann [werdet] ihr endlich euer Zimmer aufräumen? | بالاخره کی اتاقتان را مرتب می‌کنید؟ | d: werden, wirst, wird | hint: (werden)
+Nach der Ausbildung [werde] ich in einer Bank arbeiten. | بعد از دوره آموزش حرفه‌ای در یک بانک کار خواهم کرد. | d: wirst, wird, werdet | full: Ich werde nach der Ausbildung in einer Bank arbeiten.
+In zehn Jahren werden die Autos ganz anders [aussehen]. | ده سال دیگر ماشین‌ها شکل کاملاً دیگری خواهند داشت. | d: sehen aus, ausgesehen, auszusehen | hint: (aussehen) | full: Die Autos werden in zehn Jahren ganz anders aussehen.
+Ich verspreche dir, ich werde nächstes Mal pünktlich [sein]. | به تو قول می‌دهم دفعه بعد سر وقت باشم. | d: bin, gewesen, ist | hint: (sein) | full: Ich verspreche dir, nächstes Mal werde ich pünktlich sein.
+Wie lange [wirst] du in Wien bleiben? | چه مدت در وین می‌مانی؟ | d: wird, werde, werdet | hint: (werden)
+Der Zug [wird] etwa zehn Minuten später ankommen. | قطار حدود ده دقیقه دیرتر خواهد رسید. | d: werden, wirst, werde | hint: (werden)
+Im Dezember wird meine Oma zu uns nach Hamburg [kommen]. | در دسامبر مادربزرگم پیش ما به هامبورگ می‌آید. | d: kommt, gekommen, kam | hint: (kommen) | full: Meine Oma wird im Dezember zu uns nach Hamburg kommen.
+Glaubst du, dass das Wetter am Wochenende schön [sein{sein} wird]? | فکر می‌کنی آخر هفته هوا خوب باشد؟ | d: wird sein, ist wird, sein werden
+Lena hat gesagt, dass sie heute nicht [kommen wird]. | لنا گفت که امروز نمی‌آید. | d: wird kommen, kommt wird, kommen werden
+Ich [werde] dir morgen beim Umzug [helfen]. | فردا در اسباب‌کشی کمکت می‌کنم. | d: wirst, wird, werden / helfe, geholfen, half | full: Morgen werde ich dir beim Umzug helfen.
+[Werden] Sie nächste Woche im Büro [sein]? | هفته بعد در دفتر خواهید بود؟ | d: Wird, Wirst, Werdet / sind, gewesen, seid
+Nächsten Monat [werden] wir in eine neue Wohnung [umziehen]. | ماه بعد به یک آپارتمان جدید اسباب‌کشی می‌کنیم. | d: werdet, wird, wirst / ziehen um, zogen um, umzuziehen | full: Wir werden nächsten Monat in eine neue Wohnung umziehen.
+Ich hoffe, dass du in München schnell eine Wohnung [finden wirst]. | امیدوارم در مونیخ زود یک خانه پیدا کنی. | d: wirst finden, finden wird, findest wirst
+Was [werdet] ihr nach der Schule [machen]? | بعد از تمام شدن مدرسه چه کار خواهید کرد؟ | d: werden, wirst, wird / macht, gemacht, machtet
+Ich werde heute nicht lange [bleiben], ich bin sehr müde. | امروز زیاد نمی‌مانم، خیلی خسته‌ام. | d: bleibe, geblieben, blieb | hint: (bleiben)
+Unsere Mannschaft [wird] am Sonntag sicher [gewinnen]. | تیم ما یکشنبه حتماً می‌برد. | d: werden, wirst, werde / gewinnt, gewonnen, gewann | full: Am Sonntag wird unsere Mannschaft sicher gewinnen.
+Wenn du jetzt nicht gehst, [wirst] du den Bus [verpassen]. | اگر الان نروی، به اتوبوس نمی‌رسی. | d: wird, werde, werdet / verpasst, verpasstest, verpasste | full: Du wirst den Bus verpassen, wenn du jetzt nicht gehst.
+Glaubst du, dass Max die Stelle [bekommen wird]? | فکر می‌کنی ماکس این شغل را بگیرد؟ | d: wird bekommen, bekommt wird, bekommen werden
+Ich weiß noch nicht, ob ich nächstes Jahr in Deutschland [studieren werde]. | هنوز نمی‌دانم سال بعد در آلمان درس خواهم خواند یا نه. | d: werde studieren, studiere werde, studieren wird
+Wann [wird] das Paket [ankommen]? | بسته کی می‌رسد؟ | d: werden, wirst, werde / kommt an, angekommen, ankam
+Keine Angst, die Prüfung [wird] nicht so schwer [sein]. | نترس، امتحان آن‌قدر سخت نخواهد بود. | d: werden, wirst, werde / ist, war, gewesen
+Heute Abend [werden] wir zu Hause [bleiben] und einen Film sehen. | امشب خانه می‌مانیم و یک فیلم می‌بینیم. | d: werdet, wird, wirst / bleibt, geblieben, blieben | full: Wir werden heute Abend zu Hause bleiben und einen Film sehen.
+Mein Chef hat gesagt, dass ich ab Mai mehr [verdienen werde]. | رئیسم گفت که از ماه مه بیشتر درمی‌آورم. | d: werde verdienen, verdiene werde, verdienen wird
+Was meinst du, [wird] es morgen [schneien]? | به نظرت فردا برف می‌آید؟ | d: werden, wirst, werde / schneit, geschneit, schneite
+Sie [werden] die Ergebnisse in zwei Wochen per E-Mail [bekommen]. | نتیجه‌ها را دو هفته دیگر با ایمیل دریافت خواهید کرد. | d: wird, werdet, wirst / bekommt, bekamen, bekommst | full: In zwei Wochen werden Sie die Ergebnisse per E-Mail bekommen.
+Wir sollten jetzt gehen, weil der Film gleich [anfangen wird]. | بهتر است الان برویم، چون فیلم تا چند دقیقه دیگر شروع می‌شود. | d: wird anfangen, anfängt wird, anfangen werden
+transforms:
+Ich rufe dich morgen an. => Ich werde dich morgen anrufen. | جمله را با Futur I (werden + مصدر) بنویس.
+Es regnet am Wochenende. => Es wird am Wochenende regnen. | جمله را با Futur I بنویس.
+Wir ziehen im Sommer um. => Wir werden im Sommer umziehen. | جمله را با Futur I بنویس.
+Kommst du morgen zu uns? => Wirst du morgen zu uns kommen? | سؤال را با Futur I بپرس.
+Ich vergesse das nicht. => Ich werde das nicht vergessen. | جمله را با Futur I بنویس.
+Ich glaube, dass sie die Stelle bekommt. => Ich glaube, dass sie die Stelle bekommen wird. | جمله پیرو را با Futur I بنویس.
+Ihr lernt in diesem Kurs viel. => Ihr werdet in diesem Kurs viel lernen. | جمله را با Futur I بنویس.
+Ich werde dich morgen anrufen. => Ich rufe dich morgen an. | همین را با زمان حال بگو، مثل گفتگوی روزمره.
+translations:
+فردا به تو زنگ خواهم زد. => Ich werde dich morgen anrufen. ; Morgen werde ich dich anrufen.
+فردا باران خواهد آمد. => Morgen wird es regnen. ; Es wird morgen regnen.
+ما تابستان ازدواج خواهیم کرد. => Wir werden im Sommer heiraten. ; Im Sommer werden wir heiraten.
+فکر می‌کنم فردا برف خواهد آمد. => Ich glaube, dass es morgen schneien wird. ; Ich glaube, es wird morgen schneien. ; Ich glaube, morgen wird es schneien. ; Ich denke, dass es morgen schneien wird. ; Ich denke, es wird morgen schneien. ; Ich denke, morgen wird es schneien.
+این را فراموش نخواهم کرد. => Ich werde das nicht vergessen. ; Das werde ich nicht vergessen. ; Ich werde es nicht vergessen.
+کی برخواهی گشت؟ => Wann wirst du zurückkommen? ; Wann wirst du zurück sein?
+چه مدت در وین خواهید ماند؟ (مؤدبانه) => Wie lange werden Sie in Wien bleiben?
+سر وقت خواهم بود. => Ich werde pünktlich sein.
