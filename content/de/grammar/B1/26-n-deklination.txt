@@ -1,0 +1,94 @@
+code: de-b1-n-deklination
+title: n-Deklination: den Kollegen، mit Herrn Weber، des Namens
+scope: اسم‌های مذکری که در همه‌ی حالت‌ها جز Nominativ مفرد -n یا -en می‌گیرند (n-Deklination): اسم‌های مذکر با -e برای آدم و حیوان (der Kollege، der Junge، der Kunde، der Neffe، der Löwe، der Affe)، اسم‌های مذکر با -ent، -ist، -graf و چند تای دیگر (der Student، der Patient، der Präsident، der Polizist، der Journalist، der Tourist، der Fotograf، der Architekt)، و der Mensch، der Herr (Herrn، جمع Herren) و der Nachbar؛ Genitiv بدون -s (des Kollegen)؛ گروه der Name (den Namen، dem Namen، des Namens) با der Gedanke و der Buchstabe؛ فرق با اسم‌های مؤنث (die Kollegin) و اسم‌های مذکر معمولی (den Lehrer، des Lehrers)؛ das Herz (dem Herzen، des Herzens) فقط برای شناختن. Genitiv معمولی در واحد ۲۰ آمد و اسم‌های ساخته از صفت (der Deutsche، ein Bekannter) در واحد ۳۲ می‌آیند.
+can_do: حالا می‌توانی با اسم‌هایی مثل Kollege، Kunde، Student و Herr در همه‌ی حالت‌ها درست حرف بزنی و بنویسی، مثلاً سر کار و در نامه: Ich habe den Kunden angerufen. Kann ich bitte mit Herrn Weber sprechen? Das ist das Büro meines Kollegen.
+rule: اسم‌های n-Deklination فقط در Nominativ مفرد بی‌پایانه‌اند؛ در Akkusativ، Dativ و Genitiv مفرد و در جمع -n یا -en می‌گیرند: der Kollege ← den / dem / des Kollegen؛ der Student ← den / dem / des Studenten؛ der Herr ← Herrn (جمع Herren). Genitiv این اسم‌ها -s نمی‌گیرد، جز der Name، der Gedanke و der Buchstabe: des Namens.
+mistake: فارسی پایانه‌ی حالت ندارد و بیشتر اسم‌های آلمانی هم در مفرد فقط در Genitiv -s می‌گیرند، پس فارسی‌زبان‌ها -n را جا می‌اندازند: «Ich habe den Kollege gefragt» و «Ich spreche mit Herr Weber» غلط‌اند؛ درست: Ich habe den Kollegen gefragt. Ich spreche mit Herrn Weber. در Genitiv هم -s اضافه می‌کنند: «das Auto des Kolleges» غلط است؛ درست: das Auto des Kollegen.
+lesson:
+بیشتر اسم‌های مذکر در مفرد شکلشان را نگه می‌دارند و فقط در Genitiv -s می‌گیرند: der Lehrer، den Lehrer، dem Lehrer، des Lehrers. ولی یک گروه از اسم‌های مذکر (n-Deklination) در همه‌ی حالت‌ها جز Nominativ مفرد -n یا -en می‌گیرند: der Kollege، den Kollegen، dem Kollegen، des Kollegen. جمعشان هم همین شکل است: die Kollegen.
+
+کدام اسم‌ها؟ ۱) اسم‌های مذکری که به -e ختم می‌شوند و آدم یا حیوان‌اند: der Kollege، der Junge، der Kunde، der Neffe، der Löwe، der Affe. ۲) اسم‌های مذکری با این آخرها، بیشتر شغل‌ها: -ent (der Student، der Patient، der Präsident)، -ist (der Polizist، der Journalist، der Tourist)، -graf (der Fotograf)، و چند تای دیگر مثل der Architekt. ۳) چند اسم که باید حفظشان کنی: der Mensch، der Herr، der Nachbar.
+
+der Herr و der Nachbar فقط -n می‌گیرند: Ich rufe Herrn Weber an. Ich spreche mit Herrn Weber. Ich frage den Nachbarn. روی پاکت نامه هم An Herrn Weber می‌نویسند. جمع Herr می‌شود Herren: Meine Damen und Herren.
+
+در Genitiv این اسم‌ها -s نمی‌گیرند: das Auto des Kollegen، die Frage des Kunden، der Name des Studenten. فقط چند اسم -ns می‌گیرند: der Name ← des Namens، der Gedanke ← des Gedankens، der Buchstabe ← des Buchstabens. در Akkusativ و Dativ این‌ها هم مثل بقیه‌اند: Ich habe seinen Namen vergessen. Mit welchem Buchstaben beginnt dein Name? das Herz هم شبیه است (mit dem Herzen، des Herzens)؛ آن را فعلاً فقط بشناس.
+
+این -n فقط مال همین اسم‌های مذکر است. اسم مؤنث در مفرد هرگز -n نمی‌گیرد: mit meiner Kollegin، die Frage der Kundin. اسم‌های مذکر دیگر هم -n نمی‌گیرند: den Lehrer، mit meinem Freund.
+
+در گفتار گاهی -n را نمی‌شنوی، ولی در نوشتن، نامه و امتحان حتماً آن را بنویس. در فرهنگ لغت این اسم‌ها را این‌طور می‌بینی: der Kollege, -n, -n (Genitiv و جمع هر دو با -n).
+table:
+حالت | der Kollege | der Student | der Herr | der Name
+Nominativ | der Kollege | der Student | der Herr | der Name
+Akkusativ | den Kollegen | den Studenten | den Herrn | den Namen
+Dativ | dem Kollegen | dem Studenten | dem Herrn | dem Namen
+Genitiv | des Kollegen | des Studenten | des Herrn | des Namens
+جمع | die Kollegen | die Studenten | die Herren | die Namen
+sets:
+با -e (آدم و حیوان): der Kollege, der Junge, der Kunde, der Neffe, der Löwe
+با -ent، -ist، -graf: der Student, der Patient, der Polizist, der Tourist, der Fotograf
+حفظی: der Mensch, der Herr, der Nachbar, der Name
+examples:
+Ich habe den Kunden gestern angerufen. | دیروز به مشتری زنگ زدم.
+Kann ich bitte mit Herrn Weber sprechen? | می‌توانم لطفاً با آقای وبر صحبت کنم؟
+Das ist das Büro meines Kollegen. | این دفتر همکارم است.
+Der Arzt spricht gerade mit einem Patienten. | دکتر الان با یک بیمار صحبت می‌کند.
+Die Mutter des Jungen ist Ärztin. | مادر آن پسر پزشک است.
+targets:
+Kennst du schon den neuen [Kollegen]? | همکار جدید را می‌شناسی؟ | d: Kollege, Kolleges, Kollegens
+Ich habe gestern meinen [Nachbarn] im Supermarkt getroffen. | دیروز همسایه‌ام را در سوپرمارکت دیدم. | d: Nachbaren, Nachbarns, Nachbarin | full: Gestern habe ich meinen Nachbarn im Supermarkt getroffen.
+Die Schule hat einen [Journalisten] in den Unterricht eingeladen. | مدرسه یک روزنامه‌نگار را به کلاس دعوت کرد. | d: Journalist, Journalists, Journalistes
+Wir suchen einen [Fotografen] für unsere Hochzeit. | برای عروسی‌مان دنبال یک عکاس هستیم. | d: Fotograf, Fotografs, Fotografes | full: Für unsere Hochzeit suchen wir einen Fotografen.
+Hast du den kleinen [Jungen] gesehen? | آن پسر کوچک را دیدی؟ | d: Junge, Junges, Jungem
+Kannst du bitte [Herrn] Schmidt anrufen? | می‌توانی لطفاً به آقای اشمیت زنگ بزنی؟ | d: Herr, Herren, Herrns
+Ich habe einen [Touristen] zum Bahnhof gebracht. | یک گردشگر را تا ایستگاه قطار بردم. | d: Tourist, Tourists, Touristes
+Für unser Haus haben wir einen guten [Architekten] gefunden. | برای خانه‌مان یک معمار خوب پیدا کردیم. | d: Architekt, Architekts, Architektes | full: Wir haben für unser Haus einen guten Architekten gefunden.
+Ich habe dem [Kunden] eine E-Mail geschrieben. | برای مشتری یک ایمیل نوشتم. | d: Kunde, Kundes, Kundens
+Mit meinem [Kollegen] fahre ich jeden Tag zur Arbeit. | هر روز با همکارم سر کار می‌روم. | d: Kollege, Kolleges, Kollegin | full: Ich fahre jeden Tag mit meinem Kollegen zur Arbeit. ; Jeden Tag fahre ich mit meinem Kollegen zur Arbeit.
+Kannst du dem [Studenten] den Weg zur Bibliothek zeigen? | می‌توانی راه کتابخانه را به آن دانشجو نشان بدهی؟ | d: Student, Students, Studentes
+Ich habe dem [Polizisten] alles erklärt. | همه چیز را برای مأمور پلیس توضیح دادم. | d: Polizist, Polizists, Polizistes
+Wir haben unserem [Neffen] ein Fahrrad geschenkt. | به برادرزاده‌مان یک دوچرخه هدیه دادیم. | d: Neffe, Neffes, Neffens
+Gib dem [Jungen] bitte ein Glas Wasser! | لطفاً به آن پسر یک لیوان آب بده! | d: Junge, Junges, Jungem
+Ich habe lange mit [Herrn] Müller telefoniert. | مدت زیادی با آقای مولر تلفنی حرف زدم. | d: Herr, Herren, Herrns
+Im Fernsehen gab es ein Gespräch mit dem [Präsidenten]. | در تلویزیون گفت‌وگویی با رئیس‌جمهور پخش شد. | d: Präsident, Präsidents, Präsidentes
+Das ist das Auto meines [Kollegen]. | این ماشین همکارم است. | d: Kollege, Kolleges, Kollegens
+Wie ist der Name des neuen [Studenten]? | اسم دانشجوی جدید چیست؟ | d: Student, Students, Studentes
+Die Wohnung unseres [Nachbarn] ist viel größer als unsere. | آپارتمان همسایه‌مان خیلی بزرگ‌تر از مال ماست. | d: Nachbaren, Nachbarin, Nachbarns
+Die Bedeutung des [Namens] kenne ich nicht. | معنی این اسم را نمی‌دانم. | d: Namen, Name, Names | full: Ich kenne die Bedeutung des Namens nicht.
+Ich verstehe die Frage des [Kunden] nicht. | سؤال مشتری را نمی‌فهمم. | d: Kunde, Kundes, Kundens
+Das ist der Schreibtisch von [Herrn] Weber. | این میز تحریر آقای وبر است. | d: Herr, Herren, Herrns
+Ich habe seinen [Namen] leider vergessen. | متأسفانه اسمش را فراموش کردم. | d: Name, Namens, Names | full: Leider habe ich seinen Namen vergessen.
+Im Zoo hat uns ein kleiner [Affe] lange angesehen. | در باغ‌وحش یک میمون کوچک مدت زیادی به ما نگاه کرد. | d: Affen, Affes, Affens
+Unter welchem [Namen] hast du den Tisch reserviert? | میز را به چه اسمی رزرو کردی؟ | d: Name, Namens, Names
+Ich muss mich erst an den [Gedanken] gewöhnen, dass wir umziehen. | اول باید به این فکر عادت کنم که اسباب‌کشی می‌کنیم. | d: Gedanke, Gedankes, Gedankens
+Mit welchem [Buchstaben] beginnt dein Name? | اسمت با چه حرفی شروع می‌شود؟ | d: Buchstabe, Buchstabes, Buchstabens
+Ich arbeite gern mit meiner [Kollegin] zusammen. | با همکار خانمم با کمال میل کار می‌کنم. | d: Kollegen, Kollege, Kolleginen
+Kennst du den neuen [Lehrer]? | معلم جدید را می‌شناسی؟ | d: Lehrern, Lehrers, Lehreren
+Am Wochenende war ich mit meinem [Freund] im Kino. | آخر هفته با دوستم سینما بودم. | d: Freunden, Freunds, Freunde | full: Ich war am Wochenende mit meinem Freund im Kino.
+Hast du [Herrn] Becker schon den [Namen] des Hotels gesagt? | اسم هتل را به آقای بکر گفتی؟ | d: Herr, Herren, Herrns / Name, Namens, Names
+Ich habe meinem [Kollegen] von dem neuen [Kunden] erzählt. | برای همکارم درباره‌ی مشتری جدید تعریف کردم. | d: Kollege, Kolleges, Kollegin / Kunde, Kundes, Kundin
+Der Polizist hat den [Jungen] nach seinem [Namen] gefragt. | مأمور پلیس اسم آن پسر را از او پرسید. | d: Junge, Junges, Jungem / Name, Namens, Names
+Die Mutter des [Jungen] hat lange mit dem [Lehrer] gesprochen. | مادر آن پسر مدت زیادی با معلم صحبت کرد. | d: Junge, Junges, Jungem / Lehrern, Lehrers, Lehreren
+Im Zoo haben die Kinder einen [Löwen] und zwei Affen gesehen. | بچه‌ها در باغ‌وحش یک شیر و دو میمون دیدند. | d: Löwe, Löwes, Löwens | full: Die Kinder haben im Zoo einen Löwen und zwei Affen gesehen.
+Hast du schon mit dem [Arzt] gesprochen? | با دکتر صحبت کردی؟ | d: Arzten, Arzts, Ärzten
+Ich kenne keinen [Menschen], der so gut kocht wie du. | هیچ آدمی را نمی‌شناسم که به خوبی تو آشپزی کند. | d: Mensch, Menschs, Menschens
+Der Arzt hat dem [Patienten] ein Medikament gegeben. | دکتر به بیمار یک دارو داد. | d: Patient, Patients, Patientes
+Kennst du den [Herrn] mit dem blauen Hut? | آن آقا با کلاه آبی را می‌شناسی؟ | d: Herr, Herren, Herrns
+Der neue [Kollege] kommt aus Köln. | همکار جدید اهل کلن است. | d: Kollegen, Kolleges, Kollegens
+transforms:
+Der Kollege ist sehr nett. => Ich mag den Kollegen sehr. | با «Ich mag …» بگو.
+Das ist der Student. => Ich helfe dem Studenten. | با «Ich helfe …» بگو.
+Der Junge spielt im Garten. => Ich sehe den Jungen im Garten. | با «Ich sehe … im Garten» بگو.
+Das Auto gehört dem Nachbarn. => Das ist das Auto des Nachbarn. | با Genitiv بگو.
+Der Kunde hat eine Frage. => Ich beantworte die Frage des Kunden. | با «Ich beantworte die Frage …» بگو.
+Herr Weber kommt morgen. => Ich treffe morgen Herrn Weber. ; Morgen treffe ich Herrn Weber. | با «Ich treffe …» بگو.
+Der Kollege heißt Max. => Der Name des Kollegen ist Max. | با «Der Name des …» بگو.
+Der Name ist schwer. => Ich kann den Namen nicht schreiben. | با «Ich kann … nicht schreiben» بگو.
+translations:
+همکارم را در شهر دیدم. => Ich habe meinen Kollegen in der Stadt gesehen. ; Ich habe meinen Kollegen in der Stadt getroffen. ; In der Stadt habe ich meinen Kollegen gesehen. ; In der Stadt habe ich meinen Kollegen getroffen. ; Ich habe meine Kollegin in der Stadt gesehen. ; Ich habe meine Kollegin in der Stadt getroffen. ; In der Stadt habe ich meine Kollegin gesehen. ; In der Stadt habe ich meine Kollegin getroffen.
+می‌توانم با آقای اشمیت صحبت کنم؟ => Kann ich mit Herrn Schmidt sprechen? ; Kann ich mit Herrn Schmidt reden? ; Könnte ich mit Herrn Schmidt sprechen?
+این دوچرخه‌ی همسایه است. => Das ist das Fahrrad des Nachbarn. ; Das ist das Fahrrad vom Nachbarn. ; Das ist das Fahrrad der Nachbarin. ; Das ist das Fahrrad von der Nachbarin.
+اسمت را فراموش کرده‌ام. => Ich habe deinen Namen vergessen.
+دکتر با بیمار صحبت می‌کند. => Der Arzt spricht mit dem Patienten. ; Die Ärztin spricht mit dem Patienten. ; Der Arzt spricht mit der Patientin. ; Die Ärztin spricht mit der Patientin.
+یک توریست از من راه را پرسید. => Ein Tourist hat mich nach dem Weg gefragt. ; Ein Tourist fragte mich nach dem Weg. ; Eine Touristin hat mich nach dem Weg gefragt. ; Eine Touristin fragte mich nach dem Weg.
+به مشتری زنگ زدم. => Ich habe den Kunden angerufen. ; Ich rief den Kunden an. ; Ich habe die Kundin angerufen. ; Ich rief die Kundin an.
+به آن پسر کمک کن! => Hilf dem Jungen!
