@@ -3184,6 +3184,7 @@
       "level": "سطح کلی {level}",
       "streak": "{n} روز پشت سر هم",
       "streakNotToday": "{n} روز پشت سر هم؛ امروز هنوز جلسه‌ای تمام نشده",
+      "streakUnit": "روز",
       "freezes": "{n} یخ زنجیره",
       "settings": "تنظیمات",
       "startLabel": "شروع جلسه",

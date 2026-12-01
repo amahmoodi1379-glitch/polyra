@@ -199,7 +199,7 @@ Tehran modernism. The owner fixed the palette to six colors, asked for the jelly
 - Six brand colors only; every other value is a tint, shade or wash of one of them.
 - One living thing: the octopus jelly on home. The octopus appears elsewhere only at its set moments
   and never during an exercise.
-- The round Polyra logo (the octopus head inside the "o") everywhere the name appears.
+- The round Polyra logo (a plain round "o") everywhere the name appears.
 - Persian in Vazirmatn, the target language in Fraunces with its SOFT axis turned up.
 - Day and night designed separately: warm near-white by day, very dark aubergine by night.
 - Soft, tinted shadows and generous radii (20 to 28px); no hard edges, no hard offset shadows.
@@ -270,8 +270,8 @@ and German like a good dictionary. Both are OFL and self-hosted in the app (rule
 
 ### Hierarchy
 - **Logo**: the round Polyra lettering from the owner's drawings, an SVG path
-  (`src/components/brand/wordmark.tsx`) in raspberry text color, with the octopus head inside the
-  "o". It is not set in a font. 25px tall in the top bar, 32px on login.
+  (`src/components/brand/wordmark.tsx`) in raspberry text color; its "o" is a plain ring like the
+  "a" (owner, 1 Dec 2026). It is not set in a font. 24px in the centre of the top bar, 32px on login.
 - **Headword** (Fraunces 600, 92px, line-height 1.05): the word being introduced. The article sits
   before it at 0.36em, italic, in the gender color.
 - **Display** (Vazirmatn 800, 36px, 1.25): screen titles such as «جلسه تمام شد».
@@ -303,8 +303,7 @@ nothing stretches to fill a wide screen.
   is a 44px target.
 - **Action area at the thumb.** Primary and secondary actions live in a sticky bottom block (12px top
   padding, 14px plus safe area at the bottom) on blurred ground. The screen content above it scrolls.
-- **Home** order (PRD §3.2 as changed on 30 Nov 2026): top bar (logo, streak chip, language and level
-  chip, settings), subscription line, the octopus jelly (a square of `min(320px, 86%)`), today's plan
+- **Home** order (PRD §3.2 as changed on 30 Nov 2026): top bar, subscription line, the octopus jelly (a square of `min(320px, 86%)`), today's plan
   in words under it («امروز: ۱۲ مرور، ۳ کلمه تازه و درس حرف تعریف» and the minutes), the
   short-session link, then below the fold the calm «پیشرفت من» card (four skills, each a row with icon,
   bar and level that opens its sheet) and one «کتابخانه من» entry. Home has exactly one action.
@@ -393,8 +392,13 @@ an icon sits in a 40px blush **icon tile** with a 14px radius.
 - **Focus:** a 2px light-raspberry outline with 3px offset on every focusable element.
 
 ### Chips
-- **Top bar chips:** surface pills with a hairline ring: the streak («زنجیره»: a chain and the count) and the
-  language with the overall level («فرانسوی | A1»), each opening its sheet.
+- **Top bar** (owner, 1 Dec 2026): three places on a `1fr auto 1fr` grid, so the logo sits in the
+  middle on the octopus's axis. At the start the settings button and the round flag of the language
+  being learned (it opens the level sheet, which holds «تعویض زبان»); at the end the streak badge, a
+  chain and «۱۲ روز» on blush, outlined in grey until today's session is done. The language's name and
+  the overall level are on «پیشرفت من», not repeated in the bar.
+- **Flags:** round flags (`src/components/learn/flag.tsx`) stand for a language in the top bar and the
+  language lists, as in the owner's lockup. Their colors are content, like the gender colors.
 - **Level chip:** blush with raspberry-text Fraunces, 28px tall, 10px radius. Calm, not glossy.
 - **Count badge:** blush pill, raspberry-text, 800 weight.
 

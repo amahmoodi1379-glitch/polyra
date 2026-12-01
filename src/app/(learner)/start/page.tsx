@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { OctoArt } from "@/components/brand/octo";
+import { Flag } from "@/components/learn/flag";
 import { Icon } from "@/components/learn/icons";
 import { t } from "@/i18n";
 import { languageInfo } from "@/server/content/languages";
@@ -10,7 +11,6 @@ import { enrollments, learnerLanguages } from "@/server/learn/enroll";
 
 export const metadata: Metadata = { title: t("learn.start.pickTitle") };
 
-const monogram = (code: string) => code.charAt(0).toUpperCase() + code.slice(1);
 
 /** Choosing a language (PRD §3.1, step 2); skipped when only one is open. */
 export default async function StartPage() {
@@ -40,7 +40,7 @@ export default async function StartPage() {
                 const learning = enrolled.some((row) => row.language === code);
                 return (
                   <Link key={code} className="choice" href={learning ? `/learn/${code}` : `/start/${code}`}>
-                    <span className="monogram lat">{monogram(code)}</span>
+                    <Flag code={code} />
                     <span>
                       {languageInfo[code].name_fa}
                       <small>{learning ? t("learn.start.learning") : t("learn.start.fresh")}</small>
