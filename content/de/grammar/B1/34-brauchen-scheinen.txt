@@ -47,25 +47,25 @@ Du [brauchst] morgen nicht zu kommen. | فردا لازم نیست بیایی. |
 Ihr braucht heute nicht [einzukaufen], der Kühlschrank ist voll. | امروز لازم نیست خرید کنید، یخچال پر است. | d: zu einkaufen, einkaufen zu, eingekauft | hint: (einkaufen) | full: Heute braucht ihr nicht einzukaufen, der Kühlschrank ist voll.
 Du brauchst keine Angst [zu haben]. | لازم نیست بترسی. | d: zu hast, haben zu, gehabt | hint: (haben)
 Sie brauchen nur hier [zu unterschreiben]. | فقط کافی است اینجا را امضا کنید. | d: unterzuschreiben, zu unterschreibt, unterschrieben | hint: (unterschreiben) | full: Sie brauchen hier nur zu unterschreiben.
-Du brauchst mich nur [anzurufen]. | کافی است فقط به من زنگ بزنی. | d: zu anrufen, anrufen zu, angerufen | hint: (anrufen)
+Du brauchst mich nur [anzurufen], dann hole ich dich ab. | کافی است فقط به من زنگ بزنی، بعد می‌آیم دنبالت. | d: zu anrufen, anrufen zu, angerufen | hint: (anrufen)
 Wir brauchen morgen nicht so früh [aufzustehen]. | فردا لازم نیست این‌قدر زود بیدار شویم. | d: zu aufstehen, aufstehen zu, aufgestanden | hint: (aufstehen) | full: Morgen brauchen wir nicht so früh aufzustehen.
 Du brauchst dir [keine] Sorgen zu machen. | لازم نیست نگران باشی. | d: nichts, kein, keinen
 Ihr [braucht] die Bücher nicht mitzubringen. | لازم نیست کتاب‌ها را با خودتان بیاورید. | d: brauchst, brauchen, gebraucht | hint: (brauchen)
 Er braucht am Samstag nicht [zu arbeiten]. | او شنبه لازم نیست کار کند. | d: arbeiten zu, zu arbeitet, gearbeitet | hint: (arbeiten) | full: Am Samstag braucht er nicht zu arbeiten.
-Wir brauchen nicht lange [zu warten], der Bus kommt gleich. | لازم نیست زیاد منتظر بمانیم، اتوبوس الان می‌آید. | d: um zu warten, zu wartet, gewartet | hint: (warten)
+Wir brauchen nicht lange [zu warten], der Bus kommt gleich. | لازم نیست زیاد منتظر بمانیم، اتوبوس الان می‌آید. | d: warten zu, zu wartet, gewartet | hint: (warten)
 Wenn du Hilfe brauchst, brauchst du nur [zu fragen]. | اگر کمک لازم داشتی، فقط کافی است بپرسی. | d: fragen zu, zu fragst, gefragt | hint: (fragen)
 Gestern [brauchte] ich nicht zur Arbeit zu gehen. | دیروز لازم نبود سر کار بروم. | d: brauchten, brauchtest, gebraucht | hint: (brauchen) | full: Ich brauchte gestern nicht zur Arbeit zu gehen.
 Sie brauchen den Tisch nicht [zu reservieren], das Restaurant ist fast leer. | لازم نیست میز رزرو کنید، رستوران تقریباً خالی است. | d: reservieren zu, zu reserviert, reserviert | hint: (reservieren)
 Du brauchst nicht [mitzukommen], wenn du keine Lust hast. | اگر حوصله نداری، لازم نیست با ما بیایی. | d: zu mitkommen, mitkommen zu, mitgekommen | hint: (mitkommen) | full: Wenn du keine Lust hast, brauchst du nicht mitzukommen.
 Ihr braucht euch nicht [zu beeilen], wir haben noch Zeit. | لازم نیست عجله کنید، هنوز وقت داریم. | d: beeilen zu, zu beeilt, beeilt | hint: (sich beeilen)
-Ich [muss] heute lange arbeiten. | امروز باید تا دیروقت کار کنم. | d: brauche, musst, müssen | full: Heute muss ich lange arbeiten.
+Ich [muss] heute leider lange arbeiten. | امروز متأسفانه باید تا دیروقت کار کنم. | d: brauche, musst, müssen | full: Heute muss ich leider lange arbeiten. ; Leider muss ich heute lange arbeiten.
 Morgen ist Feiertag, du [brauchst] nicht zur Schule zu gehen. | فردا تعطیل رسمی است، لازم نیست به مدرسه بروی. | d: darfst, musst, sollst
 Wir brauchen [kein] Taxi zu nehmen, der Bahnhof ist ganz nah. | لازم نیست تاکسی بگیریم، ایستگاه قطار خیلی نزدیک است. | d: keinen, keine, nichts
 Das Hotel war direkt am Bahnhof, wir [brauchten] nicht lange zu suchen. | هتل درست کنار ایستگاه قطار بود؛ لازم نبود زیاد دنبالش بگردیم. | d: brauchte, brauchtet, gebraucht | hint: (brauchen)
 Mein Sohn [braucht] heute nicht in den Kindergarten zu gehen, er ist krank. | پسرم امروز لازم نیست به مهدکودک برود، مریض است. | d: brauchst, brauchen, gebraucht | hint: (brauchen)
 Du brauchst nur [zu klingeln], ich mache dir die Tür auf. | فقط کافی است زنگ بزنی، در را برایت باز می‌کنم. | d: zu klingelst, um zu klingeln, geklingelt | hint: (klingeln)
 Er [scheint]{scheinen-2} sehr müde zu sein. | به نظر می‌رسد خیلی خسته است. | d: scheinst, scheinen, geschienen | hint: (scheinen)
-Sie scheint{scheinen-2} krank [zu sein]. | به نظر می‌رسد مریض است. | d: sein, ist, zu ist | hint: (sein)
+Lena scheint{scheinen-2} heute krank [zu sein]. | به نظر می‌رسد لنا امروز مریض است. | d: sein, ist, zu ist | hint: (sein) | full: Heute scheint Lena krank zu sein.
 Der Drucker scheint{scheinen-2} nicht [zu funktionieren]. | انگار پرینتر کار نمی‌کند. | d: funktionieren, funktioniert, zu funktioniert | hint: (funktionieren)
 Du [scheinst]{scheinen-2} mich nicht zu verstehen. | انگار حرفم را نمی‌فهمی. | d: scheint, scheinen, geschienen | hint: (scheinen)
 Die beiden{beide} scheinen{scheinen-2} sich gut [zu verstehen]. | به نظر می‌رسد آن دو با هم خوب کنار می‌آیند. | d: verstehen, zu verstehen sich, verstanden | hint: (sich verstehen)
@@ -74,13 +74,13 @@ Der Zug [scheint]{scheinen-2} Verspätung zu haben. | انگار قطار تأخ
 Es scheint{scheinen-2} niemand zu Hause [zu sein]. | انگار کسی خانه نیست. | d: sein, ist, zu ist | hint: (sein)
 Die Kinder [scheinen]{scheinen-2} keinen Hunger zu haben. | انگار بچه‌ها گرسنه نیستند. | d: scheint, scheinst, geschienen | hint: (scheinen)
 Unser Nachbar scheint{scheinen-2} viel Geld [zu haben]. | به نظر می‌رسد همسایه‌مان پول زیادی دارد. | d: haben, hat, zu hat | hint: (haben)
-Gestern [schien]{scheinen-2} er sehr glücklich zu sein. | دیروز خیلی خوشحال به نظر می‌رسید. | d: schienen, scheint, geschienen | hint: (scheinen) | full: Er schien gestern sehr glücklich zu sein.
+Gestern [schien]{scheinen-2} er sehr glücklich zu sein. | دیروز خیلی خوشحال به نظر می‌رسید. | d: schienen, scheinte, geschienen | hint: (scheinen) | full: Er schien gestern sehr glücklich zu sein.
 Meine Kollegin [scheint]{scheinen-2} die Antwort nicht zu wissen. | انگار همکارم جواب را نمی‌داند. | d: scheinst, scheinen, geschienen | hint: (scheinen)
 Der Laden scheint{scheinen-2} erst um zehn [aufzumachen]. | انگار مغازه تازه ساعت ده باز می‌کند. | d: zu aufmachen, aufmachen, aufgemacht | hint: (aufmachen)
 Hier [scheint]{scheinen-2} niemand Deutsch zu sprechen. | انگار اینجا هیچ‌کس آلمانی حرف نمی‌زند. | d: scheinen, scheinst, geschienen | hint: (scheinen) | full: Niemand scheint hier Deutsch zu sprechen.
 Die neue Kollegin scheint{scheinen-2} sehr viel [zu wissen]. | به نظر می‌رسد همکار جدید خیلی چیزها می‌داند. | d: wissen, weiß, zu weiß | hint: (wissen)
 Die Sonne [scheint], aber es scheint{scheinen-2} sehr kalt [zu sein]. | آفتاب می‌تابد، ولی انگار هوا خیلی سرد است. | d: scheinen, scheinst, geschienen / sein, ist, zu ist
-Du [brauchst] heute nicht zu kochen, aber du [musst] Brot kaufen. | امروز لازم نیست آشپزی کنی، ولی باید نان بخری. | d: musst, darfst, braucht / brauchst, müsst, muss | full: Heute brauchst du nicht zu kochen, aber du musst Brot kaufen.
+Du [brauchst] heute nicht zu kochen, aber du [musst] Brot kaufen. | امروز لازم نیست آشپزی کنی، ولی باید نان بخری. | d: musst, darfst, braucht / müssen, müsst, muss | full: Heute brauchst du nicht zu kochen, aber du musst Brot kaufen.
 Er [scheint]{scheinen-2} keine Zeit [zu haben]. | انگار وقت ندارد. | d: scheinst, scheinen, geschienen / haben, hat, zu hat
 Ihr [braucht] nur das Formular [auszufüllen]. | فقط کافی است فرم را پر کنید. | d: brauchst, brauchen, gebraucht / zu ausfüllen, ausfüllen zu, ausgefüllt | full: Ihr braucht das Formular nur auszufüllen.
 transforms:
