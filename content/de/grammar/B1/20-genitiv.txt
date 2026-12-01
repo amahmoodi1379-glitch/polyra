@@ -1,0 +1,97 @@
+code: de-b1-genitiv
+title: حالت ملکی (Genitiv): das Auto meines Vaters
+scope: Genitiv بعد از اسم برای «مالِ» و «ـِ» فارسی: des، eines، meines و kein + اسم مذکر و خنثی با -s یا -es (des Vaters، des Kindes، des Hauses)، der، einer و meiner برای مؤنث و جمع با اسم بی‌تغییر (der Frau، meiner Eltern)، dieser و nächste در Genitiv (dieses Jahres، dieser Woche، Anfang nächster Woche)، پایان -en صفت بعد از حرف تعریف (des neuen Restaurants، meines besten Freundes)، سؤال با wessen، عبارت‌های رایج (am Ende des Monats، Anfang des Jahres، die Hälfte des Geldes، eines Tages) و von + Dativ به‌جای Genitiv در گفتار (das Auto von meinem Vater). Annas Auto در A2 آمد؛ حرف اضافه‌های Genitiv (wegen، trotz، während، statt) در واحد ۲۱، Genitiv اسم‌هایی مثل des Kollegen و des Namens در واحد ۲۶ و dessen و deren در واحد ۳۱ می‌آیند.
+can_do: حالا می‌توانی بگویی چیزی مال چه کسی یا بخشی از چه چیزی است، در نوشتن با Genitiv و در گفتار با von: Das ist das Auto meines Vaters. Am Ende des Monats zahle ich die Miete. Wessen Jacke ist das?
+rule: Genitiv بعد از اسم می‌آید، مثل اضافه فارسی («ماشینِ پدر»): مذکر و خنثی ← des، eines، meines + اسم با -s یا -es (des Vaters، des Kindes)؛ مؤنث و جمع ← der، einer، meiner + اسم بی‌تغییر (der Frau، der Kinder)؛ صفت بعد از حرف تعریف -en می‌گیرد. در گفتار: von + Dativ (vom Vater).
+mistake: ترتیب Genitiv مثل فارسی است، ولی فارسی‌زبان‌ها حرف تعریف و -s را جا می‌اندازند یا از Dativ می‌گیرند: «das Auto der Vater» و «das Auto dem Vaters» غلط‌اند؛ درست: das Auto des Vaters یا در گفتار das Auto vom Vater. بعد از von هم Genitiv نمی‌آید: «das Fahrrad von meines Bruders» غلط است؛ درست: das Fahrrad von meinem Bruder یا das Fahrrad meines Bruders.
+lesson:
+در فارسی با اضافه می‌گوییم «ماشینِ پدر»، «آخرِ ماه»، «رنگِ خانه». آلمانی برای همین Genitiv دارد و خبر خوب این است که ترتیبش مثل فارسی است: اول چیز، بعد صاحبش: das Auto des Vaters، das Ende des Monats، die Farbe des Hauses.
+
+فرقش با فارسی این است که حرف تعریف و گاهی خود اسم عوض می‌شود. مذکر و خنثی: des، eines، meines، dieses و اسم یک -s یا -es می‌گیرد: des Vaters، eines Freundes، meines Kindes، dieses Jahres.
+
+-s یا -es؟ اسم‌های چندهجایی -s می‌گیرند (des Vaters، des Lehrers، des Autos، des Hotels). اسم‌هایی که به s، ß، z یا x ختم می‌شوند همیشه -es (des Hauses، des Platzes، des Arztes). اسم‌های یک‌هجایی معمولاً -es می‌گیرند (des Mannes، des Kindes، des Tages)، ولی در بیشترشان -s هم درست است (des Tags).
+
+مؤنث و جمع: der، einer، meiner، dieser و خود اسم هیچ تغییری نمی‌کند: die Adresse der Firma، das Handy einer Frau، das Haus meiner Eltern، die Zimmer der Kinder. مواظب باش: این der شبیه der مذکر است، ولی اینجا یعنی «ـِ … (مؤنث یا جمع)».
+
+صفت بعد از des، der، eines، meines … همیشه -en می‌گیرد: des neuen Restaurants، meiner neuen Kollegin، meines besten Freundes، am Ende einer langen Straße. بی‌حرف تعریف، صفت پایان حرف تعریف را می‌گیرد: Anfang nächster Woche.
+
+برای پرسیدن صاحب چیزی wessen می‌آید و اسم بلافاصله بعدش: Wessen Jacke ist das? در گفتگو بیشتر می‌گویند: Wem gehört die Jacke?
+
+Genitiv بیشتر در نوشتن، خبر، نامه و فرم‌های اداری می‌آید و در چند عبارت روزمره هم همیشه: am Ende des Monats، Anfang des Jahres، die Hälfte des Geldes، eines Tages («یک روز»). در گفتار، آلمانی‌ها اغلب به‌جایش von + Dativ می‌گویند: das Auto von meinem Vater، die Adresse vom Hotel. هر دو درست‌اند؛ Genitiv را بفهم و در نوشتن به کار ببر.
+
+اسم Genitiv همیشه بعد از چیز می‌آید: das Auto des Vaters، نه «des Vaters Auto». فقط با اسم آدم‌ها صاحب اول می‌آید: Annas Auto (از A2).
+table:
+حرف تعریف | مذکر | خنثی | مؤنث | جمع
+der | des Vaters | des Kindes | der Mutter | der Kinder
+ein، kein | eines Freundes | eines Hauses | einer Freundin | keiner Kinder
+mein، dein … | meines Bruders | meines Autos | meiner Schwester | meiner Eltern
+با صفت | des neuen Lehrers | des alten Hauses | der kleinen Stadt | der kleinen Kinder
+sets:
+-es (یک‌هجایی، و بعد از s، ß، z): des Mannes, des Kindes, des Hauses, des Platzes, des Arztes
+-s (چندهجایی): des Vaters, des Lehrers, des Autos, des Hotels, des Zimmers
+اسم بی‌تغییر (مؤنث و جمع): der Frau, der Firma, der Woche, der Kinder, meiner Eltern
+examples:
+Der Garten meiner Eltern ist im Sommer wunderschön. | باغ پدر و مادرم تابستان‌ها خیلی زیباست.
+Die Hälfte des Kuchens haben die Kinder schon gegessen. | نصف کیک را بچه‌ها خورده‌اند.
+Wessen Handy klingelt da? | گوشیِ چه کسی دارد زنگ می‌زند؟
+Die Lage des Hotels ist ideal. | موقعیت هتل عالی است.
+Das ist das Auto von meinem Vater. | این ماشینِ پدرم است.
+targets:
+Das ist das Auto [meines] Vaters. | این ماشین پدرم است. | d: meinem, meinen, mein
+Die Farbe [des] Hauses gefällt mir nicht. | رنگ خانه را دوست ندارم. | d: dem, den, das
+Am Ende [des] Monats muss ich die Miete bezahlen. | آخر ماه باید اجاره را بپردازم. | d: dem, den, der | full: Ich muss am Ende des Monats die Miete bezahlen. ; Ich muss die Miete am Ende des Monats bezahlen.
+Die Adresse [der] Firma habe ich leider vergessen. | متأسفانه آدرس شرکت را فراموش کرده‌ام. | d: die, den, des | full: Ich habe die Adresse der Firma leider vergessen. ; Leider habe ich die Adresse der Firma vergessen.
+Das Haus [meiner] Großeltern liegt direkt am Meer. | خانه‌ی پدربزرگ و مادربزرگم درست کنار دریاست. | d: meine, meinen, meinem
+Die Kinder [meiner] Schwester kommen Anfang [des] Sommers zu Besuch. | بچه‌های خواهرم اول تابستان به دیدنمان می‌آیند. | d: meine, meinem, meines / dem, den, der | full: Anfang des Sommers kommen die Kinder meiner Schwester zu Besuch.
+Das ist das Fahrrad meines [Bruders]. | این دوچرخه‌ی برادرم است. | d: Bruder, Brüder, Brudern
+Kennst du die Frau{Frau-2} [des] Lehrers? | همسر معلم را می‌شناسی؟ | d: dem, den, der
+Der Garten [unserer] Nachbarin ist sehr schön. | باغچه‌ی همسایه‌مان خیلی قشنگ است. | d: unsere, unseren, unserem
+Die Zimmer [des] Hotels waren sauber und ruhig. | اتاق‌های هتل تمیز و آرام بودند. | d: dem, der, den
+Der Preis [der] Wohnung ist leider zu hoch. | قیمت آپارتمان متأسفانه زیادی بالاست. | d: die, den, des
+[Wessen] Jacke liegt hier auf dem Stuhl? | کاپشنِ چه کسی اینجا روی صندلی است؟ | d: Wer, Wem, Wen
+[Wessen] Idee war das? – Die Idee [meiner] Kollegin. | این فکرِ چه کسی بود؟ – فکر همکارم. | d: Wer, Wem, Wen / meine, meinem, meinen
+Die Hälfte [der] Mitarbeiter arbeitet heute von zu Hause. | نصف کارمندها امروز از خانه کار می‌کنند. | d: die, den, des | full: Heute arbeitet die Hälfte der Mitarbeiter von zu Hause.
+Die Meinung [der] Leute ist mir nicht so wichtig. | نظر مردم برایم آن‌قدر مهم نیست. | d: die, den, des
+Anfang [dieses] Jahres bin ich nach Hamburg umgezogen. | اوایل امسال به هامبورگ اسباب‌کشی کردم. | d: diesem, diesen, dieser | full: Ich bin Anfang dieses Jahres nach Hamburg umgezogen.
+Ende [dieser] Woche habe ich endlich Urlaub. | آخر این هفته بالاخره مرخصی دارم. | d: diese, diesem, dieses | full: Ich habe Ende dieser Woche endlich Urlaub.
+Die Mutter [eines] Freundes hat mir die Stadt gezeigt. | مادر یکی از دوستانم شهر را به من نشان داد. | d: einem, einen, ein
+Im Bus habe ich das Handy [einer] Frau gefunden. | در اتوبوس گوشی یک خانم را پیدا کردم. | d: eine, einem, eines | full: Ich habe im Bus das Handy einer Frau gefunden. ; Ich habe das Handy einer Frau im Bus gefunden.
+Die Tür [des] Kühlschranks schließt nicht richtig. | در یخچال درست بسته نمی‌شود. | d: dem, den, der
+Das Zimmer [der] Kinder ist sehr klein. | اتاق بچه‌ها خیلی کوچک است. | d: die, den, des
+Die Wohnung meiner [neuen] Kollegin liegt im Zentrum. | آپارتمان همکار جدیدم در مرکز شهر است. | d: neue, neuer, neues
+Die Preise [des] neuen Restaurants sind ziemlich hoch. | قیمت‌های رستوران جدید نسبتاً بالاست. | d: dem, den, der
+Am Anfang [des] Kurses war alles sehr schwer. | اول دوره همه‌چیز خیلی سخت بود. | d: dem, den, der | full: Alles war am Anfang des Kurses sehr schwer.
+Das Ergebnis [der] Prüfung bekommen wir Anfang [nächster] Woche. | نتیجه‌ی امتحان را اول هفته‌ی بعد می‌گیریم. | d: die, den, des / nächste, nächsten, nächstem | full: Wir bekommen das Ergebnis der Prüfung Anfang nächster Woche. ; Anfang nächster Woche bekommen wir das Ergebnis der Prüfung.
+Hast du die Telefonnummer [des] Arztes? | شماره تلفن دکتر را داری؟ | d: dem, den, der
+Ich warte vor dem Büro des [Chefs]. | جلوی دفتر رئیس منتظرم. | d: Chef, Chefen, Chefes
+Das Auto meines [Onkels] ist schon sehr alt. | ماشین عمویم دیگر خیلی قدیمی است. | d: Onkel, Onkeln, Onkelen
+Die Fenster des [Hauses] sind ganz{ganz-adv} neu. | پنجره‌های خانه کاملاً نو هستند. | d: Haus, Hauss, Häuser
+Die Fahrräder der [Kinder] stehen im Hof. | دوچرخه‌های بچه‌ها در حیاط است. | d: Kindern, Kinds, Kindes
+Die Wohnung meines [besten] Freundes ist sehr groß. | آپارتمان بهترین دوستم خیلی بزرگ است. | d: beste, bester, bestes
+Wir wohnen am Ende einer [langen] Straße. | ما ته یک خیابان طولانی زندگی می‌کنیم. | d: lange, langer, langes
+Die kleinen Straßen [der] Altstadt sind abends sehr schön. | کوچه‌های بافت قدیم شهر شب‌ها خیلی قشنگ‌اند. | d: die, den, des | full: Abends sind die kleinen Straßen der Altstadt sehr schön.
+Das Fahrrad von [meinem] Sohn ist kaputt. | دوچرخه‌ی پسرم خراب است. | d: meines, meinen, mein
+Die Eltern [meines] Mannes{Mann-2} wohnen in der Nähe [des] Bahnhofs. | پدر و مادر شوهرم نزدیک ایستگاه قطار زندگی می‌کنند. | d: meinem, meinen, mein / dem, den, der
+Am Anfang [der] Ferien fahren wir zu den Eltern [meiner] Frau{Frau-2}. | اول تعطیلات پیش پدر و مادر همسرم می‌رویم. | d: die, den, dem / meine, meinen, meinem | full: Wir fahren am Anfang der Ferien zu den Eltern meiner Frau.
+Der Freund [meiner] Tochter ist der Sohn [unserer] Nachbarin. | دوست‌پسر دخترم پسر همسایه‌مان است. | d: meine, meinem, meines / unsere, unserem, unseres
+Die Hälfte [meines] Gehalts bezahle ich für die Miete. | نصف حقوقم را بابت اجاره می‌دهم. | d: meinem, meinen, mein | full: Ich bezahle die Hälfte meines Gehalts für die Miete.
+[Eines] Tages möchte ich eine eigene Firma haben. | یک روز دوست دارم شرکت خودم را داشته باشم. | d: Einem, Einen, Ein | full: Ich möchte eines Tages eine eigene Firma haben.
+Ich habe schon die Hälfte [des] Buches gelesen. | نصف کتاب را خوانده‌ام. | d: dem, den, der | full: Die Hälfte des Buches habe ich schon gelesen.
+transforms:
+Das ist das Auto von meinem Vater. => Das ist das Auto meines Vaters. | به‌جای von از Genitiv استفاده کن.
+Die Tasche von meiner Mutter ist neu. => Die Tasche meiner Mutter ist neu. | به‌جای von از Genitiv استفاده کن.
+Das Zimmer von den Kindern ist klein. => Das Zimmer der Kinder ist klein. | به‌جای von از Genitiv استفاده کن.
+Der Garten von unserem Haus ist groß. => Der Garten unseres Hauses ist groß. | به‌جای von از Genitiv استفاده کن.
+Die Adresse vom Hotel steht hier. => Die Adresse des Hotels steht hier. | به‌جای vom از Genitiv استفاده کن.
+Das ist das Haus meiner Eltern. => Das ist das Haus von meinen Eltern. | همین را مثل گفتار با von بگو.
+Das ist das Fahrrad eines Freundes. => Das ist das Fahrrad von einem Freund. | همین را مثل گفتار با von بگو.
+Wem gehört die Jacke? => Wessen Jacke ist das? | همین را با wessen بپرس.
+translations:
+این ماشین پدرم است. => Das ist das Auto meines Vaters. ; Das ist das Auto von meinem Vater. ; Das ist der Wagen meines Vaters. ; Das ist der Wagen von meinem Vater.
+اتاق بچه‌ها کوچک است. => Das Zimmer der Kinder ist klein. ; Das Zimmer von den Kindern ist klein. ; Das Kinderzimmer ist klein.
+خانه‌ی پدربزرگ و مادربزرگم بزرگ است. => Das Haus meiner Großeltern ist groß. ; Das Haus von meinen Großeltern ist groß.
+این کاپشنِ کیست؟ => Wessen Jacke ist das? ; Wem gehört die Jacke? ; Wem gehört diese Jacke?
+اوایل امسال به برلین آمدم. => Anfang dieses Jahres bin ich nach Berlin gekommen. ; Ich bin Anfang dieses Jahres nach Berlin gekommen. ; Anfang des Jahres bin ich nach Berlin gekommen. ; Ich bin Anfang des Jahres nach Berlin gekommen.
+نصف کتاب را خوانده‌ام. => Ich habe die Hälfte des Buches gelesen. ; Ich habe die Hälfte des Buchs gelesen. ; Ich habe das halbe Buch gelesen.
+این دوچرخه‌ی یکی از دوستانم است. => Das ist das Fahrrad eines Freundes. ; Das ist das Fahrrad von einem Freund. ; Das ist das Fahrrad einer Freundin. ; Das ist das Fahrrad von einer Freundin.
+آخر فیلم را ندیدم. => Ich habe das Ende des Films nicht gesehen. ; Ich habe das Ende des Filmes nicht gesehen. ; Ich habe das Ende vom Film nicht gesehen. ; Das Ende des Films habe ich nicht gesehen.
