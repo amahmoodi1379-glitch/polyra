@@ -48,11 +48,11 @@ targets:
 Ich fahre immer mit dem [schnellsten] Zug. | همیشه با سریع‌ترین قطار می‌روم. | d: schnellste, schnellster, am schnellsten | hint: (schnell)
 Später möchte ich in einer [größeren] Stadt arbeiten. | بعدها می‌خواهم در یک شهر بزرگ‌تر کار کنم. | d: größer, größere, größerer | hint: (groß)
 Am Samstag hat mein [bester] Freund Geburtstag. | شنبه تولد بهترین دوستم است. | d: beste, besten, am besten | hint: (gut) | full: Mein bester Freund hat am Samstag Geburtstag.
-Ich suche [einen besseren] Job. | دنبال یک کار بهتر می‌گردم. | d: einen bessere, einen besser, ein besseren | hint: (gut)
+Ich suche schon lange [einen besseren] Job. | مدت‌هاست دنبال یک کار بهتر می‌گردم. | d: einen bessere, einen besser, ein besseren | hint: (gut) | full: Schon lange suche ich einen besseren Job.
 Wir haben im [teuersten] Restaurant der Stadt gegessen. | در گران‌ترین رستوران شهر غذا خوردیم. | d: teuerste, teuerster, am teuersten | hint: (teuer)
 Ich habe [meiner besten] Freundin ein Buch geschenkt. | به بهترین دوستم یک کتاب هدیه دادم. | d: meine beste, meiner beste, meinem besten | hint: (gut)
 Mit einem [schnelleren] Computer könnte ich mehr arbeiten. | با یک کامپیوتر سریع‌تر می‌توانستم بیشتر کار کنم. | d: schnellerem, schneller, schnellere | hint: (schnell) | full: Ich könnte mit einem schnelleren Computer mehr arbeiten.
-Meine [ältere] Schwester ist Ärztin. | خواهر بزرگ‌ترم پزشک است. | d: älter, älteren, älterer | hint: (alt)
+Meine [ältere] Schwester arbeitet als Ärztin in Hamburg. | خواهر بزرگ‌ترم در هامبورگ پزشک است. | d: älter, älteren, älterer | hint: (alt) | full: Meine ältere Schwester arbeitet in Hamburg als Ärztin.
 Am Wochenende spiele ich mit [meinem jüngeren] Bruder Fußball. | آخر هفته با برادر کوچک‌ترم فوتبال بازی می‌کنم. | d: meinem jüngerem, meinen jüngeren, meinem jünger | hint: (jung) | full: Ich spiele am Wochenende mit meinem jüngeren Bruder Fußball.
 Wir haben den [höchsten] Berg in Österreich gesehen. | بلندترین کوه اتریش را دیدیم. | d: höchste, hochsten, am höchsten | hint: (hoch)
 Er verdient jetzt ein [höheres] Gehalt. | او حالا حقوق بالاتری می‌گیرد. | d: hocheres, höhere, höherer | hint: (hoch) | full: Jetzt verdient er ein höheres Gehalt.
@@ -79,7 +79,7 @@ Ich nehme [den kleineren] Koffer, der große ist zu{zu-adv} schwer{schwer-2}. | 
 Wir haben [den günstigsten] Flug nach Teheran gebucht. | ارزان‌ترین پرواز به تهران را رزرو کردیم. | d: den günstigste, der günstigsten, den günstigster | hint: (günstig)
 Nach [einer längeren] Pause hat der Kurs wieder angefangen. | بعد از یک استراحت طولانی‌تر، کلاس دوباره شروع شد. | d: einer längere, eine längeren, einer langeren | hint: (lang)
 Das ist das Auto meines [besten] Freundes. | این ماشین بهترین دوستم است. | d: beste, bester, bestes | hint: (gut)
-Haben Sie kein [ruhigeres] Zimmer? | اتاق آرام‌تری ندارید؟ | d: ruhigere, ruhigeren, ruhiger | hint: (ruhig)
+Entschuldigung, haben Sie kein [ruhigeres] Zimmer? | ببخشید، اتاق آرام‌تری ندارید؟ | d: ruhigere, ruhigeren, ruhiger | hint: (ruhig)
 Mein [älterer] Bruder fährt [ein schnelleres] Auto als ich. | برادر بزرگ‌ترم ماشینی سریع‌تر از من دارد. | d: ältere, älteren, älter / ein schnellerer, ein schnellere, ein schneller
 In [der größten] Stadt des Landes gibt es [die meisten] Jobs. | در بزرگ‌ترین شهر کشور بیشترین کار پیدا می‌شود. | d: die größten, der größte, dem größten / die meiste, die mehr, die meistens | full: Die meisten Jobs gibt es in der größten Stadt des Landes.
 Mit [mehr] Geld könnten wir in [einer größeren] Wohnung wohnen. | با پول بیشتر می‌توانستیم در یک آپارتمان بزرگ‌تر زندگی کنیم. | d: mehre, mehrere, meisten / einer größere, eine größeren, einer größer | full: Wir könnten mit mehr Geld in einer größeren Wohnung wohnen.
