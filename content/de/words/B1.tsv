@@ -18,6 +18,21 @@ wofür	adv			برای چه	wofür: برای چه	function	no_card:1
 wovon	adv			از چه، درباره چه	wovon: از چه	function	no_card:1
 worüber	adv			درباره چه	worüber: درباره چه	function	no_card:1
 womit	adv			با چه	womit: با چه	function	no_card:1
+wovor	adv			از چه (ترس)، جلوی چه	wovor: از چه	function	no_card:1	checked:level
+woraus	adv			از چه (جنس، داخل)	woraus: از چه	function	no_card:1	checked:level
+
+# no_card: language names and compounds of known words a B1 sentence may need (their meaning shows on tap)
+Französisch	noun	das		زبان فرانسوی	زبان فرانسوی	people	no_card:1	checked:level	number:sg_only
+Spanisch	noun	das		زبان اسپانیایی	زبان اسپانیایی	people	no_card:1	checked:level	number:sg_only
+Italienisch	noun	das		زبان ایتالیایی	زبان ایتالیایی	people	no_card:1	checked:level	number:sg_only
+Deutschkurs	noun	der	Deutschkurse	کلاس آلمانی	کلاس آلمانی	education	no_card:1	checked:level
+Sprachschule	noun	die	Sprachschulen	آموزشگاه زبان	آموزشگاه زبان	education	no_card:1	checked:level
+Hausarzt	noun	der	Hausärzte	پزشک خانواده	پزشک خانواده	health	no_card:1	checked:level
+Weltreise	noun	die	Weltreisen	سفر دور دنیا	سفر دور دنیا	travel	no_card:1	checked:level
+Computerspiel	noun	das	Computerspiele	بازی کامپیوتری	بازی کامپیوتری	leisure	no_card:1	checked:level
+Fußballspiel	noun	das	Fußballspiele	مسابقه فوتبال	مسابقه فوتبال	leisure	no_card:1	checked:level
+Arbeitszimmer	noun	das	Arbeitszimmer	اتاق کار	اتاق کار	home	no_card:1	checked:level
+Passfoto	noun	das	Passfotos	عکس پرسنلی	عکس پرسنلی	city	no_card:1	checked:level
 
 # connectors and the words B1 sentences need first
 damit	conj			تا، برای اینکه	تا (هدف)	function	code:damit-conj	checked:level	note:damit هم «تا، برای اینکه» است و هم «با آن»؛ در جمله با فعل آخر یعنی هدف: Ich spare, damit ich reisen kann.
@@ -138,6 +153,7 @@ angeblich	adv			به ادعای خودشان، گویا	به ادعا	function	m
 möglicherweise	adv			ممکن است که، احتمال دارد	ممکن است که	function	mastery:recognize
 definitiv	adv			قطعاً، حتماً (بی‌برگشت)	قطعاً	function
 rechtzeitig	adv			به‌موقع	به موقع	time
+spätestens	adv			حداکثر تا، دیرتر از … نه	حداکثر تا	time
 jederzeit	adv			هر وقت، هر زمان	هر زمان	time
 heutzutage	adv			امروزه، این روزها	امروزه	time
 momentan	adv			فعلاً، در حال حاضر	در حال حاضر	time
@@ -212,6 +228,7 @@ einverstanden	adj			موافق	موافق	feelings
 raten	verb			توصیه کردن، حدس زدن	توصیه کردن	actions
 Rat	noun	der		نصیحت، توصیه	توصیه	abstract	number:sg_only
 Ratschlag	noun	der	Ratschläge	نصیحت، توصیه	توصیه	abstract
+Stelle	noun	die	Stellen	جا، نقطه	جا	space	code:Stelle-2	sense_of:Stelle	note:An deiner Stelle würde ich … یعنی «اگر جای تو بودم …».
 beraten	verb			مشاوره دادن	مشاوره دادن	work
 Beratung	noun	die	Beratungen	مشاوره	مشاوره	work
 warnen	verb			هشدار دادن	هشدار دادن	actions
@@ -224,6 +241,7 @@ loben	verb			تعریف کردن (از کسی)، تشویق کردن	تعریف 
 sich beschweren	verb			شکایت کردن (از وضعی)	شکایت کردن	actions
 Beschwerde	noun	die	Beschwerden	شکایت	شکایت	abstract
 sich streiten	verb			دعوا کردن، جر و بحث کردن	دعوا کردن	people
+sich verstehen	verb			با هم کنار آمدن، رابطه خوب داشتن	کنار آمدن	people	note:Ich verstehe mich gut mit ihr یعنی «با او خوب کنار می‌آیم».
 Streit	noun	der	Streite	دعوا، جر و بحث	دعوا	people
 sich vertragen	verb			با هم کنار آمدن، آشتی کردن	کنار آمدن	people
 verzeihen	verb			بخشیدن	بخشیدن	people
@@ -327,6 +345,7 @@ Beerdigung	noun	die	Beerdigungen	مراسم خاکسپاری	خاکسپاری	fa
 
 # verbs: doing, moving, handling things
 sich bewegen	verb			تکان خوردن، جنبیدن	جنبیدن	actions
+tragen	verb			حمل کردن، با خود بردن	حمل کردن	actions	code:tragen-2	sense_of:tragen
 bewegen	verb			تکان دادن، حرکت دادن	تکان دادن	actions
 Bewegung	noun	die	Bewegungen	حرکت، جنبش	حرکت	actions
 rennen	verb			دویدن (تند)	دویدن	actions
@@ -603,6 +622,8 @@ Salbe	noun	die	Salben	پماد	پماد	health	checked:level
 Tropfen	noun	der	Tropfen	قطره	قطره	health
 schwindlig	adj			سرگیجه‌دار	سرگیجه	health	note:Mir ist schwindlig. یعنی «سرم گیج می‌رود».
 übel	adj			بد، حالت تهوع‌دار	حالت تهوع	health	note:Mir ist übel. یعنی «حالم به هم می‌خورد».
+Kopfschmerzen	noun	die		سردرد	سردرد	health	number:pl_only
+sich erkälten	verb			سرما خوردن	سرما خوردن	health
 ungesund	adj			ناسالم، مضر	ناسالم	health	checked:level
 Ernährung	noun	die		تغذیه	تغذیه	health	number:sg_only	checked:level
 sich ernähren	verb			تغذیه کردن، غذا خوردن	تغذیه کردن	health
@@ -611,6 +632,7 @@ eine Diät machen	phrase			رژیم گرفتن	رژیم گرفتن	health	parts:
 Gewicht	noun	das	Gewichte	وزن	وزن	health
 rauchen	verb			سیگار کشیدن	سیگار کشیدن	health
 Nichtraucher	noun	der	Nichtraucher	غیرسیگاری	غیرسیگاری	health	checked:level
+Alkohol	noun	der		الکل، نوشیدنی الکلی	الکل	health	number:sg_only
 erschöpft	adj			خسته و کوفته، از پا افتاده	از پا افتاده	health
 sich kämmen	verb			شانه کردن (مو)	شانه کردن مو	body
 Kamm	noun	der	Kämme	شانه (مو)	شانه مو	body	checked:level
@@ -672,6 +694,9 @@ existieren	verb			وجود داشتن	وجود داشتن	abstract
 betrügen	verb			فریب دادن، کلاه گذاشتن سرِ کسی	فریب دادن	people	mastery:recognize
 verraten	verb			لو دادن (راز)	لو دادن	people
 besorgen	verb			تهیه کردن، خریدن (چیزی که لازم است)	تهیه کردن	shopping
+abschicken	verb			فرستادن، پست کردن (نامه، فرم، بسته)	پست کردن	media	checked:level
+aufschreiben	verb			یادداشت کردن، نوشتن	یادداشت کردن	actions
+aufbewahren	verb			نگه داشتن (در جای امن)، نگه‌داری کردن	نگه‌داری کردن	home
 sorgen	verb			فراهم کردن، مراقب بودن (برای)	فراهم کردن (برای)	actions	note:für etwas sorgen: Ich sorge für das Essen. یعنی «غذا با من».	checked:level
 sich sorgen	verb			نگران بودن	نگران بودن	feelings	note:sich um jemanden sorgen یعنی «نگرانِ کسی بودن».
 sich erkundigen	verb			پرس‌وجو کردن	پرس‌وجو کردن	people
@@ -680,6 +705,7 @@ sich verlassen	verb			تکیه کردن (به)، اطمینان داشتن (به
 sich wundern	verb			تعجب کردن	تعجب کردن	feelings
 sich hinlegen	verb			دراز کشیدن (رفتن و دراز کشیدن)	دراز کشیدن (حرکت)	home
 sich verspäten	verb			دیر کردن، دیر رسیدن	دیر کردن	time
+verschlafen	verb			خواب ماندن	خواب ماندن	time
 sich verlaufen	verb			گم شدن، راه را گم کردن (پیاده)	راه گم کردن	travel
 sich befinden	verb			واقع بودن، بودن (در جایی)	واقع بودن	space	mastery:recognize
 sich anstrengen	verb			تلاش کردن، به خود زحمت دادن	کوشیدن	actions
@@ -780,6 +806,7 @@ Reiseführer	noun	der	Reiseführer	کتاب راهنمای سفر، راهنما
 Zoll	noun	der		گمرک	گمرک	travel	number:sg_only
 ausländisch	adj			خارجی	خارجی	travel
 Abflug	noun	der	Abflüge	پرواز (حرکتِ هواپیما)	حرکت هواپیما	travel
+losfahren	verb			راه افتادن (با ماشین، قطار …)	راه افتادن	transport
 Fahrschule	noun	die	Fahrschulen	آموزشگاه رانندگی	آموزشگاه رانندگی	transport
 Geschwindigkeit	noun	die	Geschwindigkeiten	سرعت	سرعت	transport
 Panne	noun	die	Pannen	خرابی (ماشین در راه)	خرابی ماشین	transport
@@ -840,6 +867,7 @@ Donner	noun	der	Donner	رعد، تندر	رعد	weather
 Hitze	noun	die		گرما (زیاد)	گرمای زیاد	weather	number:sg_only
 Kälte	noun	die		سرما	سرما	weather	number:sg_only
 feucht	adj			مرطوب، نم‌دار	مرطوب	weather
+Regenschirm	noun	der	Regenschirme	چتر	چتر	weather	checked:level
 Klimaanlage	noun	die	Klimaanlagen	کولر، دستگاه تهویه	کولر	home
 Klimawandel	noun	der		تغییر اقلیم	تغییر اقلیم	nature	number:sg_only
 Umweltschutz	noun	der		حفاظت از محیط زیست	حفاظت محیط زیست	nature	number:sg_only
@@ -854,7 +882,9 @@ Planet	noun	der	Planeten	سیاره	سیاره	nature
 
 # school, study, science, language
 Hochschule	noun	die	Hochschulen	دانشگاه، آموزش عالی	آموزش عالی	education	checked:level
+Studium	noun	das	Studien	تحصیل دانشگاهی، دوره دانشگاه	تحصیل دانشگاهی	education
 Semester	noun	das	Semester	ترم (دانشگاه)	ترم دانشگاه	education
+Wohnheim	noun	das	Wohnheime	خوابگاه	خوابگاه	education	checked:level
 Vorlesung	noun	die	Vorlesungen	کلاس درس دانشگاه (سخنرانی استاد)	کلاس دانشگاه	education
 Seminar	noun	das	Seminare	سمینار، کلاس بحث	سمینار	education
 Abschluss	noun	der	Abschlüsse	مدرک (پایان دوره)	مدرک تحصیلی	education
@@ -879,7 +909,9 @@ Chemie	noun	die		شیمی	شیمی	education	number:sg_only
 Biologie	noun	die		زیست‌شناسی	زیست‌شناسی	education	number:sg_only	checked:level	note:در فارسی هم «بیولوژی» می‌گوییم.
 Erdkunde	noun	die		جغرافیا	جغرافیا	education	number:sg_only
 Wortschatz	noun	der		واژگان، دایره‌ی لغت	واژگان	education	number:sg_only
+Vokabel	noun	die	Vokabeln	لغت (برای یاد گرفتن)	لغت درسی	education
 Fremdsprache	noun	die	Fremdsprachen	زبان خارجی	زبان خارجی	education	checked:level
+fließend	adj			روان (حرف زدن یک زبان)	روان	education	checked:level
 Muttersprache	noun	die	Muttersprachen	زبان مادری	زبان مادری	education
 Dialekt	noun	der	Dialekte	گویش، لهجه‌ی محلی	گویش	education	checked:level
 auswendig	adv			از حفظ	از حفظ	education	note:auswendig lernen یعنی «حفظ کردن».
@@ -910,9 +942,11 @@ digital	adj			دیجیتال	دیجیتال	media	checked:level
 kulturell	adj			فرهنگی	فرهنگی	culture
 Tradition	noun	die	Traditionen	رسم، آیین	رسم	culture
 traditionell	adj			سنتی	سنتی	culture	checked:level
+Ostern	noun	das	Ostern	عید پاک	عید پاک	time
 Oper	noun	die	Opern	اپرا	اپرا	culture
 Bühne	noun	die	Bühnen	صحنه (تئاتر)	صحنه	culture
 Publikum	noun	das		تماشاگران، حاضران	حاضران	culture	number:sg_only
+stattfinden	verb			برگزار شدن	برگزار شدن	leisure
 Zuschauer	noun	der	Zuschauer	تماشاچی	تماشاچی	culture
 Roman	noun	der	Romane	رمان	رمان	culture
 Gedicht	noun	das	Gedichte	شعر	شعر	culture
@@ -928,12 +962,14 @@ Sieg	noun	der	Siege	پیروزی	پیروزی	leisure
 Niederlage	noun	die	Niederlagen	شکست	شکست	leisure
 Wettbewerb	noun	der	Wettbewerbe	مسابقه، رقابت	مسابقه	leisure
 Stadion	noun	das	Stadien	ورزشگاه	ورزشگاه	leisure	note:در فارسی هم «استادیوم» می‌گوییم.
+Kneipe	noun	die	Kneipen	کافه‌بار، میخانه	میخانه	leisure
 Mitgliedschaft	noun	die	Mitgliedschaften	عضویت	عضویت	leisure	checked:level
 
 # describing people
 zuverlässig	adj			قابل اعتماد	قابل اعتماد	character
 schüchtern	adj			خجالتی	خجالتی	character
 frech	adj			پررو، گستاخ	پررو	character
+unfreundlich	adj			بداخلاق، نامهربان	نامهربان	character	checked:level
 witzig	adj			بامزه، شوخ	شوخ	character
 intelligent	adj			باهوش	باهوش	character
 vernünftig	adj			معقول، عاقلانه	معقول	character
@@ -964,6 +1000,7 @@ persönlich	adj			شخصی، حضوری	شخصی	qualities
 offiziell	adj			رسمی	رسمی	qualities
 allgemein	adj			کلی، همگانی	کلی	qualities
 speziell	adj			ویژه، خاص	ویژه	qualities
+besondere	adj			خاص، ویژه	ویژه	qualities	note:nichts Besonderes یعنی «چیز خاصی نیست».
 nützlich	adj			مفید	مفید	qualities
 sinnvoll	adj			معنادار، بجا	بجا	qualities	checked:level
 aktuell	adj			روز، به‌روز	به روز	qualities	checked:level
@@ -989,6 +1026,7 @@ umsonst	adv			مجانی، بیهوده	مجانی	shopping
 unbequem	adj			ناراحت (جا یا لباس)	ناراحت (جا)	qualities	checked:level
 angenehm	adj			خوشایند	خوشایند	qualities
 unangenehm	adj			ناخوشایند	ناخوشایند	qualities
+ärgerlich	adj			آزاردهنده، اعصاب‌خردکن	آزاردهنده	feelings
 herrlich	adj			عالی، دل‌انگیز	دل‌انگیز	qualities
 fantastisch	adj			فوق‌العاده	فوق‌العاده	qualities
 ideal	adj			ایده‌آل	ایده‌آل	qualities
@@ -1040,7 +1078,6 @@ Angabe	noun	die	Angaben	اطلاعات (داده‌شده)، مشخصات	مشخ
 Daten	noun	die		داده‌ها، اطلاعات	داده‌ها	abstract	number:pl_only
 Bedürfnis	noun	das	Bedürfnisse	نیاز	نیاز	abstract
 Stimmung	noun	die	Stimmungen	حال و هوا	حال و هوا	feelings
-Stelle	noun	die	Stellen	جا، نقطه	جا	space	code:Stelle-2	sense_of:Stelle
 System	noun	das	Systeme	سیستم، نظام	سیستم	abstract
 Prozess	noun	der	Prozesse	روند، فرایند	روند	abstract	note:در فارسی هم «پروسه» می‌گوییم.
 Schritt	noun	der	Schritte	قدم، گام	گام	abstract

@@ -95,6 +95,10 @@ const german = table({
   welcher: "welcher welche welchen welchem welches",
   jener: "jener jene jenen jenem jenes",
   mancher: "mancher manche manchen manchem manches",
+  // The German lists file these under their plural base (manche, einige, beide).
+  manche: "manche mancher manchen manchem manches",
+  einige: "einige einiger einigen einigem einiges",
+  beide: "beide beiden beider beides",
   alle: "alle allen aller alles all",
   aller: "aller alle allen allem alles",
   ich: "ich mich mir meiner",
