@@ -57,6 +57,84 @@ export function verbFormGroups(language: string, lemma: string, root = process.c
   return groups.map((group) => ({ ...group, forms: group.forms.filter(Boolean) }));
 }
 
+/**
+ * A verb's imperative forms, folded: French tu, nous and vous (supprime, supprimons, supprimez); German du
+ * with and without its e and ihr (mache, mach, macht). The Sie form is the infinitive with «Sie» after it.
+ */
+export function imperativeForms(language: string, lemma: string, root = process.cwd()): Set<string> {
+  const verb = bareLemma(lemma);
+  const out = new Set<string>();
+  if (language === "fr") {
+    const data = frenchData(root);
+    if (!(verb in data)) return out;
+    for (const person of [1, 3, 4]) {
+      try {
+        out.add(fold(frenchVerbs.getConjugation(data, verb, "IMPERATIF_PRESENT", person, {}, false, undefined, undefined, "Act")));
+      } catch {
+        // A verb without this person (falloir, pleuvoir).
+      }
+    }
+    return out;
+  }
+  const info = germanVerb(verb, { root, weak: true })?.entry;
+  if (!info) return out;
+  const cell = (value: unknown) => (Array.isArray(value) ? String(value[0]) : typeof value === "string" ? value : "");
+  const imperative = info.IMP as { S?: unknown; P?: unknown } | undefined;
+  const present = verbFormGroups(language, lemma, root).find((group) => group.name === "PRÄ")?.forms ?? [];
+  const singular = cell(imperative?.S) || present[0] || "";
+  const plural = cell(imperative?.P) || present[4] || "";
+  for (const form of [singular, singular.endsWith("e") && singular.length > 2 ? singular.slice(0, -1) : "", plural]) if (form) out.add(fold(form));
+  return out;
+}
+
+/**
+ * Wrong options for a verb in the imperative (DECISIONS.md, 29 Nov 2026). The imperative's other persons are
+ * no wrong options when the sentence does not show who is told (Supprime ce message, Mach das Fenster zu: the
+ * vous or ihr form is right too), so they are forms an imperative never takes: the present's tu or du form
+ * (or its il or er form when that one is an imperative too), then the il or er form of the imparfait and the
+ * futur, or of the Präteritum and its du form: Supprimes, Supprimait, Supprimera; Machst, Machte, Machtest.
+ */
+export function imperativeDistractors(language: string, lemma: string, surface: string, root = process.cwd()): string[] {
+  const groups = verbFormGroups(language, lemma, root);
+  const forms = (...names: string[]) => groups.find((group) => names.includes(group.name))?.forms ?? [];
+  const imperatives = imperativeForms(language, lemma, root);
+  const right = fold(surface);
+  const fits = (form: string | undefined): form is string => !!form && fold(form) !== right && !imperatives.has(fold(form));
+  const present = forms("PRESENT", "PRÄ");
+  const out: string[] = [];
+  const own = [present[1], present[2]].find(fits);
+  if (own) out.push(own);
+  const later =
+    language === "fr"
+      ? [forms("IMPARFAIT")[2], forms("FUTUR")[2], forms("CONDITIONNEL_PRESENT")[2], forms("IMPARFAIT")[1]]
+      : [forms("PRT")[2], forms("PRT")[1], forms("PRT")[3], forms("PRT")[4]];
+  for (const form of later) if (fits(form) && !out.some((item) => fold(item) === fold(form))) out.push(form);
+  return out.slice(0, 3);
+}
+
+const SUBJECTS: Record<string, RegExp> = {
+  fr: /^(-?)(je|j'|tu|il|elle|on|nous|vous|ils|elles|t-il|t-elle|t-on)$/u,
+  de: /^(ich|du|er|sie|es|wir|ihr|man)$/u,
+};
+
+/**
+ * Does the gap hold a verb in the imperative? Its form is an imperative one, it opens the sentence (or comes
+ * after «bitte», or after the «ne» of a negative imperative), no subject follows it and its sentence is no
+ * question: «[Macht] das Spaß?» and «[Macht] ihr mit?» are not imperatives, «[Macht] das Fenster zu!» is.
+ */
+export function isImperativeGap(language: string, lemma: string, surface: string, context: Pick<GapContext, "after" | "first" | "lead" | "rest">): boolean {
+  if (!imperativeForms(language, lemma).has(fold(surface))) return false;
+  // What stands between the start of the gap's sentence and the gap: nothing, «Ne» / «N'», or «Bitte».
+  const opening = fold((context.lead ?? "").split(/[.!?…:–—]/u).pop() ?? "").trim();
+  const opens = context.first || (language === "fr" ? /^(ne|n')$/u : /^bitte,?$/u).test(opening);
+  if (!opens) return false;
+  const after = context.after ? fold(context.after) : null;
+  if (after && SUBJECTS[language]?.test(after)) return false;
+  // The punctuation that ends the gap's sentence: a question is no imperative.
+  const end = /[.!?…]/u.exec(context.rest ?? "")?.[0];
+  return end !== "?";
+}
+
 const PARTICIPLES = ["PARTICIPE", "PA2"];
 const NOT_FINITE = [...PARTICIPLES, "INFINITIF", "INF"];
 const AUXILIARIES: Record<string, string[]> = { fr: ["avoir", "être"], de: ["haben", "sein", "werden"] };
@@ -185,6 +263,9 @@ export type GapContext = {
   /** The tokens right before and after the gap. */
   before: string | null;
   after?: string | null;
+  /** The text before and after the gap: what opens its sentence, and the mark that ends it («?», «!»). */
+  lead?: string;
+  rest?: string;
   /** Is the gap the first word of the sentence (a capital)? */
   first: boolean;
   /** The order a learner meets words in: candidates met before the target come first. */
@@ -231,6 +312,11 @@ export function autoDistractors(morph: Morph, words: PackWord[], target: PackWor
   const word = target.word;
   // German wir/sie/Sie forms are the infinitive: next to such a pronoun the gap is finite (Wir [haben] …, Was [möchten] Sie …).
   const finiteInfinitive = language === "de" && [context.before, context.after].some((token) => token !== null && token !== undefined && /^(wir|sie)$/u.test(fold(token)));
+  if (word.pos === "verb" && fold(surface) !== fold(word.lemma) && isImperativeGap(language, word.lemma, surface, context)) {
+    const options = imperativeDistractors(language, word.lemma, surface);
+    if (options.length < 3) return { error: `cannot make three wrong forms of the imperative «${surface}»: write d: a, b, c` };
+    return { options: context.first ? options.map(capital) : options, hint: `(${bareLemma(word.lemma)})` };
+  }
   if (word.pos === "verb" && (fold(surface) !== fold(word.lemma) || finiteInfinitive)) {
     const options = verbDistractors(language, word.lemma, surface, undefined, context.before ? isAuxiliary(morph, context.before) : false);
     if (options.length < 3) return { error: `cannot make three other forms of «${word.lemma}» for «${surface}»: write d: a, b, c` };

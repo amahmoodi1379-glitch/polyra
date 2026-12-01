@@ -127,6 +127,8 @@ export function buildSentences(analyzer: Analyzer, files: { file: string; text: 
         used: new Set(analysis.tokens.map((token) => token.word).filter((word): word is PackWord => word !== null)),
         before: before && analysis.text.slice(before.end, gap.start).trim() === "" ? before.surface : null,
         after: after && analysis.text.slice(gap.end, after.start).trim() === "" ? after.surface : null,
+        lead: analysis.text.slice(0, gap.start),
+        rest: analysis.text.slice(gap.end),
         // After a colon too: «Auf der Karte steht: [Frohe Weihnachten]!» takes capitalised options.
         first: gap.start === 0 || ((opensSentence(analysis.text.slice(0, gap.start)) || /:\s*$/u.test(analysis.text.slice(0, gap.start))) && /^\p{Lu}/u.test(surface)),
         knownBefore: (word) => analyzer.knownBefore(word, { level, target: target!, firstWords }),

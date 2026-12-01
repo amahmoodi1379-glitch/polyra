@@ -141,6 +141,78 @@ describe("grammar before its unit", () => {
     ]);
   });
 
+  it("reads the German B1 marks in B1 sentences only, within one clause, and lets «das ist» and the A2 polite forms pass", () => {
+    const list = words("de", [
+      "Mann\tnoun\tder\tMänner\tمرد\tمرد\tpeople",
+      "Stadt\tnoun\tdie\tStädte\tشهر\tشهر\tcity",
+      "Auto\tnoun\tdas\tAutos\tماشین\tماشین\ttransport",
+      "Zeit\tnoun\tdie\tZeiten\tوقت\tوقت\ttime",
+      "der\tdet\t\t\tحرف تعریف\tder: حرف تعریف\tfunction\tno_card:1",
+      "in\tprep\t\t\tدر\tدر\tfunction\tno_card:1",
+      "mit\tprep\t\t\tبا\tبا\tfunction\tno_card:1",
+      "zu\tprep\t\t\tبه\tzu: به\tfunction\tno_card:1",
+      "um\tprep\t\t\tدور\tum: دور\tfunction\tno_card:1",
+      "weil\tconj\t\t\tچون\tچون\tfunction\tno_card:1",
+      "sein\tverb\t\t\tبودن\tبودن\tfunction",
+      "haben\tverb\t\t\tداشتن\tداشتن\tfunction",
+      "werden\tverb\t\t\tشدن\tشدن\tfunction",
+      "kommen\tverb\t\t\tآمدن\tآمدن\tactions",
+      "kaufen\tverb\t\t\tخریدن\tخریدن\tshopping",
+      "reparieren\tverb\t\t\tتعمیر کردن\tتعمیر کردن\tactions",
+      "bringen\tverb\t\t\tبردن\tبردن\tactions",
+      "arbeiten\tverb\t\t\tکار کردن\tکار کردن\twork",
+      "verkaufen\tverb\t\t\tفروختن\tفروختن\tshopping",
+      "lassen\tverb\t\t\tگذاشتن\tگذاشتن\tactions",
+      "anrufen\tverb\t\t\tزنگ زدن\tزنگ زدن\tmedia",
+      "wohnen\tverb\t\t\tزندگی کردن\tزندگی کردن\thome",
+      "vergessen\tverb\t\t\tفراموش کردن\tفراموش کردن\tactions",
+      "müssen\tverb\t\t\tباید\tباید\tfunction",
+    ]);
+    const [a2] = words("de", ["Garten\tnoun\tder\tGärten\tباغ\tباغ\thome"], "A2");
+    const [b1] = words("de", ["Werkstatt\tnoun\tdie\tWerkstätten\tتعمیرگاه\tتعمیرگاه\twork"], "B1");
+    const cards = [a2, b1];
+    const units = ["relativsatz", "konjunktiv-ii", "zu-infinitiv", "um-zu-damit", "passiv-praesens", "futur", "plusquamperfekt", "relativsatz-praeposition", "passiv-vergangenheit", "lassen", "passiv-modal"].map((name, k) => ({ unit_code: `de-b1-${name}`, level: "B1", order: k + 1 }));
+    const forms = tenseForms("de", [
+      { tense: "Präteritum", forms: { ich: "kam", er: "kaufte" } },
+      { tense: "Konjunktiv II", forms: { ich: "käme", er: "würde kommen" } },
+    ]);
+    const b1Line = (line: number, text: string): TimingLine => ({ file: "f", line, target: b1, text: "", tokens: tokens(text) });
+    const lines: TimingLine[] = [
+      b1Line(1, "Der=der Mann=Mann der=der kommt=kommen hat=haben eine=ein [Werkstatt]=Werkstatt"),
+      b1Line(2, "Ich=ich mag=mögen Paris=name das=der ist=sein eine=ein [Werkstatt]=Werkstatt"),
+      b1Line(3, "Wenn=wenn er=er käme=kommen wäre=sein die=der [Werkstatt]=Werkstatt offen=offen"),
+      b1Line(4, "Ich=ich habe=haben vergessen=vergessen dich=du anzurufen=anrufen die=der [Werkstatt]=Werkstatt"),
+      b1Line(5, "Ich=ich gehe=gehen in=in die=der [Werkstatt]=Werkstatt um=um das=der Auto=Auto zu=zu reparieren=reparieren"),
+      b1Line(6, "Das=der Auto=Auto wird=werden in=in der=der [Werkstatt]=Werkstatt repariert=reparieren"),
+      b1Line(7, "Ich=ich werde=werden das=der Auto=Auto in=in die=der [Werkstatt]=Werkstatt bringen=bringen"),
+      b1Line(8, "Er=er hatte=haben das=der Auto=Auto in=in der=der [Werkstatt]=Werkstatt gekauft=kaufen"),
+      b1Line(9, "Die=der Stadt=Stadt in=in der=der ich=ich wohne=wohnen hat=haben eine=ein [Werkstatt]=Werkstatt"),
+      b1Line(10, "Das=der Auto=Auto wurde=werden in=in der=der [Werkstatt]=Werkstatt verkauft=verkaufen"),
+      b1Line(11, "Ich=ich lasse=lassen das=der Auto=Auto in=in der=der [Werkstatt]=Werkstatt reparieren=reparieren"),
+      b1Line(12, "Das=der Auto=Auto muss=müssen in=in der=der [Werkstatt]=Werkstatt repariert=reparieren werden=werden"),
+      // Two clauses: «wird» is a werden of «become», and «kauft» belongs to the weil clause.
+      b1Line(13, "Er=er wird=werden Mechaniker=Mechaniker weil=weil er=er gern=gern Autos=Auto in=in der=der [Werkstatt]=Werkstatt kauft=kaufen"),
+      // The A2 polite forms are no B1 mark.
+      b1Line(14, "Ich=ich würde=werden gern=gern in=in der=der [Werkstatt]=Werkstatt arbeiten=arbeiten"),
+      { file: "f", line: 15, target: a2, text: "", tokens: tokens("Der=der Mann=Mann der=der kommt=kommen hat=haben einen=ein [Garten]=Garten") },
+    ];
+    const notes = grammarTiming("de", lines, units, cards, 5, { words: [...list, ...cards], forms });
+    expect(notes.map((note) => [note.line, note.unit])).toEqual([
+      [1, "de-b1-relativsatz"],
+      [3, "de-b1-konjunktiv-ii"],
+      [4, "de-b1-zu-infinitiv"],
+      [5, "de-b1-zu-infinitiv"],
+      [5, "de-b1-um-zu-damit"],
+      [6, "de-b1-passiv-praesens"],
+      [7, "de-b1-futur"],
+      [8, "de-b1-plusquamperfekt"],
+      [9, "de-b1-relativsatz-praeposition"],
+      [10, "de-b1-passiv-vergangenheit"],
+      [11, "de-b1-lassen"],
+      [12, "de-b1-passiv-modal"],
+    ]);
+  });
+
   it("counts an adjective without an article, but not viele, wenig or nächste Woche", () => {
     const a1 = words("de", ["viel\tadj\t\t\tزیاد\tزیاد\tqualities", "Leute\tnoun\tdie\t\tمردم\tمردم\tpeople\tnumber:pl_only", "Woche\tnoun\tdie\tWochen\tهفته\tهفته\ttime", "Kaffee\tnoun\tder\t\tقهوه\tقهوه\tdrink\tnumber:sg_only"]);
     // kommen is the first A2 card, before the unit arrives.

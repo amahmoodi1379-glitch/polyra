@@ -73,6 +73,40 @@ const DE_CHUNK_NOUNS = ["grüße", "grüßen", "tag", "morgen", "abend", "nacht"
 const DE_TIME_NOUNS = ["woche", "monat", "jahr", "mal", "tag", "wochenende", "sommer", "winter", "montag", "dienstag", "mittwoch", "donnerstag", "freitag", "samstag", "sonntag"];
 const DE_DATIVE_ARTICLES = ["dem", "einem", "meinem", "deinem", "seinem", "ihrem", "unserem", "einer", "meiner", "deiner", "seiner", "ihrer", "unserer"];
 
+/** German B1 (DECISIONS.md, 1 Dec 2026). The linking words of the list (obwohl, nachdem, sowohl …) are cards, taught early. */
+const DE_RELATIVE = ["der", "die", "das", "den", "dem", "denen"];
+const DE_WERDEN = ["werde", "wirst", "wird", "werden", "werdet"];
+const DE_WURDE = ["wurde", "wurdest", "wurden", "wurdet"];
+const DE_PAST_AUX = ["hatte", "hattest", "hatten", "hattet", "war", "warst", "waren", "wart"];
+/** An infinitive: a verb token written as its lemma (kommen, anrufen). */
+const infinitive = (token: TimingToken | undefined, context: TimingContext) => !!token && isVerb(token, context) && lower(token) === token.code?.toLowerCase();
+/** A participle: a verb token not written as its lemma, with a participle's ending (gemacht, verkauft, gegangen, repariert). */
+const participle = (token: TimingToken | undefined, context: TimingContext) =>
+  !!token && !token.inGap && isVerb(token, context) && !infinitive(token, context) && /(t|en)$/u.test(lower(token)) && !/ /u.test(token.surface);
+/** A zu-infinitive: «zu» before an infinitive (zu kommen), or one word with zu inside (anzurufen). */
+const zuInfinitive = (tokens: TimingToken[], index: number, context: TimingContext) =>
+  (lower(tokens[index]) === "zu" && infinitive(tokens[index + 1], context) && !tokens[index + 1].inGap) ||
+  (isVerb(tokens[index], context) && /.zu./u.test(lower(tokens[index])) && lower(tokens[index]).replace("zu", "") === tokens[index].code?.toLowerCase());
+/** A later token in the sentence that matches. */
+const later = (tokens: TimingToken[], index: number, test: (at: number) => boolean) => tokens.some((_, at) => at > index && test(at));
+/** A later token of the same clause that matches: the search stops at a conjunction (und, weil, dass …). */
+const laterInClause = (tokens: TimingToken[], index: number, context: TimingContext, test: (at: number) => boolean) => {
+  for (let at = index + 1; at < tokens.length; at++) {
+    if (posOf(tokens[at], context) === "conj" || /^(und|aber|oder|denn|sondern)$/u.test(lower(tokens[at]))) return false;
+    if (test(at)) return true;
+  }
+  return false;
+};
+/** A relative pronoun: der/die/das … after a noun (or after a preposition after a noun) and not before a noun or adjective of its own. */
+const relativeAfter = (tokens: TimingToken[], index: number, context: TimingContext, forms: string[]) => {
+  // A capital opens a sentence (Den trinke ich gern): a demonstrative, as is «das ist» after a comma.
+  if (!forms.includes(tokens[index].surface) || tokens[index].inGap) return false;
+  if (tokens[index].surface === "das" && tokens[index + 1]?.code === "sein") return false;
+  const next = posOf(tokens[index + 1], context);
+  if (next === "noun" || next === "adj" || next === "num" || /^\p{Lu}/u.test(tokens[index + 1]?.surface ?? "")) return false;
+  return posOf(tokens[index - 1], context) === "noun";
+};
+
 export const TIMING_MARKERS: Record<LanguageCode, Marker[]> = {
   de: [
     { unit: "de-a1-vokalwechsel", label: "isst، sprichst، fährt", forms: ["isst", "sprichst", "spricht", "liest", "fährst", "fährt", "siehst", "sieht", "nimmst", "nimmt", "gibst", "weißt", "weiß"] },
@@ -134,6 +168,60 @@ export const TIMING_MARKERS: Record<LanguageCode, Marker[]> = {
       match: (tokens, index) => DE_POLITE.includes(lower(tokens[index])) && !(/^hätten?$/u.test(lower(tokens[index])) && tokens.slice(index + 1, index + 4).some((token) => /^gerne?$/u.test(lower(token)))),
     },
     { unit: "de-a2-sondern", label: "sondern", codes: ["sondern"] },
+    // B1 (DECISIONS.md, 1 Dec 2026): the structures; the linking words are cards of the list.
+    { unit: "de-b1-relativsatz", label: "der Mann, der …", match: (tokens, index, context) => relativeAfter(tokens, index, context, ["der", "die", "das", "den"]) },
+    {
+      unit: "de-b1-konjunktiv-ii",
+      label: "wäre، hätte، käme",
+      // The A2 polite forms (hätte gern, würde, könnten, wäre) have their own unit; these are the other verbs.
+      tense: "Konjunktiv II",
+      except: DE_POLITE,
+    },
+    { unit: "de-b1-zu-infinitiv", label: "zu kommen، anzurufen", match: (tokens, index, context) => zuInfinitive(tokens, index, context) },
+    { unit: "de-b1-um-zu-damit", label: "um … zu", match: (tokens, index, context) => lower(tokens[index]) === "um" && later(tokens, index, (at) => zuInfinitive(tokens, at, context)) },
+    { unit: "de-b1-relativsatz-dativ", label: "denen", forms: ["denen"] },
+    {
+      unit: "de-b1-irreale-bedingung",
+      label: "wenn ich … hätte",
+      match: (tokens, index) => lower(tokens[index]) === "wenn" && later(tokens, index, (at) => DE_POLITE.includes(lower(tokens[at])) && !tokens[at].inGap),
+    },
+    { unit: "de-b1-passiv-praesens", label: "wird gemacht", match: (tokens, index, context) => DE_WERDEN.includes(lower(tokens[index])) && laterInClause(tokens, index, context, (at) => participle(tokens[at], context)) },
+    {
+      unit: "de-b1-futur",
+      label: "ich werde … kommen",
+      // Not the werden of a passive with a modal (muss repariert werden).
+      match: (tokens, index, context) =>
+        DE_WERDEN.includes(lower(tokens[index])) && !participle(tokens[index - 1], context) && laterInClause(tokens, index, context, (at) => infinitive(tokens[at], context) && !tokens[at].inGap),
+    },
+    { unit: "de-b1-plusquamperfekt", label: "hatte gemacht، war gegangen", match: (tokens, index, context) => DE_PAST_AUX.includes(lower(tokens[index])) && laterInClause(tokens, index, context, (at) => participle(tokens[at], context)) },
+    {
+      unit: "de-b1-relativsatz-praeposition",
+      label: "die Stadt, in der …",
+      match: (tokens, index, context) => posOf(tokens[index], context) === "prep" && posOf(tokens[index - 1], context) === "noun" && relativeAfter([tokens[index - 1], ...tokens.slice(index + 1)], 1, context, DE_RELATIVE),
+    },
+    {
+      unit: "de-b1-passiv-vergangenheit",
+      label: "wurde gemacht، ist … worden",
+      match: (tokens, index, context) => lower(tokens[index]) === "worden" || (DE_WURDE.includes(lower(tokens[index])) && laterInClause(tokens, index, context, (at) => participle(tokens[at], context))),
+    },
+    { unit: "de-b1-vermutung", label: "dürfte، müsste", forms: ["dürfte", "dürften", "müsste", "müsstest", "müssten", "müsstet"] },
+    { unit: "de-b1-da-wo-woerter", label: "darauf، worüber", codes: ["darauf", "daran", "dafür", "davon", "dazu", "darüber", "damit", "daraus", "darin", "worauf", "woran", "wofür", "wovon", "worüber", "womit"] },
+    { unit: "de-b1-genitiv", label: "des Mannes", forms: ["des"] },
+    {
+      unit: "de-b1-lassen",
+      label: "reparieren lassen",
+      match: (tokens, index, context) =>
+        tokens[index].code === "lassen" && !/^lasst?$/u.test(lower(tokens[index])) && laterInClause(tokens, index, context, (at) => infinitive(tokens[at], context) && !tokens[at].inGap && tokens[at].code !== "lassen"),
+    },
+    { unit: "de-b1-relativsatz-wo-was", label: "alles, was", pairs: [["alles", "nichts", "etwas", "vieles", "einiges"], ["was"]] },
+    { unit: "de-b1-passiv-modal", label: "muss repariert werden", match: (tokens, index, context) => lower(tokens[index]) === "werden" && participle(tokens[index - 1], context) },
+    { unit: "de-b1-indem-ohne-statt", label: "ohne … zu", match: (tokens, index, context) => /^(ohne|statt|anstatt)$/u.test(lower(tokens[index])) && later(tokens, index, (at) => zuInfinitive(tokens, at, context)) },
+    { unit: "de-b1-relativsatz-genitiv", label: "dessen، deren", codes: ["dessen", "deren"] },
+    {
+      unit: "de-b1-brauchen-scheinen",
+      label: "braucht nicht zu kommen",
+      match: (tokens, index, context) => /^(brauchen|scheinen)$/u.test(tokens[index].code ?? "") && later(tokens, index, (at) => zuInfinitive(tokens, at, context)),
+    },
   ],
   fr: [
     { unit: "fr-a1-comparatif", label: "plus … que", pairs: [["plus", "moins", "aussi"], []] },

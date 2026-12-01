@@ -221,6 +221,77 @@ describe("verb phrases of a pack", () => {
     expect(verbDistractors("de", "überweisen", "überweist")).not.toContain("überwies");
     expect(verbDistractors("de", "backen", "gebacken", undefined, true)).toEqual(["backen", "backt", "backst"]);
   });
+
+  it("gives an imperative forms no imperative takes, never another person of it (DECISIONS.md, 29 Nov 2026)", () => {
+    const fr = words("fr", [
+      "je\tpron\t\t\tمن\tje: من\tfunction\tno_card:1",
+      "on\tpron\t\t\tما، آدم\ton: ما\tfunction\tno_card:1",
+      "ne\tadv\t\t\tنه (منفی)\tne: منفی\tfunction\tno_card:1",
+      "pas\tadv\t\t\tنه (منفی)\tpas: منفی\tfunction\tno_card:1",
+      "ce\tdet\t\t\tاین\tce: این\tfunction\tno_card:1",
+      "message\tnoun\tm\t\tپیام\tپیام\tmedia",
+      "supprimer\tverb\t\t\tپاک کردن\tپاک کردن\tmedia",
+      "saisir\tverb\t\t\tگرفتن، قاپیدن\tقاپیدن\tactions",
+      "rire\tverb\t\t\tخندیدن\tخندیدن\tfeelings",
+    ]);
+    const frText = [
+      "# supprimer",
+      "[Supprime] ce message. | این پیام را پاک کن.",
+      "[Supprimez] ce message ! | این پیام را پاک کنید!",
+      "On ne [supprime] pas ce message. | این پیام را پاک نمی‌کنیم.",
+      "# saisir",
+      "[Saisis] ce message. | این پیام را بگیر.",
+      "# rire",
+      "Ne [ris] pas ! | نخند!",
+    ].join("\n");
+    const frOut = buildSentences(analyzerOf("fr", fr), [{ file: "s.txt", text: frText }], "A1", new Set(fr));
+    expect(frOut.errors).toEqual([]);
+    const frOptions = frOut.records.map((record) => record.targets[0].distractors);
+    expect(frOptions).toEqual([
+      ["Supprimes", "Supprimait", "Supprimera"],
+      ["Supprimes", "Supprimait", "Supprimera"],
+      // «On ne supprime» has a subject: the other persons, as before.
+      ["supprimes", "supprimons", "supprimez"],
+      // saisis is the imperative too, so the il form: Saisit.
+      ["Saisit", "Saisissait", "Saisira"],
+      ["rit", "riait", "rira"],
+    ]);
+    const de = words("de", [
+      "du\tpron\t\t\tتو\tdu: تو\tfunction\tno_card:1",
+      "ihr\tpron\t\t\tشما (جمع)\tihr: شما\tfunction\tno_card:1",
+      "das\tdet\t\t\tحرف تعریف (خنثی)\tdas: حرف تعریف\tfunction\tno_card:1",
+      "die\tdet\t\t\tحرف تعریف (مؤنث)\tdie: حرف تعریف\tfunction\tno_card:1",
+      "bitte\tadv\t\t\tلطفاً\tلطفاً\tfunction\tno_card:1",
+      "Fenster\tnoun\tdas\tFenster\tپنجره\tپنجره\thome",
+      "Übung\tnoun\tdie\tÜbungen\tتمرین\tتمرین\teducation",
+      "Spaß\tnoun\tder\t\tکیف، لذت\tلذت\tfeelings\tnumber:sg_only",
+      "machen\tverb\t\t\tانجام دادن\tانجام دادن\tactions",
+      "lösen\tverb\t\t\tحل کردن\tحل کردن\teducation",
+      "nehmen\tverb\t\t\tبرداشتن\tبرداشتن\tactions",
+    ]);
+    const deText = [
+      "# machen",
+      "[Mach] die Übung! | تمرین را انجام بده!",
+      "[Macht] bitte die Übung. | لطفاً تمرین را انجام بدهید.",
+      "[Macht] das Spaß? | کیف می‌دهد؟",
+      "[Macht] ihr die Übung? | تمرین را انجام می‌دهید؟",
+      "# lösen",
+      "Bitte [löst] die Übung. | لطفاً تمرین را حل کنید.",
+      "# nehmen",
+      "[Nimm] das Fenster. | پنجره را بردار.",
+    ].join("\n");
+    const deOut = buildSentences(analyzerOf("de", de), [{ file: "s.txt", text: deText }], "A1", new Set(de));
+    expect(deOut.errors).toEqual([]);
+    const deOptions = deOut.records.map((record) => record.targets[0]);
+    expect(deOptions[0]).toMatchObject({ distractors: ["Machst", "Machte", "Machtest"], hint: "(machen)" });
+    expect(deOptions[1].distractors).toEqual(["Machst", "Machte", "Machtest"]);
+    // A question is no imperative: «Macht das Spaß?» and «Macht ihr …?» keep the other persons.
+    expect(deOptions[2].distractors).toContain("Mache");
+    expect(deOptions[3].distractors).toContain("Mache");
+    // löst is the ihr imperative and the du and er present: the Präteritum only, never «Löse».
+    expect(deOptions[4].distractors).toEqual(["löste", "löstest", "lösten"]);
+    expect(deOptions[5].distractors).toEqual(["Nimmst", "Nahm", "Nahmst"]);
+  });
 });
 
 describe("a gap that opens a sentence inside a line", () => {
