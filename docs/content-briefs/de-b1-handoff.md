@@ -14,15 +14,7 @@ and for every finished part to be committed and pushed at once.
   German B1 now has 1657 cards.
 
 ## Still to do, in this order
-1. **Finish the independent review of the grammar units.**
-   - Units 01–22 are fully reviewed and fixed.
-   - Review units 23–34 whole. The writers' brief is `de-b1-grammar.md`. Check every wrong option:
-     - It is wrong in every reading: Konjunktiv I, sie/Sie, other word orders, colloquial speech, and spoken short
-       forms (DECISIONS.md, 1 Dec 2026).
-     - Every right answer is in `ok:`, and every right word order is in `full:`.
-     - There is no `{code}` inside ok:, full:, d: or hint:.
-     - The Persian is right.
-   - Commit each unit as «German B1 grammar unit NN: fixes from the independent review».
+1. ~~Independent review of the grammar units~~: done for all 34 units (1 Dec 2026).
 2. **Word sentences.**
    - Follow `de-b1-sentences.md` exactly. It holds the 17 file ranges, the unit arrival numbers and the reading marks.
    - The card list is `de-b1-cards.tsv`, regenerated after the list change.
