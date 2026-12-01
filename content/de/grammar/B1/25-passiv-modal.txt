@@ -37,12 +37,12 @@ Im Zug darf nicht geraucht werden. | در قطار نباید سیگار کشی�
 Die Miete muss nicht bar bezahlt werden. | لازم نیست اجاره نقدی پرداخت شود.
 Ich bleibe zu Hause, weil die Heizung repariert werden muss. | خانه می‌مانم، چون شوفاژ باید تعمیر شود.
 targets:
-Das Formular [muss] bis Freitag abgegeben werden. | فرم باید تا جمعه تحویل داده شود. | d: müssen, musst, müsst | hint: (müssen) | full: Bis Freitag muss das Formular abgegeben werden.
+Das Formular [muss] bis Freitag abgegeben werden. | فرم باید تا جمعه تحویل داده شود. | d: müssen, musst, müsstet | hint: (müssen) | full: Bis Freitag muss das Formular abgegeben werden.
 Die Fenster [müssen] dringend geputzt werden. | پنجره‌ها باید فوراً تمیز شوند. | d: muss, musst, müsst | hint: (müssen)
-Hier [kann] auch mit Karte bezahlt werden. | این‌جا با کارت هم می‌شود پرداخت کرد. | d: können, kannst, könnt | hint: (können) | full: Mit Karte kann hier auch bezahlt werden.
-In der Bibliothek [darf] nicht laut gesprochen werden. | در کتابخانه نباید بلند حرف زد. | d: dürfen, darfst, dürft | hint: (dürfen) | full: Es darf in der Bibliothek nicht laut gesprochen werden.
+Hier [kann] auch mit Karte bezahlt werden. | این‌جا با کارت هم می‌شود پرداخت کرد. | d: können, kannst, könntet | hint: (können) | full: Mit Karte kann hier auch bezahlt werden.
+In der Bibliothek [darf] nicht laut gesprochen werden. | در کتابخانه نباید بلند حرف زد. | d: dürfen, darfst, dürftet | hint: (dürfen) | full: Es darf in der Bibliothek nicht laut gesprochen werden.
 Die Pakete [können] ab Montag abgeholt werden. | بسته‌ها را از دوشنبه می‌شود تحویل گرفت. | d: kann, kannst, könnt | hint: (können) | full: Ab Montag können die Pakete abgeholt werden.
-[Muss] der Antrag persönlich abgegeben werden? | درخواست باید حضوری تحویل داده شود؟ | d: Müssen, Musst, Müsst | hint: (müssen)
+[Muss] der Antrag persönlich abgegeben werden? | درخواست باید حضوری تحویل داده شود؟ | d: Müssen, Musst, Müsstet | hint: (müssen)
 Die Dusche im Bad muss dringend repariert [werden]. | دوش حمام باید فوراً تعمیر شود. | d: wird, worden, geworden
 Der Fehler kann leider nicht sofort korrigiert [werden]. | متأسفانه این اشتباه را نمی‌شود فوراً درست کرد. | d: wird, worden, geworden
 Die Kartoffeln müssen zwanzig Minuten gekocht [werden]. | سیب‌زمینی‌ها باید بیست دقیقه پخته شوند. | d: wird, worden, wurden
@@ -63,18 +63,18 @@ Der Chef hat gesagt, dass der Bericht bis Montag [geschrieben werden muss]. | ر
 Der Arzt sagt, dass mein Knie nicht [operiert werden muss]. | دکتر می‌گوید لازم نیست زانویم عمل شود. | d: muss operiert werden, operiert muss werden, werden operiert muss
 Das Konzert [musste] wegen des Regens abgesagt werden. | به خاطر باران مجبور شدند کنسرت را لغو کنند. | d: musstet, mussten, gemusst | hint: (müssen) | full: Wegen des Regens musste das Konzert abgesagt werden.
 Die Tür [konnte] leider nicht geöffnet werden. | متأسفانه نمی‌شد در را باز کرد. | d: konnten, konntest, gekonnt | hint: (können)
-Vor dem Haus [darf] nicht geparkt werden. | جلوی خانه نباید پارک کرد. | d: dürfen, darfst, dürft | hint: (dürfen) | full: Es darf vor dem Haus nicht geparkt werden.
-Das Fenster in meinem Büro [kann] nicht [geöffnet] werden. | پنجره‌ی دفترم را نمی‌شود باز کرد. | d: können, kannst, könnt / öffnen, geöffnen, öffnet | hint: (können, öffnen)
+Vor dem Haus [darf] nicht geparkt werden. | جلوی خانه نباید پارک کرد. | d: dürfen, darfst, dürftet | hint: (dürfen) | full: Es darf vor dem Haus nicht geparkt werden.
+Das Fenster in meinem Büro [kann] nicht [geöffnet] werden. | پنجره‌ی دفترم را نمی‌شود باز کرد. | d: können, kannst, könntet / öffnen, geöffnen, öffnet | hint: (können, öffnen)
 Die Hausaufgaben [müssen] bis Freitag [gemacht] werden. | تکلیف‌ها باید تا جمعه انجام شوند. | d: muss, musst, müsst / machen, gemachen, macht | hint: (müssen, machen) | full: Bis Freitag müssen die Hausaufgaben gemacht werden.
-Diese E-Mail [muss] heute noch [beantwortet] werden. | به این ایمیل باید همین امروز جواب داده شود. | d: müssen, musst, müsst / beantworten, gebeantwortet, beantwortest | hint: (müssen, beantworten)
+Diese E-Mail [muss] heute noch [beantwortet] werden. | به این ایمیل باید همین امروز جواب داده شود. | d: müssen, musst, müsstet / beantworten, gebeantwortet, beantwortest | hint: (müssen, beantworten)
 Kann das Kleid noch [umgetauscht] werden? | پیراهن را هنوز می‌شود عوض کرد؟ | d: umtauschen, geumtauscht, umgetauschen | hint: (umtauschen)
 Diese Datei darf nicht [gelöscht] werden. | این فایل نباید پاک شود. | d: löschen, gelöschen, löscht | hint: (löschen)
 Das Wohnzimmer muss vor der Party noch [aufgeräumt] werden. | اتاق نشیمن باید پیش از مهمانی مرتب شود. | d: aufräumen, geaufräumt, aufgeräumen | hint: (aufräumen) | full: Vor der Party muss das Wohnzimmer noch aufgeräumt werden.
 Das Auto muss nächste Woche in die Werkstatt [gebracht] werden. | ماشین باید هفته‌ی بعد به تعمیرگاه برده شود. | d: gebringt, bringen, brachte | hint: (bringen) | full: Nächste Woche muss das Auto in die Werkstatt gebracht werden.
-Kinder unter sechs Jahren müssen von den Eltern [abgeholt] werden. | بچه‌های زیر شش سال را باید پدر و مادرشان ببرند. | d: abholen, abgeholen, geabholt | hint: (abholen)
+Kinder unter sechs Jahren müssen von den Eltern [abgeholt] werden. | بچه‌های زیر شش سال را باید پدر و مادرشان بیایند و ببرند. | d: abholen, abgeholen, geabholt | hint: (abholen)
 Muss die Miete am Anfang des Monats [überwiesen] werden? | اجاره باید اول ماه واریز شود؟ | d: überweisen, geüberwiesen, überweist | hint: (überweisen)
 Leider [konnte] das Problem nicht [gelöst] werden. | متأسفانه نشد مشکل را حل کرد. | d: konnten, konntest, gekonnt / lösen, gelösen, löst | hint: (können, lösen) | full: Das Problem konnte leider nicht gelöst werden.
-Bis wann [muss] die Wohnung [gekündigt] werden? | تا کی باید قرارداد آپارتمان فسخ شود؟ | d: müssen, musst, müsst / kündigen, gekündigen, kündigt | hint: (müssen, kündigen)
+Bis wann [muss] die Wohnung [gekündigt] werden? | تا کی باید قرارداد آپارتمان فسخ شود؟ | d: müssen, musst, müsstet / kündigen, gekündigen, kündigt | hint: (müssen, kündigen)
 Frag bitte den Vermieter, ob die Wände [gestrichen werden dürfen]. | لطفاً از صاحب‌خانه بپرس که آیا می‌شود دیوارها را رنگ کرد. | d: dürfen gestrichen werden, gestrichen dürfen werden, werden gestrichen dürfen | full: Bitte frag den Vermieter, ob die Wände gestrichen werden dürfen.
 Die Pflanzen [müssen] im Sommer jeden Abend [gegossen] werden. | گیاه‌ها باید تابستان هر شب آب داده شوند. | d: muss, musst, müsst / gießen, gegießt, gießt | hint: (müssen, gießen) | full: Im Sommer müssen die Pflanzen jeden Abend gegossen werden.
 transforms:
