@@ -53,7 +53,7 @@ Hier ist das Geschenk, über [das] sich Anna so gefreut hat. | این هدیه�
 Der Mann, [neben dem] ich im Zug saß, hat die ganze{ganz} Zeit telefoniert. | مردی که در قطار کنارش نشسته بودم تمام مدت تلفنی حرف می‌زد. | d: neben den, neben der, dem
 Das ist die Firma, [für die] mein Bruder arbeitet. | این شرکتی است که برادرم برایش کار می‌کند. | d: für der, für das, die | ok: bei der
 Mein Opa erzählt oft von der Zeit, [in der] er in Schiras gelebt hat. | پدربزرگم اغلب از زمانی تعریف می‌کند که در شیراز زندگی می‌کرد. | d: in die, in dem, in den | ok: als
-Das Problem, [über das] wir gestern gesprochen haben, ist jetzt gelöst. | مشکلی که دیروز درباره‌اش صحبت کردیم حالا حل شده است. | d: über dem, über den, das
+Das Problem, [über das] wir gestern gesprochen haben, ist jetzt gelöst. | مشکلی که دیروز درباره‌اش صحبت کردیم حالا حل شده است. | d: über dem, über den, das | ok: von dem
 Die Wohnung, [in die] wir nächsten Monat umziehen, hat einen großen Balkon. | آپارتمانی که ماه بعد به آن اسباب‌کشی می‌کنیم یک بالکن بزرگ دارد. | d: in dem, in den, die | ok: wohin
 Wie heißt die Kollegin, [mit der] du jeden Tag in die Kantine gehst? | اسم همکاری که هر روز با او به سلف می‌روی چیست؟ | d: mit die, mit dem, die
 Das war ein Moment, an [den] ich mich immer erinnern werde. | آن لحظه‌ای بود که همیشه به یادش خواهم داشت. | d: dem, das, der
@@ -64,14 +64,14 @@ Das ist der Mann, [von] dem ich dir erzählt habe. | این مردی است که
 Das ist das Café, in dem wir uns zum ersten Mal [getroffen haben]. | این کافه‌ای است که در آن برای اولین بار همدیگر را دیدیم. | d: haben getroffen, getroffen sind, getroffen hat
 Der Laptop, mit dem [ich arbeite], ist schon sehr alt. | لپ‌تاپی که با آن کار می‌کنم خیلی قدیمی است. | d: arbeite ich, ich arbeiten, arbeiten ich
 Das ist die Lehrerin, [von der] ich so viel [gelernt habe]. | این معلمی است که این‌قدر از او یاد گرفته‌ام. | d: von die, von dem, die / habe gelernt, gelernt hat, lernen habe
-Das Buch, [von dem] alle reden, habe ich noch nicht [gelesen]. | کتابی را که همه درباره‌اش حرف می‌زنند هنوز نخوانده‌ام. | d: von das, von den, das / gelest, las, lesen
+Das Buch, [von dem] alle reden, habe ich noch nicht [gelesen]. | کتابی را که همه درباره‌اش حرف می‌زنند هنوز نخوانده‌ام. | d: von das, von den, das / gelest, las, lesen | ok: über das /
 Wo ist die Tasche, [in die] ich meinen Pass [gesteckt habe]? | کیفی که پاسپورتم را تویش گذاشتم کجاست؟ | d: in der, in dem, die / habe gesteckt, gesteckt hat, steckte habe
 Die Leute, [für die] wir das Essen [gekocht haben], sind nicht gekommen. | کسانی که برایشان غذا پختیم نیامدند. | d: für denen, für der, die / haben gekocht, gekocht hat, kochen haben
 Herr Weber ist der Chef, [bei dem] ich mich [beworben habe]. | آقای وبر رئیسی است که پیش او درخواست کار داده‌ام. | d: bei den, bei der, dem / habe beworben, beworben hat, bewerbt habe
 Gibt es hier ein Geschäft, [in dem] man Briefmarken kaufen kann? | اینجا مغازه‌ای هست که بشود از آن تمبر خرید؟ | d: in das, in der, das | ok: wo
 Die Leute, [von denen{die}] ich die Wohnung miete, wohnen im Erdgeschoss. | کسانی که آپارتمان را از آن‌ها اجاره کرده‌ام در طبقه همکف زندگی می‌کنند. | d: von den, von die, denen
 Das ist eine Frage, [an die] ich noch gar nicht gedacht habe. | این سؤالی است که اصلاً به آن فکر نکرده‌ام. | d: an der, an den, die
-Ich habe den Brief, [auf den] ich so lange gewartet habe, endlich bekommen. | نامه‌ای را که این‌قدر منتظرش بودم بالاخره گرفتم. | d: auf dem, auf das, den
+Ich habe den Brief, [auf den] ich so lange gewartet habe, endlich bekommen. | نامه‌ای را که این‌قدر منتظرش بودم بالاخره گرفتم. | d: auf dem, auf das, den | full: Ich habe den Brief endlich bekommen, auf den ich so lange gewartet habe. ; Den Brief, auf den ich so lange gewartet habe, habe ich endlich bekommen.
 Wer ist die Frau, [neben der] du auf dem Foto stehst? | زنی که در عکس کنارش ایستاده‌ای کیست؟ | d: neben die, neben dem, der
 Die Schule, [in der] ich Deutsch lerne, ist im Zentrum. | مدرسه‌ای که در آن آلمانی یاد می‌گیرم در مرکز شهر است. | d: in die, in dem, die | ok: wo, an der
 transforms:
