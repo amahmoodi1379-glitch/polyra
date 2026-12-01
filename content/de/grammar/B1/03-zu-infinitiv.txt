@@ -35,8 +35,8 @@ Es ist wichtig, genug Wasser zu trinken. | نوشیدن آب کافی مهم ا�
 Mein Sohn hat angefangen, Gitarre zu spielen. | پسرم شروع کرده گیتار بزند.
 Wir haben heute keine Zeit, einzukaufen. | امروز وقت نداریم خرید کنیم.
 targets:
-Ich habe vergessen, dich [anzurufen]. | فراموش کردم به تو زنگ بزنم. | d: zu anrufen, anrufen, angerufen | hint: (anrufen)
-Vergiss nicht, Brot [zu kaufen]! | یادت نرود نان بخری! | d: kaufen, zu kaufst, gekauft | hint: (kaufen)
+Entschuldigung, ich habe vergessen, dich [anzurufen]. | ببخشید، فراموش کردم به تو زنگ بزنم. | d: zu anrufen, anrufen, angerufen | hint: (anrufen)
+Vergiss nicht, nach der Arbeit Brot [zu kaufen]! | یادت نرود بعد از کار نان بخری! | d: kaufen, zu kaufst, gekauft | hint: (kaufen)
 Ich habe heute keine Zeit, [einzukaufen]. | امروز وقت ندارم خرید کنم. | d: zu einkaufen, einkaufen, eingekauft | hint: (einkaufen) | full: Heute habe ich keine Zeit, einzukaufen.
 Hast du Lust, heute Abend [auszugehen]? | حوصله داری امشب برویم بیرون؟ | d: zu ausgehen, ausgehen, ausgegangen | hint: (ausgehen) | full: Hast du heute Abend Lust, auszugehen?
 Es ist wichtig, genug Wasser [zu trinken]. | نوشیدن آب کافی مهم است. | d: trinken, zu trinkst, getrunken | hint: (trinken)
@@ -45,13 +45,13 @@ Mein Vater hat aufgehört, jeden Tag Fleisch [zu essen]. | پدرم دیگر ه�
 Ich versuche, jeden Tag zehn neue Wörter [zu lernen]. | سعی می‌کنم هر روز ده کلمه جدید یاد بگیرم. | d: lernen, zu lerne, gelernt | hint: (lernen) | full: Ich versuche jeden Tag, zehn neue Wörter zu lernen.
 Wir hoffen, im Sommer nach Teheran [zu fliegen]. | امیدواریم تابستان به تهران پرواز کنیم. | d: fliegen, zu fliegt, geflogen | hint: (fliegen)
 Meine Tochter hat Angst, allein [zu schlafen]. | دخترم می‌ترسد تنها بخوابد. | d: schlafen, zu schläft, geschlafen | hint: (schlafen)
-Es macht Spaß, mit dir [zu kochen]. | آشپزی با تو خیلی کیف می‌دهد. | d: kochen, zu kochst, gekocht | hint: (kochen)
+Es macht Spaß, mit dir [zu kochen]. | آشپزی با تو کیف می‌دهد. | d: kochen, zu kochst, gekocht | hint: (kochen)
 Es ist nicht leicht, in Wien eine Wohnung [zu finden]. | پیدا کردن آپارتمان در وین آسان نیست. | d: finden, zu findet, gefunden | hint: (finden) | full: Es ist nicht leicht, eine Wohnung in Wien zu finden.
 Der Arzt hat mir empfohlen, mehr Sport [zu machen]. | دکتر به من توصیه کرد بیشتر ورزش کنم. | d: machen, zu mache, gemacht | hint: (machen)
 Max hat vorgeschlagen, am Samstag zusammen [zu grillen]. | ماکس پیشنهاد داد شنبه با هم کباب درست کنیم. | d: grillen, zu grillt, gegrillt | hint: (grillen)
 Mein Nachbar hat angeboten, mir beim Umzug [zu helfen]. | همسایه‌ام پیشنهاد داد در اسباب‌کشی کمکم کند. | d: helfen, zu hilft, geholfen | hint: (helfen)
 Wir haben uns entschieden, eine größere Wohnung [zu mieten]. | تصمیم گرفتیم یک آپارتمان بزرگ‌تر اجاره کنیم. | d: mieten, zu mietet, gemietet | hint: (mieten)
-Ich freue mich, Sie [kennenzulernen]. | از آشنایی با شما خوشحالم. | d: zu kennenlernen, kennenlernen, kennengelernt | hint: (kennenlernen)
+Ich freue mich sehr, Sie [kennenzulernen]. | از آشنایی با شما خیلی خوشحالم. | d: zu kennenlernen, kennenlernen, kennengelernt | hint: (kennenlernen)
 Die Lehrerin bittet uns, leise [zu sein]. | معلم از ما خواهش می‌کند ساکت باشیم. | d: sein, zu seid, gewesen | hint: (sein)
 Meine Eltern erlauben mir nicht, allein in die Stadt [zu fahren]. | پدر و مادرم به من اجازه نمی‌دهند تنها به شهر بروم. | d: fahren, zu fahre, gefahren | hint: (fahren)
 Es ist verboten, hier [zu parken]. | پارک کردن اینجا ممنوع است. | d: parken, zu parkt, geparkt | hint: (parken) | full: Hier ist es verboten, zu parken.
@@ -67,7 +67,7 @@ Am Wochenende habe ich endlich Zeit, ein Buch [zu lesen]. | آخر هفته با
 Ich muss morgen meine Oma [abholen]. | فردا باید بروم دنبال مادربزرگم. | d: abzuholen, zu abholen, abgeholt | hint: (abholen) | full: Morgen muss ich meine Oma abholen.
 Kannst du mir bitte die Tür [aufmachen]? | لطفاً می‌توانی در را برایم باز کنی؟ | d: aufzumachen, zu aufmachen, aufgemacht | hint: (aufmachen) | full: Kannst du mir die Tür bitte aufmachen?
 Ich möchte heute Abend lieber zu Hause [bleiben]. | امشب ترجیح می‌دهم خانه بمانم. | d: zu bleiben, bleibe, geblieben | hint: (bleiben) | full: Heute Abend möchte ich lieber zu Hause bleiben.
-Ich habe keine Lust [aufzuräumen], aber ich muss es [machen]. | حوصله ندارم خانه را مرتب کنم، ولی باید این کار را بکنم. | d: zu aufräumen, aufräumen, aufgeräumt / zu machen, mache, gemacht
+Ich habe keine Lust, [aufzuräumen], aber ich muss es [machen]. | حوصله ندارم خانه را مرتب کنم، ولی باید این کار را بکنم. | d: zu aufräumen, aufräumen, aufgeräumt / zu machen, mache, gemacht
 Vergiss nicht, die Tür [abzuschließen] und das Licht [auszuschalten]! | یادت نرود در را قفل کنی و چراغ را خاموش کنی! | d: zu abschließen, abschließen, abgeschlossen / zu ausschalten, ausschalten, ausgeschaltet | full: Vergiss nicht, das Licht auszuschalten und die Tür abzuschließen!
 Es ist wichtig, früh [aufzustehen] und gesund [zu essen]. | مهم است که زود بیدار شوی و سالم غذا بخوری. | d: zu aufstehen, aufstehen, aufgestanden / essen, zu isst, gegessen | full: Es ist wichtig, gesund zu essen und früh aufzustehen.
 Wir können heute nicht [kommen], aber wir hoffen, euch bald [zu besuchen]. | امروز نمی‌توانیم بیاییم، ولی امیدواریم زود به دیدنتان بیاییم. | d: zu kommen, kommt, gekommen / besuchen, zu besucht, besucht | full: Heute können wir nicht kommen, aber wir hoffen, euch bald zu besuchen.
