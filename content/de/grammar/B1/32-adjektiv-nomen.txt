@@ -47,7 +47,7 @@ Der [Deutsche] neben mir im Zug hat mir den Weg erklärt. | مرد آلمانی�
 Mein Nachbar ist ein [Deutscher] aus Hamburg. | همسایه‌ام یک آلمانی اهل هامبورگ است. | d: Deutsche, Deutschen, Deutsch
 Gestern habe ich [einen Bekannten] aus der Schule getroffen. | دیروز یکی از آشناهای مدرسه را دیدم. | d: einen Bekannter, ein Bekannten, einen Bekannte | ok: eine Bekannte | full: Ich habe gestern einen Bekannten aus der Schule getroffen. ; Ich habe gestern eine Bekannte aus der Schule getroffen.
 Sie ist [eine Bekannte] von meiner Schwester. | او یکی از آشناهای خواهرم است. | d: eine Bekannter, ein Bekannte, eine Bekannten
-Die [Deutschen] essen gern Brot. | آلمانی‌ها نان را دوست دارند. | d: Deutsche, Deutscher, Deutsch
+Die [Deutschen] essen zum Frühstück gern Brot. | آلمانی‌ها دوست دارند صبحانه نان بخورند. | d: Deutsche, Deutscher, Deutsch | full: Zum Frühstück essen die Deutschen gern Brot.
 Im Museum zahlen [Erwachsene] acht Euro, Kinder nichts. | در موزه بزرگسالان هشت یورو می‌پردازند و بچه‌ها هیچ. | d: Erwachsenen, Erwachsener, Erwachsenes
 Ich habe lange mit [einem Angestellten] am Schalter gesprochen. | مدت زیادی با یک کارمند پشت باجه حرف زدم. | d: einem Angestellter, einen Angestellten, ein Angestellten | ok: einer Angestellten
 Weihnachten feiern wir immer mit [unseren Verwandten]. | کریسمس را همیشه با فامیل‌هایمان جشن می‌گیریم. | d: unsere Verwandten, unseren Verwandte, unseren Verwandter | full: Wir feiern Weihnachten immer mit unseren Verwandten.
@@ -69,17 +69,17 @@ Die Kinder spielen im Garten, [die Erwachsenen] trinken Kaffee. | بچه‌ها 
 Ich besuche morgen [einen Verwandten] in Köln. | فردا به دیدن یکی از فامیل‌ها در کلن می‌روم. | d: einen Verwandter, ein Verwandten, eine Verwandten | ok: eine Verwandte | full: Morgen besuche ich einen Verwandten in Köln. ; Morgen besuche ich eine Verwandte in Köln.
 Das ist [der Bekannte], von dem ich dir erzählt habe. | این همان آشنایی است که درباره‌اش برایت تعریف کردم. | d: der Bekannter, den Bekannten, dem Bekannte
 Ich habe [dem Beamten] alle Dokumente gegeben. | همه‌ی مدارک را به کارمند اداره دادم. | d: der Beamte, den Beamte, dem Beamter | ok: der Beamtin
-Ich habe heute [etwas Neues] gelernt. | امروز چیز تازه‌ای یاد گرفتم. | d: etwas Neue, etwas Neuer, etwas neu | hint: (neu) | full: Heute habe ich etwas Neues gelernt.
+Ich habe heute [etwas Neues] gelernt. | امروز چیز تازه‌ای یاد گرفتم. | d: etwas Neue, etwas Neuer, etwas neu | ok: was Neues | hint: (neu) | full: Heute habe ich etwas Neues gelernt.
 Ich wünsche euch [alles Gute] zur Hochzeit! | برای عروسی‌تان بهترین آرزوها را برایتان دارم! | d: alles Gutes, alle Gute, alles gut | hint: (gut)
 Im Urlaub haben wir [viel Schönes] erlebt. | در تعطیلات خیلی چیزهای قشنگ تجربه کردیم. | d: viel Schöne, viel schön, viele Schönes | hint: (schön) | full: Wir haben im Urlaub viel Schönes erlebt.
 Im Fernsehen gibt es heute [wenig Interessantes]. | امروز تلویزیون چیز جالب زیادی ندارد. | d: wenig Interessante, wenig interessant, wenige Interessantes | hint: (interessant) | full: Heute gibt es im Fernsehen wenig Interessantes.
 Zum Geburtstag wünsche ich mir [nichts Großes], nur ein gutes Buch. | برای تولدم چیز بزرگی نمی‌خواهم، فقط یک کتاب خوب. | d: nichts Große, nichts Großer, nichts groß | hint: (groß)
-Es ist so kalt, ich möchte [etwas Warmes] trinken. | هوا خیلی سرد است، دلم می‌خواهد یک چیز گرم بنوشم. | d: etwas Warme, etwas Warmen, etwas Warmer | hint: (warm)
-Ist [etwas Schlimmes] passiert? | اتفاق بدی افتاده؟ | d: etwas Schlimme, etwas schlimm, etwas Schlimmen | hint: (schlimm)
+Es ist so kalt, ich möchte [etwas Warmes] trinken. | هوا خیلی سرد است، دلم می‌خواهد یک چیز گرم بنوشم. | d: etwas Warme, etwas Warmen, etwas Warmer | ok: was Warmes | hint: (warm)
+Warum weinst du? Ist [etwas Schlimmes] passiert? | چرا گریه می‌کنی؟ اتفاق بدی افتاده؟ | d: etwas Schlimme, etwas schlimm, etwas Schlimmen | ok: was Schlimmes | hint: (schlimm)
 In der Zeitung steht heute [nichts Neues]. | امروز در روزنامه هیچ خبر تازه‌ای نیست. | d: nichts Neue, nichts neu, nichts Neuer | hint: (neu) | full: Heute steht in der Zeitung nichts Neues.
 Er hat mir [viel Gutes] über dich erzählt. | او خیلی چیزهای خوب درباره‌ی تو برایم تعریف کرده است. | d: viel Gute, viel gut, viele Gutes | hint: (gut)
-Hast du am Wochenende [etwas Interessantes] gemacht? | آخر هفته کار جالبی کردی؟ | d: etwas Interessante, etwas Interessanter, etwas interessant | hint: (interessant)
-Ein [Bekannter] von mir hat in Wien [etwas Tolles] erlebt. | یکی از آشناهایم در وین چیز فوق‌العاده‌ای تجربه کرده است. | d: Bekannte, Bekannten, Bekanntes / etwas Toller, etwas Tolle, etwas toll
+Hast du am Wochenende [etwas Interessantes] gemacht? | آخر هفته کار جالبی کردی؟ | d: etwas Interessante, etwas Interessanter, etwas interessant | ok: was Interessantes | hint: (interessant)
+Ein [Bekannter] von mir hat in Wien [etwas Tolles] erlebt. | یکی از آشناهایم در وین چیز فوق‌العاده‌ای تجربه کرده است. | d: Bekannte, Bekannten, Bekanntes / etwas Toller, etwas Tolle, etwas toll | ok: / was Tolles
 Die [Angestellten] haben vom Chef [nichts Gutes] gehört. | کارمندها از رئیس هیچ حرف خوبی نشنیده‌اند. | d: Angestellte, Angestellter, Angestelltes / nichts Gute, nichts gut, nichts Guter
 Ein [Erwachsener] zahlt zehn Euro, [Jugendliche] zahlen nur fünf. | یک بزرگسال ده یورو می‌پردازد، نوجوان‌ها فقط پنج یورو. | d: Erwachsene, Erwachsenen, Erwachsenes / Jugendlichen, Jugendlicher, Jugendliches
 Meine Mutter ist [Deutsche], und mein Vater ist auch [Deutscher]. | مادرم آلمانی است و پدرم هم آلمانی است. | d: Deutscher, Deutschen, Deutsches / Deutsche, Deutschen, Deutsches | ok: deutsch / deutsch
