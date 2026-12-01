@@ -1,0 +1,1658 @@
+# German B1 card words in teaching order: number, code (the «# code» of the block), part of speech, gender, Persian meaning, mastery, topic
+1	damit-conj	conj		تا، برای اینکه	produce	function
+2	bevor	conj		پیش از اینکه، قبل از اینکه	produce	time
+3	nachdem	conj		بعد از اینکه	produce	time
+4	während	conj		در حالی که، وقتی که (هم‌زمان)	produce	time
+5	während-prep	prep		در طولِ، در حینِ	produce	time
+6	obwohl	conj		با اینکه، اگرچه	produce	function
+7	falls	conj		در صورتی که، اگر	produce	function
+8	seitdem	conj		از وقتی که	produce	time
+9	bis-conj	conj		تا (وقتی که)	produce	time
+10	sobald	conj		به محض اینکه	produce	time
+11	solange	conj		تا وقتی که، مادامی که	produce	time
+12	sodass	conj		به طوری که، طوری که	produce	function
+13	indem	conj		با (انجام دادنِ کاری)، از این راه که	recognize	function
+14	je	adv		هر چه (… بیشتر)	produce	function
+15	desto	adv		… تر (در جواب «هر چه»)	produce	function
+16	sowohl	conj		هم (… و هم)	produce	function
+17	entweder	conj		یا (… یا)	produce	function
+18	weder	conj		نه (… و نه)	produce	function
+19	zwar	adv		البته، درست است که (… ولی)	produce	function
+20	trotz	prep		با وجودِ، به رغمِ	produce	function
+21	statt	prep		به‌جای	produce	function
+22	daher	adv		از این رو، به همین دلیل	produce	function
+23	deswegen	adv		برای همین، به همین خاطر	produce	function
+24	darum	adv		برای همین، به این دلیل	produce	function
+25	allerdings	adv		البته، با این حال	produce	function
+26	nämlich	adv		آخر، چون (توضیح دلیل)	produce	function
+27	übrigens	adv		راستی، ضمناً	produce	function
+28	schließlich	adv		بالاخره، آخر سر	produce	time
+29	nun	adv		حالا، اکنون	produce	time
+30	wohl	adv		احتمالاً، لابد	produce	function
+31	eben	adv		همین الان، درست (همین)	produce	time
+32	etwa	adv		حدوداً، تقریباً	produce	numbers
+33	kaum	adv		به‌سختی، تقریباً نه	produce	function
+34	bereits	adv		قبلاً، دیگر (زودتر از انتظار)	produce	time
+35	überhaupt	adv		اصلاً، به‌طور کلی	produce	function
+36	sowieso	adv		به هر حال، در هر صورت	produce	function
+37	tatsächlich	adv		واقعاً، در واقع	produce	function
+38	vermutlich	adv		احتمالاً، گمان می‌رود	produce	function
+39	anscheinend	adv		ظاهراً، به نظر می‌رسد	produce	function
+40	wenigstens	adv		دست‌کم، حداقل	produce	numbers
+41	mindestens	adv		حداقل، کمِ‌کم	produce	numbers
+42	höchstens	adv		حداکثر، دست بالا	produce	numbers
+43	jedenfalls	adv		به هر صورت، در هر حال	produce	function
+44	ebenfalls	adv		همچنین، به همین ترتیب	produce	function
+45	genauso	adv		همین‌طور، به همان اندازه	produce	function
+46	eher	adv		بیشتر، زودتر	produce	function
+47	unbedingt	adv		حتماً، به هر قیمتی	produce	function
+48	selbstverständlich	adv		البته، بدیهی است	produce	function
+49	gleichzeitig	adv		هم‌زمان	produce	time
+50	zufällig	adv		اتفاقاً، تصادفی	produce	function
+51	völlig	adv		کاملاً، به‌کلی	produce	qualities
+52	absolut	adv		مطلقاً، کاملاً	produce	qualities
+53	irgendwie	adv		یک‌جوری، به نحوی	produce	function
+54	irgendwo	adv		یک جایی	produce	space
+55	irgendwann	adv		یک وقتی، بالاخره یک روز	produce	time
+56	irgendetwas	pron		یک چیزی، هر چیزی	produce	function
+57	irgendjemand	pron		یک کسی، هر کسی	produce	function
+58	irgendein	det		یک … ای، هر … ای	produce	function
+59	nirgends	adv		هیچ‌جا	produce	space
+60	niemals	adv		هرگز، هیچ‌وقت	produce	time
+61	jemals	adv		تا حالا، هیچ‌وقت (در سؤال)	produce	time
+62	ständig	adv		مدام، همیشه	produce	time
+63	dauernd	adv		مدام، پشت سر هم	produce	time
+64	längst	adv		خیلی وقت است که، مدت‌ها پیش	produce	time
+65	neulich	adv		چند وقت پیش، اخیراً	produce	time
+66	vorhin	adv		همین چند لحظه پیش	produce	time
+67	inzwischen	adv		در این میان، تا حالا	produce	time
+68	zuletzt	adv		آخرین بار، در آخر	produce	time
+69	zunächst	adv		اول، ابتدا	produce	time
+70	anschließend	adv		سپس، بعد از آن	produce	time
+71	manche	det		بعضی، برخی	produce	function
+72	solche	det		چنین، این‌جور	produce	function
+73	mehrere	det		چندین، چند	produce	numbers
+74	einzige	adj		تنها، یگانه	produce	qualities
+75	eigen	adj		خودِ (مالِ خود)، شخصی	produce	qualities
+76	derselbe	det		همان (یکی)	produce	function
+77	miteinander	adv		با همدیگر	produce	people
+78	gegenseitig	adj		متقابل، دوطرفه	produce	people
+79	her	adv		به این طرف (به سمت گوینده)	produce	space
+80	hin	adv		به آن طرف (دور از گوینده)	produce	space
+81	heraus	adv		بیرون (از داخل، به این سو)	produce	space
+82	herein	adv		تو، داخل (به این سو)	produce	space
+83	herunter	adv		پایین (به این سو)	produce	space
+84	drüben	adv		آن طرف، آن‌ور	produce	space
+85	hierher	adv		به اینجا	produce	space
+86	dorthin	adv		به آنجا	produce	space
+87	woanders	adv		یک جای دیگر	produce	space
+88	vorwärts	adv		به جلو	produce	space
+89	rückwärts	adv		به عقب، عقب‌عقب	produce	space
+90	außerhalb	prep		بیرون از، خارج از	produce	space
+91	innerhalb	prep		درونِ، ظرفِ (زمانی)	produce	space
+92	entlang	prep		در امتدادِ، کنارِ	produce	space
+93	bloß	adv		فقط، تنها	produce	function
+94	dennoch	adv		با این حال، با این وجود	recognize	function
+95	jedoch	adv		اما، با این حال (در نوشته)	recognize	function
+96	zumindest	adv		دست‌کم، حداقل	produce	numbers
+97	immerhin	adv		باز هم خوب است که، به هر حال	produce	function
+98	bisher	adv		تا حالا، تاکنون	produce	time
+99	diesmal	adv		این بار	produce	time
+100	nachher	adv		بعداً، بعد از آن	produce	time
+101	zuvor	adv		پیش از آن	recognize	time
+102	ebenso	adv		همین‌طور، به همان اندازه	recognize	function
+103	einander	pron		یکدیگر، همدیگر	recognize	function
+104	weiterhin	adv		همچنان، باز هم (از این به بعد)	produce	time
+105	offenbar	adv		ظاهراً، به نظر می‌رسد	recognize	function
+106	angeblich	adv		به ادعای خودشان، گویا	recognize	function
+107	möglicherweise	adv		ممکن است که، احتمال دارد	recognize	function
+108	definitiv	adv		قطعاً، حتماً (بی‌برگشت)	produce	function
+109	rechtzeitig	adv		به‌موقع	produce	time
+110	spätestens	adv		حداکثر تا، دیرتر از … نه	produce	time
+111	jederzeit	adv		هر وقت، هر زمان	produce	time
+112	heutzutage	adv		امروزه، این روزها	produce	time
+113	momentan	adv		فعلاً، در حال حاضر	produce	time
+114	aufgrund	prep		به دلیلِ، به خاطرِ	recognize	function
+115	anstatt	prep		به‌جای	recognize	function
+116	namens	prep		به نامِ	recognize	function
+117	per	prep		با، از راهِ (پست، ایمیل)	produce	function
+118	herum	adv		دور، دورتادور، این‌طرف و آن‌طرف	produce	space
+119	auseinander	adv		از هم، جدا از هم	produce	space
+120	übrig	adj		اضافه، مانده	produce	numbers
+121	extra	adv		مخصوصاً، عمداً (برای کسی)	produce	function
+122	erfahren	verb		فهمیدن، خبردار شدن	produce	actions
+123	erleben	verb		تجربه کردن، از سر گذراندن	produce	actions
+124	Erlebnis	noun	das	تجربه، ماجرا (اتفاقی که آدم از سر گذرانده)	produce	abstract
+125	sich entscheiden	verb		تصمیم گرفتن	produce	actions
+126	entscheiden	verb		تصمیم گرفتن (درباره چیزی)، تعیین کردن	produce	actions
+127	Entscheidung	noun	die	تصمیم	produce	abstract
+128	eine Entscheidung treffen	phrase		تصمیم گرفتن	produce	actions
+129	erkennen	verb		شناختن، تشخیص دادن	produce	actions
+130	erwarten	verb		انتظار داشتن، منتظر بودن	produce	actions
+131	merken	verb		متوجه شدن	produce	actions
+132	sich merken	verb		به خاطر سپردن	produce	actions
+133	bemerken	verb		متوجه شدن، دیدن	produce	actions
+134	beobachten	verb		زیر نظر داشتن، مشاهده کردن	produce	actions
+135	vermuten	verb		حدس زدن، گمان کردن	produce	actions
+136	schätzen	verb		تخمین زدن، قدر دانستن	produce	actions
+137	vergleichen	verb		مقایسه کردن	produce	actions
+138	Vergleich	noun	der	مقایسه	produce	abstract
+139	unterscheiden	verb		فرق گذاشتن، تشخیص دادن	produce	actions
+140	behaupten	verb		ادعا کردن	produce	actions
+141	beweisen	verb		ثابت کردن	produce	actions
+142	Beweis	noun	der	مدرک، دلیل (اثبات)	produce	abstract
+143	zweifeln	verb		شک داشتن	produce	actions
+144	Zweifel	noun	der	شک، تردید	produce	abstract
+145	nachdenken	verb		فکر کردن (عمیق)، تأمل کردن	produce	actions
+146	sich vorstellen-2	verb		تصور کردن (چیزی را پیش خود)	produce	actions
+147	Vorstellung	noun	die	تصور، برداشت	produce	abstract
+148	Gedanke	noun	der	فکر، اندیشه	produce	abstract
+149	Erinnerung	noun	die	خاطره، یاد	produce	abstract
+150	sich gewöhnen	verb		عادت کردن	produce	actions
+151	Gewohnheit	noun	die	عادت	produce	abstract
+152	sich konzentrieren	verb		تمرکز کردن	produce	actions
+153	herausfinden	verb		پی بردن، کشف کردن	produce	actions
+154	entdecken	verb		کشف کردن	produce	actions
+155	erfinden	verb		اختراع کردن، از خود درآوردن	produce	actions
+156	diskutieren	verb		بحث کردن	produce	actions
+157	Diskussion	noun	die	بحث	produce	abstract
+158	Gespräch	noun	das	گفتگو	produce	people
+159	besprechen	verb		صحبت کردن درباره، بررسی کردن	produce	actions
+160	berichten	verb		گزارش دادن	produce	media
+161	Bericht	noun	der	گزارش	produce	media
+162	mitteilen	verb		اطلاع دادن، خبر دادن	produce	actions
+163	sich melden	verb		خبر دادن، تماس گرفتن (با کسی)	produce	actions
+164	informieren	verb		اطلاع دادن، آگاه کردن	produce	actions
+165	sich informieren	verb		اطلاعات گرفتن	produce	actions
+166	erwähnen	verb		اشاره کردن، نام بردن	produce	actions
+167	vorschlagen	verb		پیشنهاد دادن	produce	actions
+168	Vorschlag	noun	der	پیشنهاد	produce	abstract
+169	einen Vorschlag machen	phrase		پیشنهاد دادن	produce	actions
+170	anbieten	verb		پیشنهاد کردن (چیزی به کسی)، تعارف کردن	produce	actions
+171	annehmen	verb		پذیرفتن، قبول کردن	produce	actions
+172	ablehnen	verb		رد کردن، نپذیرفتن	produce	actions
+173	akzeptieren	verb		قبول کردن، پذیرفتن	produce	actions
+174	zustimmen	verb		موافقت کردن	produce	actions
+175	einverstanden	adj		موافق	produce	feelings
+176	überzeugen	verb		قانع کردن	produce	actions
+177	überzeugt	adj		مطمئن، معتقد	produce	feelings
+178	raten	verb		توصیه کردن، حدس زدن	produce	actions
+179	Rat	noun	der	نصیحت، توصیه	produce	abstract
+180	Ratschlag	noun	der	نصیحت، توصیه	produce	abstract
+181	Stelle-2	noun	die	جا، نقطه	produce	space
+182	beraten	verb		مشاوره دادن	produce	work
+183	Beratung	noun	die	مشاوره	produce	work
+184	warnen	verb		هشدار دادن	produce	actions
+185	Warnung	noun	die	هشدار	produce	abstract
+186	versprechen	verb		قول دادن	produce	actions
+187	Versprechen	noun	das	قول	produce	abstract
+188	kritisieren	verb		انتقاد کردن	produce	actions
+189	Kritik	noun	die	انتقاد	produce	abstract
+190	loben	verb		تعریف کردن (از کسی)، تشویق کردن	produce	actions
+191	sich beschweren	verb		شکایت کردن (از وضعی)	produce	actions
+192	Beschwerde	noun	die	شکایت	produce	abstract
+193	sich streiten	verb		دعوا کردن، جر و بحث کردن	produce	people
+194	sich verstehen	verb		با هم کنار آمدن، رابطه خوب داشتن	produce	people
+195	Streit	noun	der	دعوا، جر و بحث	produce	people
+196	sich vertragen	verb		با هم کنار آمدن، آشتی کردن	produce	people
+197	verzeihen	verb		بخشیدن	produce	people
+198	lügen	verb		دروغ گفتن	produce	people
+199	Lüge	noun	die	دروغ	produce	people
+200	Wahrheit	noun	die	حقیقت، راستی	produce	abstract
+201	die Wahrheit sagen	phrase		راست گفتن	produce	people
+202	Geheimnis	noun	das	راز	produce	abstract
+203	übersetzen	verb		ترجمه کردن	produce	education
+204	Übersetzung	noun	die	ترجمه	produce	education
+205	Erklärung	noun	die	توضیح	produce	abstract
+206	zusammenfassen	verb		خلاصه کردن	produce	education
+207	Zusammenfassung	noun	die	خلاصه	produce	education
+208	Ausdruck	noun	der	عبارت، اصطلاح	produce	education
+209	Ansicht	noun	die	نظر، دیدگاه	produce	abstract
+210	Argument	noun	das	دلیل، استدلال	produce	abstract
+211	fühlen	verb		احساس کردن، لمس کردن	produce	feelings
+212	spüren	verb		حس کردن	produce	feelings
+213	genießen	verb		لذت بردن	produce	feelings
+214	sich wohl fühlen	phrase		احساس راحتی کردن، خوش بودن	produce	feelings
+215	sich aufregen	verb		عصبانی شدن، حرص خوردن	produce	feelings
+216	sich beruhigen	verb		آرام شدن	produce	feelings
+217	beruhigen	verb		آرام کردن	produce	feelings
+218	sich entspannen	verb		آرامش گرفتن، ریلکس کردن	produce	feelings
+219	entspannt	adj		آرام، راحت (بی‌تنش)	produce	feelings
+220	vermissen	verb		دلتنگ بودن (برای کسی)، جای کسی را خالی دیدن	produce	feelings
+221	hassen	verb		متنفر بودن	produce	feelings
+222	fürchten	verb		ترسیدن (از)، نگران بودن	produce	feelings
+223	sich fürchten	verb		ترسیدن	produce	feelings
+224	sich schämen	verb		خجالت کشیدن	produce	feelings
+225	peinlich	adj		خجالت‌آور، شرم‌آور	produce	feelings
+226	vertrauen	verb		اعتماد کردن	produce	feelings
+227	Vertrauen	noun	das	اعتماد	produce	feelings
+228	Mut	noun	der	شجاعت، جرئت	produce	feelings
+229	mutig	adj		شجاع، دلیر	produce	character
+230	Hoffnung	noun	die	امید	produce	feelings
+231	Wut	noun	die	خشم	produce	feelings
+232	Stress	noun	der	استرس، فشار	produce	feelings
+233	gestresst	adj		تحت فشار، دارای استرس	produce	feelings
+234	Enttäuschung	noun	die	ناامیدی، سرخوردگی	produce	feelings
+235	Überraschung	noun	die	غافلگیری، سورپرایز	produce	feelings
+236	überraschen	verb		غافلگیر کردن	produce	feelings
+237	dankbar	adj		سپاسگزار، ممنون	produce	feelings
+238	erleichtert	adj		آسوده‌خاطر، راحت شده	produce	feelings
+239	besorgt	adj		نگران	produce	feelings
+240	ängstlich	adj		ترسو، نگران	produce	character
+241	einsam	adj		تنها، بی‌کس	produce	feelings
+242	gelangweilt	adj		بی‌حوصله، کسل	produce	feelings
+243	interessiert	adj		علاقه‌مند	produce	feelings
+244	begeistert	adj		مشتاق، شیفته	produce	feelings
+245	gespannt	adj		کنجکاو و منتظر	produce	feelings
+246	unzufrieden	adj		ناراضی	produce	feelings
+247	unglücklich	adj		ناخوشحال، بدبخت	produce	feelings
+248	Glück-2	noun	das	خوشبختی	produce	feelings
+249	Freundschaft	noun	die	دوستی	produce	people
+250	Beziehung	noun	die	رابطه	produce	people
+251	Respekt	noun	der	احترام	produce	people
+252	respektieren	verb		احترام گذاشتن	produce	people
+253	Geduld	noun	die	صبر، حوصله	produce	character
+254	Humor	noun	der	شوخ‌طبعی	produce	character
+255	Charakter	noun	der	شخصیت، منش	produce	character
+256	Persönlichkeit	noun	die	شخصیت	produce	character
+257	Eigenschaft	noun	die	ویژگی، خصلت	produce	character
+258	Verhalten	noun	das	رفتار	produce	character
+259	sich verhalten	verb		رفتار کردن	produce	character
+260	sich benehmen	verb		رفتار کردن (با ادب یا بی‌ادبی)	produce	character
+261	umarmen	verb		بغل کردن، در آغوش گرفتن	produce	people
+262	begleiten	verb		همراهی کردن	produce	people
+263	sich treffen	verb		همدیگر را دیدن، دور هم جمع شدن	produce	people
+264	Treffen	noun	das	دیدار، گردهمایی	produce	people
+265	Mitglied	noun	das	عضو	produce	people
+266	Gemeinschaft	noun	die	جمع، جامعه (گروهی)	produce	people
+267	Generation	noun	die	نسل	produce	people
+268	Jugend	noun	die	جوانی	produce	people
+269	Fremde	noun	der	غریبه	produce	people
+270	Vorbild	noun	das	الگو، سرمشق	produce	people
+271	Typ	noun	der	تیپ، گونه (نوع آدم یا چیز)	produce	people
+272	Ehe	noun	die	ازدواج، زندگی زناشویی	produce	family
+273	Ehepaar	noun	das	زن و شوهر	produce	family
+274	Paar-2	noun	das	زوج	produce	family
+275	Partner	noun	der	شریک، همسر	produce	people
+276	Partnerin	noun	die	شریک (زن)، همسر	produce	people
+277	Zwilling	noun	der	دوقلو	produce	family
+278	Schwiegermutter	noun	die	مادرشوهر، مادرزن	produce	family
+279	Schwiegervater	noun	der	پدرشوهر، پدرزن	produce	family
+280	Schwiegereltern	noun	die	پدر و مادر همسر	produce	family
+281	aufwachsen	verb		بزرگ شدن (رشد کردن)	produce	family
+282	erziehen	verb		تربیت کردن	produce	family
+283	Erziehung	noun	die	تربیت	produce	family
+284	erwachsen	adj		بالغ، بزرگ	produce	family
+285	Alter-2	noun	das	پیری	produce	family
+286	Senior	noun	der	سالمند	produce	family
+287	schwanger	adj		باردار	produce	family
+288	Witwe	noun	die	زن بیوه	recognize	family
+289	sich trennen	verb		جدا شدن	produce	family
+290	Trennung	noun	die	جدایی	produce	family
+291	Beerdigung	noun	die	مراسم خاکسپاری	recognize	family
+292	sich bewegen	verb		تکان خوردن، جنبیدن	produce	actions
+293	tragen-2	verb		حمل کردن، با خود بردن	produce	actions
+294	bewegen	verb		تکان دادن، حرکت دادن	produce	actions
+295	Bewegung	noun	die	حرکت، جنبش	produce	actions
+296	rennen	verb		دویدن (تند)	produce	actions
+297	steigen	verb		بالا رفتن (قیمت، دما)	produce	actions
+298	sinken	verb		پایین رفتن، کاهش یافتن	produce	actions
+299	drehen	verb		چرخاندن	produce	actions
+300	sich umdrehen	verb		برگشتن (به پشت سر نگاه کردن)، چرخیدن	produce	actions
+301	schieben	verb		هل دادن (روی زمین)	produce	actions
+302	heben	verb		بلند کردن	produce	actions
+303	fangen	verb		گرفتن (چیزی که پرت شده)	produce	actions
+304	greifen	verb		چنگ زدن، گرفتن	produce	actions
+305	fassen	verb		گرفتن، لمس کردن	produce	actions
+306	anfassen	verb		دست زدن (به چیزی)	produce	actions
+307	berühren	verb		لمس کردن	produce	actions
+308	festhalten	verb		محکم نگه داشتن	produce	actions
+309	loslassen	verb		رها کردن، ول کردن	produce	actions
+310	klopfen	verb		در زدن، ضربه زدن	produce	actions
+311	schlagen	verb		زدن، کتک زدن	produce	actions
+312	treten	verb		لگد زدن، پا گذاشتن	produce	actions
+313	brechen	verb		شکستن	produce	actions
+314	kaputtgehen	verb		خراب شدن، شکستن	produce	actions
+315	kaputtmachen	verb		خراب کردن	produce	actions
+316	zerstören	verb		نابود کردن، ویران کردن	produce	actions
+317	füllen	verb		پر کردن	produce	actions
+318	gießen	verb		ریختن (مایع)، آب دادن (گل)	produce	actions
+319	mischen	verb		مخلوط کردن	produce	actions
+320	rühren	verb		هم زدن	produce	food
+321	schälen	verb		پوست کندن	produce	food
+322	wiegen	verb		وزن کردن، وزن داشتن	produce	actions
+323	rechnen	verb		حساب کردن	produce	numbers
+324	teilen	verb		تقسیم کردن، به اشتراک گذاشتن	produce	actions
+325	verteilen	verb		پخش کردن، توزیع کردن	produce	actions
+326	trennen	verb		جدا کردن	produce	actions
+327	verbinden	verb		وصل کردن	produce	actions
+328	Verbindung	noun	die	پیوند، ارتباط	produce	abstract
+329	sich beschäftigen	verb		مشغول بودن (با)، پرداختن به	produce	actions
+330	beschäftigt	adj		مشغول، سرگرم کار	produce	work
+331	verbringen	verb		گذراندن (وقت)	produce	time
+332	Zeit verbringen	phrase		وقت گذراندن	produce	time
+333	nutzen	verb		استفاده کردن، بهره بردن	produce	actions
+334	verwenden	verb		به کار بردن	produce	actions
+335	besitzen	verb		داشتن، مالک بودن	produce	actions
+336	behalten	verb		نگه داشتن (برای خود)	produce	actions
+337	verstecken	verb		پنهان کردن	produce	actions
+338	sich verstecken	verb		پنهان شدن	produce	actions
+339	retten	verb		نجات دادن	produce	actions
+340	schützen	verb		محافظت کردن	produce	actions
+341	Schutz	noun	der	حفاظت، پناه	produce	abstract
+342	unterstützen	verb		حمایت کردن، پشتیبانی کردن	produce	actions
+343	Unterstützung	noun	die	حمایت	produce	abstract
+344	pflegen	verb		پرستاری کردن، مراقبت کردن	produce	health
+345	sich leisten	verb		از عهده (خرج چیزی) برآمدن	produce	economy
+346	sich bemühen	verb		تلاش کردن، کوشیدن	produce	actions
+347	Mühe	noun	die	زحمت، تلاش	produce	abstract
+348	sich Mühe geben	phrase		زحمت کشیدن، تلاش کردن	produce	actions
+349	gelingen	verb		موفق شدن (کاری)، درست از آب درآمدن	produce	actions
+350	verbessern	verb		بهتر کردن	produce	actions
+351	sich verändern	verb		تغییر کردن	produce	actions
+352	verändern	verb		تغییر دادن (چیزی را)	produce	actions
+353	Veränderung	noun	die	تغییر	produce	abstract
+354	tauschen	verb		عوض کردن، مبادله کردن	produce	actions
+355	wachsen	verb		رشد کردن، بزرگ شدن	produce	nature
+356	zunehmen	verb		زیاد شدن، افزایش یافتن	produce	qualities
+357	abnehmen	verb		کم شدن، لاغر شدن	produce	qualities
+358	entstehen	verb		به وجود آمدن	produce	actions
+359	geschehen	verb		اتفاق افتادن، رخ دادن	produce	actions
+360	sich entwickeln	verb		رشد کردن (کم‌کم)، تکامل یافتن	produce	actions
+361	entwickeln	verb		ساختن (به‌تدریج)، توسعه دادن	produce	actions
+362	Entwicklung	noun	die	رشد، پیشرفت	produce	abstract
+363	führen	verb		هدایت کردن، رهبری کردن	produce	actions
+364	leiten	verb		اداره کردن، سرپرستی کردن	produce	work
+365	bestimmen	verb		تعیین کردن، مشخص کردن	produce	actions
+366	abhängen	verb		بستگی داشتن	produce	actions
+367	abhängig	adj		وابسته	produce	qualities
+368	wirken	verb		اثر کردن، به نظر رسیدن	produce	actions
+369	Wirkung	noun	die	اثر، تأثیر	produce	abstract
+370	Einfluss	noun	der	نفوذ، تأثیر	produce	abstract
+371	scheinen-2	verb		به نظر رسیدن	produce	actions
+372	erscheinen	verb		ظاهر شدن، منتشر شدن	produce	actions
+373	klingen	verb		به نظر رسیدن (از شنیدن)، صدا دادن	produce	actions
+374	aufgeben	verb		دست کشیدن، تسلیم شدن	produce	actions
+375	beenden	verb		تمام کردن	produce	actions
+376	enden	verb		تمام شدن، پایان یافتن	produce	actions
+377	übernehmen	verb		به عهده گرفتن	produce	work
+378	erhalten	verb		دریافت کردن (رسمی)	recognize	actions
+379	erreichen-2	verb		(با تلفن) پیدا کردن، تماس گرفتن با	produce	media
+380	erfüllen	verb		برآوردن، انجام دادن (آرزو، وظیفه)	produce	actions
+381	sich lohnen	verb		ارزش داشتن	produce	actions
+382	reichen	verb		کافی بودن، دادن (دست به دست)	produce	actions
+383	Arbeitgeber	noun	der	کارفرما	produce	work
+384	Arbeitnehmer	noun	der	کارگر، کارمند (حقوق‌بگیر)	produce	work
+385	Beamte	noun	der	کارمند دولت	produce	work
+386	Beamtin	noun	die	کارمند دولت (زن)	produce	work
+387	selbstständig	adj		آزادکار، مستقل	produce	work
+388	Abteilung	noun	die	بخش (اداره یا شرکت)	produce	work
+389	Leiter	noun	der	مدیر، سرپرست	produce	work
+390	Leiterin	noun	die	مدیر (زن)، سرپرست (زن)	produce	work
+391	Direktor	noun	der	مدیر	produce	work
+392	Direktorin	noun	die	مدیر (زن)	produce	work
+393	Unternehmen	noun	das	شرکت، بنگاه اقتصادی	produce	economy
+394	Fabrik	noun	die	کارخانه	produce	economy
+395	Industrie	noun	die	صنعت	produce	economy
+396	Handel	noun	der	تجارت، داد و ستد	produce	economy
+397	Wirtschaft	noun	die	اقتصاد	produce	economy
+398	Produkt	noun	das	محصول، فرآورده	produce	economy
+399	herstellen	verb		تولید کردن، ساختن	produce	economy
+400	produzieren	verb		تولید کردن	produce	economy
+401	Ware	noun	die	کالا، جنس	produce	economy
+402	Qualität	noun	die	کیفیت	produce	economy
+403	Marke	noun	die	برند، مارک	produce	economy
+404	Service	noun	der	خدمات، سرویس	produce	economy
+405	erfolgreich	adj		موفق	produce	work
+406	Karriere	noun	die	پیشرفت شغلی، حرفه	produce	work
+407	kündigen	verb		استعفا دادن، فسخ کردن (قرارداد)	produce	work
+408	Kündigung	noun	die	استعفا، اخراج، فسخ قرارداد	produce	work
+409	entlassen	verb		اخراج کردن، مرخص کردن	produce	work
+410	einstellen	verb		استخدام کردن	produce	work
+411	Vorstellungsgespräch	noun	das	مصاحبه کاری	produce	work
+412	Stellenanzeige	noun	die	آگهی استخدام	produce	work
+413	Anzeige	noun	die	آگهی	produce	media
+414	Teilzeit	noun	die	پاره‌وقت	produce	work
+415	Vollzeit	noun	die	تمام‌وقت	produce	work
+416	Schicht	noun	die	شیفت کاری	produce	work
+417	Überstunde	noun	die	اضافه‌کاری	produce	work
+418	Überstunden machen	phrase		اضافه‌کاری کردن	produce	work
+419	Steuer	noun	die	مالیات	produce	economy
+420	Einkommen	noun	das	درآمد	produce	economy
+421	Streik	noun	der	اعتصاب	produce	work
+422	Konferenz	noun	die	کنفرانس، همایش	produce	work
+423	Sitzung	noun	die	جلسه (رسمی)	produce	work
+424	Termin-2	noun	der	مهلت (تاریخ تعیین‌شده)	recognize	work
+425	Dokument	noun	das	سند، مدرک	produce	work
+426	Ordner	noun	der	پوشه (کاغذ یا کامپیوتر)	produce	work
+427	Antrag	noun	der	درخواست (رسمی)	produce	city
+428	beantragen	verb		درخواست دادن (رسمی)	produce	city
+429	Bescheinigung	noun	die	گواهی (کتبی)	recognize	city
+430	Bestätigung	noun	die	تأییدیه	produce	city
+431	bestätigen	verb		تأیید کردن	produce	city
+432	Gebühr	noun	die	هزینه (خدمات اداری)، کارمزد	produce	economy
+433	Kosten	noun	die	هزینه‌ها	produce	economy
+434	Rabatt	noun	der	تخفیف	produce	shopping
+435	Quittung	noun	die	رسید	produce	shopping
+436	Schulden	noun	die	بدهی	produce	economy
+437	Kredit	noun	der	وام	produce	economy
+438	Münze	noun	die	سکه	produce	economy
+439	Schein	noun	der	اسکناس	produce	economy
+440	Währung	noun	die	واحد پول، ارز	produce	economy
+441	reich	adj		ثروتمند، پولدار	produce	economy
+442	arm	adj		فقیر	produce	economy
+443	Architekt	noun	der	معمار	produce	work
+444	Bäcker	noun	der	نانوا	produce	work
+445	Elektriker	noun	der	برق‌کار	produce	work
+446	Maler	noun	der	نقاش	produce	work
+447	Gärtner	noun	der	باغبان	produce	work
+448	Fotograf	noun	der	عکاس	produce	work
+449	Künstler	noun	der	هنرمند	produce	culture
+450	Künstlerin	noun	die	هنرمند (زن)	produce	culture
+451	Schauspieler	noun	der	بازیگر	produce	culture
+452	Schauspielerin	noun	die	بازیگر (زن)	produce	culture
+453	Musiker	noun	der	نوازنده، موسیقی‌دان	produce	culture
+454	Sportler	noun	der	ورزشکار	produce	leisure
+455	Trainer	noun	der	مربی	produce	leisure
+456	Wissenschaftler	noun	der	دانشمند	produce	science
+457	Professor	noun	der	استاد (دانشگاه)	produce	education
+458	Professorin	noun	die	استاد (زن)	produce	education
+459	Pilot	noun	der	خلبان	produce	transport
+460	Soldat	noun	der	سرباز	produce	society
+461	Richter	noun	der	قاضی	produce	society
+462	Politiker	noun	der	سیاستمدار	produce	society
+463	Präsident	noun	der	رئیس‌جمهور	produce	society
+464	Minister	noun	der	وزیر	produce	society
+465	Bürgermeister	noun	der	شهردار	produce	society
+466	Briefträger	noun	der	نامه‌رسان	produce	work
+467	Erzieher	noun	der	مربی مهدکودک	produce	work
+468	Erzieherin	noun	die	مربی مهدکودک (زن)	produce	work
+469	Apotheker	noun	der	داروساز	produce	work
+470	Tierarzt	noun	der	دامپزشک	produce	work
+471	Dolmetscher	noun	der	مترجم (شفاهی)	produce	work
+472	Übersetzer	noun	der	مترجم (نوشته)	produce	work
+473	Busfahrer	noun	der	راننده اتوبوس	produce	work
+474	Taxifahrer	noun	der	راننده تاکسی	produce	work
+475	Feuerwehrmann	noun	der	آتش‌نشان	produce	work
+476	Programmierer	noun	der	برنامه‌نویس	produce	work
+477	Informatiker	noun	der	متخصص کامپیوتر	produce	work
+478	Kaufmann	noun	der	بازرگان، کارمند بازرگانی	produce	work
+479	Auszubildende	noun	der	کارآموز (در دوره حرفه‌ای)	produce	work
+480	Hausfrau	noun	die	خانه‌دار (زن)	produce	work
+481	Hausmann	noun	der	خانه‌دار (مرد)	produce	work
+482	Fahrerin	noun	die	راننده (زن)	produce	transport
+483	Gesellschaft	noun	die	جامعه	produce	society
+484	Politik	noun	die	سیاست	produce	society
+485	politisch	adj		سیاسی	recognize	society
+486	Regierung	noun	die	دولت (هیئت دولت)	produce	society
+487	Bundesland	noun	das	ایالت (در آلمان و اتریش)	produce	society
+488	Hauptstadt	noun	die	پایتخت	produce	city
+489	Bevölkerung	noun	die	جمعیت، مردم (یک سرزمین)	produce	society
+490	Gesetz	noun	das	قانون	produce	society
+491	Recht	noun	das	حق	produce	society
+492	Pflicht	noun	die	الزام، وظیفه‌ی واجب	produce	society
+493	Freiheit	noun	die	آزادی	produce	society
+494	Frieden	noun	der	صلح، آرامش	produce	society
+495	Sicherheit	noun	die	امنیت، اطمینان	produce	society
+496	Integration	noun	die	ادغام در جامعه، جذب	produce	society
+497	Integrationskurs	noun	der	دوره ادغام (برای مهاجران در آلمان)	produce	education
+498	Aufenthalt	noun	der	اقامت، ماندن	produce	travel
+499	Botschaft	noun	die	سفارت	produce	travel
+500	Personalausweis	noun	der	کارت شناسایی ملی	produce	city
+501	Reisepass	noun	der	گذرنامه	produce	travel
+502	Verbrechen	noun	das	جرم، جنایت	produce	society
+503	Dieb	noun	der	دزد	produce	society
+504	stehlen	verb		دزدیدن	produce	society
+505	Diebstahl	noun	der	دزدی	produce	society
+506	Gericht-2	noun	das	دادگاه	produce	society
+507	Strafe	noun	die	جریمه، مجازات	produce	society
+508	Gefängnis	noun	das	زندان	produce	society
+509	Zeuge	noun	der	شاهد	produce	society
+510	Schuld	noun	die	تقصیر، گناه	produce	society
+511	schuld	adj		مقصر	produce	society
+512	schuldig	adj		مقصر، گناهکار	recognize	society
+513	Polizei rufen	phrase		به پلیس زنگ زدن	produce	society
+514	Krieg	noun	der	جنگ	produce	society
+515	Armee	noun	die	ارتش	recognize	society
+516	Waffe	noun	die	اسلحه	recognize	society
+517	Gewalt	noun	die	خشونت، زور	produce	society
+518	Opfer	noun	das	قربانی	recognize	society
+519	Kontrolle	noun	die	کنترل، بازرسی	produce	society
+520	Hilfe holen	phrase		کمک آوردن، کمک خبر کردن	produce	society
+521	Feuer-2	noun	das	آتش‌سوزی	produce	society
+522	Notruf	noun	der	تماس اضطراری، شماره اضطراری	produce	society
+523	Risiko	noun	das	خطر، ریسک	produce	abstract
+524	Demokratie	noun	die	دموکراسی	recognize	society
+525	Bürgerin	noun	die	شهروند (زن)	produce	society
+526	Ausländerbehörde	noun	die	اداره اتباع خارجی	recognize	city
+527	Behörde	noun	die	اداره دولتی	produce	city
+528	Gehirn	noun	das	مغز	produce	body
+529	Knochen	noun	der	استخوان	produce	body
+530	Muskel	noun	der	عضله، ماهیچه	produce	body
+531	Lunge	noun	die	ریه	produce	body
+532	Zunge	noun	die	زبان (عضو بدن)	produce	body
+533	Lippe	noun	die	لب	produce	body
+534	Stirn	noun	die	پیشانی	produce	body
+535	Daumen	noun	der	انگشت شست	produce	body
+536	Zeh	noun	der	انگشت پا	produce	body
+537	Atem	noun	der	نفس	produce	body
+538	atmen	verb		نفس کشیدن	produce	body
+539	Stimme	noun	die	صدا (صدای آدم)	produce	body
+540	Wunde	noun	die	زخم	produce	health
+541	Verletzung	noun	die	آسیب، جراحت	produce	health
+542	bluten	verb		خون آمدن، خونریزی کردن	produce	health
+543	Operation	noun	die	عمل جراحی	produce	health
+544	operieren	verb		عمل کردن (جراحی)	produce	health
+545	Spritze	noun	die	آمپول، سرنگ	produce	health
+546	impfen	verb		واکسن زدن	produce	health
+547	Impfung	noun	die	واکسیناسیون	produce	health
+548	Virus	noun	das	ویروس	produce	health
+549	Behandlung	noun	die	درمان	produce	health
+550	behandeln	verb		درمان کردن، رفتار کردن با	produce	health
+551	Patient	noun	der	بیمار	produce	health
+552	Patientin	noun	die	بیمار (زن)	produce	health
+553	Klinik	noun	die	درمانگاه، بیمارستان	produce	health
+554	Notaufnahme	noun	die	اورژانس (بیمارستان)	produce	health
+555	Notarzt	noun	der	پزشک اورژانس	produce	health
+556	Medizin	noun	die	پزشکی، دارو	produce	health
+557	Salbe	noun	die	پماد	produce	health
+558	Tropfen	noun	der	قطره	produce	health
+559	schwindlig	adj		سرگیجه‌دار	produce	health
+560	übel	adj		بد، حالت تهوع‌دار	produce	health
+561	Kopfschmerzen	noun	die	سردرد	produce	health
+562	sich erkälten	verb		سرما خوردن	produce	health
+563	ungesund	adj		ناسالم، مضر	produce	health
+564	Ernährung	noun	die	تغذیه	produce	health
+565	sich ernähren	verb		تغذیه کردن، غذا خوردن	produce	health
+566	Diät	noun	die	رژیم غذایی	produce	health
+567	eine Diät machen	phrase		رژیم گرفتن	produce	health
+568	Gewicht	noun	das	وزن	produce	health
+569	rauchen	verb		سیگار کشیدن	produce	health
+570	Nichtraucher	noun	der	غیرسیگاری	produce	health
+571	Alkohol	noun	der	الکل، نوشیدنی الکلی	produce	health
+572	erschöpft	adj		خسته و کوفته، از پا افتاده	produce	health
+573	sich kämmen	verb		شانه کردن (مو)	produce	body
+574	Kamm	noun	der	شانه (مو)	produce	body
+575	sich rasieren	verb		اصلاح کردن، تراشیدن	produce	body
+576	sich schminken	verb		آرایش کردن	produce	body
+577	Creme	noun	die	کرم (پوست)	produce	body
+578	Shampoo	noun	das	شامپو	produce	body
+579	Pflege	noun	die	مراقبت، پرستاری	produce	health
+580	Altenheim	noun	das	خانه سالمندان	produce	health
+581	verschwinden	verb		ناپدید شدن، غیب شدن	produce	actions
+582	nennen	verb		نامیدن، اسم بردن	produce	actions
+583	folgen	verb		دنبال کردن، پشتِ سرِ کسی رفتن	produce	actions
+584	verfolgen	verb		تعقیب کردن	recognize	actions
+585	kämpfen	verb		مبارزه کردن، جنگیدن	produce	actions
+586	Kampf	noun	der	مبارزه، نبرد	produce	abstract
+587	leiden	verb		رنج بردن	produce	feelings
+588	verlangen	verb		خواستن، مطالبه کردن	produce	actions
+589	bieten	verb		فراهم کردن، داشتن (برای ارائه)	produce	actions
+590	handeln	verb		عمل کردن، اقدام کردن	produce	actions
+591	schweigen	verb		ساکت ماندن، حرف نزدن	produce	people
+592	verhindern	verb		جلوگیری کردن از	produce	actions
+593	zwingen	verb		مجبور کردن	produce	actions
+594	ertragen	verb		تحمل کردن	produce	feelings
+595	Erlaubnis	noun	die	اجازه	produce	society
+596	Verbot	noun	das	ممنوعیت	produce	society
+597	stammen	verb		اهلِ … بودن، از … آمدن	produce	people
+598	dienen	verb		به کار آمدن، خدمت کردن	recognize	actions
+599	Dienst	noun	der	خدمت، کشیک	produce	work
+600	verteidigen	verb		دفاع کردن	produce	actions
+601	befreien	verb		آزاد کردن، رها کردن	recognize	actions
+602	fliehen	verb		فرار کردن	produce	actions
+603	Flucht	noun	die	فرار	recognize	abstract
+604	begegnen	verb		برخوردن به، اتفاقی دیدنِ کسی	produce	people
+605	loswerden	verb		خلاص شدن از	produce	actions
+606	übergeben	verb		تحویل دادن	recognize	actions
+607	aufnehmen	verb		ضبط کردن (صدا یا فیلم)	produce	media
+608	Aufnahme	noun	die	ضبط، فیلم یا صدای ضبط‌شده	produce	media
+609	zugeben	verb		اعتراف کردن، قبول کردن (اشتباه)	produce	people
+610	verursachen	verb		باعث شدن	produce	actions
+611	heilen	verb		درمان کردن، خوب شدن (زخم)	produce	health
+612	sich irren	verb		اشتباه کردن (در فکر یا حدس)	produce	actions
+613	entfernen	verb		برداشتن، پاک کردن (چیزی از جایی)	produce	actions
+614	schreien	verb		فریاد زدن، داد زدن	produce	people
+615	Schrei	noun	der	فریاد، جیغ	produce	people
+616	wetten	verb		شرط بستن	produce	leisure
+617	schwören	verb		قسم خوردن	recognize	people
+618	vergeben	verb		بخشیدن	recognize	people
+619	riskieren	verb		به خطر انداختن، ریسک کردن	produce	actions
+620	klären	verb		روشن کردن (موضوع)، حل کردن	produce	people
+621	überprüfen	verb		بررسی کردن، وارسی کردن	produce	actions
+622	betreffen	verb		مربوط بودن به	produce	abstract
+623	überleben	verb		زنده ماندن	produce	actions
+624	jagen	verb		شکار کردن، دنبال کردن	recognize	nature
+625	anhalten	verb		ایستادن، نگه داشتن (ماشین)	produce	transport
+626	umgehen	verb		رفتار کردن (با)، از عهده‌ی کاری برآمدن	produce	people
+627	existieren	verb		وجود داشتن	produce	abstract
+628	betrügen	verb		فریب دادن، کلاه گذاشتن سرِ کسی	recognize	people
+629	verraten	verb		لو دادن (راز)	produce	people
+630	besorgen	verb		تهیه کردن، خریدن (چیزی که لازم است)	produce	shopping
+631	abschicken	verb		فرستادن، پست کردن (نامه، فرم، بسته)	produce	media
+632	aufschreiben	verb		یادداشت کردن، نوشتن	produce	actions
+633	aufbewahren	verb		نگه داشتن (در جای امن)، نگه‌داری کردن	produce	home
+634	sorgen	verb		فراهم کردن، مراقب بودن (برای)	produce	actions
+635	sich sorgen	verb		نگران بودن	produce	feelings
+636	sich erkundigen	verb		پرس‌وجو کردن	produce	people
+637	Unterhaltung	noun	die	گفتگو، گپ	produce	people
+638	sich verlassen	verb		تکیه کردن (به)، اطمینان داشتن (به)	produce	feelings
+639	sich wundern	verb		تعجب کردن	produce	feelings
+640	sich hinlegen	verb		دراز کشیدن (رفتن و دراز کشیدن)	produce	home
+641	sich verspäten	verb		دیر کردن، دیر رسیدن	produce	time
+642	verschlafen	verb		خواب ماندن	produce	time
+643	sich verlaufen	verb		گم شدن، راه را گم کردن (پیاده)	produce	travel
+644	sich befinden	verb		واقع بودن، بودن (در جایی)	recognize	space
+645	sich anstrengen	verb		تلاش کردن، به خود زحمت دادن	produce	actions
+646	unterbrechen	verb		حرفِ کسی را قطع کردن، قطع کردن	produce	people
+647	verschieben	verb		عقب انداختن (وقت)	produce	time
+648	erschrecken	verb		ترسیدن (ناگهانی)، جا خوردن	produce	feelings
+649	treiben	verb		راندن، به حرکت درآوردن	recognize	actions
+650	Vermieterin	noun	die	صاحب‌خانه (زن)	produce	home
+651	Mieterin	noun	die	مستأجر (زن)	produce	home
+652	Mietvertrag	noun	der	قرارداد اجاره	produce	home
+653	Kaution	noun	die	ودیعه، پول پیش	produce	home
+654	Wohngemeinschaft	noun	die	خانه‌ی مشترک (چند هم‌خانه)	produce	home
+655	Mitbewohner	noun	der	هم‌خانه	produce	home
+656	Mitbewohnerin	noun	die	هم‌خانه (زن)	produce	home
+657	Nachbarschaft	noun	die	همسایگی، محله	produce	home
+658	Zaun	noun	der	نرده، حصار	produce	home
+659	Steckdose	noun	die	پریز برق	produce	home
+660	Stecker	noun	der	دوشاخه	produce	home
+661	heizen	verb		گرم کردن (با بخاری یا شوفاژ)	produce	home
+662	Wasserhahn	noun	der	شیر آب	produce	home
+663	Waschbecken	noun	das	روشویی	produce	home
+664	Vorhang	noun	der	پرده	produce	home
+665	Schublade	noun	die	کشو	produce	home
+666	einrichten	verb		چیدن (اثاث خانه)، مبله کردن	produce	home
+667	renovieren	verb		نوسازی کردن، تعمیر اساسی کردن	produce	home
+668	Werkzeug	noun	das	ابزار	produce	home
+669	Hammer	noun	der	چکش	produce	home
+670	Nagel	noun	der	میخ	produce	home
+671	Schraube	noun	die	پیچ	produce	home
+672	Abfall	noun	der	زباله، پسماند	produce	home
+673	Mülltrennung	noun	die	جداسازی زباله	produce	home
+674	Staub	noun	der	گرد و خاک	produce	home
+675	wischen	verb		دستمال کشیدن، تمیز کردن (با دستمال)	produce	home
+676	Fleck	noun	der	لک	produce	home
+677	Blick	noun	der	نگاه، منظره	produce	abstract
+678	Hochhaus	noun	das	ساختمان بلند، برج مسکونی	produce	home
+679	Grundstück	noun	das	زمین (قطعه‌ی ملک)	recognize	home
+680	Eigentümer	noun	der	مالک	recognize	home
+681	Zutat	noun	die	مواد (غذا)، ماده‌ی لازم	produce	food
+682	Geschmack	noun	der	مزه، سلیقه	produce	food
+683	würzig	adj		پرادویه، خوش‌طعم	produce	food
+684	bitter	adj		تلخ	produce	food
+685	roh	adj		خام	produce	food
+686	Gewürz	noun	das	ادویه	produce	food
+687	Essig	noun	der	سرکه	produce	food
+688	Teig	noun	der	خمیر	produce	food
+689	Backofen	noun	der	فر	produce	food
+690	Besteck	noun	das	قاشق و چنگال	produce	food
+691	Linse	noun	die	عدس	produce	food
+692	Kürbis	noun	der	کدو حلوایی	produce	food
+693	Mandel	noun	die	بادام	produce	food
+694	Pistazie	noun	die	پسته	produce	food
+695	Dattel	noun	die	خرما	produce	food
+696	Granatapfel	noun	der	انار	produce	food
+697	Pfirsich	noun	der	هلو	produce	food
+698	Melone	noun	die	خربزه، طالبی	produce	food
+699	Wassermelone	noun	die	هندوانه	produce	food
+700	Quark	noun	der	پنیر نرم تازه (کوارک)	produce	food
+701	Lachs	noun	der	ماهی آزاد	produce	food
+702	Vegetarier	noun	der	گیاه‌خوار	produce	food
+703	Kalorie	noun	die	کالری	produce	food
+704	Vitamin	noun	das	ویتامین	produce	food
+705	liefern	verb		تحویل دادن (به در خانه)، رساندن	produce	shopping
+706	Lieferung	noun	die	تحویل (سفارش)، ارسال	produce	shopping
+707	Sonderangebot	noun	das	حراج، پیشنهاد ویژه	produce	shopping
+708	reduziert	adj		تخفیف‌خورده، ارزان‌شده	produce	shopping
+709	preiswert	adj		ارزان (به‌صرفه)	produce	shopping
+710	Garantie	noun	die	ضمانت‌نامه، گارانتی	produce	shopping
+711	reklamieren	verb		شکایت کردن (از جنسِ معیوب)	recognize	shopping
+712	Versand	noun	der	ارسال (بسته)	recognize	shopping
+713	Überweisung	noun	die	حواله‌ی بانکی، انتقال پول	produce	shopping
+714	modisch	adj		مُد روز، شیک	produce	clothes
+715	Stoff	noun	der	پارچه	produce	clothes
+716	Wolle	noun	die	پشم	produce	clothes
+717	Baumwolle	noun	die	پنبه	produce	clothes
+718	Leder	noun	das	چرم	produce	clothes
+719	Gold	noun	das	طلا	produce	shopping
+720	Silber	noun	das	نقره	produce	shopping
+721	Schmuck	noun	der	زیورآلات، جواهر	produce	clothes
+722	Gürtel	noun	der	کمربند	produce	clothes
+723	Unterwäsche	noun	die	لباس زیر	produce	clothes
+724	Schlafanzug	noun	der	لباس خواب	produce	clothes
+725	Umkleidekabine	noun	die	اتاق پرو	produce	clothes
+726	Reservierung	noun	die	رزرو	produce	travel
+727	Buchung	noun	die	رزرو (بلیت یا سفر)، ثبت	produce	travel
+728	stornieren	verb		لغو کردن (رزرو)	recognize	travel
+729	Besichtigung	noun	die	بازدید	produce	travel
+730	Touristin	noun	die	گردشگر (زن)	produce	travel
+731	Reiseführer	noun	der	کتاب راهنمای سفر، راهنمای تور	produce	travel
+732	Zoll	noun	der	گمرک	produce	travel
+733	ausländisch	adj		خارجی	produce	travel
+734	Abflug	noun	der	پرواز (حرکتِ هواپیما)	produce	travel
+735	losfahren	verb		راه افتادن (با ماشین، قطار …)	produce	transport
+736	Fahrschule	noun	die	آموزشگاه رانندگی	produce	transport
+737	Geschwindigkeit	noun	die	سرعت	produce	transport
+738	Panne	noun	die	خرابی (ماشین در راه)	produce	transport
+739	Reifen	noun	der	لاستیک (چرخ)	produce	transport
+740	Motor	noun	der	موتورِ ماشین یا دستگاه	produce	transport
+741	bremsen	verb		ترمز کردن	produce	transport
+742	Bremse	noun	die	ترمز	produce	transport
+743	überholen	verb		سبقت گرفتن	produce	transport
+744	Fußgänger	noun	der	عابر پیاده	produce	transport
+745	Radfahrer	noun	der	دوچرخه‌سوار	produce	transport
+746	Helm	noun	der	کلاه ایمنی	produce	transport
+747	Strecke	noun	die	مسیر، مسافت	produce	travel
+748	Entfernung	noun	die	فاصله	produce	space
+749	Fähre	noun	die	کشتی مسافربری کوتاه، فِری	produce	transport
+750	Abenteuer	noun	das	ماجراجویی، ماجرا	produce	travel
+751	Heimweh	noun	das	دلتنگی برای وطن	produce	feelings
+752	Umgebung	noun	die	اطراف، محیطِ اطراف	produce	space
+753	Wüste	noun	die	بیابان، کویر	produce	nature
+754	Hügel	noun	der	تپه	produce	nature
+755	Tal	noun	das	دره	produce	nature
+756	Gipfel	noun	der	قله	produce	nature
+757	Küste	noun	die	ساحل (کنار دریا)	produce	nature
+758	Ufer	noun	das	کناره‌ی رود یا دریاچه	produce	nature
+759	Welle	noun	die	موج	produce	nature
+760	Quelle	noun	die	چشمه، منبع	produce	nature
+761	Bach	noun	der	جوی، نهر	produce	nature
+762	Sand	noun	der	شن، ماسه	produce	nature
+763	Ast	noun	der	شاخه‌ی درخت	produce	nature
+764	Wurzel	noun	die	ریشه	produce	nature
+765	Rose	noun	die	گل سرخ، رز	produce	nature
+766	Insekt	noun	das	حشره	produce	animals
+767	Biene	noun	die	زنبور عسل	produce	animals
+768	Fliege	noun	die	مگس	produce	animals
+769	Mücke	noun	die	پشه	produce	animals
+770	Schmetterling	noun	der	پروانه	produce	animals
+771	Spinne	noun	die	عنکبوت	produce	animals
+772	Schlange	noun	die	مار	produce	animals
+773	Schlange-2	noun	die	صف	produce	city
+774	Ziege	noun	die	بز	produce	animals
+775	Esel	noun	der	الاغ	produce	animals
+776	Kamel	noun	das	شتر	produce	animals
+777	Löwe	noun	der	شیر (جانور)	produce	animals
+778	Tiger	noun	der	ببر	produce	animals
+779	Bär	noun	der	خرس	produce	animals
+780	Wolf	noun	der	گرگ	produce	animals
+781	Fuchs	noun	der	روباه	produce	animals
+782	Affe	noun	der	میمون	produce	animals
+783	Elefant	noun	der	فیل	produce	animals
+784	Ente	noun	die	اردک	produce	animals
+785	Bauernhof	noun	der	مزرعه و دامداری (خانه‌ی کشاورز)	produce	nature
+786	Landwirtschaft	noun	die	کشاورزی	produce	work
+787	Ernte	noun	die	برداشت محصول	produce	nature
+788	Wettervorhersage	noun	die	پیش‌بینی هوا	produce	weather
+789	Blitz	noun	der	آذرخش، برق آسمان	produce	weather
+790	Donner	noun	der	رعد، تندر	produce	weather
+791	Hitze	noun	die	گرما (زیاد)	produce	weather
+792	Kälte	noun	die	سرما	produce	weather
+793	feucht	adj		مرطوب، نم‌دار	produce	weather
+794	Regenschirm	noun	der	چتر	produce	weather
+795	Klimaanlage	noun	die	کولر، دستگاه تهویه	produce	home
+796	Klimawandel	noun	der	تغییر اقلیم	produce	nature
+797	Umweltschutz	noun	der	حفاظت از محیط زیست	produce	nature
+798	Energie	noun	die	انرژی	produce	nature
+799	Abgas	noun	das	دود اگزوز	produce	nature
+800	Verschmutzung	noun	die	آلودگی	produce	nature
+801	recyceln	verb		بازیافت کردن	produce	nature
+802	verbrauchen	verb		مصرف کردن	produce	nature
+803	Erdbeben	noun	das	زلزله	produce	nature
+804	Katastrophe	noun	die	فاجعه	produce	abstract
+805	Planet	noun	der	سیاره	produce	nature
+806	Hochschule	noun	die	دانشگاه، آموزش عالی	produce	education
+807	Studium	noun	das	تحصیل دانشگاهی، دوره دانشگاه	produce	education
+808	Semester	noun	das	ترم (دانشگاه)	produce	education
+809	Wohnheim	noun	das	خوابگاه	produce	education
+810	Vorlesung	noun	die	کلاس درس دانشگاه (سخنرانی استاد)	produce	education
+811	Seminar	noun	das	سمینار، کلاس بحث	produce	education
+812	Abschluss	noun	der	مدرک (پایان دوره)	produce	education
+813	Abitur	noun	das	دیپلم (پایان دبیرستان، برای ورود به دانشگاه)	produce	education
+814	durchfallen	verb		رد شدن (در امتحان)	produce	education
+815	Klausur	noun	die	امتحان کتبی	produce	education
+816	Aufsatz	noun	der	انشا، مقاله‌ی کوتاه	produce	education
+817	Referat	noun	das	کنفرانس کلاسی (ارائه)	produce	education
+818	Vortrag	noun	der	سخنرانی	produce	education
+819	Wissenschaft	noun	die	علم	produce	education
+820	wissenschaftlich	adj		علمی	produce	education
+821	Forschung	noun	die	پژوهش، تحقیق	produce	education
+822	forschen	verb		پژوهش کردن	produce	education
+823	Experiment	noun	das	آزمایش (علمی)	produce	education
+824	Theorie	noun	die	نظریه	produce	education
+825	Methode	noun	die	روش	produce	abstract
+826	Kenntnis	noun	die	آگاهی، دانسته (بیشتر جمع)	produce	education
+827	Fähigkeit	noun	die	توانایی	produce	abstract
+828	Bildung	noun	die	آموزش و پرورش، تحصیلات	produce	education
+829	Physik	noun	die	فیزیک	produce	education
+830	Chemie	noun	die	شیمی	produce	education
+831	Biologie	noun	die	زیست‌شناسی	produce	education
+832	Erdkunde	noun	die	جغرافیا	produce	education
+833	Wortschatz	noun	der	واژگان، دایره‌ی لغت	produce	education
+834	Vokabel	noun	die	لغت (برای یاد گرفتن)	produce	education
+835	Fremdsprache	noun	die	زبان خارجی	produce	education
+836	fließend	adj		روان (حرف زدن یک زبان)	produce	education
+837	Muttersprache	noun	die	زبان مادری	produce	education
+838	Dialekt	noun	der	گویش، لهجه‌ی محلی	produce	education
+839	auswendig	adv		از حفظ	produce	education
+840	auswendig lernen	phrase		حفظ کردن، از بر کردن	produce	education
+841	Stipendium	noun	das	بورس تحصیلی	produce	education
+842	Fortschritt	noun	der	پیشرفت	produce	abstract
+843	Fortschritte machen	phrase		پیشرفت کردن	produce	education
+844	Medien	noun	die	رسانه‌ها	produce	media
+845	Journalistin	noun	die	خبرنگار (زن)	produce	media
+846	Interview	noun	das	مصاحبه	produce	media
+847	Presse	noun	die	مطبوعات	produce	media
+848	Tastatur	noun	die	صفحه‌کلید	produce	media
+849	Maus-2	noun	die	ماوس (کامپیوتر)	produce	media
+850	löschen	verb		پاک کردن (فایل یا پیام)	produce	media
+851	installieren	verb		نصب کردن	produce	media
+852	Software	noun	die	نرم‌افزار	produce	media
+853	Netz	noun	das	شبکه، اینترنت	produce	media
+854	Link	noun	der	لینک، پیوند	produce	media
+855	chatten	verb		چت کردن	produce	media
+856	aufladen	verb		شارژ کردن	produce	media
+857	Ladegerät	noun	das	شارژر	produce	media
+858	Gerät	noun	das	دستگاه، وسیله	produce	media
+859	Technik	noun	die	فناوری، فن	produce	media
+860	technisch	adj		فنی	produce	media
+861	digital	adj		دیجیتال	produce	media
+862	kulturell	adj		فرهنگی	produce	culture
+863	Tradition	noun	die	رسم، آیین	produce	culture
+864	traditionell	adj		سنتی	produce	culture
+865	Ostern	noun	das	عید پاک	produce	time
+866	Oper	noun	die	اپرا	produce	culture
+867	Bühne	noun	die	صحنه (تئاتر)	produce	culture
+868	Publikum	noun	das	تماشاگران، حاضران	produce	culture
+869	stattfinden	verb		برگزار شدن	produce	leisure
+870	Zuschauer	noun	der	تماشاچی	produce	culture
+871	Roman	noun	der	رمان	produce	culture
+872	Gedicht	noun	das	شعر	produce	culture
+873	Schriftsteller	noun	der	نویسنده	produce	culture
+874	Schriftstellerin	noun	die	نویسنده (زن)	produce	culture
+875	Autor	noun	der	نویسنده (یک کتاب یا متن)، مؤلف	produce	culture
+876	Literatur	noun	die	ادبیات	produce	culture
+877	Märchen	noun	das	قصه‌ی پریان، افسانه	produce	culture
+878	Figur	noun	die	شخصیت (داستان)، اندام	produce	culture
+879	Zeichnung	noun	die	نقاشی (با مداد)، طرح	produce	culture
+880	Serie	noun	die	سریال	produce	media
+881	Sieg	noun	der	پیروزی	produce	leisure
+882	Niederlage	noun	die	شکست	produce	leisure
+883	Wettbewerb	noun	der	مسابقه، رقابت	produce	leisure
+884	Stadion	noun	das	ورزشگاه	produce	leisure
+885	Kneipe	noun	die	کافه‌بار، میخانه	produce	leisure
+886	Mitgliedschaft	noun	die	عضویت	produce	leisure
+887	zuverlässig	adj		قابل اعتماد	produce	character
+888	schüchtern	adj		خجالتی	produce	character
+889	frech	adj		پررو، گستاخ	produce	character
+890	unfreundlich	adj		بداخلاق، نامهربان	produce	character
+891	witzig	adj		بامزه، شوخ	produce	character
+892	intelligent	adj		باهوش	produce	character
+893	vernünftig	adj		معقول، عاقلانه	produce	character
+894	verrückt	adj		دیوانه، دیوانه‌وار	produce	character
+895	selbstbewusst	adj		با اعتماد به نفس	produce	character
+896	hilfsbereit	adj		آماده‌ی کمک	produce	character
+897	großzügig	adj		دست‌ودل‌باز، سخاوتمند	produce	character
+898	egoistisch	adj		خودخواه	produce	character
+899	gemein	adj		بدجنس	produce	character
+900	ordentlich	adj		مرتب، منظم	produce	character
+901	locker	adj		راحت، خودمانی (آدم)	produce	character
+902	lebendig	adj		زنده، سرزنده	produce	qualities
+903	blind	adj		نابینا، کور	produce	health
+904	mächtig	adj		قدرتمند	recognize	qualities
+905	ähnlich	adj		شبیه، مشابه	produce	qualities
+906	unterschiedlich	adj		متفاوت، گوناگون	produce	qualities
+907	seltsam	adj		عجیب، غیرعادی	produce	qualities
+908	merkwürdig	adj		عجیب	recognize	qualities
+909	üblich	adj		معمول، مرسوم	produce	qualities
+910	ungewöhnlich	adj		غیرعادی	produce	qualities
+911	notwendig	adj		لازم، ضروری	produce	qualities
+912	deutlich	adj		واضح، روشن	produce	qualities
+913	persönlich	adj		شخصی، حضوری	produce	qualities
+914	öffentlich	adj		عمومی	produce	qualities
+915	offiziell	adj		رسمی	produce	qualities
+916	allgemein	adj		کلی، همگانی	produce	qualities
+917	speziell	adj		ویژه، خاص	produce	qualities
+918	besondere	adj		خاص، ویژه	produce	qualities
+919	nützlich	adj		مفید	produce	qualities
+920	sinnvoll	adj		معنادار، بجا	produce	qualities
+921	aktuell	adj		روز، به‌روز	produce	qualities
+922	altmodisch	adj		قدیمی (از مد افتاده)	produce	qualities
+923	ehemalig	adj		سابق	produce	qualities
+924	wöchentlich	adj		هفتگی	produce	time
+925	monatlich	adj		ماهانه	produce	time
+926	jährlich	adj		سالانه	produce	time
+927	regelmäßig	adj		به‌طور منظم (هر بار سر وقتش)	produce	time
+928	häufig	adj		مکرر، اغلب	produce	time
+929	schmal	adj		باریک	produce	space
+930	flach	adj		کم‌عمق، تخت	produce	space
+931	glatt	adj		صاف، لیز	produce	qualities
+932	spitz	adj		نوک‌تیز	produce	qualities
+933	fest	adj		محکم	produce	qualities
+934	fair	adj		منصفانه	produce	qualities
+935	gerecht	adj		عادلانه	produce	qualities
+936	ungerecht	adj		ناعادلانه	produce	qualities
+937	einzeln	adj		تک، جداگانه	produce	qualities
+938	bereit	adj		آماده	produce	qualities
+939	wertvoll	adj		باارزش	produce	qualities
+940	umsonst	adv		مجانی، بیهوده	produce	shopping
+941	unbequem	adj		ناراحت (جا یا لباس)	produce	qualities
+942	angenehm	adj		خوشایند	produce	qualities
+943	unangenehm	adj		ناخوشایند	produce	qualities
+944	ärgerlich	adj		آزاردهنده، اعصاب‌خردکن	produce	feelings
+945	herrlich	adj		عالی، دل‌انگیز	produce	qualities
+946	fantastisch	adj		فوق‌العاده	produce	qualities
+947	ideal	adj		ایده‌آل	produce	qualities
+948	ausgezeichnet	adj		عالی، ممتاز	produce	qualities
+949	positiv	adj		مثبت	produce	qualities
+950	negativ	adj		منفی	produce	qualities
+951	eilig	adj		فوری، عجله‌ای	produce	time
+952	dringend	adj		فوری، ضروری (زمانی)	produce	time
+953	geheim	adj		مخفی، سرّی	produce	qualities
+954	komplett	adj		کامل، تمام	produce	qualities
+955	vollständig	adj		کامل (بی کم‌وکاست)	recognize	qualities
+956	eindeutig	adj		روشن، بی‌تردید	produce	qualities
+957	offensichtlich	adj		آشکار، معلوم	produce	qualities
+958	wunderschön	adj		بسیار زیبا	produce	qualities
+959	unglaublich	adj		باورنکردنی	produce	qualities
+960	Möglichkeit	noun	die	امکان، فرصت	produce	abstract
+961	Ursache	noun	die	علت	produce	abstract
+962	Folge	noun	die	پیامد، نتیجه (بد)	produce	abstract
+963	Zweck	noun	der	هدف، منظور (کاربرد)	produce	abstract
+964	Sinn	noun	der	معنا، فایده	produce	abstract
+965	Zustand	noun	der	وضعیت، حالت	produce	abstract
+966	Lage	noun	die	موقعیت، وضع	produce	abstract
+967	Umstand	noun	der	شرایط، اوضاع (بیشتر جمع)	recognize	abstract
+968	Bedingung	noun	die	شرط	produce	abstract
+969	Voraussetzung	noun	die	پیش‌شرط	recognize	abstract
+970	Vorteil	noun	der	مزیت	produce	abstract
+971	Nachteil	noun	der	عیب، ضرر	produce	abstract
+972	Gelegenheit	noun	die	فرصت، موقعیت مناسب	produce	abstract
+973	Zufall	noun	der	تصادف، اتفاق (شانسی)	produce	abstract
+974	Absicht	noun	die	قصد، نیت	produce	abstract
+975	Vergangenheit	noun	die	گذشته	produce	time
+976	Gegenwart	noun	die	زمان حال	produce	time
+977	Zeitpunkt	noun	der	زمان (نقطه‌ی زمانی)	produce	time
+978	Beginn	noun	der	آغاز	produce	time
+979	Weile	noun	die	مدتی	produce	time
+980	Anzahl	noun	die	تعداد	produce	numbers
+981	Durchschnitt	noun	der	میانگین	produce	numbers
+982	Mehrheit	noun	die	اکثریت	produce	society
+983	Inhalt	noun	der	محتوا	produce	abstract
+984	Form	noun	die	شکل، فرم	produce	abstract
+985	Weise	noun	die	روش، شیوه	produce	abstract
+986	Ausnahme	noun	die	استثنا	produce	abstract
+987	Begriff	noun	der	مفهوم، اصطلاح	produce	abstract
+988	Hinweis	noun	der	نکته، راهنمایی، اشاره	produce	abstract
+989	Angabe	noun	die	اطلاعات (داده‌شده)، مشخصات	produce	abstract
+990	Daten	noun	die	داده‌ها، اطلاعات	produce	abstract
+991	Bedürfnis	noun	das	نیاز	produce	abstract
+992	Stimmung	noun	die	حال و هوا	produce	feelings
+993	System	noun	das	سیستم، نظام	produce	abstract
+994	Prozess	noun	der	روند، فرایند	produce	abstract
+995	Schritt	noun	der	قدم، گام	produce	abstract
+996	Stufe	noun	die	پله، مرحله	produce	abstract
+997	Niveau	noun	das	سطح	produce	abstract
+998	Wert	noun	der	ارزش	produce	abstract
+999	wert	adj		می‌ارزد، ارزشش را دارد	produce	abstract
+1000	Kraft	noun	die	نیرو، قدرت (بدنی)	produce	abstract
+1001	Macht	noun	die	قدرت (نفوذ)	produce	society
+1002	Druck	noun	der	فشار	produce	abstract
+1003	Verantwortung	noun	die	مسئولیت	produce	abstract
+1004	verantwortlich	adj		مسئول	produce	abstract
+1005	Austausch	noun	der	تبادل	produce	abstract
+1006	Zusammenarbeit	noun	die	همکاری	produce	work
+1007	Teilnahme	noun	die	شرکت (در کاری)	produce	abstract
+1008	Konflikt	noun	der	درگیری، اختلاف	produce	society
+1009	Krise	noun	die	بحران	produce	society
+1010	Schwierigkeit	noun	die	سختی، دشواری	produce	abstract
+1011	Zeichen	noun	das	نشانه، علامت	produce	abstract
+1012	Spur	noun	die	ردپا، اثر	produce	abstract
+1013	Rolle	noun	die	نقش	produce	abstract
+1014	Eindruck	noun	der	برداشت، تأثیر	produce	abstract
+1015	Aufmerksamkeit	noun	die	توجه	produce	abstract
+1016	Tatsache	noun	die	حقیقت، امر واقع	produce	abstract
+1017	Gegenteil	noun	das	ضد، برعکس (یک چیز)	produce	abstract
+1018	Schluss	noun	der	پایان، آخر	produce	time
+1019	Talent	noun	das	استعداد	produce	abstract
+1020	Held	noun	der	قهرمان (داستان)	produce	culture
+1021	Wunder	noun	das	معجزه، شگفتی	produce	abstract
+1022	Schicksal	noun	das	سرنوشت	recognize	abstract
+1023	Volk	noun	das	مردم (یک کشور)، ملت	produce	society
+1024	Gott	noun	der	خدا	produce	abstract
+1025	Neuigkeit	noun	die	خبر تازه	produce	media
+1026	Unsinn	noun	der	حرف بی‌معنی، چرند	produce	people
+1027	Scherz	noun	der	شوخی	produce	people
+1028	Maschine	noun	die	ماشین (دستگاه)	produce	work
+1029	Loch	noun	das	سوراخ	produce	qualities
+1030	Haufen	noun	der	کپه، تل	produce	numbers
+1031	Kiste	noun	die	جعبه‌ی بزرگ	produce	home
+1032	Holz	noun	das	چوب	produce	nature
+1033	Gas	noun	das	گاز	produce	home
+1034	Mittel	noun	das	وسیله، دارو	produce	abstract
+1035	Detail	noun	das	جزئیات	produce	abstract
+1036	Gebiet	noun	das	منطقه، حوزه	produce	abstract
+1037	stattdessen	adv		به‌جای آن	produce	function
+1038	erstens	adv		اولاً، اول اینکه	produce	numbers
+1039	zweitens	adv		دوم اینکه، ثانیاً	produce	numbers
+1040	zweimal	adv		دو بار	produce	numbers
+1041	nirgendwo	adv		هیچ‌جا	produce	space
+1042	nebenan	adv		همسایه‌ی بغلی، در اتاق یا خانه‌ی کناری	produce	space
+1043	dahin	adv		به آنجا	produce	space
+1044	fort	adv		رفته، دور (از اینجا)	recognize	space
+1045	voraus	adv		از پیش، جلوتر	produce	time
+1046	ungern	adv		با بی‌میلی	produce	feelings
+1047	ewig	adj		همیشگی، ابدی، خیلی طولانی	produce	time
+1048	naja	interj		خب، ای (بفهمی نفهمی)	produce	people
+1049	Verzeihung	noun	die	ببخشید، عذر می‌خواهم	produce	people
+1050	Achtung	interj		توجه! مواظب باش!	produce	people
+1051	Stopp	interj		ایست! بس کن!	produce	people
+1052	irgendwelche	det		چند تا (هر چه باشد)، هر نوع	produce	function
+1053	gelten	verb		معتبر بودن، به حساب آمدن	produce	abstract
+1054	Situation	noun	die	موقعیت، وضعیت	produce	abstract
+1055	Fall	noun	der	مورد، پرونده	produce	abstract
+1056	Interesse	noun	das	علاقه	produce	feelings
+1057	Gebäude	noun	das	ساختمان	produce	city
+1058	Artikel	noun	der	مقاله، حرف تعریف (der, die, das)	produce	media
+1059	Lektion	noun	die	درس (بخش کتاب)	produce	education
+1060	prüfen	verb		بررسی کردن، امتحان کردن (چیزی)	produce	actions
+1061	reagieren	verb		واکنش نشان دادن	produce	actions
+1062	Reaktion	noun	die	واکنش	produce	abstract
+1063	großartig	adj		عالی، باشکوه	produce	qualities
+1064	lächerlich	adj		مسخره، خنده‌دار (به‌طور بد)	produce	qualities
+1065	schlau	adj		زرنگ، باهوش	produce	character
+1066	brav	adj		حرف‌گوش‌کن، مؤدب (بچه)	produce	character
+1067	unschuldig	adj		بی‌گناه	produce	society
+1068	Gerechtigkeit	noun	die	عدالت	produce	society
+1069	Lügner	noun	der	دروغگو	produce	people
+1070	Gegner	noun	der	حریف	produce	leisure
+1071	Fan	noun	der	طرفدار	produce	leisure
+1072	Auftrag	noun	der	سفارش (کار)، مأموریت	produce	work
+1073	Labor	noun	das	آزمایشگاه	produce	education
+1074	Reihe	noun	die	ردیف، نوبت	produce	abstract
+1075	Durcheinander	noun	das	به‌هم‌ریختگی، شلوغی	produce	home
+1076	Nerv	noun	der	عصب، اعصاب	produce	body
+1077	Szene	noun	die	صحنه (فیلم یا داستان)	produce	culture
+1078	Schatten	noun	der	سایه	produce	nature
+1079	hingehen	verb		رفتن (به آنجا)	produce	actions
+1080	herkommen	verb		آمدن (به اینجا)	produce	actions
+1081	Panik	noun	die	وحشت، هول	produce	feelings
+1082	bewusst	adj		آگاهانه، عمدی	produce	qualities
+1083	knapp	adj		کم، تنگ (وقت یا پول)	produce	qualities
+1084	gesamt	adj		کل، همه‌ی	produce	numbers
+1085	Alarm	noun	der	آژیر، هشدار	produce	society
+1086	Brust	noun	die	سینه (قفسه‌ی سینه)	produce	body
+1087	wild	adj		وحشی	produce	nature
+1088	Gift	noun	das	سم	produce	health
+1089	Ton	noun	der	صدا، لحن	produce	people
+1090	Geräusch	noun	das	صدا (سر و صدای چیزی)	produce	qualities
+1091	Geruch	noun	der	بو	produce	qualities
+1092	stinken	verb		بوی بد دادن	produce	qualities
+1093	verwirrt	adj		گیج، سردرگم	produce	feelings
+1094	schiefgehen	verb		بد پیش رفتن، خراب شدن (کار)	produce	actions
+1095	Krebs	noun	der	سرطان	produce	health
+1096	Hütte	noun	die	کلبه	produce	home
+1097	reiten	verb		اسب‌سواری کردن	produce	leisure
+1098	Dunkelheit	noun	die	تاریکی	produce	nature
+1099	menschlich	adj		انسانی	produce	qualities
+1100	fressen	verb		خوردن (برای حیوان)	produce	animals
+1101	fein	adj		ریز، ظریف	produce	qualities
+1102	Stärke	noun	die	نقطه‌ی قوت، قدرت	produce	abstract
+1103	Schwäche	noun	die	نقطه‌ی ضعف، ضعف	produce	abstract
+1104	Mitternacht	noun	die	نیمه‌شب	produce	time
+1105	Träne	noun	die	اشک	produce	feelings
+1106	beeindruckt	adj		تحت تأثیر	produce	feelings
+1107	beeindruckend	adj		چشمگیر	produce	qualities
+1108	erstaunlich	adj		شگفت‌انگیز	produce	qualities
+1109	verzweifelt	adj		درمانده، ناامید	produce	feelings
+1110	Schock	noun	der	شوک، ضربه‌ی روحی	produce	feelings
+1111	Verlust	noun	der	از دست دادن، ضرر	produce	abstract
+1112	beibringen	verb		یاد دادن	produce	education
+1113	freiwillig	adj		داوطلبانه	produce	qualities
+1114	Maske	noun	die	ماسک	produce	health
+1115	Besitzer	noun	der	صاحب، مالک	produce	people
+1116	Tunnel	noun	der	تونل	produce	transport
+1117	Titel	noun	der	عنوان	produce	media
+1118	Stil	noun	der	شیوه (هنری یا نوشتن)، استایل	produce	culture
+1119	folgend	adj		زیر، بعدی (آنچه می‌آید)	produce	function
+1120	auftauchen	verb		پیدا شدن، سر و کله‌ی کسی پیدا شدن	produce	actions
+1121	Tour	noun	die	گشت، سفر کوتاه	produce	travel
+1122	Gedächtnis	noun	das	حافظه	produce	body
+1123	Wirklichkeit	noun	die	واقعیت	produce	abstract
+1124	bestrafen	verb		تنبیه کردن	produce	society
+1125	Kreis	noun	der	دایره	produce	abstract
+1126	Zigarette	noun	die	سیگار	produce	health
+1127	Unglück	noun	das	بدبختی، حادثه‌ی بد	produce	abstract
+1128	extrem	adj		شدید، افراطی	produce	qualities
+1129	unheimlich	adj		ترسناک (مرموز)	produce	qualities
+1130	Mitleid	noun	das	دلسوزی	produce	feelings
+1131	nachsehen	verb		نگاه کردن (برای پیدا کردن)، سر زدن	produce	actions
+1132	bereuen	verb		پشیمان شدن	produce	feelings
+1133	sich wenden	verb		مراجعه کردن (به)	produce	people
+1134	Rückkehr	noun	die	بازگشت	produce	travel
+1135	verschwenden	verb		هدر دادن	produce	actions
+1136	vermeiden	verb		اجتناب کردن، دوری کردن	produce	actions
+1137	vereinbaren	verb		توافق کردن، قرار گذاشتن	produce	work
+1138	Vereinbarung	noun	die	توافق	produce	work
+1139	weitermachen	verb		ادامه دادن	produce	actions
+1140	stoppen	verb		متوقف کردن	produce	actions
+1141	sich trauen	verb		جرئت کردن	produce	feelings
+1142	erfreut	adj		خوشحال (از چیزی)	recognize	feelings
+1143	Vergnügen	noun	das	لذت، خوشی	produce	feelings
+1144	König	noun	der	پادشاه	produce	culture
+1145	Königin	noun	die	ملکه	produce	culture
+1146	Zuhause	noun	das	خانه (جای زندگی و آرامش)	produce	home
+1147	Wahnsinn	noun	der	دیوانگی، چیز باورنکردنی	produce	feelings
+1148	abbrechen	verb		نیمه‌کاره رها کردن، قطع کردن	produce	actions
+1149	achten	verb		توجه کردن (به)، دقت کردن	produce	actions
+1150	anerkennen	verb		به رسمیت شناختن، قبول کردن (مدرک)	recognize	work
+1151	angeben	verb		ذکر کردن، نوشتن (اطلاعات)	produce	people
+1152	ankündigen	verb		اعلام کردن (از پیش)	produce	people
+1153	anpassen	verb		تطبیق دادن، جور کردن	produce	actions
+1154	anwenden	verb		به کار بردن	produce	actions
+1155	aufbauen	verb		ساختن، سرهم کردن	produce	actions
+1156	auffallen	verb		به چشم آمدن، جلب توجه کردن	produce	actions
+1157	ausdrücken	verb		بیان کردن	produce	people
+1158	auskommen	verb		کنار آمدن (با کسی)، سر کردن (با پول)	produce	people
+1159	ausnutzen	verb		سوءاستفاده کردن، استفاده کردن از (فرصت)	produce	actions
+1160	auspacken	verb		باز کردن (بسته یا چمدان)	produce	home
+1161	einpacken	verb		بسته‌بندی کردن، در کیف یا چمدان گذاشتن	produce	home
+1162	ausrichten	verb		رساندن (پیغام)	produce	people
+1163	ausrutschen	verb		سُر خوردن	produce	actions
+1164	ausstellen	verb		صادر کردن (مدرک)، به نمایش گذاشتن	produce	city
+1165	austauschen	verb		عوض کردن، مبادله کردن	produce	actions
+1166	ausprobieren	verb		امتحان کردن (چیز تازه)	produce	actions
+1167	bedauern	verb		متأسف بودن (از)	produce	feelings
+1168	begründen	verb		دلیل آوردن (برای)	produce	people
+1169	beitragen	verb		کمک کردن (به نتیجه)، سهم داشتن	produce	actions
+1170	benötigen	verb		نیاز داشتن	recognize	actions
+1171	beleidigen	verb		توهین کردن	produce	people
+1172	beseitigen	verb		از بین بردن، رفع کردن	recognize	actions
+1173	sich beteiligen	verb		شرکت کردن، سهیم شدن (در)	produce	actions
+1174	betonen	verb		تأکید کردن	produce	people
+1175	betreten	verb		وارد شدن (به جایی)، پا گذاشتن	produce	actions
+1176	betreuen	verb		مراقبت کردن، سرپرستی کردن	produce	work
+1177	bewerten	verb		ارزیابی کردن، نمره دادن	produce	education
+1178	bewundern	verb		تحسین کردن	produce	feelings
+1179	bezeichnen	verb		نامیدن (به عنوانِ)، توصیف کردن	recognize	people
+1180	bilden	verb		تشکیل دادن، ساختن	produce	actions
+1181	binden	verb		بستن (با طناب یا نخ)	produce	actions
+1182	bügeln	verb		اتو کردن	produce	home
+1183	Bügeleisen	noun	das	اتو	produce	home
+1184	darstellen	verb		نشان دادن، نمایش دادن	produce	culture
+1185	decken	verb		چیدن (میز)، پوشاندن	produce	home
+1186	einfallen	verb		به ذهن رسیدن	produce	actions
+1187	eingeben	verb		وارد کردن (در کامپیوتر)، تایپ کردن	produce	media
+1188	sich einigen	verb		به توافق رسیدن	produce	people
+1189	einsetzen	verb		به کار گرفتن، گذاشتن	recognize	actions
+1190	eintragen	verb		ثبت کردن، نوشتن (در فهرست یا فرم)	produce	city
+1191	eintreten	verb		وارد شدن	produce	actions
+1192	einwerfen	verb		انداختن (نامه در صندوق، سکه)	produce	city
+1193	einzahlen	verb		واریز کردن (پول به حساب)	produce	shopping
+1194	enthalten	verb		شامل بودن، داشتن (در خود)	produce	abstract
+1195	entsprechen	verb		مطابق بودن (با)	recognize	abstract
+1196	enttäuschen	verb		ناامید کردن	produce	feelings
+1197	ergänzen	verb		کامل کردن، اضافه کردن	produce	education
+1198	erhöhen	verb		بالا بردن، افزایش دادن	produce	numbers
+1199	ermöglichen	verb		ممکن ساختن	produce	actions
+1200	ersetzen	verb		جایگزین کردن	produce	actions
+1201	erstellen	verb		تهیه کردن، درست کردن (فهرست، طرح)	produce	work
+1202	falten	verb		تا کردن (کاغذ یا لباس)	produce	home
+1203	feststellen	verb		پی بردن، تشخیص دادن	produce	actions
+1204	festlegen	verb		مشخص کردن، قطعی کردن	produce	work
+1205	finanzieren	verb		هزینه‌ی چیزی را دادن، تأمین مالی کردن	produce	shopping
+1206	fördern	verb		حمایت کردن، پرورش دادن	produce	education
+1207	fortsetzen	verb		ادامه دادن (پس از توقف)	produce	actions
+1208	garantieren	verb		تضمین کردن	produce	shopping
+1209	gehorchen	verb		اطاعت کردن	produce	people
+1210	genehmigen	verb		اجازه دادن (رسمی)، تصویب کردن	recognize	city
+1211	gestalten	verb		طراحی کردن، شکل دادن	produce	culture
+1212	hinweisen	verb		تذکر دادن، توجه کسی را جلب کردن	produce	people
+1213	hinzufügen	verb		اضافه کردن	produce	actions
+1214	kleben	verb		چسباندن	produce	actions
+1215	lehren	verb		درس دادن	produce	education
+1216	mitmachen	verb		شرکت کردن (در کار گروهی)، پایه بودن	produce	leisure
+1217	nachfragen	verb		دوباره پرسیدن، جویا شدن	produce	people
+1218	nachschlagen	verb		(در لغت‌نامه) نگاه کردن، پیدا کردن	produce	education
+1219	nähen	verb		دوختن	produce	clothes
+1220	nützen	verb		فایده داشتن	produce	abstract
+1221	organisieren	verb		سازمان دادن، ترتیب دادن	produce	work
+1222	pflanzen	verb		کاشتن	produce	nature
+1223	präsentieren	verb		ارائه دادن	produce	work
+1224	protestieren	verb		اعتراض کردن	produce	society
+1225	regeln	verb		تنظیم کردن، درست کردن (کار)	produce	actions
+1226	reinigen	verb		تمیز کردن (کامل)	produce	home
+1227	reißen	verb		پاره کردن، پاره شدن	produce	actions
+1228	schaden	verb		ضرر زدن	produce	health
+1229	Schaden	noun	der	خسارت	produce	abstract
+1230	schimpfen	verb		غر زدن، دعوا کردن (با کسی)	produce	people
+1231	schmelzen	verb		ذوب شدن	produce	nature
+1232	segeln	verb		قایق‌رانی (بادبانی) کردن	produce	leisure
+1233	senden	verb		فرستادن، پخش کردن (رادیو و تلویزیون)	produce	media
+1234	spenden	verb		اهدا کردن، کمک (مالی) کردن	produce	society
+1235	sperren	verb		مسدود کردن، بستن (راه، کارت)	produce	city
+1236	stoßen	verb		هل دادن، خوردن به	produce	actions
+1237	streichen	verb		رنگ زدن (دیوار)، خط زدن	produce	home
+1238	stürzen	verb		افتادن (ناگهانی و بد)	produce	actions
+1239	tauchen	verb		شیرجه رفتن، غواصی کردن	produce	leisure
+1240	trocknen	verb		خشک کردن، خشک شدن	produce	home
+1241	überqueren	verb		رد شدن (از خیابان یا رود)	produce	transport
+1242	unterrichten	verb		درس دادن (در مدرسه)، آموزش دادن	produce	education
+1243	verbreiten	verb		پخش کردن، منتشر کردن (خبر)	produce	media
+1244	verhandeln	verb		مذاکره کردن، چانه زدن	produce	work
+1245	verlängern	verb		تمدید کردن	produce	city
+1246	veröffentlichen	verb		منتشر کردن (کتاب یا مقاله)	produce	media
+1247	verreisen	verb		به سفر رفتن	produce	travel
+1248	versichern	verb		بیمه کردن	produce	economy
+1249	versorgen	verb		رسیدگی کردن، تأمین کردن (نیاز)	produce	actions
+1250	verwechseln	verb		اشتباه گرفتن	produce	actions
+1251	verzichten	verb		صرف‌نظر کردن (از)	produce	actions
+1252	vorhaben	verb		قصد داشتن، برنامه داشتن	produce	actions
+1253	vorkommen	verb		پیش آمدن، اتفاق افتادن	produce	abstract
+1254	vorlesen	verb		بلند خواندن (برای کسی)	produce	education
+1255	weitergeben	verb		به دیگری دادن، رساندن	produce	actions
+1256	widersprechen	verb		مخالفت کردن (با حرف کسی)	produce	people
+1257	zögern	verb		مردد بودن، دودل بودن	produce	feelings
+1258	zubereiten	verb		آماده کردن (غذا)	produce	food
+1259	zusammenarbeiten	verb		همکاری کردن	produce	work
+1260	Stadtteil	noun	der	محله، بخشی از شهر	produce	city
+1261	Vorort	noun	der	حومه‌ی شهر	produce	city
+1262	Brunnen	noun	der	فواره، چاه	produce	city
+1263	Gehweg	noun	der	پیاده‌رو	produce	city
+1264	Hauptbahnhof	noun	der	ایستگاه مرکزی قطار	produce	transport
+1265	Bürgeramt	noun	das	اداره‌ی امور شهروندان	produce	city
+1266	Wohnort	noun	der	محل سکونت	produce	people
+1267	Verkehrsmittel	noun	das	وسیله‌ی نقلیه	produce	transport
+1268	Denkmal	noun	das	بنای یادبود، مجسمه	produce	city
+1269	Burg	noun	die	قلعه	produce	culture
+1270	Jahrzehnt	noun	das	دهه	produce	time
+1271	Kerze	noun	die	شمع	produce	home
+1272	Feuerwerk	noun	das	آتش‌بازی	produce	culture
+1273	Gastgeber	noun	der	میزبان	produce	people
+1274	Staatsangehörigkeit	noun	die	تابعیت	produce	society
+1275	Krankenversicherung	noun	die	بیمه‌ی درمانی	produce	health
+1276	Arbeitslosigkeit	noun	die	بیکاری	produce	work
+1277	Branche	noun	die	رشته‌ی کاری، صنف	produce	work
+1278	Konkurrenz	noun	die	رقابت، رقیب‌ها	produce	work
+1279	Gewinn	noun	der	سود، برد	produce	economy
+1280	Export	noun	der	صادرات	produce	economy
+1281	Import	noun	der	واردات	produce	economy
+1282	Nachfrage	noun	die	تقاضا	produce	economy
+1283	Mahnung	noun	die	اخطار (پرداخت)	produce	economy
+1284	Zinsen	noun	die	بهره (بانکی)، سود پول	produce	economy
+1285	Matratze	noun	die	تشک	produce	home
+1286	Föhn	noun	der	سشوار	produce	home
+1287	Becher	noun	der	لیوان (دسته‌دار یا یک‌بار مصرف)	produce	food
+1288	Serviette	noun	die	دستمال سفره	produce	food
+1289	Tablett	noun	das	سینی	produce	food
+1290	Wille	noun	der	اراده، خواست	produce	abstract
+1291	Verwaltung	noun	die	اداره، مدیریت (اداری)	produce	society
+1292	Gewerkschaft	noun	die	اتحادیه‌ی کارگری	recognize	work
+1293	Lehre	noun	die	دوره‌ی شاگردی (کارآموزی فنی)	produce	work
+1294	Protokoll	noun	das	صورت‌جلسه	produce	work
+1295	Dank	noun	der	سپاس، تشکر	produce	people
+1296	Bescheid	noun	der	خبر، اطلاع	produce	people
+1297	Gott sei Dank	phrase		خدا را شکر	produce	people
+1298	eine Rolle spielen	phrase		نقش داشتن، مهم بودن	produce	abstract
+1299	auf keinen Fall	phrase		به هیچ وجه	produce	function
+1300	im Voraus	phrase		پیشاپیش، از قبل	produce	time
+1301	im Gegenteil	phrase		برعکس	produce	function
+1302	zum Schluss	phrase		در آخر، سرانجام	produce	time
+1303	kein Wunder	phrase		عجیب نیست، تعجبی ندارد	produce	people
+1304	so ein Zufall	phrase		چه تصادفی!	produce	people
+1305	viel Vergnügen	phrase		خوش بگذرد	produce	people
+1306	Kopf hoch	phrase		غصه نخور، سرت را بالا بگیر	produce	people
+1307	Daumen drücken	phrase		برای موفقیت کسی دعا کردن (آرزوی موفقیت)	produce	people
+1308	es eilig haben	phrase		عجله داشتن	produce	time
+1309	nichts dagegen haben	phrase		مخالفتی نداشتن	produce	people
+1310	dafür sein	phrase		موافق بودن	produce	people
+1311	dagegen sein	phrase		مخالف بودن	produce	people
+1312	der Meinung sein	phrase		عقیده داشتن (که)	produce	people
+1313	es geht um	phrase		موضوع … است، صحبت از … است	produce	abstract
+1314	es handelt sich um	phrase		مربوط است به، موضوع … است	recognize	abstract
+1315	es kommt darauf an	phrase		بستگی دارد	produce	abstract
+1316	an der Reihe sein	phrase		نوبت کسی بودن	produce	abstract
+1317	auf die Nerven gehen	phrase		رو اعصاب کسی بودن	produce	feelings
+1318	Schlange stehen	phrase		در صف ایستادن	produce	city
+1319	nach und nach	phrase		کم‌کم، به‌تدریج	produce	time
+1320	vor allem	phrase		مخصوصاً، بیش از همه	produce	function
+1321	unter anderem	phrase		از جمله	produce	function
+1322	in der Regel	phrase		معمولاً، به طور معمول	produce	time
+1323	auf diese Weise	phrase		به این شیوه، این‌طوری	produce	function
+1324	ohne Zweifel	phrase		بی‌شک	produce	function
+1325	im Allgemeinen	phrase		به طور کلی	produce	function
+1326	im Vergleich zu	phrase		در مقایسه با	produce	function
+1327	mit der Zeit	phrase		به مرور زمان	produce	time
+1328	von Zeit zu Zeit	phrase		هر از گاهی	produce	time
+1329	in letzter Zeit	phrase		اخیراً، این اواخر	produce	time
+1330	Kontakt aufnehmen	phrase		تماس گرفتن (برای اولین بار)	produce	people
+1331	einen Rat geben	phrase		نصیحت کردن، راهنمایی کردن	produce	people
+1332	um Rat fragen	phrase		مشورت گرفتن	produce	people
+1333	eine Diskussion führen	phrase		بحث کردن	produce	people
+1334	ein Gespräch führen	phrase		گفتگو داشتن	produce	people
+1335	ein Versprechen halten	phrase		به قول خود عمل کردن	produce	people
+1336	Frieden schließen	phrase		آشتی کردن	produce	people
+1337	die Geduld verlieren	phrase		صبر را از دست دادن، کلافه شدن	produce	feelings
+1338	Mut machen	phrase		دلگرمی دادن	produce	feelings
+1339	Angst machen	phrase		ترساندن	produce	feelings
+1340	sich Gedanken machen	phrase		فکرش را کردن، دل‌نگران بودن	produce	actions
+1341	auf die Idee kommen	phrase		به فکر کسی رسیدن	produce	actions
+1342	Wert legen auf	phrase		اهمیت دادن به	produce	abstract
+1343	Verantwortung übernehmen	phrase		مسئولیت را پذیرفتن	produce	work
+1344	ein Ziel erreichen	phrase		به هدف رسیدن	produce	abstract
+1345	Erfolg haben	phrase		موفق شدن	produce	abstract
+1346	eine Lösung finden	phrase		راه‌حل پیدا کردن	produce	abstract
+1347	ein Problem lösen	phrase		مشکل را حل کردن	produce	abstract
+1348	eine Ausnahme machen	phrase		استثنا قائل شدن	produce	abstract
+1349	eine Chance geben	phrase		فرصت دادن	produce	abstract
+1350	Einfluss haben	phrase		تأثیر داشتن، نفوذ داشتن	produce	abstract
+1351	einen Antrag stellen	phrase		درخواست دادن (رسمی)	produce	city
+1352	einen Termin vereinbaren	phrase		وقت گرفتن، قرار گذاشتن	produce	city
+1353	einen Vertrag kündigen	phrase		قرارداد را فسخ کردن	produce	work
+1354	Steuern zahlen	phrase		مالیات دادن	produce	economy
+1355	Schulden machen	phrase		بدهکار شدن، قرض بالا آوردن	produce	economy
+1356	einen Kredit aufnehmen	phrase		وام گرفتن	produce	economy
+1357	Geld überweisen	phrase		پول واریز کردن	produce	economy
+1358	sich selbstständig machen	phrase		کار مستقل راه انداختن	produce	work
+1359	einen Vortrag halten	phrase		سخنرانی کردن	produce	education
+1360	ein Referat halten	phrase		کنفرانس دادن (در کلاس)	produce	education
+1361	eine Klausur schreiben	phrase		امتحان کتبی دادن	produce	education
+1362	durch die Prüfung fallen	phrase		در امتحان رد شدن	produce	education
+1363	den Bus verpassen	phrase		از اتوبوس جا ماندن	produce	transport
+1364	Gas geben	phrase		گاز دادن	produce	transport
+1365	eine Panne haben	phrase		ماشین در راه خراب شدن	produce	transport
+1366	Heimweh haben	phrase		دلتنگ وطن بودن	produce	feelings
+1367	sich auf den Weg machen	phrase		راه افتادن	produce	travel
+1368	Energie sparen	phrase		انرژی را صرفه‌جویی کردن	produce	nature
+1369	die Umwelt schützen	phrase		از محیط زیست محافظت کردن	produce	nature
+1370	eine Wohnung einrichten	phrase		خانه را چیدن (با اثاث)	produce	home
+1371	aufhängen	verb		آویزان کردن	produce	home
+1372	die Wäsche aufhängen	phrase		لباس‌ها را پهن کردن	produce	home
+1373	eine Spritze bekommen	phrase		آمپول زدن (به کسی زده شدن)	produce	health
+1374	Arbeitsvertrag	noun	der	قرارداد کار	produce	work
+1375	Probezeit	noun	die	دوره‌ی آزمایشی (کار)	produce	work
+1376	Berufserfahrung	noun	die	سابقه‌ی کار	produce	work
+1377	Weiterbildung	noun	die	دوره‌ی آموزشی ضمن کار، ارتقای مهارت	produce	work
+1378	Fortbildung	noun	die	دوره‌ی بازآموزی	recognize	work
+1379	Bewerber	noun	der	متقاضی (کار)	produce	work
+1380	Bewerberin	noun	die	متقاضی کار (زن)	produce	work
+1381	Personal	noun	das	کارکنان	produce	work
+1382	brutto	adv		ناخالص (پیش از کسر مالیات)	produce	economy
+1383	netto	adv		خالص (پس از کسر مالیات)	produce	economy
+1384	Jobcenter	noun	das	اداره‌ی کار	produce	work
+1385	Aufenthaltserlaubnis	noun	die	اجازه‌ی اقامت	produce	society
+1386	Genehmigung	noun	die	مجوز	produce	society
+1387	Original	noun	das	اصل (مدرک)، نسخه‌ی اصلی	produce	city
+1388	Frist	noun	die	مهلت	produce	city
+1389	Sachbearbeiter	noun	der	کارمند مسئول (پرونده)	produce	city
+1390	Sachbearbeiterin	noun	die	کارمند مسئول (زن)	produce	city
+1391	Öffnungszeiten	noun	die	ساعت کاری (باز بودن)	produce	city
+1392	Stempel	noun	der	مُهر	produce	city
+1393	Einschreiben	noun	das	نامه‌ی سفارشی	produce	city
+1394	Päckchen	noun	das	بسته‌ی کوچک (پستی)	produce	city
+1395	Geheimzahl	noun	die	رمز کارت	produce	economy
+1396	Kontoauszug	noun	der	گردش حساب بانکی	produce	economy
+1397	Notiz	noun	die	یادداشت	produce	work
+1398	Telefonat	noun	das	تماس تلفنی	produce	media
+1399	Kopierer	noun	der	دستگاه کپی	produce	work
+1400	Mittagspause	noun	die	ناهار (وقت استراحت ظهر)	produce	work
+1401	Ausgabe	noun	die	هزینه، خرج	produce	economy
+1402	Bestellung	noun	die	سفارش (خرید)	produce	shopping
+1403	gratis	adv		مجانی، رایگان	produce	shopping
+1404	Leistung	noun	die	عملکرد، کارایی	produce	work
+1405	Handwerk	noun	das	کار فنی (دستی)، پیشه	produce	work
+1406	Experte	noun	der	کارشناس، متخصص	produce	work
+1407	Expertin	noun	die	کارشناس (زن)	produce	work
+1408	Fachmann	noun	der	متخصص، اهل فن	produce	work
+1409	Teilnehmerin	noun	die	شرکت‌کننده (زن)	produce	people
+1410	Besucher	noun	der	بازدیدکننده	produce	people
+1411	Besucherin	noun	die	بازدیدکننده (زن)	produce	people
+1412	Bewohner	noun	der	ساکن	produce	people
+1413	Teenager	noun	der	نوجوان	produce	people
+1414	Rentnerin	noun	die	بازنشسته (زن)	produce	people
+1415	Gewinner	noun	der	برنده	produce	leisure
+1416	Verlierer	noun	der	بازنده	produce	leisure
+1417	Anfänger	noun	der	مبتدی، تازه‌کار	produce	education
+1418	Anfängerin	noun	die	مبتدی (زن)	produce	education
+1419	Krankmeldung	noun	die	گواهی بیماری (برای محل کار)	produce	health
+1420	krankschreiben	verb		گواهی بیماری دادن	produce	health
+1421	allergisch	adj		حساسیت‌دار	produce	health
+1422	Blutdruck	noun	der	فشار خون	produce	health
+1423	Übelkeit	noun	die	حالت تهوع، دل‌به‌هم‌خوردگی	produce	health
+1424	Durchfall	noun	der	اسهال	produce	health
+1425	Verband	noun	der	باند (زخم)	produce	health
+1426	Trauer	noun	die	غم، سوگ	produce	feelings
+1427	Einsamkeit	noun	die	تنهایی	produce	feelings
+1428	Zufriedenheit	noun	die	رضایت	produce	feelings
+1429	Dankbarkeit	noun	die	قدردانی، سپاسگزاری	produce	feelings
+1430	Misstrauen	noun	das	بی‌اعتمادی	produce	feelings
+1431	Höflichkeit	noun	die	ادب	produce	character
+1432	Ehrlichkeit	noun	die	صداقت	produce	character
+1433	Smartphone	noun	das	گوشی هوشمند	produce	media
+1434	Tablet	noun	das	تبلت	produce	media
+1435	Website	noun	die	وب‌سایت	produce	media
+1436	Suchmaschine	noun	die	موتور جستجو	produce	media
+1437	Nutzer	noun	der	کاربر	produce	media
+1438	Datenschutz	noun	der	حفاظت از اطلاعات شخصی	produce	media
+1439	Lautsprecher	noun	der	بلندگو	produce	media
+1440	Fernbedienung	noun	die	کنترل (تلویزیون)	produce	media
+1441	Batterie	noun	die	باتری (قلمی)	produce	media
+1442	Kabel	noun	das	سیم، کابل	produce	media
+1443	Anhang	noun	der	پیوست (ایمیل)	produce	media
+1444	Betreff	noun	der	موضوع (ایمیل یا نامه)	produce	media
+1445	Wanderung	noun	die	کوه‌پیمایی، پیاده‌روی طولانی	produce	leisure
+1446	Freibad	noun	das	استخر روباز	produce	leisure
+1447	Tanz	noun	der	رقص	produce	culture
+1448	Kostüm	noun	das	لباس (نمایش یا جشن)	produce	culture
+1449	basteln	verb		کاردستی درست کردن	produce	leisure
+1450	Galerie	noun	die	نگارخانه، گالری	produce	culture
+1451	Gemälde	noun	das	نقاشی (تابلو)	produce	culture
+1452	Orchester	noun	das	ارکستر	produce	culture
+1453	Musikerin	noun	die	نوازنده (زن)	produce	culture
+1454	Tänzer	noun	der	رقصنده	produce	culture
+1455	Regisseur	noun	der	کارگردان	produce	culture
+1456	Komödie	noun	die	کمدی	produce	culture
+1457	Krimi	noun	der	داستان یا فیلم جنایی	produce	culture
+1458	Comic	noun	der	کمیک، داستان مصور	produce	culture
+1459	Sammlung	noun	die	مجموعه	produce	leisure
+1460	Blüte	noun	die	شکوفه	produce	nature
+1461	blühen	verb		شکوفه دادن، گل دادن	produce	nature
+1462	Ozean	noun	der	اقیانوس	produce	nature
+1463	Gebirge	noun	das	رشته‌کوه	produce	nature
+1464	Höhle	noun	die	غار	produce	nature
+1465	Felsen	noun	der	صخره	produce	nature
+1466	Region	noun	die	ناحیه، منطقه	produce	nature
+1467	Kontinent	noun	der	قاره	produce	nature
+1468	Regenbogen	noun	der	رنگین‌کمان	produce	weather
+1469	Frost	noun	der	یخبندان	produce	weather
+1470	Schere	noun	die	قیچی	produce	home
+1471	Kleber	noun	der	چسب	produce	home
+1472	Nadel	noun	die	سوزن	produce	home
+1473	Seil	noun	das	طناب	produce	home
+1474	Streichholz	noun	das	کبریت	produce	home
+1475	Feuerzeug	noun	das	فندک	produce	home
+1476	Taschenlampe	noun	die	چراغ قوه	produce	home
+1477	Glühbirne	noun	die	لامپ (حباب)	produce	home
+1478	Eimer	noun	der	سطل	produce	home
+1479	Besen	noun	der	جارو	produce	home
+1480	Lappen	noun	der	دستمال (تمیزکاری)، کهنه	produce	home
+1481	Schwamm	noun	der	اسفنج	produce	home
+1482	Waschmittel	noun	das	پودر لباسشویی	produce	home
+1483	Spülmittel	noun	das	مایع ظرفشویی	produce	home
+1484	Bürste	noun	die	برس	produce	home
+1485	Taschentuch	noun	das	دستمال (کاغذی یا جیبی)	produce	home
+1486	einerseits	adv		از یک طرف	produce	function
+1487	andererseits	adv		از طرف دیگر	produce	function
+1488	beziehungsweise	conj		یا، به عبارت دیگر (کوتاهش bzw.)	recognize	function
+1489	sowie	conj		و همچنین	recognize	function
+1490	insgesamt	adv		روی هم، در مجموع	produce	numbers
+1491	teilweise	adv		تا حدی، بخشی از	produce	numbers
+1492	demnächst	adv		به‌زودی، در آینده‌ی نزدیک	produce	time
+1493	mittlerweile	adv		در این فاصله، تا حالا دیگر	produce	time
+1494	eventuell	adv		احتمالاً، شاید (در صورت لزوم)	produce	function
+1495	logisch	adj		منطقی	produce	qualities
+1496	Meister	noun	der	استاد (در کاری)، قهرمان (ورزش)	produce	work
+1497	Rücksicht	noun	die	ملاحظه، رعایت حال دیگران	produce	people
+1498	Gefallen	noun	der	لطف، محبت (کاری برای کسی)	produce	people
+1499	Versehen	noun	das	اشتباه سهوی	produce	abstract
+1500	eröffnen	verb		افتتاح کردن، باز کردن (حساب یا مغازه)	produce	economy
+1501	ehrlich gesagt	phrase		راستش را بخواهی	produce	people
+1502	vor Kurzem	phrase		چند وقت پیش، به‌تازگی	produce	time
+1503	seit Kurzem	phrase		از چندی پیش	produce	time
+1504	ab sofort	phrase		از همین حالا، از این به بعد	produce	time
+1505	so bald wie möglich	phrase		هر چه زودتر	produce	time
+1506	nach wie vor	phrase		هنوز هم، مثل گذشته	recognize	time
+1507	immer wieder	phrase		بارها و بارها	produce	time
+1508	auf einmal	phrase		ناگهان، یک‌دفعه	produce	time
+1509	mehr oder weniger	phrase		کم و بیش	produce	numbers
+1510	Schritt für Schritt	phrase		قدم به قدم	produce	time
+1511	um die Ecke	phrase		سر کوچه، همین نزدیکی	produce	space
+1512	vor Ort	phrase		در محل، همان‌جا	produce	space
+1513	aus Versehen	phrase		اشتباهی، ناخواسته	produce	feelings
+1514	mit Absicht	phrase		عمداً	produce	feelings
+1515	aus Spaß	phrase		به شوخی	produce	feelings
+1516	in der Lage sein	phrase		توانا بودن، از عهده برآمدن	produce	abstract
+1517	in Gefahr sein	phrase		در خطر بودن	produce	abstract
+1518	zu Ende gehen	phrase		تمام شدن، به پایان رسیدن	produce	time
+1519	in Ordnung bringen	phrase		درست کردن، روبه‌راه کردن	produce	actions
+1520	einen Gefallen tun	phrase		لطفی کردن	produce	people
+1521	Rücksicht nehmen	phrase		ملاحظه‌ی کسی را کردن	produce	people
+1522	einer Meinung sein	phrase		هم‌عقیده بودن	produce	people
+1523	Recht geben	phrase		حق دادن (به کسی)	produce	people
+1524	ins Gespräch kommen	phrase		سر صحبت باز شدن	produce	people
+1525	einen Witz erzählen	phrase		جوک گفتن	produce	people
+1526	Freude machen	phrase		خوشحال کردن	produce	feelings
+1527	Geduld haben	phrase		حوصله داشتن، صبر کردن	produce	feelings
+1528	Mitleid haben	phrase		دل سوزاندن (برای کسی)	produce	feelings
+1529	Zeit verschwenden	phrase		وقت تلف کردن	produce	time
+1530	eine Wanderung machen	phrase		کوه‌پیمایی رفتن	produce	leisure
+1531	Mitglied werden	phrase		عضو شدن	produce	leisure
+1532	Karriere machen	phrase		پیشرفت شغلی کردن	produce	work
+1533	ein Konto eröffnen	phrase		حساب بانکی باز کردن	produce	economy
+1534	eine Strafe zahlen	phrase		جریمه دادن	produce	society
+1535	Blut spenden	phrase		خون اهدا کردن	produce	health
+1536	das Bett machen	phrase		تخت را مرتب کردن	produce	home
+1537	Staub wischen	phrase		گردگیری کردن	produce	home
+1538	mir ist schwindlig	phrase		سرم گیج می‌رود	produce	health
+1539	eine Note bekommen	phrase		نمره گرفتن	produce	education
+1540	an einem Kurs teilnehmen	phrase		در یک دوره شرکت کردن	produce	education
+1541	Alltag	noun	der	زندگی روزمره	produce	abstract
+1542	alltäglich	adj		روزمره، عادی	produce	qualities
+1543	Anlass	noun	der	مناسبت، بهانه	produce	abstract
+1544	Anleitung	noun	die	دستورالعمل، راهنما (طرز کار)	produce	media
+1545	anstrengend	adj		خسته‌کننده، طاقت‌فرسا	produce	qualities
+1546	Atmosphäre	noun	die	حال و هوا، فضا	produce	abstract
+1547	aufmerksam	adj		دقیق، حواس‌جمع	produce	character
+1548	ausreichend	adj		کافی	produce	numbers
+1549	außergewöhnlich	adj		فوق‌العاده، غیرمعمول	recognize	qualities
+1550	Auswahl	noun	die	انتخاب، مجموعه‌ی انتخاب‌ها	produce	shopping
+1551	auswählen	verb		انتخاب کردن (از میان چند چیز)	produce	actions
+1552	Automat	noun	der	دستگاه خودکار (فروش یا بلیت)	produce	city
+1553	Bedienung	noun	die	خدمت (در رستوران)، گارسون	produce	food
+1554	Begegnung	noun	die	دیدار، برخورد (اتفاقی)	produce	people
+1555	Begrüßung	noun	die	خوشامدگویی، سلام و احوال‌پرسی	produce	people
+1556	Beitrag	noun	der	سهم، مقاله (کوتاه)، حق عضویت	produce	abstract
+1557	beleidigt	adj		دلخور، رنجیده	produce	feelings
+1558	Beleidigung	noun	die	توهین	produce	people
+1559	Bereich	noun	der	بخش، زمینه	produce	abstract
+1560	berücksichtigen	verb		در نظر گرفتن	recognize	abstract
+1561	Besitz	noun	der	دارایی، مالکیت	produce	economy
+1562	blass	adj		رنگ‌پریده	produce	health
+1563	Dame	noun	die	خانم (مؤدبانه)	produce	people
+1564	Dauer	noun	die	مدت	produce	time
+1565	durchschnittlich	adj		متوسط، به طور میانگین	produce	numbers
+1566	Eile	noun	die	عجله	produce	time
+1567	Einkauf	noun	der	خرید	produce	shopping
+1568	einmalig	adj		بی‌نظیر، یک‌باره	produce	qualities
+1569	Einrichtung	noun	die	اثاثیه، مؤسسه	produce	home
+1570	Einstellung	noun	die	نگرش، تنظیمات	produce	abstract
+1571	Einzelheit	noun	die	جزئیات (یک مورد)	produce	abstract
+1572	Empfehlung	noun	die	توصیه، معرفی	produce	people
+1573	entfernt	adj		دور (از جایی)	produce	space
+1574	Entspannung	noun	die	آرامش، رفع خستگی (ذهنی)	produce	feelings
+1575	Erfindung	noun	die	اختراع	produce	education
+1576	Ermäßigung	noun	die	تخفیف (برای دانشجو، کودک)	produce	shopping
+1577	Ersatz	noun	der	جایگزین، یدکی	produce	abstract
+1578	erstaunt	adj		شگفت‌زده	produce	feelings
+1579	Erwartung	noun	die	انتظار، توقع	produce	feelings
+1580	Erzählung	noun	die	داستان، روایت	produce	culture
+1581	Festival	noun	das	جشنواره	produce	culture
+1582	flexibel	adj		انعطاف‌پذیر	produce	qualities
+1583	Flüssigkeit	noun	die	مایع	produce	health
+1584	Forderung	noun	die	خواسته، مطالبه	produce	society
+1585	Frisur	noun	die	مدل مو	produce	body
+1586	gebrauchen	verb		به کار بردن، لازم داشتن	produce	actions
+1587	gebraucht	adj		دست دوم	produce	shopping
+1588	Gegensatz	noun	der	تضاد، تفاوت	produce	abstract
+1589	Gegenstand	noun	der	شیء	produce	abstract
+1590	Genuss	noun	der	لذت (از خوردن یا دیدن)	produce	feelings
+1591	gering	adj		کم، ناچیز	produce	numbers
+1592	gewöhnlich	adj		معمولی، عادی	produce	qualities
+1593	gründen	verb		تأسیس کردن	produce	work
+1594	gültig	adj		معتبر	produce	city
+1595	ungültig	adj		نامعتبر، باطل	produce	city
+1596	Hauptsache	noun	die	مهم‌ترین چیز	produce	abstract
+1597	heimlich	adj		پنهانی، یواشکی	produce	qualities
+1598	hilflos	adj		درمانده، بی‌پناه	produce	feelings
+1599	Hintergrund	noun	der	پس‌زمینه	produce	abstract
+1600	Höhe	noun	die	ارتفاع، بلندی	produce	space
+1601	Institut	noun	das	مؤسسه	produce	education
+1602	Konsequenz	noun	die	پیامد، نتیجه‌ی منطقی	recognize	abstract
+1603	Mangel	noun	der	کمبود	produce	abstract
+1604	Material	noun	das	ماده، مصالح، وسایل	produce	work
+1605	Mischung	noun	die	ترکیب، مخلوط	produce	food
+1606	Missverständnis	noun	das	سوءتفاهم	produce	people
+1607	Muster	noun	das	نقش، طرح (روی پارچه)، نمونه	produce	clothes
+1608	Not	noun	die	تنگدستی، نیاز شدید	produce	abstract
+1609	Öffentlichkeit	noun	die	مردم، عموم	recognize	society
+1610	Organisation	noun	die	سازمان	produce	society
+1611	Phase	noun	die	مرحله (زمانی)، دوره	produce	time
+1612	Rand	noun	der	لبه، کنار	produce	space
+1613	Spannung	noun	die	هیجان، تنش	produce	feelings
+1614	Summe	noun	die	جمع، مبلغ	produce	numbers
+1615	Tempo	noun	das	سرعت (حرکت یا کار)	produce	time
+1616	Treffpunkt	noun	der	محل قرار	produce	city
+1617	Übersicht	noun	die	خلاصه، نمای کلی	produce	abstract
+1618	Verbesserung	noun	die	بهبود	produce	abstract
+1619	Verhältnis	noun	das	رابطه، نسبت	produce	abstract
+1620	Verständnis	noun	das	درک، فهم	produce	abstract
+1621	Versuch	noun	der	تلاش، آزمایش	produce	abstract
+1622	Vorbereitung	noun	die	آمادگی، تدارک	produce	abstract
+1623	Wechsel	noun	der	تغییر، تعویض	produce	abstract
+1624	Widerspruch	noun	der	تناقض، اعتراض	recognize	abstract
+1625	Zeitraum	noun	der	بازه‌ی زمانی	produce	time
+1626	Zusammenhang	noun	der	ارتباط، پیوستگی	produce	abstract
+1627	Zertifikat	noun	das	مدرک (پایان دوره)، گواهی	produce	education
+1628	Qualifikation	noun	die	صلاحیت، مدرک (کاری)	produce	work
+1629	Seele	noun	die	روح، جان	produce	abstract
+1630	Ehre	noun	die	افتخار، آبرو	produce	abstract
+1631	Feind	noun	der	دشمن	produce	people
+1632	Position	noun	die	جایگاه، موقعیت (شغلی یا مکانی)	produce	abstract
+1633	Gang	noun	der	راهرو	produce	home
+1634	Lager	noun	das	انبار	produce	work
+1635	im Gegensatz zu	phrase		برخلافِ	produce	function
+1636	in Not sein	phrase		در تنگنا بودن	produce	abstract
+1637	einen Versuch machen	phrase		امتحان کردن، یک بار تلاش کردن	produce	actions
+1638	ein Missverständnis klären	phrase		سوءتفاهم را برطرف کردن	produce	people
+1639	einen Eindruck machen	phrase		تأثیر گذاشتن (در نگاه اول)	produce	people
+1640	Bedingungen erfüllen	phrase		شرایط را داشتن	produce	work
+1641	einen Wunsch erfüllen	phrase		آرزوی کسی را برآوردن	produce	feelings
+1642	in Kontakt treten	phrase		ارتباط برقرار کردن	recognize	people
+1643	Verständnis haben	phrase		درک کردن (وضع کسی)	produce	feelings
+1644	im Alltag	phrase		در زندگی روزمره	produce	time
+1645	auf Dauer	phrase		در درازمدت	produce	time
+1646	in Wirklichkeit	phrase		در واقع، در حقیقت	produce	function
+1647	unter Druck stehen	phrase		زیر فشار بودن	produce	feelings
+1648	Erwartungen erfüllen	phrase		انتظارات را برآوردن	produce	abstract
+1649	eine Einladung annehmen	phrase		دعوت را پذیرفتن	produce	people
+1650	eine Einladung ablehnen	phrase		دعوت را رد کردن	produce	people
+1651	einen Termin verschieben	phrase		وقت را عقب انداختن	produce	time
+1652	Grüße ausrichten	phrase		سلام رساندن	produce	people
+1653	eine Datei speichern	phrase		فایل را ذخیره کردن	produce	media
+1654	eine Frist verlängern	phrase		مهلت را تمدید کردن	produce	city
+1655	ein Visum beantragen	phrase		درخواست ویزا دادن	produce	travel
+1656	eine Bestellung aufgeben	phrase		سفارش دادن (خرید)	produce	shopping
+1657	Strom sparen	phrase		در مصرف برق صرفه‌جویی کردن	produce	home
