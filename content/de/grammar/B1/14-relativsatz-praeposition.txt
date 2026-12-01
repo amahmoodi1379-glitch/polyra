@@ -1,0 +1,94 @@
+code: de-b1-relativsatz-praeposition
+title: جمله موصولی با حرف اضافه: die Stadt, in der ich wohne
+scope: حرف اضافه + ضمیر موصولی در اول جمله موصولی (die Stadt, in der ich wohne؛ der Freund, mit dem …؛ die Leute, über die …؛ die Kollegen, mit denen …)، جنس و شمار از اسم قبل و حالت از حرف اضافه (Dativ یا Akkusativ، و جا یا جهت در حرف اضافه‌های دوحالته)، فعل‌های حرف‌اضافه‌دار A2 در جمله موصولی (der Bus, auf den wir warten)، و این‌که حرف اضافه نه حذف می‌شود، نه به آخر می‌رود و نه با ضمیر سرهم می‌شود. wo و was در جمله موصولی در واحد ۲۴ و dessen و deren در واحد ۳۱ می‌آیند.
+can_do: حالا می‌توانی آدم‌ها، جاها و چیزها را با یک جمله کامل‌تر معرفی کنی: Das ist die Stadt, in der ich geboren bin. Die Kollegen, mit denen ich arbeite, sind nett. Der Bus, auf den wir warten, hat Verspätung.
+rule: حرف اضافه + ضمیر موصولی اول جمله موصولی، فعل آخر: der Freund, mit dem ich reise؛ جنس و شمار ضمیر از اسم قبل است و حالتش از حرف اضافه: mit dem، mit der، mit denen؛ für den، für die، für das.
+mistake: فارسی‌زبان‌ها جمله موصولی را مثل فارسی فقط با «که» می‌سازند و حرف اضافه را جا می‌اندازند یا آخر جمله می‌گذارند: «die Stadt, die ich wohne» و «die Stadt, die ich in wohne» غلط‌اند؛ درست: die Stadt, in der ich wohne. حالت را هم از فعل می‌گیرند نه از حرف اضافه، یا Dativ جمع را den می‌گویند: «die Kollegen, mit den ich arbeite» غلط است؛ درست: die Kollegen, mit denen ich arbeite.
+lesson:
+در فارسی وقتی جمله موصولی حرف اضافه لازم دارد، حرف اضافه و یک ضمیر را وسط جمله می‌گذاریم: «شهری که در آن زندگی می‌کنم»، «دوستی که با او سفر می‌کنم». آلمانی ضمیر جدا ندارد: حرف اضافه درست پیش از ضمیر موصولی و اول جمله موصولی می‌آید: die Stadt, in der ich wohne. der Freund, mit dem ich reise.
+
+ضمیر موصولی دو چیز را از دو جا می‌گیرد: جنس و شمار را از اسم قبل (die Stadt ← der، der Freund ← dem، die Leute ← denen) و حالت را از حرف اضافه: mit، bei، von، zu، aus و nach ← Dativ؛ für، um، ohne و gegen ← Akkusativ.
+
+شکل‌ها همان‌هایی‌اند که بلدی. Dativ: dem (مذکر و خنثی)، der (مؤنث)، denen (جمع). Akkusativ: den (مذکر)، die (مؤنث و جمع)، das (خنثی). مواظب باش: Dativ جمع denen است، نه den.
+
+حرف اضافه‌های دوحالته (in، an، auf، neben، über، unter، vor، hinter، zwischen) مثل همیشه‌اند: برای جا Dativ (die Stadt, in der ich wohne) و برای جهت Akkusativ (die Wohnung, in die wir umziehen).
+
+فعل‌هایی که حرف اضافه ثابت دارند حرف اضافه‌شان را با خود به اول جمله موصولی می‌آورند: warten auf ← der Bus, auf den wir warten؛ sich interessieren für ← das Thema, für das ich mich interessiere؛ Angst haben vor ← die Prüfung, vor der ich Angst hatte.
+
+حرف اضافه هیچ‌وقت حذف نمی‌شود و مثل انگلیسی به آخر جمله نمی‌رود: «die Stadt, die ich wohne» و «die Stadt, die ich in wohne» غلط‌اند. با ضمیر موصولی سرهم هم نمی‌شود: in dem، نه im.
+
+فعل صرف‌شده مثل هر جمله موصولی آخر می‌آید و پیش از جمله موصولی ویرگول می‌گذاری: Das ist der Arzt, zu dem ich immer gehe.
+
+برای جا، wo هم می‌آید (die Stadt, wo ich wohne)؛ آن را در واحد ۲۴ می‌بینی.
+table:
+حالت | مذکر | مؤنث | خنثی | جمع
+Dativ (mit، bei، von، zu) | mit dem | mit der | mit dem | mit denen
+Akkusativ (für، um، ohne) | für den | für die | für das | für die
+sets:
++ Dativ: mit dem ich reise, bei der ich wohne, von denen ich erzähle, zu dem ich gehe
++ Akkusativ: für das ich mich interessiere, um die ich mich kümmere, auf den wir warten, an die ich denke
+examples:
+Das ist das Haus, in dem ich aufgewachsen bin. | این خانه‌ای است که در آن بزرگ شده‌ام.
+Die Kollegin, mit der ich das Büro teile, ist sehr nett. | همکاری که با او هم‌اتاقم خیلی مهربان است.
+Der Bus, auf den wir warten, kommt einfach nicht. | اتوبوسی که منتظرش هستیم اصلاً نمی‌آید.
+Wie heißen die Leute, bei denen{die} du wohnst? | اسم کسانی که پیششان زندگی می‌کنی چیست؟
+Das ist ein Thema, über das man lange sprechen kann. | این موضوعی است که می‌شود مدت‌ها درباره‌اش حرف زد.
+targets:
+Das ist die Stadt, [in der] ich geboren bin. | این شهری است که در آن به دنیا آمده‌ام. | d: in die, in dem, der | ok: wo
+Wie heißt der Freund, [mit dem] du in Urlaub fährst? | اسم دوستی که با او به سفر می‌روی چیست؟ | d: mit den, mit der, dem
+Die Kollegen, [mit denen{die}] ich arbeite, sind sehr nett. | همکارهایی که با آن‌ها کار می‌کنم خیلی مهربان‌اند. | d: mit den, mit die, denen
+Der Film, über [den] wir gesprochen haben, kommt nächste Woche ins Kino. | فیلمی که درباره‌اش صحبت کردیم هفته بعد به سینما می‌آید. | d: dem, der, das
+Das ist das Thema, für [das] ich mich am meisten interessiere. | این موضوعی است که بیشتر از همه به آن علاقه دارم. | d: dem, den, der
+Die Frau, auf [die] ich warte, kommt aus Wien. | زنی که منتظرش هستم اهل وین است. | d: der, den, dem
+Wir suchen eine Wohnung, [in der] auch Haustiere erlaubt sind. | دنبال آپارتمانی می‌گردیم که در آن حیوان خانگی هم مجاز باشد. | d: in die, in dem, die | ok: wo
+Das ist der Arzt, [zu dem] ich immer gehe. | این دکتری است که همیشه پیشش می‌روم. | d: zu den, zu der, den
+Kennst du das Restaurant, [von dem] Lena so viel erzählt? | رستورانی را که لنا این‌قدر درباره‌اش حرف می‌زند می‌شناسی؟ | d: von das, von den, das
+Die Kinder, [um die] sich meine Mutter kümmert, sind fünf und sieben Jahre alt. | بچه‌هایی که مادرم از آن‌ها نگهداری می‌کند پنج و هفت ساله‌اند. | d: um denen, um der, die
+Das ist der Bus, mit [dem] ich jeden Tag zur Arbeit fahre. | این اتوبوسی است که هر روز با آن سر کار می‌روم. | d: den, der, das
+Die Prüfung, vor [der] ich so viel Angst hatte, war ganz leicht. | امتحانی که این‌قدر از آن می‌ترسیدم خیلی آسان بود. | d: die, dem, den
+Wie heißt das Hotel, [in dem] ihr gewohnt habt? | اسم هتلی که در آن ماندید چیست؟ | d: in das, in der, das | ok: wo
+Der Kurs, [an dem] ich teilnehme, beginnt um acht Uhr. | کلاسی که در آن شرکت می‌کنم ساعت هشت شروع می‌شود. | d: an den, an der, dem
+Das sind die Freunde, [bei denen{die}] ich in Hamburg übernachte. | این‌ها دوستانی هستند که در هامبورگ شب را پیششان می‌مانم. | d: bei den, bei die, denen
+Hier ist das Geschenk, über [das] sich Anna so gefreut hat. | این هدیه‌ای است که آنا این‌قدر از آن خوشحال شد. | d: dem, den, der | full: Hier ist das Geschenk, über das Anna sich so gefreut hat.
+Der Mann, [neben dem] ich im Zug saß, hat die ganze{ganz} Zeit telefoniert. | مردی که در قطار کنارش نشسته بودم تمام مدت تلفنی حرف می‌زد. | d: neben den, neben der, dem
+Das ist die Firma, [für die] mein Bruder arbeitet. | این شرکتی است که برادرم برایش کار می‌کند. | d: für der, für das, die | ok: bei der
+Mein Opa erzählt oft von der Zeit, [in der] er in Schiras gelebt hat. | پدربزرگم اغلب از زمانی تعریف می‌کند که در شیراز زندگی می‌کرد. | d: in die, in dem, in den | ok: als
+Das Problem, [über das] wir gestern gesprochen haben, ist jetzt gelöst. | مشکلی که دیروز درباره‌اش صحبت کردیم حالا حل شده است. | d: über dem, über den, das
+Die Wohnung, [in die] wir nächsten Monat umziehen, hat einen großen Balkon. | آپارتمانی که ماه بعد به آن اسباب‌کشی می‌کنیم یک بالکن بزرگ دارد. | d: in dem, in den, die | ok: wohin
+Wie heißt die Kollegin, [mit der] du jeden Tag in die Kantine gehst? | اسم همکاری که هر روز با او به سلف می‌روی چیست؟ | d: mit die, mit dem, die
+Das war ein Moment, an [den] ich mich immer erinnern werde. | آن لحظه‌ای بود که همیشه به یادش خواهم داشت. | d: dem, das, der
+Das ist die Musik, [für] die sich meine Tochter interessiert. | این موسیقی‌ای است که دخترم به آن علاقه دارد. | d: an, über, auf
+Der Zug, [auf] den wir warten, hat zehn Minuten Verspätung. | قطاری که منتظرش هستیم ده دقیقه تأخیر دارد. | d: für, an, nach
+Die Ferien, [auf] die sich die Kinder freuen, beginnen nächste Woche. | تعطیلاتی که بچه‌ها مشتاقانه منتظرش هستند هفته بعد شروع می‌شود. | d: für, an, um
+Das ist der Mann, [von] dem ich dir erzählt habe. | این مردی است که برایت درباره‌اش تعریف کردم. | d: an, zu, über
+Das ist das Café, in dem wir uns zum ersten Mal [getroffen haben]. | این کافه‌ای است که در آن برای اولین بار همدیگر را دیدیم. | d: haben getroffen, getroffen sind, getroffen hat
+Der Laptop, mit dem [ich arbeite], ist schon sehr alt. | لپ‌تاپی که با آن کار می‌کنم خیلی قدیمی است. | d: arbeite ich, ich arbeiten, arbeiten ich
+Das ist die Lehrerin, [von der] ich so viel [gelernt habe]. | این معلمی است که این‌قدر از او یاد گرفته‌ام. | d: von die, von dem, die / habe gelernt, gelernt hat, lernen habe
+Das Buch, [von dem] alle reden, habe ich noch nicht [gelesen]. | کتابی را که همه درباره‌اش حرف می‌زنند هنوز نخوانده‌ام. | d: von das, von den, das / gelest, las, lesen
+Wo ist die Tasche, [in die] ich meinen Pass [gesteckt habe]? | کیفی که پاسپورتم را تویش گذاشتم کجاست؟ | d: in der, in dem, die / habe gesteckt, gesteckt hat, steckte habe
+Die Leute, [für die] wir das Essen [gekocht haben], sind nicht gekommen. | کسانی که برایشان غذا پختیم نیامدند. | d: für denen, für der, die / haben gekocht, gekocht hat, kochen haben
+Herr Weber ist der Chef, [bei dem] ich mich [beworben habe]. | آقای وبر رئیسی است که پیش او درخواست کار داده‌ام. | d: bei den, bei der, dem / habe beworben, beworben hat, bewerbt habe
+Gibt es hier ein Geschäft, [in dem] man Briefmarken kaufen kann? | اینجا مغازه‌ای هست که بشود از آن تمبر خرید؟ | d: in das, in der, das | ok: wo
+Die Leute, [von denen{die}] ich die Wohnung miete, wohnen im Erdgeschoss. | کسانی که آپارتمان را از آن‌ها اجاره کرده‌ام در طبقه همکف زندگی می‌کنند. | d: von den, von die, denen
+Das ist eine Frage, [an die] ich noch gar nicht gedacht habe. | این سؤالی است که اصلاً به آن فکر نکرده‌ام. | d: an der, an den, die
+Ich habe den Brief, [auf den] ich so lange gewartet habe, endlich bekommen. | نامه‌ای را که این‌قدر منتظرش بودم بالاخره گرفتم. | d: auf dem, auf das, den
+Wer ist die Frau, [neben der] du auf dem Foto stehst? | زنی که در عکس کنارش ایستاده‌ای کیست؟ | d: neben die, neben dem, der
+Die Schule, [in der] ich Deutsch lerne, ist im Zentrum. | مدرسه‌ای که در آن آلمانی یاد می‌گیرم در مرکز شهر است. | d: in die, in dem, die | ok: wo, an der
+transforms:
+Das ist die Stadt. Ich wohne in der Stadt. => Das ist die Stadt, in der ich wohne. ; Das ist die Stadt, wo ich wohne. | دو جمله را با جمله موصولی یکی کن.
+Das ist mein Freund. Ich fahre mit ihm in Urlaub. => Das ist mein Freund, mit dem ich in Urlaub fahre. | دو جمله را با جمله موصولی یکی کن.
+Hier sind die Kollegen. Ich arbeite mit ihnen. => Hier sind die Kollegen, mit denen{die} ich arbeite. | دو جمله را با جمله موصولی یکی کن.
+Das ist der Film. Wir haben über den Film gesprochen. => Das ist der Film, über den wir gesprochen haben. | دو جمله را با جمله موصولی یکی کن.
+Kennst du die Frau? Max wartet auf die Frau. => Kennst du die Frau, auf die Max wartet? | دو جمله را با جمله موصولی یکی کن.
+Das ist das Hotel. Wir haben in dem Hotel gewohnt. => Das ist das Hotel, in dem wir gewohnt haben. ; Das ist das Hotel, wo wir gewohnt haben. | دو جمله را با جمله موصولی یکی کن.
+Das ist ein Thema. Ich interessiere mich sehr für das Thema. => Das ist ein Thema, für das ich mich sehr interessiere. | دو جمله را با جمله موصولی یکی کن.
+Die Leute sind sehr nett. Ich wohne bei den Leuten. => Die Leute, bei denen{die} ich wohne, sind sehr nett. | دو جمله را با جمله موصولی یکی کن.
+translations:
+این شهری است که در آن زندگی می‌کنم. => Das ist die Stadt, in der ich wohne. ; Das ist die Stadt, in der ich lebe. ; Das ist die Stadt, wo ich wohne. ; Das ist die Stadt, wo ich lebe.
+همکارهایی که با آن‌ها کار می‌کنم خیلی مهربان‌اند. => Die Kollegen, mit denen{die} ich arbeite, sind sehr nett. ; Die Kollegen, mit denen{die} ich arbeite, sind sehr freundlich. ; Die Kolleginnen, mit denen{die} ich arbeite, sind sehr nett. ; Die Kolleginnen, mit denen{die} ich arbeite, sind sehr freundlich.
+اتوبوسی که منتظرش هستیم تأخیر دارد. => Der Bus, auf den wir warten, hat Verspätung. ; Der Bus, auf den wir warten, kommt zu spät.
+این فیلمی است که درباره‌اش صحبت کردیم. => Das ist der Film, über den wir gesprochen haben. ; Das ist der Film, über den wir geredet haben. ; Das ist der Film, von dem wir gesprochen haben. ; Das ist der Film, von dem wir geredet haben.
+هتلی که در آن ماندیم خیلی گران بود. => Das Hotel, in dem wir übernachtet haben, war sehr teuer. ; Das Hotel, in dem wir gewohnt haben, war sehr teuer. ; Das Hotel, in dem wir geblieben sind, war sehr teuer. ; Das Hotel, wo wir übernachtet haben, war sehr teuer. ; Das Hotel, wo wir gewohnt haben, war sehr teuer. ; Das Hotel, wo wir geblieben sind, war sehr teuer.
+این موضوعی است که به آن علاقه دارم. => Das ist ein Thema, für das ich mich interessiere. ; Das ist das Thema, für das ich mich interessiere.
+خانواده‌ای که پیش آن‌ها زندگی می‌کنم سه بچه دارد. => Die Familie, bei der ich wohne, hat drei Kinder. ; Die Familie, bei der ich lebe, hat drei Kinder.
+این دوستی است که همیشه به او فکر می‌کنم. => Das ist ein Freund, an den ich immer denke. ; Das ist der Freund, an den ich immer denke. ; Das ist eine Freundin, an die ich immer denke. ; Das ist die Freundin, an die ich immer denke.
