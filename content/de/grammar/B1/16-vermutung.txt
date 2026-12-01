@@ -1,0 +1,95 @@
+code: de-b1-vermutung
+title: حدس زدن: Er muss krank sein. Sie wird wohl zu Hause sein.
+scope: حدس درباره حال (و آینده نزدیک) با فعل و مصدر در آخر جمله، از مطمئن به نامطمئن: muss (تقریباً مطمئن)، wird wohl و dürfte (احتمالاً)، müsste (قاعدتاً، اگر همه‌چیز عادی باشد)، könnte و kann (شاید)، kann nicht (غیرممکن)؛ قیدهای حدس با فعل معمولی (vielleicht، wahrscheinlich، vermutlich، bestimmt، sicher، wohl، anscheinend)؛ این‌که wird wohl اینجا آینده نیست و dürfte «اجازه» نیست؛ فعل حدس در آخر جمله پیرو. حدس درباره گذشته (Er muss krank gewesen sein) در B2 می‌آید.
+can_do: حالا می‌توانی حدس بزنی و بگویی چقدر مطمئنی: Er muss krank sein. Sie wird wohl zu Hause sein. Das dürfte teuer sein. Der Bus müsste gleich kommen. Er könnte im Stau stehen.
+rule: فعل حدس جای دوم، مصدر (اغلب sein) در آخر جمله: muss (تقریباً مطمئن) > wird wohl و dürfte (احتمالاً) > müsste (قاعدتاً) > könnte (شاید)؛ Das kann nicht sein یعنی «غیرممکن است».
+mistake: فارسی‌زبان‌ها wird wohl را آینده می‌فهمند و dürfte را «اجازه داشتن»: «Sie wird wohl zu Hause sein» یعنی «لابد (الان) خانه است»، نه «خانه خواهد بود»، و «Das dürfte teuer sein» یعنی «احتمالاً گران است». بعد از فعل حدس هم فعل دوم را صرف می‌کنند: «Er muss krank ist» و «Das könnte stimmt» غلط‌اند؛ درست: Er muss krank sein. Das könnte stimmen.
+lesson:
+برای حدس زدن، آلمانی چند فعل دارد که هر کدام نشان می‌دهد چقدر مطمئنی. فارسی هم همین کار را با «باید»، «لابد»، «احتمالاً» و «شاید» می‌کند.
+
+muss یعنی «تقریباً مطمئنم»، درست مثل «باید»ی فارسی در حدس: Er muss krank sein. («باید مریض باشد.»)
+
+wird wohl و dürfte یعنی «احتمالاً، لابد»: Sie wird wohl zu Hause sein. Das dürfte teuer sein. مواظب باش: wird wohl اینجا آینده نیست و درباره همین الان حدس می‌زند، و dürfte اینجا «اجازه» نیست.
+
+müsste یعنی «اگر همه‌چیز عادی باشد، قاعدتاً»: Der Bus müsste gleich kommen. (معمولاً سر وقت است.)
+
+könnte و kann یعنی «شاید»: Er könnte im Stau stehen. Das kann sein. و kann nicht یعنی «غیرممکن است»: Das kann nicht sein!
+
+ساختشان مثل فعل‌های وجهی است: فعل حدس جای دوم جمله و مصدر آخر جمله. خیلی وقت‌ها این مصدر sein است: Max dürfte jetzt in Berlin sein. در جمله پیرو فعل حدس به آخر می‌رود: …, dass es heute Abend regnen könnte.
+
+با قیدها هم می‌شود حدس زد؛ آن وقت فعل معمولی می‌ماند: vielleicht (شاید)، wahrscheinlich و vermutlich (احتمالاً)، bestimmt و sicher (حتماً)، wohl (لابد) و anscheinend (ظاهراً): Er ist wahrscheinlich krank. Anscheinend hat Max eine neue Freundin.
+table:
+چقدر مطمئنی؟ | فعل | قید | مثال
+تقریباً مطمئن | muss | bestimmt، sicher | Er muss krank sein.
+احتمالاً | wird wohl، dürfte | wahrscheinlich، vermutlich | Sie wird wohl zu Hause sein.
+قاعدتاً | müsste | eigentlich | Der Bus müsste gleich kommen.
+شاید | könnte، kann | vielleicht | Er könnte im Stau stehen.
+غیرممکن | kann nicht | bestimmt nicht | Das kann nicht sein.
+sets:
+فعل حدس + مصدر آخر: Er muss krank sein., Das dürfte teuer sein., Er könnte im Stau stehen.
+قید + فعل معمولی: Er ist wahrscheinlich krank., Vielleicht steht er im Stau., Anscheinend ist er krank.
+examples:
+Lena geht nicht ans Telefon, sie muss noch schlafen. | لنا تلفن را جواب نمی‌دهد، باید هنوز خواب باشد.
+Es klingelt. Das wird wohl Max sein. | زنگ می‌زنند. لابد ماکس است.
+Die Reise dürfte etwa tausend Euro kosten. | این سفر احتمالاً حدود هزار یورو خرج دارد.
+Der Zug müsste in fünf Minuten ankommen. | قطار قاعدتاً باید پنج دقیقه دیگر برسد.
+Vielleicht ist er krank. Er könnte auch beim Arzt sein. | شاید مریض است. شاید هم پیش دکتر باشد.
+targets:
+Max ist nicht im Büro, er [muss] krank sein. | ماکس در اداره نیست، باید مریض باشد. | d: musst, müsst, müssen | hint: (müssen)
+Im Büro brennt noch Licht, Lena [wird] wohl noch arbeiten. | در اداره هنوز چراغ روشن است، لنا لابد هنوز کار می‌کند. | d: werden, wirst, werdet | hint: (werden)
+Der Bus [müsste] gleich kommen, er ist normalerweise pünktlich. | اتوبوس قاعدتاً باید الان بیاید، معمولاً سر وقت است. | d: müssten, müsstest, müsst
+Das neue Handy [dürfte] ziemlich teuer sein. | گوشی جدید احتمالاً خیلی گران است. | d: dürften, dürftest, dürft
+Paul antwortet nicht, er [könnte] im Stau stehen. | پاول جواب نمی‌دهد، شاید در ترافیک گیر کرده باشد. | d: könnten, könntest, könnt
+Der Laden [wird] wohl schon geschlossen sein, es ist nach acht. | مغازه لابد دیگر بسته است، ساعت از هشت گذشته. | d: werden, wirst, werdet | hint: (werden)
+Sie ist seit Stunden unterwegs, sie müsste bald hier [sein]. | او ساعت‌هاست در راه است، قاعدتاً باید به‌زودی اینجا باشد. | d: ist, war, gewesen | hint: (sein)
+Hörst du die Musik? Die Nachbarn müssen gerade eine Party [feiern]. | صدای موسیقی را می‌شنوی؟ همسایه‌ها باید الان مهمانی داشته باشند. | d: feiert, gefeiert, feierten | hint: (feiern)
+Das kann nicht [stimmen], ich habe die Rechnung noch einmal kontrolliert. | این نمی‌تواند درست باشد، صورت‌حساب را یک بار دیگر چک کردم. | d: stimmt, gestimmt, stimmte | hint: (stimmen)
+Wo ist mein Schlüssel? Er [könnte] noch im Auto sein. | کلیدم کجاست؟ شاید هنوز توی ماشین باشد. | d: könnten, könntest, könnt
+Bei diesem Wetter [dürften] viele Leute im Park sein. | با این هوا احتمالاً آدم‌های زیادی در پارک هستند. | d: dürfte, dürftest, dürft | full: Viele Leute dürften bei diesem Wetter im Park sein.
+Ihr [müsst] nach der langen Reise sehr müde sein. | بعد از این سفر طولانی باید خیلی خسته باشید. | d: musst, müssen, müsste | full: Nach der langen Reise müsst ihr sehr müde sein.
+Du [wirst] wohl Hunger haben, oder? | لابد گرسنه‌ای، نه؟ | d: wird, werdet, werde | hint: (werden)
+Wem gehört die Jacke? Sie [könnte] Anna gehören. | این کاپشن مال کیست؟ شاید مال آنا باشد. | d: könntest, könnt, könntet
+Sara sagt, dass es heute Abend [regnen könnte]. | سارا می‌گوید شاید امشب باران بیاید. | d: könnte regnen, regnen könnten, regnen könntest
+Wahrscheinlich [ist] er schon zu Hause. | احتمالاً او دیگر خانه است. | d: sein, wird, bist | hint: (sein) | full: Er ist wahrscheinlich schon zu Hause.
+Er hat den ganzen{ganz} Tag nichts gegessen, er [muss] großen Hunger haben. | او تمام روز چیزی نخورده، باید خیلی گرسنه باشد. | d: musst, müsst, müssen | hint: (müssen)
+Die Prüfung [dürfte] für dich kein Problem sein. | امتحان احتمالاً برای تو مشکلی نیست. | d: dürften, dürftest, dürft | full: Für dich dürfte die Prüfung kein Problem sein.
+Hast du Lena gesehen? – Nein, aber sie [wird] wohl in der Bibliothek sein. | لنا را دیدی؟ – نه، ولی لابد در کتابخانه است. | d: wirst, werdet, wurdest | hint: (werden)
+Der Kuchen [müsste] in zehn Minuten fertig [sein]. | کیک قاعدتاً باید ده دقیقه دیگر آماده باشد. | d: müssten, müsstest, müsst / ist, war, gewesen | full: In zehn Minuten müsste der Kuchen fertig sein.
+Das [kann] nicht [sein], ich habe ihn gestern noch gesehen. | امکان ندارد، همین دیروز دیدمش. | d: könnt, kannst, können / ist, war, gewesen
+Du [könntest] Recht haben. | شاید حق با تو باشد. | d: könntet, könnten, könnte | hint: (können)
+Die Kinder [werden] wohl schon [schlafen]. | بچه‌ها لابد دیگر خواب‌اند. | d: wird, werdet, wirst / schläft, geschlafen, schliefen
+Max [dürfte] jetzt schon in Berlin [sein]. | ماکس احتمالاً الان دیگر در برلین است. | d: dürften, dürftest, dürft / ist, war, gewesen | full: Jetzt dürfte Max schon in Berlin sein.
+Wo ist Tim? – Keine Ahnung, er [könnte] beim Sport sein. | تیم کجاست؟ – نمی‌دانم، شاید سر ورزش باشد. | d: könnten, könntest, könnt
+Das Restaurant ist immer voll, das Essen [muss] sehr gut sein. | رستوران همیشه پر است، غذایش باید خیلی خوب باشد. | d: musst, müsst, müssen | hint: (müssen)
+Es ist schon zehn Uhr, die Geschäfte [müssten] jetzt offen sein. | ساعت ده است، مغازه‌ها قاعدتاً باید الان باز باشند. | d: müsste, müsstest, müsst
+Vermutlich [kommt] der Handwerker erst morgen. | احتمالاً استادکار تازه فردا می‌آید. | d: kommen, komme, kommst | full: Der Handwerker kommt vermutlich erst morgen.
+Anscheinend [hat] Max eine neue Freundin. | ظاهراً ماکس دوست‌دختر جدیدی دارد. | d: haben, habe, hast | full: Max hat anscheinend eine neue Freundin.
+Das Paket wird wohl erst morgen [ankommen]. | بسته لابد تازه فردا می‌رسد. | d: kommt an, angekommen, ankam | hint: (ankommen)
+Herr Müller dürfte das Problem schon [kennen]. | آقای مولر احتمالاً این مشکل را می‌شناسد. | d: kennt, gekannt, kannte | hint: (kennen)
+Es ist so ruhig. Die Kinder könnten im Garten [spielen]. | چقدر ساکت است. شاید بچه‌ها در باغچه بازی می‌کنند. | d: spielt, gespielt, spielten | hint: (spielen)
+Der Chef meint, dass das Projekt etwa zwei Monate [dauern dürfte]. | رئیس فکر می‌کند پروژه احتمالاً حدود دو ماه طول بکشد. | d: dürfte dauern, dauern dürften, dauern dürftest
+Niemand macht die Tür auf. Die Nachbarn [werden] wohl nicht zu Hause sein. | کسی در را باز نمی‌کند. همسایه‌ها لابد خانه نیستند. | d: wird, werdet, wirst | hint: (werden)
+Ich kann meine Brille nicht finden. Sie [muss] irgendwo hier sein. | عینکم را پیدا نمی‌کنم. باید همین‌جاها باشد. | d: musst, müsst, musstest | hint: (müssen)
+Wie alt ist der Lehrer? – Er [dürfte] etwa fünfzig sein. | معلم چند سالش است؟ – احتمالاً حدود پنجاه سال. | d: dürften, dürftest, dürft
+Es [könnte] heute Nachmittag regnen, nimm lieber eine Jacke mit. | شاید امروز بعدازظهر باران بیاید، بهتر است یک کاپشن با خودت ببری. | d: könnten, könntest, könnt | full: Heute Nachmittag könnte es regnen, nimm lieber eine Jacke mit.
+Seine Eltern [müssen] sehr stolz auf ihn [sein]. | پدر و مادرش باید خیلی به او افتخار کنند. | d: musst, muss, müsst / sind, waren, gewesen
+Mit dem Auto [dürften] wir in zwei Stunden in Köln sein. | با ماشین احتمالاً دو ساعت دیگر در کلن هستیم. | d: dürfte, dürftest, dürft | full: Wir dürften mit dem Auto in zwei Stunden in Köln sein. ; In zwei Stunden dürften wir mit dem Auto in Köln sein.
+Das [muss] ein Fehler sein, ich habe nichts bestellt. | این باید اشتباه باشد، من چیزی سفارش نداده‌ام. | d: musst, müssen, müsst | hint: (müssen)
+transforms:
+Vielleicht ist er krank. => Er könnte krank sein. | با könnte بگو.
+Wahrscheinlich ist sie im Büro. => Sie wird wohl im Büro sein. | با «wird wohl» بگو.
+Wahrscheinlich ist das teuer. => Das dürfte teuer sein. | با dürfte بگو.
+Ich bin sicher, dass er zu Hause ist. => Er muss zu Hause sein. | با muss بگو.
+Normalerweise kommt der Bus gleich. => Der Bus müsste gleich kommen. ; Gleich müsste der Bus kommen. | با müsste بگو.
+Das ist bestimmt ein Fehler. => Das muss ein Fehler sein. | با muss بگو.
+Er könnte krank sein. => Vielleicht ist er krank. ; Er ist vielleicht krank. | بدون فعل حدس، با vielleicht بگو.
+Sie wird wohl müde sein. => Sie ist wahrscheinlich müde. ; Wahrscheinlich ist sie müde. | بدون werden، با wahrscheinlich بگو.
+translations:
+باید مریض باشد. (او: مرد) => Er muss krank sein.
+شاید حق با تو باشد. (با könnte) => Du könntest Recht haben.
+لابد خانه است. (او: زن، با wird wohl) => Sie wird wohl zu Hause sein.
+این احتمالاً گران است. (با dürfte) => Das dürfte teuer sein.
+اتوبوس قاعدتاً باید الان بیاید. => Der Bus müsste gleich kommen. ; Der Bus müsste jetzt kommen. ; Gleich müsste der Bus kommen. ; Jetzt müsste der Bus kommen.
+امکان ندارد! => Das kann nicht sein! ; Das ist unmöglich! ; Das ist nicht möglich!
+شاید فردا باران بیاید. (با könnte) => Es könnte morgen regnen. ; Morgen könnte es regnen.
+ماکس احتمالاً الان در برلین است. (با dürfte) => Max dürfte jetzt in Berlin sein. ; Jetzt dürfte Max in Berlin sein.
