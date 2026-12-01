@@ -1,0 +1,96 @@
+code: de-b1-obwohl-trotzdem
+title: obwohl و trotzdem: با اینکه، با این حال
+scope: obwohl (با اینکه) با فعل در آخر، جمله obwohl اول یا دوم و جای فعل بعد از آن؛ trotzdem (با این حال) که جای اول را می‌گیرد و فعل بلافاصله بعدش می‌آید یا بعد از فعل وسط جمله است، و aber trotzdem؛ فرق obwohl و trotzdem، و اینکه بعد از جمله obwohl نه aber می‌آید نه trotzdem؛ dennoch فقط برای شناختن. trotz + Genitiv (trotz des Regens) در واحد ۲۱ می‌آید و zwar … aber در واحد ۲۲.
+can_do: حالا می‌توانی بگویی کاری را با وجود یک مانع انجام می‌دهی: «Obwohl es regnet, gehen wir spazieren.» «Ich bin müde, trotzdem gehe ich zur Party.»
+rule: obwohl + … + فعل در آخر (obwohl ich müde bin)؛ اگر جمله obwohl اول بیاید، جمله اصلی با فعل شروع می‌شود. trotzdem + فعل + فاعل (trotzdem gehe ich)، یا بعد از فعل (ich gehe trotzdem).
+mistake: فارسی می‌گوید «با اینکه خسته‌ام، ولی می‌آیم» و فارسی‌زبان‌ها aber یا trotzdem را بعد از جمله obwohl هم می‌آورند: «Obwohl ich müde bin, aber ich komme» غلط است؛ درست: Obwohl ich müde bin, komme ich. بعد از obwohl هم مثل فارسی ترتیب عادی می‌گذارند: «obwohl ich bin müde» غلط است؛ درست: obwohl ich müde bin.
+lesson:
+در A2 trotzdem را دیدی: Es regnet, trotzdem gehen wir spazieren. حالا obwohl را یاد می‌گیری که همین معنی را از طرف دیگر می‌گوید.
+
+obwohl یعنی «با اینکه، اگرچه». جمله‌ای را شروع می‌کند که مانع را می‌گوید، و مثل weil و dass فعل صرف‌شده آخر آن می‌آید: obwohl es regnet، obwohl ich müde bin، obwohl er viel gelernt hat.
+جمله obwohl می‌تواند دوم بیاید: Wir gehen spazieren, obwohl es regnet. یا اول؛ آن‌وقت جمله اصلی با فعل شروع می‌شود: Obwohl es regnet, gehen wir spazieren.
+
+trotzdem یعنی «با این حال، باز هم». در جمله‌ای می‌آید که نتیجه غیرمنتظره را می‌گوید و به جمله قبل برمی‌گردد. trotzdem جمله فرعی نمی‌سازد: اگر اول بیاید، فعل بلافاصله بعدش می‌آید (Es regnet, trotzdem gehen wir spazieren)، و می‌تواند بعد از فعل هم بیاید (Es regnet, wir gehen trotzdem spazieren).
+بعد از aber و und هم می‌آید: Ich bin müde, aber trotzdem gehe ich mit. Anna hatte Fieber und ist trotzdem zur Schule gegangen.
+
+فرق این دو در جای آن‌هاست، نه در معنی:
+obwohl کنار مانع است و فعل را به آخر می‌برد: Obwohl es regnet, …
+trotzdem کنار نتیجه است و فعل بلافاصله بعدش می‌آید: …, trotzdem gehen wir spazieren.
+پس این دو جمله یک معنی دارند: Obwohl es regnet, gehen wir spazieren. = Es regnet, trotzdem gehen wir spazieren.
+obwohl را با weil قاطی نکن: weil دلیل را می‌گوید، obwohl دلیلی را که جلوی کار را نگرفته: Ich bleibe zu Hause, weil es regnet. Ich gehe raus, obwohl es regnet.
+
+فارسی می‌گوید «با اینکه باران می‌آید، ولی (باز هم) قدم می‌زنیم». در آلمانی بعد از جمله obwohl نه aber می‌آید نه trotzdem؛ جمله اصلی فقط با فعل شروع می‌شود.
+در نوشته به‌جای trotzdem گاهی dennoch می‌بینی؛ همان معنی و همان ترتیب را دارد: Es regnet, dennoch gehen wir spazieren.
+table:
+کلمه | معنی | کنار | ترتیب | مثال
+obwohl | با اینکه | مانع | فعل آخر | Obwohl es regnet, gehen wir spazieren.
+trotzdem | با این حال | نتیجه | فعل بلافاصله بعدش | Es regnet, trotzdem gehen wir spazieren.
+weil | چون | دلیل | فعل آخر | Weil es regnet, bleiben wir zu Hause.
+sets:
+با اینکه (فعل آخر): obwohl
+با این حال (فعل بلافاصله بعدش): trotzdem, dennoch
+examples:
+Obwohl es regnet, gehen wir spazieren. | با اینکه باران می‌آید، قدم می‌زنیم.
+Wir gehen spazieren, obwohl es regnet. | قدم می‌زنیم، با اینکه باران می‌آید.
+Ich war sehr müde, trotzdem habe ich noch gekocht. | خیلی خسته بودم، با این حال باز هم آشپزی کردم.
+Ich bin krank, aber ich gehe trotzdem zur Arbeit. | مریضم، ولی با این حال سر کار می‌روم.
+Obwohl Paul wenig Zeit hat, hilft er mir immer. | با اینکه پل وقت کمی دارد، همیشه کمکم می‌کند.
+targets:
+[Obwohl] es regnet, gehen wir heute spazieren. | با اینکه باران می‌آید، امروز قدم می‌زنیم. | d: Trotz, Aber, Deshalb | full: Wir gehen heute spazieren, obwohl es regnet. ; Heute gehen wir spazieren, obwohl es regnet.
+Ich gehe zur Arbeit, [obwohl] ich Fieber habe. | سر کار می‌روم، با اینکه تب دارم. | d: trotz, denn, dennoch | full: Obwohl ich Fieber habe, gehe ich zur Arbeit.
+Lena ist nicht müde, [obwohl] sie nur fünf Stunden geschlafen hat. | لنا خسته نیست، با اینکه فقط پنج ساعت خوابیده. | d: aber, trotz, deshalb | full: Obwohl sie nur fünf Stunden geschlafen hat, ist Lena nicht müde.
+[Obwohl] das Restaurant teuer ist, essen wir dort gern. | با اینکه رستوران گران است، دوست داریم آنجا غذا بخوریم. | d: Trotz, Aber, Denn | full: Wir essen dort gern, obwohl das Restaurant teuer ist.
+Er kauft das Handy, [obwohl] es sehr teuer ist. | او موبایل را می‌خرد، با اینکه خیلی گران است. | d: trotz, aber, dennoch | full: Obwohl es sehr teuer ist, kauft er das Handy.
+Ich lerne jeden Tag Deutsch, obwohl [ich wenig Zeit habe]. | هر روز آلمانی می‌خوانم، با اینکه وقت کمی دارم. | d: ich habe wenig Zeit, habe ich wenig Zeit, ich wenig habe Zeit | full: Obwohl ich wenig Zeit habe, lerne ich jeden Tag Deutsch.
+Obwohl Max viel [gelernt hat], hat er die Prüfung nicht bestanden. | با اینکه ماکس زیاد درس خوانده، در امتحان قبول نشده. | d: hat gelernt, gelernt ist, gelernt haben | hint: (lernen) | full: Max hat die Prüfung nicht bestanden, obwohl er viel gelernt hat.
+Wir sind ans Meer gefahren, obwohl [das Wetter schlecht war]. | به دریا رفتیم، با اینکه هوا بد بود. | d: das Wetter war schlecht, war das Wetter schlecht, schlecht das Wetter war | full: Obwohl das Wetter schlecht war, sind wir ans Meer gefahren.
+Obwohl sie nicht gut Deutsch spricht, [hat sie] schnell eine Stelle gefunden. | با اینکه خوب آلمانی حرف نمی‌زند، زود کار پیدا کرده. | d: sie hat, sie ist, ist sie | full: Sie hat schnell eine Stelle gefunden, obwohl sie nicht gut Deutsch spricht.
+Mein Bruder ist sehr schlank, obwohl er viel [isst]. | برادرم خیلی لاغر است، با اینکه زیاد غذا می‌خورد. | d: esst, essen, gegessen | hint: (essen) | full: Obwohl er viel isst, ist mein Bruder sehr schlank.
+Das Hotel war ziemlich teuer, [trotzdem] sind wir zwei Nächte geblieben. | هتل نسبتاً گران بود، با این حال دو شب ماندیم. | d: obwohl, trotz, denn | ok: dennoch | full: Das Hotel war ziemlich teuer, wir sind trotzdem zwei Nächte geblieben.
+Ich hatte keine Lust, [trotzdem] bin ich zur Party gegangen. | حوصله نداشتم، با این حال به مهمانی رفتم. | d: obwohl, weil, trotz | ok: dennoch | full: Ich hatte keine Lust, ich bin trotzdem zur Party gegangen.
+Der Test war schwer. [Trotzdem] haben alle bestanden. | آزمون سخت بود. با این حال همه قبول شدند. | d: Obwohl, Trotz, Denn | ok: Dennoch | full: Der Test war schwer. Alle haben trotzdem bestanden.
+Mein Auto ist alt, aber ich fahre es [trotzdem] gern. | ماشینم قدیمی است، ولی باز هم دوست دارم با آن رانندگی کنم. | d: obwohl, trotz, weil | ok: dennoch | full: Mein Auto ist alt, aber trotzdem fahre ich es gern.
+Ich bin müde, [trotzdem gehe ich] noch ins Fitnessstudio. | خسته‌ام، با این حال باز هم به باشگاه می‌روم. | d: trotzdem ich gehe, obwohl ich gehe, obwohl gehe ich | ok: dennoch gehe ich | full: Ich bin müde, ich gehe trotzdem noch ins Fitnessstudio.
+[Obwohl ich lange gesucht habe], habe ich meinen Schlüssel nicht gefunden. | با اینکه مدت زیادی گشتم، کلیدم را پیدا نکردم. | d: Obwohl ich habe lange gesucht, Obwohl habe ich lange gesucht, Trotz ich lange gesucht habe | full: Ich habe meinen Schlüssel nicht gefunden, obwohl ich lange gesucht habe.
+Tom geht heute joggen, [obwohl] es sehr kalt ist. | تام امروز می‌رود بدود، با اینکه هوا خیلی سرد است. | d: trotz, denn, dennoch | full: Obwohl es sehr kalt ist, geht Tom heute joggen.
+[Obwohl] mein Chef sehr nett ist, möchte ich die Firma wechseln. | با اینکه رئیسم خیلی خوب است، می‌خواهم شرکتم را عوض کنم. | d: Trotz, Deshalb, Aber | full: Ich möchte die Firma wechseln, obwohl mein Chef sehr nett ist.
+Das Essen hat gut geschmeckt, [trotzdem] hat mein Sohn nur wenig gegessen. | غذا خوشمزه بود، با این حال پسرم فقط کمی خورد. | d: obwohl, trotz, weil | ok: dennoch | full: Das Essen hat gut geschmeckt, mein Sohn hat trotzdem nur wenig gegessen.
+Die Wohnung ist klein, aber [trotzdem] fühlen{sich wohl fühlen} wir uns dort sehr wohl{sich wohl fühlen}. | آپارتمان کوچک است، ولی با این حال آنجا خیلی راحتیم. | d: obwohl, trotz, weil | ok: dennoch | full: Die Wohnung ist klein, aber wir fühlen uns dort trotzdem sehr wohl.
+Obwohl das Wetter schlecht ist, [fahren wir] heute an den See. | با اینکه هوا بد است، امروز به دریاچه می‌رویم. | d: wir fahren, aber wir fahren, trotzdem wir fahren | full: Wir fahren heute an den See, obwohl das Wetter schlecht ist. ; Heute fahren wir an den See, obwohl das Wetter schlecht ist.
+Obwohl ich ihn eingeladen habe, [ist er] nicht gekommen. | با اینکه دعوتش کرده بودم، نیامد. | d: er ist, aber er ist, hat er | full: Er ist nicht gekommen, obwohl ich ihn eingeladen habe.
+Anna hatte Fieber und ist [trotzdem] zur Schule gegangen. | آنا تب داشت و با این حال به مدرسه رفت. | d: obwohl, trotz, weil | ok: dennoch
+Die Karten für das Konzert waren teuer. [Trotzdem] sind alle meine Freunde gekommen. | بلیت‌های کنسرت گران بودند. با این حال همه دوست‌هایم آمدند. | d: Obwohl, Trotz, Denn | ok: Dennoch | full: Die Karten für das Konzert waren teuer. Alle meine Freunde sind trotzdem gekommen.
+Ich habe den Text schon oft gelesen, [trotzdem] verstehe ich ihn nicht. | متن را بارها خوانده‌ام، با این حال آن را نمی‌فهمم. | d: obwohl, trotz, denn | ok: dennoch | full: Ich habe den Text schon oft gelesen, ich verstehe ihn trotzdem nicht.
+Ich verstehe den Text nicht, [obwohl] ich ihn schon oft gelesen habe. | متن را نمی‌فهمم، با اینکه بارها آن را خوانده‌ام. | d: trotz, deshalb, dennoch | full: Obwohl ich ihn schon oft gelesen habe, verstehe ich den Text nicht.
+[Obwohl] die Miete hoch ist, wollen wir in der Wohnung bleiben. | با اینکه اجاره بالاست، می‌خواهیم در این آپارتمان بمانیم. | d: Trotz, Deshalb, Aber | full: Wir wollen in der Wohnung bleiben, obwohl die Miete hoch ist.
+Er hat sich nicht entschuldigt, [obwohl] er zu spät gekommen ist. | با اینکه دیر آمده بود، عذرخواهی نکرد. | d: trotz, dennoch, deshalb | full: Obwohl er zu spät gekommen ist, hat er sich nicht entschuldigt.
+Ich gehe heute Abend auf die Party, obwohl ich morgen früh [aufstehen muss]. | امشب به مهمانی می‌روم، با اینکه فردا باید زود بیدار شوم. | d: muss aufstehen, aufstehen müssen, aufzustehen muss | full: Obwohl ich morgen früh aufstehen muss, gehe ich heute Abend auf die Party.
+Das Wetter ist schlecht, aber wir wollen [trotzdem] wandern. | هوا بد است، ولی با این حال می‌خواهیم برویم کوه‌پیمایی. | d: obwohl, trotz, weil | ok: dennoch | full: Das Wetter ist schlecht, aber trotzdem wollen wir wandern.
+Paul hat Zeit, [trotzdem] hilft er mir nicht. | پل وقت دارد، با این حال کمکم نمی‌کند. | d: obwohl, trotz, weil | ok: dennoch | full: Paul hat Zeit, er hilft mir trotzdem nicht.
+Paul hilft mir nicht, [obwohl] er Zeit hat. | پل کمکم نمی‌کند، با اینکه وقت دارد. | d: trotz, deshalb, dennoch | full: Obwohl er Zeit hat, hilft Paul mir nicht.
+[Obwohl] ich keinen Hunger hatte, [habe ich] ein Stück Kuchen gegessen. | با اینکه گرسنه نبودم، یک تکه کیک خوردم. | d: Trotz, Aber, Deshalb / ich habe, ich hatte, bin ich | full: Ich habe ein Stück Kuchen gegessen, obwohl ich keinen Hunger hatte.
+Es war sehr kalt, [trotzdem] [sind wir] an den Strand gegangen. | هوا خیلی سرد بود، با این حال به ساحل رفتیم. | d: obwohl, trotz, weil / wir sind, haben wir, wir haben | ok: dennoch /  | full: Es war sehr kalt, wir sind trotzdem an den Strand gegangen.
+[Obwohl] meine Oma schon achtzig [ist], fährt sie noch Fahrrad. | با اینکه مادربزرگم هشتاد سالش است، هنوز دوچرخه‌سواری می‌کند. | d: Trotz, Aber, Dennoch / ist sie, sind, bin | full: Meine Oma fährt noch Fahrrad, obwohl sie schon achtzig ist.
+[Obwohl ich wenig Geld hatte], [bin ich] nach Wien gereist. | با اینکه پول کمی داشتم، به وین سفر کردم. | d: Obwohl ich hatte wenig Geld, Obwohl hatte ich wenig Geld, Trotz ich wenig Geld hatte / ich bin, ich habe, habe ich | full: Ich bin nach Wien gereist, obwohl ich wenig Geld hatte.
+[Obwohl] wir uns oft [streiten], sind wir die besten Freunde. | با اینکه زیاد با هم دعوا می‌کنیم، بهترین دوست‌های هم هستیم. | d: Trotz, Deshalb, Aber / streitet, gestritten, gestreitet | full: Wir sind die besten Freunde, obwohl wir uns oft streiten.
+Der Bus hatte Verspätung, [trotzdem] [bin ich] pünktlich angekommen. | اتوبوس تأخیر داشت، با این حال سر وقت رسیدم. | d: obwohl, trotz, weil / ich bin, habe ich, ich habe | ok: dennoch /  | full: Der Bus hatte Verspätung, ich bin trotzdem pünktlich angekommen.
+Jonas wohnt noch bei seinen Eltern, [obwohl] er schon dreißig [ist]. | یوناس هنوز پیش پدر و مادرش زندگی می‌کند، با اینکه سی سالش است. | d: trotz, deshalb, dennoch / ist er, bist, sein | full: Obwohl er schon dreißig ist, wohnt Jonas noch bei seinen Eltern.
+Wir haben den Zug verpasst, [obwohl] wir früh aus dem Haus [gegangen sind]. | به قطار نرسیدیم، با اینکه زود از خانه بیرون رفتیم. | d: trotz, deshalb, dennoch / sind gegangen, gegangen haben, gegangen ist | full: Obwohl wir früh aus dem Haus gegangen sind, haben wir den Zug verpasst.
+transforms:
+Es regnet. Wir gehen spazieren. => Obwohl es regnet, gehen wir spazieren. ; Wir gehen spazieren, obwohl es regnet. | دو جمله را با obwohl یکی کن.
+Ich bin müde. Ich gehe ins Kino. => Obwohl ich müde bin, gehe ich ins Kino. ; Ich gehe ins Kino, obwohl ich müde bin. | دو جمله را با obwohl یکی کن.
+Das Hotel ist teuer. Wir bleiben noch eine Nacht. => Obwohl das Hotel teuer ist, bleiben wir noch eine Nacht. ; Wir bleiben noch eine Nacht, obwohl das Hotel teuer ist. | دو جمله را با obwohl یکی کن.
+Er hat Fieber. Er geht zur Arbeit. => Er hat Fieber, trotzdem geht er zur Arbeit. ; Er hat Fieber, er geht trotzdem zur Arbeit. | دو جمله را با trotzdem یکی کن.
+Obwohl ich wenig Geld habe, fahre ich in Urlaub. => Ich habe wenig Geld, trotzdem fahre ich in Urlaub. ; Ich habe wenig Geld, ich fahre trotzdem in Urlaub. | جمله را با trotzdem بگو.
+Das Wetter ist schön, trotzdem bleibt Lena zu Hause. => Obwohl das Wetter schön ist, bleibt Lena zu Hause. ; Lena bleibt zu Hause, obwohl das Wetter schön ist. | جمله را با obwohl بگو.
+Ich habe viel gelernt, aber ich habe die Prüfung nicht bestanden. => Obwohl ich viel gelernt habe, habe ich die Prüfung nicht bestanden. ; Ich habe die Prüfung nicht bestanden, obwohl ich viel gelernt habe. | جمله را با obwohl بگو.
+Der Kaffee ist kalt, aber Max trinkt ihn. => Der Kaffee ist kalt, trotzdem trinkt Max ihn. ; Der Kaffee ist kalt, trotzdem trinkt ihn Max. ; Der Kaffee ist kalt, Max trinkt ihn trotzdem. ; Der Kaffee ist kalt, aber Max trinkt ihn trotzdem. ; Der Kaffee ist kalt, aber trotzdem trinkt Max ihn. ; Der Kaffee ist kalt, aber trotzdem trinkt ihn Max. | جمله را با trotzdem بگو.
+translations:
+با اینکه خسته‌ام، به مهمانی می‌روم. => Obwohl ich müde bin, gehe ich zur Party. ; Ich gehe zur Party, obwohl ich müde bin. ; Obwohl ich müde bin, gehe ich auf die Party. ; Ich gehe auf die Party, obwohl ich müde bin.
+باران می‌آمد، با این حال قدم زدیم. => Es hat geregnet, trotzdem sind wir spazieren gegangen. ; Es hat geregnet, wir sind trotzdem spazieren gegangen. ; Es regnete, trotzdem gingen wir spazieren. ; Es regnete, wir gingen trotzdem spazieren. ; Es regnete, trotzdem sind wir spazieren gegangen. ; Es regnete, wir sind trotzdem spazieren gegangen.
+با اینکه رستوران گران است، اغلب آنجا غذا می‌خوریم. => Obwohl das Restaurant teuer ist, essen wir oft dort. ; Obwohl das Restaurant teuer ist, essen wir dort oft. ; Wir essen oft dort, obwohl das Restaurant teuer ist. ; Wir essen dort oft, obwohl das Restaurant teuer ist.
+او مریض بود، با این حال سر کار رفت. => Er war krank, trotzdem ist er zur Arbeit gegangen. ; Er war krank, er ist trotzdem zur Arbeit gegangen. ; Er war krank, trotzdem ging er zur Arbeit. ; Er war krank, er ging trotzdem zur Arbeit. ; Sie war krank, trotzdem ist sie zur Arbeit gegangen. ; Sie war krank, sie ist trotzdem zur Arbeit gegangen. ; Sie war krank, trotzdem ging sie zur Arbeit. ; Sie war krank, sie ging trotzdem zur Arbeit.
+با اینکه زیاد درس خواندم، در امتحان قبول نشدم. => Obwohl ich viel gelernt habe, habe ich die Prüfung nicht bestanden. ; Ich habe die Prüfung nicht bestanden, obwohl ich viel gelernt habe.
+آپارتمان کوچک است، ولی با این حال دوستش داریم. => Die Wohnung ist klein, aber wir mögen sie trotzdem. ; Die Wohnung ist klein, aber trotzdem mögen wir sie. ; Die Wohnung ist klein, trotzdem mögen wir sie. ; Die Wohnung ist klein, wir mögen sie trotzdem. ; Die Wohnung ist klein, aber wir lieben sie trotzdem. ; Die Wohnung ist klein, aber trotzdem lieben wir sie. ; Die Wohnung ist klein, trotzdem lieben wir sie. ; Die Wohnung ist klein, wir lieben sie trotzdem.
+با اینکه وقت دارد، کمکم نمی‌کند. => Obwohl er Zeit hat, hilft er mir nicht. ; Er hilft mir nicht, obwohl er Zeit hat. ; Obwohl sie Zeit hat, hilft sie mir nicht. ; Sie hilft mir nicht, obwohl sie Zeit hat.
+با اینکه کاپشن ارزان بود، آن را نخریدم. => Obwohl die Jacke billig war, habe ich sie nicht gekauft. ; Ich habe die Jacke nicht gekauft, obwohl sie billig war. ; Obwohl die Jacke billig war, kaufte ich sie nicht. ; Ich kaufte die Jacke nicht, obwohl sie billig war.
