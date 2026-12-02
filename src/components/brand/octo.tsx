@@ -15,7 +15,7 @@ import "./octo.css";
 export type OctoMood = "open" | "sleep" | "wink" | "busy" | "puzzled";
 
 /** Brand files are kept by the service worker; a new drawing gets a new `v` so phones fetch it again. */
-const V = "?v=1";
+const V = "?v=2";
 export const BRAND = {
   body: `/brand/octo-body.webp${V}`,
   book: `/brand/octo-book.webp${V}`,
