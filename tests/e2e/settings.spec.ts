@@ -33,8 +33,12 @@ test("an admin changes an engine number and the text topics, then puts the numbe
 
   await page.goto("/admin/settings/general?lang=fr");
   const topics = page.locator("#prompt\\.text_topics textarea");
-  await topics.fill("خرید\nسفر\nورزش\nباغ‌وحش");
-  await expect(page.locator("#prompt\\.text_topics")).toContainText("۴ مورد");
+  // Typed before the page has hydrated, the text can land in front of the old list (seen on a slow machine,
+  // 2 Dec 2026), so the typing is repeated until the page counts four topics.
+  await expect(async () => {
+    await topics.fill("خرید\nسفر\nورزش\nباغ‌وحش");
+    await expect(page.locator("#prompt\\.text_topics")).toContainText("۴ مورد", { timeout: 1000 });
+  }).toPass();
   await page.getByRole("button", { name: "ذخیره", exact: true }).click();
   await expect(page.getByRole("status")).toHaveText("ذخیره شد.");
 
