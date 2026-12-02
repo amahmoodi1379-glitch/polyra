@@ -269,9 +269,9 @@ Fraunces with SOFT 100 has rounded, slightly wonky terminals that match the jell
 and German like a good dictionary. Both are OFL and self-hosted in the app (rule 9).
 
 ### Hierarchy
-- **Logo**: the round Polyra lettering from the owner's drawings, an SVG path
+- **Logo**: the round Polyra lettering from the owner's vector lockup, one SVG path per letter
   (`src/components/brand/wordmark.tsx`) in raspberry text color; its "o" is a plain ring like the
-  "a" (owner, 1 Dec 2026). It is not set in a font. 24px in the centre of the top bar, 32px on login.
+  "a" (owner, 1 Dec 2026), and the "y" keeps its whole round tail (2 Dec 2026). It is not set in a font. 24px in the centre of the top bar, 32px on login.
 - **Headword** (Fraunces 600, 92px, line-height 1.05): the word being introduced. The article sits
   before it at 0.36em, italic, in the gender color.
 - **Display** (Vazirmatn 800, 36px, 1.25): screen titles such as «جلسه تمام شد».
@@ -358,8 +358,8 @@ an icon sits in a 40px blush **icon tile** with a 14px radius.
 ### The Octopus Jelly (Start)
 - **What:** the Start button. A WebGL pink jelly shaped like the octopus's head and short arms with
   suckers (signed-distance body, height-field normals, specular highlights), with the octopus face in
-  SVG over it: round glasses with a glint, glossy eyes that blink and follow the finger, pink cheeks
-  and a smile. No «شروع» label (owner decision); its accessible name is «شروع جلسه». The plan line
+  SVG over it: round glasses with a glint, glossy eyes that blink and follow the finger, a faint blush
+  under the outer edge of each lens (a soft-edged gradient, well inside the head; owner, 2 Dec 2026) and a smile. No «شروع» label (owner decision); its accessible name is «شروع جلسه». The plan line
   sits under it, plus a first-time hint «هشت‌پا را لمس کن تا جلسه شروع شود» until the first start.
 - **Touch:** squashes toward the finger on press (spring k 260, damping 13), the face squashes with
   it, plays a soft press sound and a 10ms buzz. On release it winks, swells (lift spring k 200,

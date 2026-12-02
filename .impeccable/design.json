@@ -520,7 +520,7 @@
     "typographyMeta": {
       "logo": {
         "displayName": "Logo",
-        "purpose": "The round Polyra lettering from the owner's drawings, an SVG path whose \"o\" is a plain ring; not a font."
+        "purpose": "The round Polyra lettering from the owner's vector lockup, one SVG path per letter; the \"o\" is a plain ring and the \"y\" keeps its whole tail; not a font."
       },
       "headword": {
         "displayName": "Headword",

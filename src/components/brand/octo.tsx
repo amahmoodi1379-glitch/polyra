@@ -1,4 +1,4 @@
-import type { Ref } from "react";
+import { useId, type Ref } from "react";
 import { cn } from "@/lib/utils";
 import "./octo.css";
 
@@ -23,11 +23,20 @@ export const BRAND = {
 } as const;
 
 export function OctoFace({ mood = "open", className, ref }: { mood?: OctoMood; className?: string; ref?: Ref<SVGSVGElement> }) {
+  const blush = `octo-ck-${useId()}`;
   return (
     <svg ref={ref} className={cn("octo-face", className)} viewBox="-90 -50 180 100" data-mood={mood} aria-hidden="true" focusable="false">
-      <g className="ck">
-        <ellipse cx="-62" cy="38" rx="14" ry="9" />
-        <ellipse cx="62" cy="38" rx="14" ry="9" />
+      {/* The cheeks: a soft blush under the outer edge of each lens, well inside the head (owner, 2 Dec 2026). */}
+      <defs>
+        <radialGradient id={blush} className="blush">
+          <stop offset="0" stopOpacity="0.55" />
+          <stop offset="0.55" stopOpacity="0.32" />
+          <stop offset="1" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <g className="ck" fill={`url(#${blush})`}>
+        <ellipse cx="-49" cy="31" rx="13" ry="8" />
+        <ellipse cx="49" cy="31" rx="13" ry="8" />
       </g>
       <g className="open">
         <g className="eye l">
