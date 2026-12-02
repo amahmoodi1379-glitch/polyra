@@ -10,11 +10,18 @@ import { loadPacks } from "@/server/content/packs/load";
  *
  *   npm run content:load            (both languages)
  *   npm run content:load -- de
+ *   --skip-unchanged                (the server start: a language whose files and app build are the ones of its
+ *                                   last complete load is not built again)
  */
 async function main() {
-  const languages = process.argv.slice(2).filter((arg): arg is LanguageCode => arg === "fr" || arg === "de");
+  const args = process.argv.slice(2);
+  const languages = args.filter((arg): arg is LanguageCode => arg === "fr" || arg === "de");
   const started = Date.now();
-  await loadPacks({ languages: languages.length ? languages : undefined, log: (line) => console.log(`[content] ${line}`) });
+  await loadPacks({
+    languages: languages.length ? languages : undefined,
+    skipUnchanged: args.includes("--skip-unchanged"),
+    log: (line) => console.log(`[content] ${line}`),
+  });
   console.log(`[content] done in ${Math.round((Date.now() - started) / 1000)} s`);
 }
 

@@ -1,7 +1,10 @@
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
 import { removeItems } from "@/server/content/library/remove";
 import { buildPack } from "@/server/content/packs/build";
-import { loadPack, PACK_VERSION } from "@/server/content/packs/load";
+import { loadPack, PACK_VERSION, packFingerprint } from "@/server/content/packs/load";
 import { resetDb, testDb } from "./db";
 
 /** The content packs (content/<language>/) load through the panel's importers and are published. */
@@ -142,5 +145,35 @@ describe("content packs", () => {
     await testDb.word.updateMany({ where: { code: "voiture" }, data: { note_fa: null } });
     expect((await loadPack(next)).levels[0].added).toEqual({});
     expect((await testDb.word.findFirstOrThrow({ where: { code: "voiture" } })).note_fa).toBeNull();
+  });
+});
+
+describe("the pack fingerprint (DECISIONS.md 2 Dec 2026)", () => {
+  it("is the same while the app build, the files and the settings stay; anything else changes it", () => {
+    const root = mkdtempSync(join(tmpdir(), "polyra-pack-"));
+    try {
+      const levels = ["A1", "A2"];
+      const tenses = { A1: ["present"] };
+      mkdirSync(join(root, "content", "fr", "words"), { recursive: true });
+      writeFileSync(join(root, "content", "fr", "words", "A1.txt"), "voiture\n");
+      // Outside a built app (a developer's machine) there is none, so the pack is always built.
+      expect(packFingerprint("fr", levels, tenses, root)).toBeNull();
+
+      mkdirSync(join(root, ".next"));
+      writeFileSync(join(root, ".next", "BUILD_ID"), "build-1\n");
+      const first = packFingerprint("fr", levels, tenses, root);
+      expect(first).toMatch(/^[0-9a-f]{16}$/);
+      expect(packFingerprint("fr", levels, tenses, root)).toBe(first);
+
+      expect(packFingerprint("fr", ["A1"], tenses, root)).not.toBe(first);
+      expect(packFingerprint("fr", levels, { A1: ["present", "passe"] }, root)).not.toBe(first);
+      writeFileSync(join(root, ".next", "BUILD_ID"), "build-2\n");
+      const rebuilt = packFingerprint("fr", levels, tenses, root);
+      expect(rebuilt).not.toBe(first);
+      writeFileSync(join(root, "content", "fr", "words", "A2.txt"), "maison\n");
+      expect(packFingerprint("fr", levels, tenses, root)).not.toBe(rebuilt);
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
   });
 });

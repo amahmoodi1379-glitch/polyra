@@ -1,3 +1,6 @@
+import { createHash } from "node:crypto";
+import { readdirSync, readFileSync } from "node:fs";
+import { join, relative } from "node:path";
 import type { ImportBatch, Prisma, PromptKind } from "@/generated/prisma/client";
 import { db } from "@/server/db";
 import { forgetContent } from "@/server/learn/content";
@@ -425,14 +428,68 @@ export async function loadPack(pack: Pack, options: { adminId?: number | null; l
   return report;
 }
 
-/** Every language with a pack. Levels follow `levels.<language>`; tables follow `conjugation.tenses.<language>`. */
-export async function loadPacks(options: { languages?: LanguageCode[]; adminId?: number | null; log?: (line: string) => void } = {}): Promise<LanguageReport[]> {
+/** The ledger row that remembers what the last complete load of a language was built from. */
+const FINGERPRINT = { kind: "_pack", key: "fingerprint" } as const;
+
+function filesUnder(dir: string): string[] {
+  return readdirSync(dir, { withFileTypes: true })
+    .flatMap((entry) => (entry.isDirectory() ? filesUnder(join(dir, entry.name)) : [join(dir, entry.name)]))
+    .sort();
+}
+
+/**
+ * What a language's pack is built from at a server start: this build of the app (its code and data come with it),
+ * the pack's files and the two settings the build reads. Null outside a built app, so a developer's
+ * `npm run content:load` always builds the pack.
+ */
+export function packFingerprint(language: LanguageCode, levels: unknown, tenses: unknown, root = process.cwd()): string | null {
+  let build: string;
+  try {
+    build = readFileSync(join(root, ".next", "BUILD_ID"), "utf8").trim();
+  } catch {
+    return null;
+  }
+  const hash = createHash("sha256").update(`${PACK_VERSION}\n${build}\n${language}\n${JSON.stringify(levels)}\n${JSON.stringify(tenses)}\n`);
+  const dir = join(root, "content", language);
+  for (const file of filesUnder(dir)) hash.update(`${relative(dir, file)}\n`).update(readFileSync(file));
+  return hash.digest("hex").slice(0, 16);
+}
+
+/**
+ * Every language with a pack. Levels follow `levels.<language>`; tables follow `conjugation.tenses.<language>`.
+ * `skipUnchanged` (the server start): a language whose fingerprint is the one of its last complete load is not
+ * built again. Building a pack takes minutes and hundreds of megabytes even when nothing is new, and a server
+ * that restarts would pay it every time (DECISIONS.md 2 Dec 2026).
+ */
+export async function loadPacks(
+  options: { languages?: LanguageCode[]; adminId?: number | null; log?: (line: string) => void; skipUnchanged?: boolean } = {},
+): Promise<LanguageReport[]> {
   const out: LanguageReport[] = [];
   for (const language of options.languages ?? (["fr", "de"] as LanguageCode[])) {
     const [levels, tenses] = await Promise.all([appSetting<string[]>(`levels.${language}`), appSetting<Record<string, string[]>>(`conjugation.tenses.${language}`)]);
+    const fingerprint = options.skipUnchanged ? packFingerprint(language, levels, tenses) : null;
+    if (fingerprint) {
+      const last = await db.contentPackItem.findUnique({ where: { language_kind_key: { language, ...FINGERPRINT } }, select: { hash: true } });
+      // The French demo loaded at this start still has to make way for the real content.
+      const demo = language === "fr" && (await demoStatus()).loaded;
+      if (last?.hash === fingerprint && !demo) {
+        options.log?.(`${language}: nothing changed since the last load`);
+        continue;
+      }
+    }
     const pack = buildPack(language, { levels, tenses });
     if (pack.errors.length > 0) options.log?.(`${language}: the pack has ${pack.errors.length} errors (npm run content:check); what is clean is loaded`);
-    out.push(await loadPack(pack, options));
+    const report = await loadPack(pack, options);
+    out.push(report);
+    // Only a clean load is remembered: anything rejected or skipped is tried again at the next start.
+    const clean = report.levels.every((level) => level.rejected.length === 0 && level.skipped.length === 0);
+    if (fingerprint && clean) {
+      await db.contentPackItem.upsert({
+        where: { language_kind_key: { language, ...FINGERPRINT } },
+        create: { language, ...FINGERPRINT, hash: fingerprint },
+        update: { hash: fingerprint, loaded_at: new Date() },
+      });
+    }
   }
   return out;
 }

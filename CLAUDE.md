@@ -59,7 +59,7 @@ Local setup: PostgreSQL running, `cp .env.example .env`, `npm install` (also gen
 | `npm run audio` | The machine-voice generator on a developer's machine (`-- --once` stops when nothing is left; `PIPER_BIN` and `PIPER_VOICES` point at a local Piper). On the server `docker-entrypoint.sh` starts it beside the app (`AUDIO_GENERATOR=off` stops that) |
 | `npm run content:words` | Checks the word lists in `content/<language>/words` and reports size, topics and coverage per level (`-- fr --warnings`) |
 | `npm run content:check` | Builds the whole content pack of each language without a database and lists every error with file and line (`-- fr --notes`) |
-| `npm run content:load` | Loads what is new in the content packs into the database (the server does this at every start; `CONTENT_PACKS=off` skips it) |
+| `npm run content:load` | Loads what is new in the content packs into the database (the server does this at every start with `--skip-unchanged` and a 448 MB heap, then starts the voice generator; `CONTENT_PACKS=off` skips it) |
 | `npm run simulate` | PRD §16.3 simulator: synthetic learners through the real engine, checked against the pass marks (`-- --quick` for a fast look, `--seed=x`). Long random test: `RANDOM_USERS=400 RANDOM_DAYS=30 npx vitest run tests/unit/engine/random.test.ts` |
 
 Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session branch and move `main` forward
