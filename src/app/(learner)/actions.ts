@@ -4,7 +4,6 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { endSession, getCurrentUser } from "@/server/auth/session";
 import { isLanguage } from "@/server/content/languages";
-import { forgetContent } from "@/server/learn/content";
 import { resetProgress, SESSION_LENGTHS, setSessionLength, startFromZero } from "@/server/learn/enroll";
 import { beginExam, EXAM_SKILLS, examInput, examScreen, type ExamInput, type ExamScreen } from "@/server/learn/exam";
 import { beginPlacement, placementInput, type PlacementInput, type PlacementScreen } from "@/server/learn/placement";
@@ -98,7 +97,6 @@ export async function resetMyProgress(language: string) {
   const user = await signedIn();
   if (!isLanguage(language) || (!user.is_tester && !user.is_admin)) return;
   await resetProgress(user, language);
-  forgetContent();
   redirect(`/start/${language}`);
 }
 

@@ -251,24 +251,28 @@ export function Player({ language, languageName, scope: firstScope }: { language
     const id = card.id;
     const wait = num(bundle.settings, "audio.wait_sec");
     let settled = false;
-    const audio = new Audio();
     const late = () => {
       if (settled) return;
       settled = true;
       setWaited((all) => ({ ...all, [id]: wait }));
     };
     const timer = window.setTimeout(late, wait * 1000);
-    audio.preload = "auto";
-    audio.addEventListener("canplaythrough", () => {
-      settled = true;
-      window.clearTimeout(timer);
-    });
-    audio.addEventListener("error", late);
-    audio.src = soundUrl;
+    // The file itself, not an audio element: Safari on the iPhone loads nothing for one before a tap, so it never
+    // seemed ready there. The service worker answers from the phone when it kept the file.
+    const abort = new AbortController();
+    fetch(soundUrl, { signal: abort.signal })
+      .then((response) => (response.ok ? response.arrayBuffer() : Promise.reject(new Error(String(response.status)))))
+      .then(() => {
+        settled = true;
+        window.clearTimeout(timer);
+      })
+      .catch(() => {
+        if (!abort.signal.aborted) late();
+      });
     return () => {
       settled = true;
       window.clearTimeout(timer);
-      audio.removeAttribute("src");
+      abort.abort();
     };
   }, [card?.id, soundUrl]); // eslint-disable-line react-hooks/exhaustive-deps
 

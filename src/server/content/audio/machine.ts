@@ -29,7 +29,11 @@ export type PlanSlot = {
   slot: Slot;
   language: string;
   level: string | null;
-  /** Its place among slots of its kind (a word's lesson order, a phonics item's lesson and position). */
+  /**
+   * Its place along the learner's path (DECISIONS.md 3 Dec 2026): a word's lesson order, a sentence's last word, a text's
+   * last sentence, a phonics lesson spread over the first words. A learner meets them in this order, so the files of the
+   * first sessions are made first.
+   */
   order: number;
   /** What the voice reads; for a text, unused (its sentences are read). */
   speak: string;
@@ -56,7 +60,8 @@ export const joinSignature = (parts: number[]) => `join:${parts.join(",")}`;
 
 /**
  * Which machine files to make, most needed first: places nothing plays for before places a teacher
- * recorded, then by level, words before phonics before sentences before texts, then lesson order.
+ * recorded, then by level, then along the learner's path (a sentence right after the last of its words), words before
+ * phonics before sentences before texts at the same place.
  */
 export function planMachineAudio(slots: PlanSlot[]): MachinePlan {
   const languages: Record<string, LanguageCounts> = {};
@@ -115,7 +120,7 @@ export function planMachineAudio(slots: PlanSlot[]): MachinePlan {
 
   // The alphabet lessons have no level; they are for beginners, so they count as A1.
   const levelOf = (item: PlanSlot) => (item.slot.kind === "phonics" ? "A1" : item.level);
-  const rank = (item: PlanSlot) => [item.humanPlays ? 1 : 0, levelRank(levelOf(item)), kindRank[item.slot.kind], item.order, item.slot.id];
+  const rank = (item: PlanSlot) => [item.humanPlays ? 1 : 0, levelRank(levelOf(item)), item.order, kindRank[item.slot.kind], item.slot.id];
   wanted.sort((a, b) => {
     const left = rank(a.slot);
     const right = rank(b.slot);
@@ -181,6 +186,14 @@ export async function loadPlanSlots(): Promise<PlanSlot[]> {
     SELECT t.id, t.language, t.level, t.text, t.tts_text, ${fileColumns}
     FROM sentence t ${files} WHERE ${live} OR t.id = ANY(${needed}::int[])`;
   const lessons = await db.phonicsLesson.findMany({ where: { status: { in: LIVE } } });
+  // Where each sentence falls on the learner's path: when the last of its words is taught.
+  const lastWord = new Map(
+    (
+      await db.$queryRaw<{ id: number; at: number | null }[]>`
+        SELECT sw.sentence_id AS id, max(w.intro_order) AS at FROM sentence_word sw JOIN word w ON w.id = sw.word_id
+        WHERE sw.sentence_id = ANY(${sentences.map((row) => row.id)}::int[]) GROUP BY sw.sentence_id`
+    ).map((row) => [row.id, row.at ?? Number.MAX_SAFE_INTEGER]),
+  );
 
   const roles = sentenceRoles(texts, dialogues);
   const slots: PlanSlot[] = [];
@@ -195,7 +208,7 @@ export async function loadPlanSlots(): Promise<PlanSlot[]> {
       slot,
       language: row.language,
       level: row.level,
-      order: row.id,
+      order: lastWord.get(row.id) ?? Number.MAX_SAFE_INTEGER,
       speak: row.tts_text?.trim() || row.text,
       role: roles.get(row.id) ?? 0,
       machine: fileOf(row),
@@ -205,7 +218,8 @@ export async function loadPlanSlots(): Promise<PlanSlot[]> {
   }
   for (const row of texts) {
     const slot: Slot = { kind: "text", id: row.id };
-    slots.push({ slot, language: row.language, level: row.level, order: row.id, speak: "", role: 0, machine: fileOf(row), humanPlays: row.human_plays, declined: declinedOf(slot), sentenceIds: row.sentence_ids });
+    const order = Math.max(0, ...row.sentence_ids.map((id) => lastWord.get(id) ?? 0));
+    slots.push({ slot, language: row.language, level: row.level, order, speak: "", role: 0, machine: fileOf(row), humanPlays: row.human_plays, declined: declinedOf(slot), sentenceIds: row.sentence_ids });
   }
 
   // Phonics items keep their file ids inside the lesson's lists.
@@ -226,7 +240,8 @@ export async function loadPlanSlots(): Promise<PlanSlot[]> {
       slot: item.slot,
       language: item.lesson.language,
       level: null,
-      order: (item.lesson.order_no ?? 9999) * 1000 + item.index,
+      // Lesson n comes after about 25 (n - 1) words, as the alphabet rounds come along the first sessions (PRD §8.4).
+      order: ((item.lesson.order_no ?? 9999) - 1) * PHONICS_STRIDE + item.index / 1000,
       speak: item.spoken,
       role: 0,
       machine: machine ? { id: machine.id, stale: machine.stale, madeFrom: machine.made_from, voice: machine.voice } : null,
@@ -236,6 +251,9 @@ export async function loadPlanSlots(): Promise<PlanSlot[]> {
   }
   return slots;
 }
+
+/** How many words apart two alphabet lessons are placed on the path. */
+const PHONICS_STRIDE = 25;
 
 const listOf: Record<PhonicsPart, string> = { word: "example_words", "pair-a": "minimal_pairs", "pair-b": "minimal_pairs", liaison: "liaison_sentences" };
 const prefixOf: Record<PhonicsPart, string> = { word: "", "pair-a": "a_", "pair-b": "b_", liaison: "" };

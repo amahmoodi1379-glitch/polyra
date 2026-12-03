@@ -2,8 +2,9 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "@/generated/prisma/client";
 
 /**
- * One Prisma client per server process. In development Next.js reloads modules on every edit,
- * so the client is kept on globalThis to avoid opening a new connection pool each time.
+ * One Prisma client per server process, kept on globalThis: in development Next.js reloads modules on every edit, and
+ * in production it gives the pages, the API routes and the start-up hook their own copy of this module, each of which
+ * would open its own connection pool.
  */
 const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
 
@@ -15,4 +16,4 @@ function createClient() {
 
 export const db = globalForPrisma.prisma ?? createClient();
 
-if (process.env.NODE_ENV !== "production") globalForPrisma.prisma = db;
+globalForPrisma.prisma = db;

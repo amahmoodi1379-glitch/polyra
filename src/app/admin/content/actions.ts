@@ -8,7 +8,7 @@ import { addSentence, addWord, copyItem, type AddResult, type CopyResult } from 
 import { previewRemoval, removeItems, type RemovalSummary } from "@/server/content/library/remove";
 import { contentStatuses, isLibrarySlug, statusActions, withoutLevel, type LibrarySlug, type StatusAction } from "@/server/content/library/slugs";
 import { changeStatus, type StatusResult } from "@/server/content/library/status";
-import { forgetContent } from "@/server/learn/content";
+import { contentChanged } from "@/server/learn/content-changes";
 import { logError } from "@/server/errors";
 import { appSetting } from "@/server/settings/read";
 
@@ -40,7 +40,7 @@ export async function applyStatus(slug: string, language: string, selection: Sel
   try {
     const result = await changeStatus(slug, language, await idsOf(slug, language, selection), action, admin.id);
     revalidatePath("/admin", "layout");
-    forgetContent();
+    contentChanged();
     return { state: "done", ...result };
   } catch (error) {
     await logError("library.status", error, { userId: admin.id });
@@ -69,7 +69,7 @@ export async function deleteSelected(slug: string, language: string, selection: 
   try {
     const result = await removeItems(slug, language, await idsOf(slug, language, selection), admin.id);
     revalidatePath("/admin", "layout");
-    forgetContent();
+    contentChanged();
     return result;
   } catch (error) {
     await logError(`library.delete.${slug}`, error, { userId: admin.id });
