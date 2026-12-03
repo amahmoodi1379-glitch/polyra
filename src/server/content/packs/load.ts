@@ -13,7 +13,7 @@ import { dialogues } from "../kinds/dialogues";
 import { errorfix } from "../kinds/errorfix";
 import { grammar } from "../kinds/grammar";
 import { phonics, type PlannedLesson } from "../kinds/phonics";
-import { translations } from "../kinds/translations";
+import { sentenceHash, setAsideTargets, tidy } from "../kinds/sentence-store";
 import { sentences } from "../kinds/sentences";
 import { texts } from "../kinds/texts";
 import type { ContentKind, Tx } from "../kinds/types";
@@ -23,6 +23,8 @@ import { writing } from "../kinds/writing";
 import type { LanguageCode } from "../languages";
 import { logChange } from "../library/log";
 import { librarySlugs, type LibrarySlug } from "../library/slugs";
+import { dropUnusedSentences, moveItem, type StatusRow } from "../library/status";
+import { correctedText } from "../production-rules";
 import { fold } from "@/engine/tokens";
 import { describeProblem } from "../problems";
 import { publishReady } from "../publish/run";
@@ -30,15 +32,16 @@ import { refreshDifficulty } from "../text-difficulty";
 import { mergeRound, type RoundResult } from "../report";
 import { buildPack, hashOf, type Pack, type PackLevel } from "./build";
 import { applyRelease, readRelease, type ReleaseResult } from "./release";
+import type { SentenceRecord } from "./sentences";
 
 /**
- * Loads the content packs into the database at server start (owner, 18 Nov 2026: Claude writes the
- * content and it is published straight away; teachers edit and delete freely). Every item goes through
- * the panel's own importer, so it passes the same checks as any other content. Each item is loaded
- * once: `content_pack_item` remembers it, so an item a teacher deleted or changed is left alone. New
- * items in the files come in at the next start. Rows of this run are approved and then published when
- * their publish conditions hold. Which levels are open and whether the language is shown come from
- * `content/<language>/release.json` (`release.ts`, owner 3 Dec 2026: the panel changes no content).
+ * Loads the content packs into the database at server start (owner, 18 Nov 2026: Claude writes the content and it is
+ * published straight away). Every item goes through the panel's own importer, so it passes the same checks as any other
+ * content. Since 3 Dec 2026 the files are the content (the panel changes none): `content_pack_item` remembers what each
+ * item was loaded as, so at the next start a new item comes in, a changed one is written onto what is there (the
+ * importers' sync, `ImportMode`), and one the files no longer have is retired (`setAsideMissing`); learners keep their
+ * progress on what stays. Rows of this run are approved and then published when their publish conditions hold. Which
+ * levels are open and whether the language is shown come from `content/<language>/release.json` (`release.ts`).
  */
 
 export const PACK_VERSION = "pack-1";
@@ -52,7 +55,7 @@ const SENTENCE_BATCH = 200;
 const PART = { grammar: 6, tables: 1000, sentences: 1000, texts: 30, dialogues: 10 } as const;
 const PART_TIMEOUT = 30 * 60_000;
 
-export type LevelReport = { level: string; added: Record<string, number>; rejected: string[]; skipped: string[] };
+export type LevelReport = { level: string; added: Record<string, number>; updated: Record<string, number>; rejected: string[]; skipped: string[] };
 export type LanguageReport = {
   language: LanguageCode;
   packErrors: number;
@@ -62,6 +65,10 @@ export type LanguageReport = {
   /** What kept items of this load from being published: one line each, the first ones. */
   held: string[];
   demoRemoved: boolean;
+  /** Items loaded before that the files no longer have, now retired (`setAsideMissing`): one line each. */
+  retired: string[];
+  /** Why the items missing from the files were not retired (too many at once: something is likely broken). */
+  missing?: string;
   /** True when the pack was not built again (nothing changed); the release file is applied all the same. */
   unchanged?: boolean;
   /** Why the load of this language stopped; what was loaded before it stays (the next start goes on from there). */
@@ -70,19 +77,52 @@ export type LanguageReport = {
   releaseErrors?: string[];
 };
 
-type Ledger = Set<string>;
+/** What each item was loaded as: `kind|key` → the hash of its record (`hashOf`). */
+type Ledger = Map<string, string>;
+/** What the whole pack knows that one level's steps need: the names, and which sentences are one stored sentence. */
+type PackIndex = { names: string[]; sentences: Map<string, SentenceGroup> };
+/**
+ * The records of the whole pack that are one stored sentence (the same text after tidying, PRD §14.9), in level order.
+ * They load together at the last of their levels, so each one's targets stay and none sets the other's aside.
+ */
+type SentenceGroup = { last: string; records: SentenceRecord[] };
 /** One transaction of a level's load: what it imports is approved and remembered in the ledger with it. */
-type Run = { tx: Tx; language: LanguageCode; adminId: number | null; batches: number[]; report: LevelReport; ledger: Ledger; loaded: { kind: string; key: string; hash: string }[]; names: string[] };
+type Run = {
+  tx: Tx;
+  language: LanguageCode;
+  adminId: number | null;
+  batches: number[];
+  report: LevelReport;
+  ledger: Ledger;
+  loaded: { kind: string; key: string; hash: string; known: boolean }[];
+  pack: PackIndex;
+};
 /** Kept between the transactions of a level: the items already tried, so one the importer rejects is not tried again. */
 type Tried = Set<string>;
 /** One step of a level's load, in its own transaction; true while it has another part to do. */
 type Step = (run: Run, level: PackLevel, tried: Tried) => Promise<boolean | void>;
 
 const ledgerKey = (kind: string, key: string) => `${kind}|${key}`;
-const fresh = (run: Run, kind: string, key: string) => !run.ledger.has(ledgerKey(kind, key));
-function remember(run: Run, kind: string, key: string, value: unknown) {
-  run.loaded.push({ kind, key, hash: hashOf(value) });
-  run.ledger.add(ledgerKey(kind, key));
+const hashes = new WeakMap<object, string>();
+/** `hashOf`, once per record of this build. */
+const hashFor = (value: object) => hashes.get(value) ?? (hashes.set(value, hashOf(value)), hashes.get(value)!);
+/**
+ * Not loaded yet, or its record is not the one loaded (owner 3 Dec 2026: content lives in the code, so a fix in the files
+ * reaches the app). Either way the item goes through its importer, which writes a changed one onto what is there.
+ */
+const due = (run: Run, kind: string, key: string, value: object) => run.ledger.get(ledgerKey(kind, key)) !== hashFor(value);
+/** Remembers what an item was loaded as; true when it is new to the ledger. */
+function remember(run: Run, kind: string, key: string, value: object) {
+  const known = run.ledger.has(ledgerKey(kind, key));
+  run.loaded.push({ kind, key, hash: hashFor(value), known });
+  run.ledger.set(ledgerKey(kind, key), hashFor(value));
+  return !known;
+}
+/** Counts what a step remembered: new items as added, the others as updated (their files changed). */
+function tally(report: LevelReport, kind: string, isNew: boolean[]) {
+  count(report, kind, isNew.filter(Boolean).length);
+  const updated = isNew.filter((item) => !item).length;
+  if (updated > 0) report.updated[kind] = (report.updated[kind] ?? 0) + updated;
 }
 
 /**
@@ -114,12 +154,16 @@ async function newBatch(run: Run, kind: PromptKind, params: Record<string, unkno
   return batch;
 }
 
-/** One answer through its importer; what it rejects is reported, never thrown. */
+/**
+ * One answer through its importer, as a sync (`ImportMode`): what the files say is written onto an item already there,
+ * whatever its status. What it rejects is reported, never thrown.
+ */
 async function importAnswer(run: Run, kind: ContentKind, batch: ImportBatch, answer: Record<string, unknown>): Promise<RoundResult> {
   const content = answerRecords(kind, answer);
   if (!content) throw new Error(`Pack answer for ${kind.kind} has none of its keys`);
-  const round = await kind.importRecords(run.tx, batch, content.records, content.parts, run.adminId);
-  for (const item of round.rejected) run.report.rejected.push(`${kind.kind} ${item.label}: ${item.problems.map((problem) => describeProblem(problem, "chatbot")).join("; ")}`);
+  const round = await kind.importRecords(run.tx, batch, content.records, content.parts, run.adminId, { sync: true });
+  for (const item of round.rejected)
+    run.report.rejected.push(`${kind.kind} ${item.label}: ${item.problems.map((problem) => describeProblem(problem, "chatbot")).join("; ")}`);
   const candidates = round.candidates > 0 ? await settleNames(run, batch.id) : 0;
   if (candidates > 0) run.report.rejected.push(`${kind.kind}: ${candidates} unknown words (candidates)`);
   if (round.suspects > 0) run.report.rejected.push(`${kind.kind}: ${round.suspects} doubtful word mappings (suspects)`);
@@ -131,7 +175,7 @@ async function importAnswer(run: Run, kind: ContentKind, batch: ImportBatch, ans
 }
 
 const accepted = (round: RoundResult) => new Set(round.accepted.map((item) => item.record));
-const count = (report: LevelReport, kind: string, n: number) => (report.added[kind] = (report.added[kind] ?? 0) + n);
+const count = (report: LevelReport, kind: string, n: number) => (n > 0 ? (report.added[kind] = (report.added[kind] ?? 0) + n) : 0);
 
 /** Codes of the words in the database now (a word a teacher deleted is gone; its sentences wait). */
 async function wordCodes(tx: Tx, language: string) {
@@ -142,32 +186,40 @@ async function unitIds(tx: Tx, language: string, codes: string[]) {
   return new Map((await tx.grammarUnit.findMany({ where: { language, unit_code: { in: codes } }, select: { id: true, unit_code: true } })).map((row) => [row.unit_code, row.id]));
 }
 
-/** Grammar units first: words and tables point at them. */
+/**
+ * Grammar units first: words and tables point at them. When one is new or changed, the level's whole list goes in, so
+ * each unit keeps its place in the order of the files.
+ */
 async function unitStep(run: Run, level: PackLevel) {
-  const units = level.units.filter((unit) => fresh(run, "unit", unit.listItem.unit_code));
-  if (units.length === 0) return;
-  const answer = { units: units.map((unit) => unit.listItem), issues: [] };
+  const changed = level.units.filter((unit) => due(run, "unit", unit.listItem.unit_code, unit.listItem));
+  if (changed.length === 0) return;
+  const answer = { units: level.units.map((unit) => unit.listItem), issues: [] };
   const round = await importAnswer(run, unitList, await newBatch(run, "P_U", { level: level.level }), answer);
   const ok = accepted(round);
-  for (const unit of units) if (ok.has(unit.listItem)) remember(run, "unit", unit.listItem.unit_code, unit.listItem);
-  count(run.report, "units", ok.size);
+  tally(
+    run.report,
+    "units",
+    changed.filter((unit) => ok.has(unit.listItem)).map((unit) => remember(run, "unit", unit.listItem.unit_code, unit.listItem)),
+  );
 }
 
-/** A level's words in one batch: a phrase and a colloquial word are checked against the other words of their batch. */
+/** A level's new and changed words in one batch: a phrase and a colloquial word are checked against the other words of their batch. */
 async function wordStep(run: Run, level: PackLevel) {
-  const waiting = level.words.filter((item) => fresh(run, "word", item.word.code));
+  const waiting = level.words.filter((item) => due(run, "word", item.word.code, item.word));
   if (waiting.length === 0) return;
   const round = await importAnswer(run, words, await newBatch(run, "P_W", { level: level.level, word_ids: [] }), { words: waiting.map((item) => item.word) });
   const ok = accepted(round);
-  for (const item of waiting) if (ok.has(item.word)) remember(run, "word", item.word.code, item.word);
-  count(run.report, "words", ok.size);
+  tally(
+    run.report,
+    "words",
+    waiting.filter((item) => ok.has(item.word)).map((item) => remember(run, "word", item.word.code, item.word)),
+  );
 }
 
-/** Notes added to words loaded before, and the forms a word owns (`exceptions`). */
-async function notesAndForms(run: Run, level: PackLevel) {
+/** The forms a word owns (`exceptions`). */
+async function formsStep(run: Run, level: PackLevel) {
   const { tx, language } = run;
-  await loadWordNotes(run, level);
-  const exceptions = level.exceptions.filter((item) => fresh(run, "exception", `${item.code}|${item.surface}`));
+  const exceptions = level.exceptions.filter((item) => due(run, "exception", `${item.code}|${item.surface}`, item));
   if (exceptions.length === 0) return;
   const ids = new Map((await tx.word.findMany({ where: { language, code: { in: exceptions.map((item) => item.code) } }, select: { id: true, code: true } })).map((row) => [row.code, row.id]));
   for (const item of exceptions) {
@@ -178,10 +230,15 @@ async function notesAndForms(run: Run, level: PackLevel) {
   }
 }
 
-/** Lessons of the units: only for a unit that is still there and whose sentences use words that are. */
+/**
+ * Lessons of the units, with their targets, transforms and short translations: only for a unit that is still there and
+ * whose sentences use words that are. A unit whose file changed comes in whole again: the importer writes what changed
+ * and sets aside what the file no longer has. It is remembered only when nothing of it was refused, so a refused part is
+ * tried again at the next start.
+ */
 async function grammarStep(run: Run, level: PackLevel, tried: Tried) {
   const { tx, language } = run;
-  const waiting = level.units.filter((unit) => fresh(run, "grammar", unit.listItem.unit_code));
+  const waiting = level.units.filter((unit) => due(run, "grammar", unit.listItem.unit_code, unit.answer));
   const { part, more } = nextPart(tried, "grammar", waiting, (unit) => unit.listItem.unit_code, PART.grammar);
   if (part.length === 0) return false;
   const codes = await wordCodes(tx, language);
@@ -201,75 +258,91 @@ async function grammarStep(run: Run, level: PackLevel, tried: Tried) {
       run.report.skipped.push(`grammar ${code}: uses words not in the database (${[...new Set(missing)].join(", ")})`);
       continue;
     }
+    const isNew = !run.ledger.has(ledgerKey("grammar", code));
     const round = await importAnswer(run, grammar, await newBatch(run, "P_G", { level: level.level, unit_id: unitId, unit_code: code }), unit.answer);
-    if (round.accepted.some((item) => item.part === "unit")) remember(run, "grammar", code, unit.answer);
-    count(run.report, "grammar targets", round.accepted.filter((item) => item.part === "targets").length);
+    if (round.rejected.length === 0 && round.accepted.some((item) => item.part === "unit")) remember(run, "grammar", code, unit.answer);
+    if (isNew) count(run.report, "grammar targets", round.accepted.filter((item) => item.part === "targets").length);
+    else if (round.rejected.length === 0) tally(run.report, "grammar units", [false]);
   }
   return more;
 }
 
-/**
- * Short translations added to the file of a unit loaded before come in on their own (P-TR). New means the unit's
- * first load did not bring that Persian sentence and no later load did, so one a teacher deleted or changed stays
- * as the teacher left it.
- */
-async function translationStep(run: Run, level: PackLevel) {
-  const { tx, language } = run;
-  const units = level.units.filter((unit) => !fresh(run, "grammar", unit.listItem.unit_code));
-  if (units.length === 0) return;
-  const unitRows = await unitIds(tx, language, units.map((unit) => unit.listItem.unit_code));
-  const codes = await wordCodes(tx, language);
-  const loaded = unitTranslationsLoaded(await tx.importBatch.findMany({ where: { language, prompt_kind: "P_G", prompt_version: PACK_VERSION }, select: { raw_output: true } }));
-  for (const unit of units) {
-    const code = unit.listItem.unit_code;
-    const unitId = unitRows.get(code);
-    if (!unitId) continue;
-    type Translation = { prompt_fa: string; tokens: { code: string | null }[] };
-    const before = loaded.get(code) ?? new Set<string>();
-    const records = (unit.answer as { translations: Translation[] }).translations.filter((item) => !before.has(item.prompt_fa) && fresh(run, "translation", `${code}|${item.prompt_fa}`));
-    const ready = records.filter((item) => tokenCodes(item.tokens).every((word) => codes.has(word)));
-    if (ready.length < records.length) run.report.skipped.push(`translations of ${code}: ${records.length - ready.length} use words not in the database`);
-    if (ready.length === 0) continue;
-    const round = await importAnswer(run, translations, await newBatch(run, "P_TR", { level: level.level, unit_id: unitId, unit_code: code }), { unit_code: code, translations: ready, issues: [] });
-    const ok = accepted(round);
-    for (const item of ready) if (ok.has(item)) remember(run, "translation", `${code}|${item.prompt_fa}`, item);
-    count(run.report, "translations", ok.size);
-  }
-}
+const tableRecord = (table: PackLevel["tables"][number]) => ({
+  verb: table.verb.word.code,
+  tense: table.tense,
+  unit_code: table.unit_code,
+  forms: table.forms,
+  accepted_variants: table.accepted_variants,
+  review_card: table.review_card,
+});
 
 async function tableStep(run: Run, level: PackLevel, tried: Tried) {
   const { tx, language } = run;
-  const waiting = level.tables.filter((table) => fresh(run, "table", `${table.verb.word.code}|${table.tense}`));
+  const waiting = level.tables.map(tableRecord).filter((record) => due(run, "table", `${record.verb}|${record.tense}`, record));
   if (waiting.length === 0) return false;
   const codes = await wordCodes(tx, language);
   const unitsThere = new Set((await tx.grammarUnit.findMany({ where: { language }, select: { unit_code: true } })).map((row) => row.unit_code));
-  const ready = waiting.filter((table) => codes.has(table.verb.word.code) && unitsThere.has(table.unit_code));
-  const { part, more } = nextPart(tried, "table", ready, (table) => `${table.verb.word.code}|${table.tense}`, PART.tables);
-  if (part.length === 0) return false;
-  const records = part.map((table) => ({ verb: table.verb.word.code, tense: table.tense, unit_code: table.unit_code, forms: table.forms, accepted_variants: table.accepted_variants, review_card: table.review_card }));
+  const ready = waiting.filter((record) => codes.has(record.verb) && unitsThere.has(record.unit_code));
+  const { part: records, more } = nextPart(tried, "table", ready, (record) => `${record.verb}|${record.tense}`, PART.tables);
+  if (records.length === 0) return false;
   const round = await importAnswer(run, conjugation, await newBatch(run, "P_X", { level: level.level }), { tables: records });
   const ok = accepted(round);
-  for (const record of records) if (ok.has(record)) remember(run, "table", `${record.verb}|${record.tense}`, record);
-  count(run.report, "tables", ok.size);
+  tally(
+    run.report,
+    "tables",
+    records.filter((record) => ok.has(record)).map((record) => remember(run, "table", `${record.verb}|${record.tense}`, record)),
+  );
   return more;
 }
 
+/** The records of the pack that are one stored sentence (`SentenceGroup`), by the sentence's text_hash. */
+function sentenceGroups(pack: Pack) {
+  const groups = new Map<string, SentenceGroup>();
+  for (const level of pack.levels) {
+    for (const record of level.sentences) {
+      const hash = sentenceHash(record.text);
+      const group = groups.get(hash) ?? { last: level.level, records: [] };
+      group.last = level.level;
+      group.records.push(record);
+      groups.set(hash, group);
+    }
+  }
+  return groups;
+}
+/** What a sentence's records are loaded as: the record, or the list of a group's records. */
+const groupValue = (group: SentenceGroup): object => (group.records.length === 1 ? group.records[0] : group.records);
+
 async function sentenceStep(run: Run, level: PackLevel, tried: Tried) {
   const { tx, language } = run;
-  const unloaded = level.sentences.filter((sentence) => fresh(run, "sentence", sentence.text));
+  const groups = [...new Set(level.sentences.map((record) => run.pack.sentences.get(sentenceHash(record.text))!))].filter(
+    (group) => group.last === level.level,
+  );
+  const unloaded = groups.filter((group) => group.records.some((record) => due(run, "sentence", record.text, groupValue(group))));
   if (unloaded.length === 0) return false;
   const codes = await wordCodes(tx, language);
-  const ready = (sentence: PackLevel["sentences"][number]) => [...tokenCodes(sentence.tokens), ...sentence.targets.map((target) => target.target)].every((code) => codes.has(code));
-  const { part, more, waiting } = nextPart(tried, "sentence", unloaded, (sentence) => sentence.text, PART.sentences, ready);
+  const ready = (group: SentenceGroup) =>
+    group.records.every((record) => [...tokenCodes(record.tokens), ...record.targets.map((target) => target.target)].every((code) => codes.has(code)));
+  const { part, more, waiting } = nextPart(tried, "sentence", unloaded, (group) => group.records[0].text, PART.sentences, ready);
   if (waiting > 0) run.report.skipped.push(`${waiting} sentences use words not in the database`);
-  for (let at = 0; at < part.length; at += SENTENCE_BATCH) {
-    const chunk = part.slice(at, at + SENTENCE_BATCH);
-    const targets = new Set(chunk.flatMap((sentence) => sentence.targets.map((target) => target.target)));
+  // A group goes in one answer, so its records' targets are all named there (`sentences` sets aside the others).
+  const chunks: SentenceGroup[][] = [];
+  for (const group of part) {
+    const last = chunks.at(-1);
+    if (last && last.reduce((sum, item) => sum + item.records.length, 0) < SENTENCE_BATCH) last.push(group);
+    else chunks.push([group]);
+  }
+  for (const chunk of chunks) {
+    const records = chunk.flatMap((group) => group.records);
+    const targets = new Set(records.flatMap((sentence) => sentence.targets.map((target) => target.target)));
     const wordIds = (await tx.word.findMany({ where: { language, code: { in: [...targets] } }, select: { id: true } })).map((row) => row.id);
-    const round = await importAnswer(run, sentences, await newBatch(run, "P_S", { level: level.level, word_ids: wordIds }), { sentences: chunk, issues: [] });
+    const round = await importAnswer(run, sentences, await newBatch(run, "P_S", { level: level.level, word_ids: wordIds }), { sentences: records, issues: [] });
     const ok = accepted(round);
-    for (const sentence of chunk) if (ok.has(sentence)) remember(run, "sentence", sentence.text, sentence);
-    count(run.report, "sentences", ok.size);
+    const done = chunk.filter((group) => group.records.every((record) => ok.has(record)));
+    tally(
+      run.report,
+      "sentences",
+      done.map((group) => group.records.map((record) => remember(run, "sentence", record.text, groupValue(group))).some(Boolean)),
+    );
   }
   return more;
 }
@@ -277,7 +350,7 @@ async function sentenceStep(run: Run, level: PackLevel, tried: Tried) {
 /** Texts after the sentences: theirs use the words above. One batch per band (A2 has two): a batch's length and kinds are its band's. */
 async function textStep(run: Run, level: PackLevel, tried: Tried) {
   const { tx, language } = run;
-  const unloaded = level.texts.filter((text) => fresh(run, "text", text.code));
+  const unloaded = level.texts.filter((text) => due(run, "text", text.code, text.answer));
   if (unloaded.length === 0) return false;
   const codes = await wordCodes(tx, language);
   const { part, more, waiting } = nextPart(tried, "text", unloaded, (text) => text.code, PART.texts, (text) => text.codes.every((code) => codes.has(code)));
@@ -288,8 +361,11 @@ async function textStep(run: Run, level: PackLevel, tried: Tried) {
     const specs = inBand.map((text) => ({ code: text.code, level: level.level, band: text.band, kind: text.kind, topic: "", placement_ok: text.placement_ok }));
     const round = await importAnswer(run, texts, await newBatch(run, "P_T", { level: level.level, band, length, words: null, texts: specs }), { texts: inBand.map((text) => text.answer), issues: [] });
     const ok = accepted(round);
-    for (const text of inBand) if (ok.has(text.answer)) remember(run, "text", text.code, text.answer);
-    count(run.report, "texts", ok.size);
+    tally(
+      run.report,
+      "texts",
+      inBand.filter((text) => ok.has(text.answer)).map((text) => remember(run, "text", text.code, text.answer)),
+    );
   }
   return more;
 }
@@ -297,15 +373,19 @@ async function textStep(run: Run, level: PackLevel, tried: Tried) {
 /** Situational dialogues, one per batch (P-D): their lines and choices are sentences of the words above. */
 async function dialogueStep(run: Run, level: PackLevel, tried: Tried) {
   const { tx, language } = run;
-  const unloaded = level.dialogues.filter((dialogue) => fresh(run, "dialogue", dialogue.code));
+  const unloaded = level.dialogues.filter((dialogue) => due(run, "dialogue", dialogue.code, dialogue.answer));
   if (unloaded.length === 0) return false;
   const codes = await wordCodes(tx, language);
   const { part, more, waiting } = nextPart(tried, "dialogue", unloaded, (dialogue) => dialogue.code, PART.dialogues, (dialogue) => dialogue.codes.every((code) => codes.has(code)));
   if (waiting > 0) run.report.skipped.push(`${waiting} dialogues use words not in the database`);
   for (const dialogue of part) {
-    const round = await importAnswer(run, dialogues, await newBatch(run, "P_D", { level: level.level, code: dialogue.code, situation: dialogue.situation }), dialogue.answer);
-    if (round.accepted.length > 0) remember(run, "dialogue", dialogue.code, dialogue.answer);
-    count(run.report, "dialogues", round.accepted.length);
+    const round = await importAnswer(
+      run,
+      dialogues,
+      await newBatch(run, "P_D", { level: level.level, code: dialogue.code, situation: dialogue.situation }),
+      dialogue.answer,
+    );
+    if (round.accepted.length > 0 && round.rejected.length === 0) tally(run.report, "dialogues", [remember(run, "dialogue", dialogue.code, dialogue.answer)]);
   }
   return more;
 }
@@ -313,8 +393,8 @@ async function dialogueStep(run: Run, level: PackLevel, tried: Tried) {
 /** Find the mistake (P-E) and guided writing (P-WR), B1 and B2: an item waits for its words and units. */
 async function errorfixAndWriting(run: Run, level: PackLevel) {
   const { tx, language } = run;
-  const waitingErrorfix = level.errorfix.filter((item) => fresh(run, "errorfix", item.key));
-  const waitingWriting = level.writing.filter((task) => fresh(run, "writing", task.key));
+  const waitingErrorfix = level.errorfix.filter((item) => due(run, "errorfix", item.key, item.record));
+  const waitingWriting = level.writing.filter((task) => due(run, "writing", task.key, task.record));
   if (waitingErrorfix.length === 0 && waitingWriting.length === 0) return;
   const codes = await wordCodes(tx, language);
   const unitCodes = new Set((await tx.grammarUnit.findMany({ where: { language }, select: { unit_code: true } })).map((row) => row.unit_code));
@@ -323,45 +403,49 @@ async function errorfixAndWriting(run: Run, level: PackLevel) {
   if (readyErrorfix.length > 0) {
     const round = await importAnswer(run, errorfix, await newBatch(run, "P_E", { level: level.level, count: readyErrorfix.length }), { items: readyErrorfix.map((item) => item.record), issues: [] });
     const ok = accepted(round);
-    for (const item of readyErrorfix) if (ok.has(item.record)) remember(run, "errorfix", item.key, item.record);
-    count(run.report, "find the mistake", ok.size);
+    tally(
+      run.report,
+      "find the mistake",
+      readyErrorfix.filter((item) => ok.has(item.record)).map((item) => remember(run, "errorfix", item.key, item.record)),
+    );
   }
   const readyWriting = waitingWriting.filter((task) => task.codes.every((code) => codes.has(code)));
   if (readyWriting.length < waitingWriting.length) run.report.skipped.push(`${waitingWriting.length - readyWriting.length} writing tasks use words not in the database`);
   if (readyWriting.length > 0) {
     const round = await importAnswer(run, writing, await newBatch(run, "P_WR", { level: level.level, count: readyWriting.length }), { tasks: readyWriting.map((task) => task.record), issues: [] });
     const ok = accepted(round);
-    for (const task of readyWriting) if (ok.has(task.record)) remember(run, "writing", task.key, task.record);
-    count(run.report, "writing tasks", ok.size);
+    tally(
+      run.report,
+      "writing tasks",
+      readyWriting.filter((task) => ok.has(task.record)).map((task) => remember(run, "writing", task.key, task.record)),
+    );
   }
 }
 
 /** Phonics lessons: the teacher's list (`phonics.lessons.<language>`) names them and gives their place. */
 async function phonicsStep(run: Run, level: PackLevel) {
-  const lessons = level.phonics.filter((lesson) => fresh(run, "phonics", fold(lesson.label)));
+  const lessons = level.phonics.filter((lesson) => due(run, "phonics", fold(lesson.label), lesson.record));
   if (lessons.length === 0) return;
   const planned = await appSetting<PlannedLesson[]>(`phonics.lessons.${run.language}`);
-  const same = (a: string, b: string) => fold(a).replace(/\s+/g, " ").trim() === fold(b).replace(/\s+/g, " ").trim();
   for (const lesson of lessons) {
-    const at = planned.findIndex((item) => same(item.label, lesson.label));
+    const at = planned.findIndex((item) => samePhonics(item.label, lesson.label));
     if (at < 0) {
       run.report.skipped.push(`phonics «${lesson.label}»: not in the lesson list of the general settings`);
       continue;
     }
     const params = { level: "A1", label: planned[at].label, kind: planned[at].kind, order_no: at + 1 };
     const round = await importAnswer(run, phonics, await newBatch(run, "P_H", params), { lesson: lesson.record, issues: [] });
-    if (round.accepted.length > 0) remember(run, "phonics", fold(lesson.label), lesson.record);
-    count(run.report, "phonics lessons", round.accepted.length);
+    if (round.accepted.length > 0) tally(run.report, "phonics lessons", [remember(run, "phonics", fold(lesson.label), lesson.record)]);
   }
 }
+const samePhonics = (a: string, b: string) => fold(a).replace(/\s+/g, " ").trim() === fold(b).replace(/\s+/g, " ").trim();
 
 /** A level's steps in order: what each one needs is in by the time it runs. */
 const STEPS: [string, Step][] = [
   ["units", unitStep],
   ["words", wordStep],
-  ["notes and forms", notesAndForms],
+  ["forms", formsStep],
   ["grammar", grammarStep],
-  ["translations", translationStep],
   ["tables", tableStep],
   ["sentences", sentenceStep],
   ["texts", textStep],
@@ -375,21 +459,34 @@ const STEPS: [string, Step][] = [
  * imports is approved and written to the ledger with it, so a load that stops (a restart, an error) keeps what it
  * did and the next start goes on from there. `batches` gets the batches of each part once it is kept.
  */
-async function loadLevel(language: LanguageCode, level: PackLevel, names: string[], adminId: number | null, batches: number[]): Promise<LevelReport> {
-  const report: LevelReport = { level: level.level, added: {}, rejected: [], skipped: [] };
+async function loadLevel(language: LanguageCode, level: PackLevel, pack: PackIndex, adminId: number | null, batches: number[]): Promise<LevelReport> {
+  const report: LevelReport = { level: level.level, added: {}, updated: {}, rejected: [], skipped: [] };
   const tried: Tried = new Set();
   for (const [name, step] of STEPS) {
     for (let more = true; more; ) {
-      const part: LevelReport = { level: level.level, added: {}, rejected: [], skipped: [] };
+      const part: LevelReport = { level: level.level, added: {}, updated: {}, rejected: [], skipped: [] };
       const kept = await db
         .$transaction(
           async (tx) => {
             await tx.$executeRaw`SELECT pg_advisory_xact_lock(${LOCK})`;
-            const rows = await tx.contentPackItem.findMany({ where: { language }, select: { kind: true, key: true } });
-            const run: Run = { tx, language, adminId, batches: [], report: part, ledger: new Set(rows.map((row) => ledgerKey(row.kind, row.key))), loaded: [], names };
+            const rows = await tx.contentPackItem.findMany({ where: { language }, select: { kind: true, key: true, hash: true } });
+            const run: Run = {
+              tx,
+              language,
+              adminId,
+              batches: [],
+              report: part,
+              ledger: new Map(rows.map((row) => [ledgerKey(row.kind, row.key), row.hash])),
+              loaded: [],
+              pack,
+            };
             const again = (await step(run, level, tried)) === true;
             await approve(tx, run.batches);
-            if (run.loaded.length > 0) await tx.contentPackItem.createMany({ data: run.loaded.map((item) => ({ language, ...item })), skipDuplicates: true });
+            await bringBack(run);
+            const known = run.loaded.filter((item) => item.known);
+            if (known.length > 0) await tx.contentPackItem.deleteMany({ where: { language, OR: known.map(({ kind, key }) => ({ kind, key })) } });
+            if (run.loaded.length > 0)
+              await tx.contentPackItem.createMany({ data: run.loaded.map(({ kind, key, hash }) => ({ language, kind, key, hash })), skipDuplicates: true });
             return { again, batches: run.batches };
           },
           { timeout: PART_TIMEOUT, maxWait: 60_000 },
@@ -402,53 +499,13 @@ async function loadLevel(language: LanguageCode, level: PackLevel, names: string
         });
       batches.push(...kept.batches);
       for (const [kind, n] of Object.entries(part.added)) count(report, kind, n);
+      for (const [kind, n] of Object.entries(part.updated)) report.updated[kind] = (report.updated[kind] ?? 0) + n;
       report.rejected.push(...part.rejected);
       report.skipped.push(...part.skipped);
       more = kept.again;
     }
   }
   return report;
-}
-
-/**
- * A note added to the file of a word loaded before (the «link with Persian» notes, owner 27 Nov 2026) comes
- * in once, and only onto a word that still has no note and that no teacher has edited: a note a teacher
- * wrote, changed or deleted stays as they left it. The change is written to the change log like an edit.
- */
-async function loadWordNotes(run: Run, level: PackLevel) {
-  const { tx, language } = run;
-  const noted = level.words.filter((item) => item.word.note_fa && !fresh(run, "word", item.word.code) && fresh(run, "word-note", `${item.word.code}|${item.word.note_fa}`));
-  if (noted.length === 0) return;
-  const rows = new Map((await tx.word.findMany({ where: { language, code: { in: noted.map((item) => item.word.code) } }, select: { id: true, code: true, note_fa: true } })).map((row) => [row.code, row]));
-  const edited = new Set(
-    (await tx.adminLog.findMany({ where: { entity: "word", action: { in: ["edit", "revert"] }, entity_id: { in: [...rows.values()].map((row) => String(row.id)) } }, select: { entity_id: true } })).map((row) => row.entity_id),
-  );
-  let added = 0;
-  for (const item of noted) {
-    const note = item.word.note_fa as string;
-    const row = rows.get(item.word.code);
-    remember(run, "word-note", `${item.word.code}|${note}`, note);
-    if (!row || row.note_fa || edited.has(String(row.id))) continue;
-    await tx.word.update({ where: { id: row.id }, data: { note_fa: note } });
-    await logChange(tx, run.adminId, { action: "edit", entity: "word", entityId: row.id, before: { note_fa: null }, after: { note_fa: note } });
-    added++;
-  }
-  if (added > 0) count(run.report, "word notes", added);
-}
-
-/** The Persian sentences of the short translations each unit's pack load brought, from the answers of its P-G batches. */
-export function unitTranslationsLoaded(batches: { raw_output: string | null }[]): Map<string, Set<string>> {
-  const out = new Map<string, Set<string>>();
-  for (const batch of batches) {
-    if (!batch.raw_output) continue;
-    const answer = JSON.parse(batch.raw_output) as { unit?: { unit_code?: string }; translations?: { prompt_fa?: string }[] };
-    const code = answer.unit?.unit_code;
-    if (!code) continue;
-    const set = out.get(code) ?? new Set<string>();
-    for (const item of answer.translations ?? []) if (item.prompt_fa) set.add(item.prompt_fa);
-    out.set(code, set);
-  }
-  return out;
 }
 
 /**
@@ -460,7 +517,7 @@ async function settleNames(run: Run, batchId: number) {
   const { tx } = run;
   const sentence = { import_batch_id: batchId };
   const rows = await tx.sentenceWord.findMany({
-    where: { candidate_reason: "name_matches_word", surface: { in: run.names }, sentence },
+    where: { candidate_reason: "name_matches_word", surface: { in: run.pack.names }, sentence },
     select: { id: true, sentence_id: true, surface: true },
   });
   if (rows.length > 0) {
@@ -522,6 +579,178 @@ async function rowsOf(language: string): Promise<Partial<Record<LibrarySlug, Set
   return out;
 }
 
+/** An item of the library found by its ledger key. */
+type Found = { key: string; slug: LibrarySlug; row: StatusRow; level: string | null };
+
+/** The rows of these ledger keys of one kind that is an item of its own (a word, a unit, a text, …). */
+async function itemsOf(tx: Tx, language: string, kind: string, keys: string[]): Promise<Found[]> {
+  if (keys.length === 0) return [];
+  const select = { id: true, status: true, suspended: true } as const;
+  const wanted = new Set(keys);
+  switch (kind) {
+    case "word":
+      return (await tx.word.findMany({ where: { language, code: { in: keys } }, select: { ...select, code: true, level: true } })).map((row) => ({
+        key: row.code,
+        slug: "words",
+        row,
+        level: row.level,
+      }));
+    case "unit":
+      return (await tx.grammarUnit.findMany({ where: { language, unit_code: { in: keys } }, select: { ...select, unit_code: true, level: true } })).map(
+        (row) => ({ key: row.unit_code, slug: "units", row, level: row.level }),
+      );
+    case "table":
+      return (await tx.conjugationTable.findMany({ where: { language }, select: { ...select, tense: true, word: { select: { code: true, level: true } } } }))
+        .filter((row) => wanted.has(`${row.word.code}|${row.tense}`))
+        .map((row) => ({ key: `${row.word.code}|${row.tense}`, slug: "tables", row, level: row.word.level }));
+    case "sentence": {
+      const byHash = new Map(keys.map((key) => [sentenceHash(key), key]));
+      return (
+        await tx.sentence.findMany({ where: { language, text_hash: { in: [...byHash.keys()] } }, select: { ...select, text_hash: true, level: true } })
+      ).map((row) => ({ key: byHash.get(row.text_hash)!, slug: "sentences", row, level: row.level }));
+    }
+    case "text":
+      return (await tx.text.findMany({ where: { language, code: { in: keys } }, select: { ...select, code: true, level: true } })).map((row) => ({
+        key: row.code,
+        slug: "texts",
+        row,
+        level: row.level,
+      }));
+    case "dialogue":
+      return (await tx.dialogue.findMany({ where: { language, code: { in: keys } }, select: { ...select, code: true, level: true } })).map((row) => ({
+        key: row.code,
+        slug: "dialogues",
+        row,
+        level: row.level,
+      }));
+    case "errorfix": {
+      // The key is the corrected sentence, compared as the importer compares it.
+      const byKey = new Map(keys.map((key) => [fold(tidy(key)), key]));
+      return (await tx.errorfixItem.findMany({ where: { language }, select: { ...select, marked_text: true, level: true } }))
+        .filter((row) => byKey.has(fold(tidy(correctedText(row.marked_text)))))
+        .map((row) => ({ key: byKey.get(fold(tidy(correctedText(row.marked_text))))!, slug: "errorfix", row, level: row.level }));
+    }
+    case "writing":
+      return (await tx.writingTask.findMany({ where: { language, prompt_fa: { in: keys } }, select: { ...select, prompt_fa: true, level: true } })).map(
+        (row) => ({ key: row.prompt_fa, slug: "writing", row, level: row.level }),
+      );
+    case "phonics":
+      return (await tx.phonicsLesson.findMany({ where: { language }, select: { ...select, sound_label: true } })).flatMap((row) => {
+        const key = keys.find((item) => samePhonics(item, row.sound_label));
+        return key === undefined ? [] : [{ key, slug: "phonics" as const, row, level: null }];
+      });
+    default:
+      return [];
+  }
+}
+
+/** Kinds whose items keep their own status; a sentence, a target or a transform comes back through its importer. */
+const BROUGHT_BACK = ["word", "unit", "table", "text", "dialogue", "writing", "phonics"];
+
+/**
+ * An item retired because its file had dropped it (`setAsideMissing`) comes back when the file has it again: approved,
+ * with the targets or questions retired with it, and published with the rest of the load.
+ */
+async function bringBack(run: Run) {
+  for (const kind of BROUGHT_BACK) {
+    const keys = run.loaded.filter((item) => item.kind === kind).map((item) => item.key);
+    for (const found of await itemsOf(run.tx, run.language, kind, keys)) {
+      if (found.row.status === "retired") await moveItem(run.tx, found.slug, found.row, { status: "approved" }, run.adminId, "batch");
+    }
+  }
+}
+
+/** Ledger kinds no longer written: short translations and word notes come with their unit and word now. */
+const OLD_KINDS = new Set(["translation", "word-note"]);
+/** Kinds whose missing items need nothing retired: a unit's lesson goes with the unit, and a word keeps the forms it owns. */
+const QUIET_KINDS = new Set(["grammar", "exception"]);
+/** More than this share of a language's items missing at once is a broken file rather than an edit (and over a few). */
+const MISSING_SHARE = 0.25;
+const MISSING_FEW = 20;
+
+/** Every ledger key the pack has now. */
+function packKeys(pack: Pack): Set<string> {
+  const keys = new Set<string>();
+  const add = (kind: string, key: string) => keys.add(ledgerKey(kind, key));
+  for (const level of pack.levels) {
+    for (const unit of level.units) {
+      add("unit", unit.listItem.unit_code);
+      add("grammar", unit.listItem.unit_code);
+    }
+    for (const item of level.words) add("word", item.word.code);
+    for (const item of level.exceptions) add("exception", `${item.code}|${item.surface}`);
+    for (const table of level.tables) add("table", `${table.verb.word.code}|${table.tense}`);
+    for (const record of level.sentences) add("sentence", record.text);
+    for (const text of level.texts) add("text", text.code);
+    for (const dialogue of level.dialogues) add("dialogue", dialogue.code);
+    for (const item of level.errorfix) add("errorfix", item.key);
+    for (const task of level.writing) add("writing", task.key);
+    for (const lesson of level.phonics) add("phonics", fold(lesson.label));
+  }
+  return keys;
+}
+
+/**
+ * Items loaded before that the files no longer have are retired (owner 3 Dec 2026: the files are the content): a word
+ * with its targets, a unit with its targets, transforms and short translations, a table, a text, a dialogue, a
+ * find-the-mistake item, a writing task, a phonics lesson. A sentence of the sentence files loses its word targets and
+ * is retired itself when nothing else uses it. Each comes back when its file has it again (`bringBack`). Only after a
+ * load of a pack without errors (an item with an error is left out of the pack, not taken out of the files), only for
+ * the language's levels, and never more than a quarter of its items at once.
+ */
+async function setAsideMissing(pack: Pack, report: LanguageReport, adminId: number | null, log: (line: string) => void) {
+  const language = pack.language;
+  const levels = pack.levels.map((level) => level.level);
+  const present = packKeys(pack);
+  const stillThere = new Set(pack.levels.flatMap((level) => level.sentences.map((record) => sentenceHash(record.text))));
+  await db.$transaction(
+    async (tx) => {
+      await tx.$executeRaw`SELECT pg_advisory_xact_lock(${LOCK})`;
+      const rows = await tx.contentPackItem.findMany({ where: { language, kind: { not: FINGERPRINT.kind } }, select: { kind: true, key: true } });
+      const gone = rows.filter((row) => !present.has(ledgerKey(row.kind, row.key)));
+      const missing = gone.filter((row) => !OLD_KINDS.has(row.kind) && !QUIET_KINDS.has(row.kind));
+      const items = rows.filter((row) => !OLD_KINDS.has(row.kind) && !QUIET_KINDS.has(row.kind)).length;
+      const done = gone.filter((row) => !missing.includes(row));
+      if (missing.length > MISSING_FEW && missing.length > items * MISSING_SHARE) {
+        report.missing = `${missing.length} of the ${items} items loaded before are not in the files any more; none was retired, since so many at once is likely a broken file (npm run content:check -- ${language})`;
+        log(`${language}: ${report.missing}`);
+        missing.length = 0;
+      }
+      for (const kind of new Set(missing.map((row) => row.kind))) {
+        const keys = missing.filter((row) => row.kind === kind).map((row) => row.key);
+        const found = await itemsOf(tx, language, kind, kind === "sentence" ? keys.filter((key) => !stillThere.has(sentenceHash(key))) : keys);
+        const outside = new Set(found.filter((item) => item.level && !levels.includes(item.level)).map((item) => item.key));
+        for (const item of found) {
+          if (outside.has(item.key) || item.row.status === "retired") continue;
+          if (kind === "sentence") {
+            // Texts, dialogues and units may use the same sentence: only its word targets were this file's.
+            const targets = await tx.sentenceTarget.findMany({
+              where: { sentence_id: item.row.id, target_type: "word", status: { not: "retired" } },
+              select: { id: true },
+            });
+            await setAsideTargets(
+              tx,
+              adminId,
+              targets.map((target) => target.id),
+            );
+            await dropUnusedSentences(tx, language, [item.row.id], { by: adminId });
+          } else await moveItem(tx, item.slug, item.row, { status: "retired" }, adminId, "batch");
+          report.retired.push(`${kind} «${item.key}»`);
+        }
+        done.push(...missing.filter((row) => row.kind === kind && !outside.has(row.key)));
+      }
+      for (let at = 0; at < done.length; at += 1000) {
+        await tx.contentPackItem.deleteMany({ where: { language, OR: done.slice(at, at + 1000).map(({ kind, key }) => ({ kind, key })) } });
+      }
+    },
+    { timeout: PART_TIMEOUT, maxWait: 60_000 },
+  );
+  if (report.retired.length > 0)
+    log(
+      `${language}: retired ${report.retired.length} items the files no longer have: ${report.retired.slice(0, 10).join(", ")}${report.retired.length > 10 ? ", …" : ""}`,
+    );
+}
+
 /**
  * The levels of one language's pack, in parts (`loadLevel`); after each level what is ready is published. If a part
  * fails, what the level kept before it is still published and the error is thrown: the next start goes on from there.
@@ -530,8 +759,9 @@ export async function loadPack(pack: Pack, options: { adminId?: number | null; l
   const log = options.log ?? (() => {});
   const language = pack.language;
   const adminId = options.adminId ?? null;
-  const report: LanguageReport = { language, packErrors: pack.errors.length, levels: [], published: 0, blocked: 0, held: [], demoRemoved: false };
+  const report: LanguageReport = { language, packErrors: pack.errors.length, levels: [], published: 0, blocked: 0, held: [], demoRemoved: false, retired: [] };
   if (pack.words.length === 0) return report;
+  const index: PackIndex = { names: pack.names, sentences: sentenceGroups(pack) };
 
   // The French demo's words share codes with the real ones; it goes before the real content comes in.
   if (language === "fr" && (await demoStatus()).loaded) {
@@ -547,9 +777,12 @@ export async function loadPack(pack: Pack, options: { adminId?: number | null; l
       const batches: number[] = [];
       let failure: unknown = null;
       try {
-        const levelReport = await loadLevel(language, level, pack.names, adminId, batches);
+        const levelReport = await loadLevel(language, level, index, adminId, batches);
         report.levels.push(levelReport);
-        const added = Object.entries(levelReport.added).map(([kind, n]) => `${n} ${kind}`).join(", ");
+        const added = [
+          ...Object.entries(levelReport.added).map(([kind, n]) => `${n} ${kind}`),
+          ...Object.entries(levelReport.updated).map(([kind, n]) => `${n} ${kind} updated`),
+        ].join(", ");
         const seconds = Math.round((Date.now() - started) / 1000);
         log(`${language} ${level.level}: ${added || "nothing new"}${levelReport.rejected.length ? `; ${levelReport.rejected.length} rejected` : ""}${levelReport.skipped.length ? `; ${levelReport.skipped.length} skipped` : ""} (${seconds} s)`);
         for (const line of [...levelReport.rejected, ...levelReport.skipped].slice(0, 20)) log(`  ${line}`);
@@ -566,6 +799,9 @@ export async function loadPack(pack: Pack, options: { adminId?: number | null; l
       }
       if (failure) throw failure;
     }
+    // What the files no longer have leaves the app; with an error in the pack an item may only be left out of it.
+    if (pack.errors.length === 0) await setAsideMissing(pack, report, adminId, log);
+    else log(`${language}: the pack has errors, so nothing missing from the files is retired at this start`);
   } finally {
     contentChanged();
   }
@@ -633,7 +869,7 @@ export async function loadPacks(
       const demo = language === "fr" && (await demoStatus()).loaded;
       if (fingerprint && last?.hash === fingerprint && !demo) {
         options.log?.(`${language}: nothing changed since the last load`);
-        report = { language, packErrors: 0, levels: [], published: 0, blocked: 0, held: [], demoRemoved: false, unchanged: true };
+        report = { language, packErrors: 0, levels: [], published: 0, blocked: 0, held: [], demoRemoved: false, retired: [], unchanged: true };
       } else {
         const pack = buildPack(language, { levels, tenses, contentRoot: options.contentRoot });
         if (pack.errors.length > 0) options.log?.(`${language}: the pack has ${pack.errors.length} errors (npm run content:check); what is clean is loaded`);
@@ -643,7 +879,7 @@ export async function loadPacks(
       const message = error instanceof Error ? error.message : String(error);
       options.log?.(`${language}: the load stopped (${message}); what was loaded stays, and the next start goes on from there`);
       const code = await logError(`job content-load ${language}`, error);
-      report = { language, packErrors: 0, levels: [], published: 0, blocked: 0, held: [], demoRemoved: false, failed: `${code}: ${message}` };
+      report = { language, packErrors: 0, levels: [], published: 0, blocked: 0, held: [], demoRemoved: false, retired: [], failed: `${code}: ${message}` };
     }
     out.push(report);
     if (levels.length === 0) continue;
@@ -660,7 +896,8 @@ export async function loadPacks(
 
     // Only a clean load is remembered: anything rejected or skipped, or a stop, is tried again at the next start. A level
     // that did not open needs no new build: the release file is applied at every start, built or not.
-    const clean = !report.unchanged && !report.failed && report.levels.every((level) => level.rejected.length === 0 && level.skipped.length === 0);
+    const clean =
+      !report.unchanged && !report.failed && !report.missing && report.levels.every((level) => level.rejected.length === 0 && level.skipped.length === 0);
     if (fingerprint && clean) {
       await db.contentPackItem.upsert({
         where: { language_kind_key: { language, ...FINGERPRINT } },

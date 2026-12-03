@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
 import { batchReport, createBatch, qaPrompt, submitAnswer } from "@/server/content/batches";
+import { texts } from "@/server/content/kinds/texts";
 import { sentenceEditor } from "@/server/content/library/edit/sentences";
 import { describeProblem } from "@/server/content/problems";
 import { contentStatus } from "@/server/content/status";
@@ -173,6 +174,31 @@ describe("texts with questions (P-T, PRD §7, §14.3)", () => {
     expect(after.sentence_ids[0]).not.toBe(old.id);
     expect(await testDb.sentence.findUnique({ where: { id: old.id } })).toBeNull();
     expect(await testDb.sentence.count()).toBe(7);
+  });
+
+  it("a content pack's sync takes a published text again: questions keep their rows, an unused sentence is retired", async () => {
+    await words("fr", "A1", 40);
+    await unit("fr", "A1");
+    const batch = await textBatch("fr");
+    expect(await submitAnswer(batch.id, [fence(example("fr"))], "answer")).toMatchObject({ state: "imported" });
+    for (const table of [testDb.text, testDb.sentence, testDb.question] as unknown as { updateMany(args: unknown): Promise<unknown> }[])
+      await table.updateMany({ data: { status: "published" } });
+    const before = await testDb.text.findFirstOrThrow({ include: { questions: { orderBy: { id: "asc" } } } });
+    const old = await testDb.sentence.findFirstOrThrow({ where: { text: "Bonjour, madame !" } });
+
+    const again = example("fr");
+    again.texts[0].sentences[0].text = "Bonjour madame !";
+    again.texts[0].question_sets.reading.A[0].explanation_fa = "خانم می‌گوید قهوه بزرگ با شیر می‌خواهد.";
+    const round = await testDb.$transaction((tx) => texts.importRecords(tx, batch, again.texts, [], null, { sync: true }));
+    expect(round.rejected).toEqual([]);
+
+    const after = await testDb.text.findUniqueOrThrow({ where: { id: before.id }, include: { questions: { orderBy: { id: "asc" } } } });
+    expect(after.status).toBe("published");
+    expect(after.sentence_ids.slice(1)).toEqual(before.sentence_ids.slice(1));
+    expect(after.questions.map((question) => question.id)).toEqual(before.questions.map((question) => question.id));
+    expect(after.questions[0]).toMatchObject({ explanation_fa: "خانم می‌گوید قهوه بزرگ با شیر می‌خواهد.", status: "published" });
+    expect((await testDb.sentence.findUniqueOrThrow({ where: { id: old.id } })).status).toBe("retired");
+    expect(await testDb.adminLog.count({ where: { action: "batch", entity: "text", entity_id: String(before.id) } })).toBeGreaterThan(0);
   });
 
   it("keeps a text whose sentence the admin changed by hand, takes the rest, and says the answer differs", async () => {

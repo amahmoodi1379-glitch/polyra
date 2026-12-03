@@ -7,6 +7,7 @@ import { checkMarks, correctedText, marksOf } from "../production-rules";
 import { problem, zodProblems, type Problem } from "../problems";
 import { emptyRound } from "../report";
 import { loadVocabulary } from "../vocabulary";
+import { importOnto } from "./hand-edits";
 import { allowedWords } from "./allowed";
 import { mapSentence, tidy } from "./sentence-store";
 import { batchSize, example, labelOf, languageValues, lines, params, trace } from "./shared";
@@ -64,16 +65,15 @@ export const errorfix: ContentKind = {
     };
   },
 
-  async importRecords(tx, batch, records) {
+  async importRecords(tx, batch, records, _parts, by, mode) {
     const round = emptyRound();
     const language = batch.language;
     const { level } = params<ErrorfixParams>(batch);
     const vocabulary = await loadVocabulary(tx, language);
     const units = new Set((await tx.grammarUnit.findMany({ where: { language }, select: { unit_code: true } })).map((unit) => unit.unit_code));
     const key = (text: string) => fold(tidy(text));
-    const stored = new Set(
-      (await tx.errorfixItem.findMany({ where: { language }, select: { marked_text: true } })).map((row) => key(correctedText(row.marked_text))),
-    );
+    // The same corrected sentence is one item; a pack's sync writes the file's version onto it.
+    const stored = new Map((await tx.errorfixItem.findMany({ where: { language } })).map((row) => [key(correctedText(row.marked_text)), row]));
 
     for (const [index, record] of records.entries()) {
       const label = labelOf(record, ["marked_text"], index);
@@ -97,25 +97,35 @@ export const errorfix: ContentKind = {
         continue;
       }
 
-      if (stored.has(key(text))) {
-        round.skipped++;
+      const data = {
+        level,
+        marked_text: item.marked_text,
+        translation_fa: item.translation_fa,
+        unit_codes: item.unit_codes,
+        errors: marks.map((mark, k) => ({ ...mark, why_fa: item.errors[k].why_fa })) as Prisma.InputJsonValue,
+        tokens: mapped.rows as unknown as Prisma.InputJsonValue,
+        ...trace(batch),
+      };
+      const existing = stored.get(key(text));
+      if (existing) {
+        if (!mode?.sync) {
+          round.skipped++;
+          continue;
+        }
+        const ref = { type: "errorfix_item" as const, id: existing.id };
+        const back = existing.status === "retired" ? { status: "draft" as const } : {};
+        const { data: write, changed } = await importOnto(tx, { by, round, label: text, ref, sync: true }, existing, { ...data, ...back });
+        if (changed) {
+          stored.set(key(text), await tx.errorfixItem.update({ where: { id: existing.id }, data: write }));
+          round.updated++;
+        } else round.skipped++;
+        round.accepted.push({ label: text, entity: ref, record });
         continue;
       }
-      stored.add(key(text));
       const unknownWords = mapped.rows.filter((row) => row.kind === "word" && (!row.word_id || row.candidate_reason)).length;
       if (unknownWords > 0) round.warnings.push({ label: text, problem: problem("unknownWords", { count: unknownWords }) });
-      const created = await tx.errorfixItem.create({
-        data: {
-          language,
-          level,
-          marked_text: item.marked_text,
-          translation_fa: item.translation_fa,
-          unit_codes: item.unit_codes,
-          errors: marks.map((mark, k) => ({ ...mark, why_fa: item.errors[k].why_fa })) as Prisma.InputJsonValue,
-          tokens: mapped.rows as unknown as Prisma.InputJsonValue,
-          ...trace(batch),
-        },
-      });
+      const created = await tx.errorfixItem.create({ data: { language, ...data } });
+      stored.set(key(text), created);
       round.added++;
       round.accepted.push({ label: text, entity: { type: "errorfix_item", id: created.id }, record });
     }

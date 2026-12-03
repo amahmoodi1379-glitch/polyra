@@ -1,4 +1,7 @@
 import { randomUUID } from "node:crypto";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { newItemState } from "@/engine/answer";
 import type { Ex, RawAnswer } from "@/engine/ex";
@@ -15,6 +18,7 @@ import { startFromZero } from "@/server/learn/enroll";
 import { startSession, type Bundle } from "@/server/learn/session";
 import { saveItemState } from "@/server/learn/writes";
 import { acceptAnswer, acceptPlace, markFixed, rejectReport, setReportPriority, suspendReported } from "@/server/reports/admin";
+import { closeReportsFromFile, readReportFile } from "@/server/reports/close-file";
 import { fileReport, REPORTS_PER_DAY, takeReportNotices } from "@/server/reports/file";
 import { markReportsCopied, pendingReportCount, pendingReports, reportsText } from "@/server/reports/copy";
 import { openReportCount, reportQueue, reportRow } from "@/server/reports/list";
@@ -52,7 +56,19 @@ async function learned(userId: number, type: "word" | "grammar_unit", id: number
 }
 
 /** One answer row as `answer.ts` writes it. */
-async function answerRow(userId: number, data: { item_type: string; item_id: number; code: string; result: "correct" | "near" | "wrong" | "idk"; raw?: string; sentence_id?: number | null; target_id?: number | null; step_before?: number }) {
+async function answerRow(
+  userId: number,
+  data: {
+    item_type: string;
+    item_id: number;
+    code: string;
+    result: "correct" | "near" | "wrong" | "idk";
+    raw?: string;
+    sentence_id?: number | null;
+    target_id?: number | null;
+    step_before?: number;
+  },
+) {
   const id = randomUUID();
   await testDb.reviewLog.create({
     data: {
@@ -300,6 +316,82 @@ describe("T72: «جواب کاربر هم درست است» after a typed answer
     // A closed report takes no second answer.
     expect(await acceptAnswer(admin, report.id, NOW)).toEqual({ ok: false, reason: "closed" });
     expect(await rejectReport(admin, report.id)).toEqual({ ok: false, reason: "closed" });
+  });
+});
+
+describe("closing reports from content/reports.json (owner, 3 Dec 2026: the panel decides nothing)", () => {
+  const withFile = (data: unknown) => {
+    const root = mkdtempSync(join(tmpdir(), "polyra-reports-"));
+    mkdirSync(join(root, "content"));
+    writeFileSync(join(root, "content", "reports.json"), typeof data === "string" ? data : JSON.stringify(data));
+    return root;
+  };
+
+  it("closes the open reports the file lists as it says, tells a learner who was right, and leaves another database's alone", async () => {
+    const user = await person();
+    const word = await testDb.word.findFirstOrThrow({ where: { language: "fr" }, orderBy: { id: "asc" } });
+    await learned(user.id, "word", word.id, 2);
+    const answers = [];
+    for (let k = 0; k < 3; k++) answers.push(await answerRow(user.id, { item_type: "word", item_id: word.id, code: "W2a", result: "wrong", step_before: 3 }));
+    for (const answerId of answers) await fileReport(user, { answerId, reason: "answer_wrong" }, NOW);
+    const [a, b, c] = await testDb.contentReport.findMany({ orderBy: { id: "asc" } });
+    const root = withFile({
+      reports: [
+        { id: a.id, reported: a.created_at.toISOString(), outcome: "right", note: "the learner was right" },
+        { id: b.id, reported: b.created_at.toISOString(), outcome: "rejected" },
+        // Another database's report with the same number: its time does not match, so it is left alone.
+        { id: c.id, reported: "2026-01-01T00:00:00.000Z", outcome: "fixed" },
+        { id: 999_999, reported: NOW.toISOString(), outcome: "fixed" },
+      ],
+    });
+    try {
+      expect(await closeReportsFromFile(root, NOW)).toEqual({
+        closed: [
+          { id: a.id, outcome: "right", right: true },
+          { id: b.id, outcome: "rejected", right: false },
+        ],
+        unknown: [c.id, 999_999],
+        errors: [],
+      });
+      const rows = await testDb.contentReport.findMany({ orderBy: { id: "asc" }, select: { status: true, resolved_by: true } });
+      expect(rows).toEqual([
+        { status: "fixed", resolved_by: null },
+        { status: "rejected", resolved_by: null },
+        { status: "open", resolved_by: null },
+      ]);
+      expect(await testDb.userNotice.findMany({ where: { user_id: user.id }, select: { kind: true } })).toEqual([{ kind: "report_fixed" }]);
+      // The next start finds them closed and changes nothing.
+      expect(await closeReportsFromFile(root, NOW)).toMatchObject({ closed: [] });
+      expect(await testDb.userNotice.count({ where: { user_id: user.id } })).toBe(1);
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  });
+
+  it("reads the file without a database and says what is wrong in it", () => {
+    expect(readReportFile(mkdtempSync(join(tmpdir(), "polyra-none-")))).toEqual({ reports: [], errors: [] });
+    expect(readReportFile(withFile("{ reports: ")).errors[0]).toMatch(/not valid JSON/);
+    expect(readReportFile(withFile({ closed: [] })).errors).toEqual(['content/reports.json: needs { "reports": [ … ] }']);
+    const bad = readReportFile(
+      withFile({
+        reports: [
+          { id: 1, reported: "2026-12-03T10:00:00.000Z", outcome: "right" },
+          { id: "2", reported: "2026-12-03T10:00:00.000Z", outcome: "fixed" },
+          { id: 3, reported: "yesterday", outcome: "fixed" },
+          { id: 4, reported: "2026-12-03T10:00:00.000Z", outcome: "done" },
+          { id: 1, reported: "2026-12-03T10:00:00.000Z", outcome: "fixed" },
+        ],
+      }),
+    );
+    expect(bad.reports).toEqual([{ id: 1, reported: "2026-12-03T10:00:00.000Z", outcome: "right" }]);
+    expect(bad.errors).toEqual([
+      'content/reports.json: report 2: "id" must be the report\'s number',
+      'content/reports.json: report 3 (3): "reported" must be the report\'s time, as the copied text gives it',
+      'content/reports.json: report 4 (4): "outcome" must be one of right, fixed, rejected',
+      "content/reports.json: report 5 (1): listed twice",
+    ]);
+    // The repository's own file is valid.
+    expect(readReportFile().errors).toEqual([]);
   });
 });
 

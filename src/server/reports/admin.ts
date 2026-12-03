@@ -9,7 +9,8 @@ import { contentChanged } from "@/server/learn/content-changes";
 import { reportSlug } from "./slugs";
 
 /**
- * «گزارش اشکال» in the panel (PRD §13.10): the queue, and the four answers to a report. «جواب کاربر هم
+ * «گزارش اشکال» (PRD §13.10): the answers to a report. Since 3 Dec 2026 the panel decides nothing: Claude Code lists the
+ * reports it settled in content/reports.json and `close-file.ts` closes them with `markFixed` and `rejectReport`. «جواب کاربر هم
  * درست است» adds the learner's answer to what the exercise accepts (a single-blank typed sentence, the
  * order of a sentence, a transform or a translation); with «محتوا را اصلاح کن» the teacher says whether
  * the learner was right. Either way a learner who was right gets «حق با تو بود» (`rightAfterAll`).
@@ -123,7 +124,7 @@ export async function acceptAnswer(adminId: number, id: number, now = new Date()
 }
 
 /** After «محتوا را اصلاح کن»: fixed, with «حق با تو بود» when the teacher ticks that the learner was right. */
-export async function markFixed(adminId: number, id: number, learnerWasRight: boolean, now = new Date()): Promise<ReportAction> {
+export async function markFixed(adminId: number | null, id: number, learnerWasRight: boolean, now = new Date()): Promise<ReportAction> {
   return db.$transaction(async (tx): Promise<ReportAction> => {
     const { report, log } = await openReport(tx, id);
     if (!report) return { ok: false, reason: "gone" };
@@ -134,7 +135,7 @@ export async function markFixed(adminId: number, id: number, learnerWasRight: bo
 }
 
 /** «رد گزارش». */
-export async function rejectReport(adminId: number, id: number): Promise<ReportAction> {
+export async function rejectReport(adminId: number | null, id: number): Promise<ReportAction> {
   const { count } = await db.contentReport.updateMany({ where: { id, status: "open" }, data: { status: "rejected", resolved_by: adminId } });
   if (count > 0) return { ok: true, right: false };
   return (await db.contentReport.findUnique({ where: { id }, select: { id: true } })) ? { ok: false, reason: "closed" } : { ok: false, reason: "gone" };

@@ -57,7 +57,7 @@ export const unitList: ContentKind = {
     };
   },
 
-  async importRecords(tx, batch, records, _parts, by) {
+  async importRecords(tx, batch, records, _parts, by, mode) {
     const round = emptyRound();
     const { level } = params<UnitListParams>(batch);
     const prefix = `${batch.language}-${level.toLowerCase()}-`;
@@ -86,7 +86,7 @@ export const unitList: ContentKind = {
       if (unit.level !== level) problems.push(problem("levelMismatch", { value: unit.level, level }));
       if (seen.has(unit.unit_code)) problems.push(problem("repeatedInAnswer", { code: unit.unit_code }));
       const existing = await tx.grammarUnit.findUnique({ where: { unit_code: unit.unit_code } });
-      if (existing && !editable.has(existing.status)) problems.push(problem("locked", { code: unit.unit_code }));
+      if (existing && !mode?.sync && !editable.has(existing.status)) problems.push(problem("locked", { code: unit.unit_code }));
       if (problems.length > 0) {
         round.rejected.push({ label, record, problems });
         continue;
@@ -103,7 +103,13 @@ export const unitList: ContentKind = {
         ...trace(batch),
       };
       const saved = existing
-        ? await updateImported(tx, { by, round, label: unit.title_fa, ref: { type: "grammar_unit", id: existing.id } }, existing, fields, (write) => tx.grammarUnit.update({ where: { id: existing.id }, data: write }))
+        ? await updateImported(
+            tx,
+            { by, round, label: unit.title_fa, ref: { type: "grammar_unit", id: existing.id }, sync: mode?.sync },
+            existing,
+            fields,
+            (write) => tx.grammarUnit.update({ where: { id: existing.id }, data: write }),
+          )
         : await tx.grammarUnit.create({ data: { language: batch.language, unit_code: unit.unit_code, ...fields } });
       if (!existing) round.added++;
       round.accepted.push({ label: unit.title_fa, entity: { type: "grammar_unit", id: saved.id }, record });

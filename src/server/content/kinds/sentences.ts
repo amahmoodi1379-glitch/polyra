@@ -9,7 +9,17 @@ import { levelRank } from "../languages";
 import { problem, zodProblems, type Problem } from "../problems";
 import { emptyRound } from "../report";
 import { loadVocabulary, type LoadedVocabulary } from "../vocabulary";
-import { addTargets, blankHoldsWord, checkTarget, lengthFlags, mapSentence, storeSentence, targetOptions } from "./sentence-store";
+import {
+  addTargets,
+  blankHoldsWord,
+  checkTarget,
+  lengthFlags,
+  mapSentence,
+  sentenceHash,
+  setAsideTargets,
+  storeSentence,
+  targetOptions,
+} from "./sentence-store";
 import { batchSize, example, labelOf, languageValues, lines, namesAsked, params, texts } from "./shared";
 import { openParams } from "./targets";
 import type { ContentKind, Tx } from "./types";
@@ -134,18 +144,23 @@ export const sentences: ContentKind = {
     };
   },
 
-  async importRecords(tx, batch, records) {
+  async importRecords(tx, batch, records, _parts, by, mode) {
     const round = emptyRound();
     const language = batch.language;
     const { level } = params<SentencesParams>(batch);
     const vocabulary = await loadVocabulary(tx, language);
     const seenInAnswer = new Map<string, number>();
+    const store = { sync: mode?.sync, by };
+    // A pack's sync: the word targets each sentence's records name, and the sentences a record of was refused.
+    const named = new Map<number, number[]>();
+    const refused = new Set<string>();
 
     for (const [index, record] of records.entries()) {
       const label = labelOf(record, ["text"], index);
       const parsed = sentenceRecord.safeParse(record, { reportInput: true });
       if (!parsed.success) {
         round.rejected.push({ label, record, problems: zodProblems(parsed.error) });
+        refused.add(sentenceHash(label));
         continue;
       }
       const sentence = parsed.data;
@@ -182,23 +197,42 @@ export const sentences: ContentKind = {
       }
       if (problems.length > 0 || !mapping.rows) {
         round.rejected.push({ label, record, problems });
+        refused.add(sentenceHash(sentence.text));
         continue;
       }
       round.warnings.push(...lengthFlags(label, { sentences: [sentence.text], options: targetOptions(sentence.targets) }));
       round.warnings.push(...cues.map((item) => ({ label, problem: item })));
 
       // The same sentence again: keep it, only add targets it does not have yet (PRD §14.9).
-      const stored = await storeSentence(tx, batch, { sentence, rows: mapping.rows, vocabulary, level, label }, round, seenInAnswer);
+      const stored = await storeSentence(tx, batch, { sentence, rows: mapping.rows, vocabulary, level, label }, round, seenInAnswer, store);
       if (stored.isNew) round.added++;
       else round.skipped++;
       const sentenceId = stored.id;
+      const kept = named.get(sentenceId) ?? [];
+      named.set(sentenceId, kept);
       await addTargets(
         tx,
         batch,
         sentenceId,
         sentence.targets.map((target, k) => ({ type: target.type, id: targetIds[k], target })),
+        { ...store, kept },
       );
       round.accepted.push({ label: sentence.text, entity: { type: "sentence", id: sentenceId }, record });
+    }
+
+    // A pack's sync: a word target its sentence's records no longer name is set aside (the file moved or dropped that blank).
+    if (mode?.sync && named.size > 0) {
+      const done = await tx.sentence.findMany({ where: { id: { in: [...named.keys()] } }, select: { id: true, text_hash: true } });
+      const whole = done.filter((row) => !refused.has(row.text_hash)).map((row) => row.id);
+      const live = await tx.sentenceTarget.findMany({
+        where: { sentence_id: { in: whole }, target_type: "word", status: { not: "retired" } },
+        select: { id: true, sentence_id: true },
+      });
+      await setAsideTargets(
+        tx,
+        by,
+        live.filter((row) => !named.get(row.sentence_id)!.includes(row.id)).map((row) => row.id),
+      );
     }
     return round;
   },

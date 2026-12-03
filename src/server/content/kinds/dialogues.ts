@@ -110,8 +110,9 @@ export const dialogues: ContentKind = {
     };
   },
 
-  async importRecords(tx, batch, records, _parts, by) {
+  async importRecords(tx, batch, records, _parts, by, mode) {
     const round = emptyRound();
+    const sync = Boolean(mode?.sync);
     const { level, code } = params<DialogueParams>(batch);
     const vocabulary = await loadVocabulary(tx, batch.language);
     const seen = new Map<string, number>();
@@ -151,7 +152,7 @@ export const dialogues: ContentKind = {
       for (const item of mapped) problems.push(...item.problems);
 
       const existing = await tx.dialogue.findUnique({ where: { language_code: { language: batch.language, code } } });
-      if (existing && !editable.has(existing.status)) problems.push(problem("locked", { code }));
+      if (existing && !sync && !editable.has(existing.status)) problems.push(problem("locked", { code }));
       if (problems.length > 0) {
         reject(problems);
         continue;
@@ -163,8 +164,8 @@ export const dialogues: ContentKind = {
       const name = `${code} · ${dialogue.title_fa}`;
       // A draft dialogue whose turns, or any of their sentences, the admin changed by hand keeps
       // them (DECISIONS.md); the report says when the new answer differs.
-      const edited = existing ? (await handEdits(tx, "dialogue", [existing.id])).get(existing.id) : undefined;
-      if (existing && (edited?.has("turns") || (await anyHandEdited(tx, "sentence", turnSentenceIds(existing.turns))))) {
+      const edited = existing && !sync ? (await handEdits(tx, "dialogue", [existing.id])).get(existing.id) : undefined;
+      if (existing && !sync && (edited?.has("turns") || (await anyHandEdited(tx, "sentence", turnSentenceIds(existing.turns))))) {
         const asked: TurnShape[] = turns.map((turn) => ({
           speaker: turn.line.speaker ?? null,
           line: turn.line.text,
@@ -186,7 +187,8 @@ export const dialogues: ContentKind = {
       let next = 0;
       const store = async () => {
         const k = next++;
-        return (await storeSentence(tx, batch, { sentence: sentences[k], rows: mapped[k].rows!, vocabulary, level, label: code }, round, seen)).id;
+        return (await storeSentence(tx, batch, { sentence: sentences[k], rows: mapped[k].rows!, vocabulary, level, label: code }, round, seen, { sync, by }))
+          .id;
       };
       const stored = [];
       for (const turn of turns) {
@@ -199,10 +201,10 @@ export const dialogues: ContentKind = {
       const data = { ...head, turns: stored as Prisma.InputJsonValue };
       let saved;
       if (existing) {
-        const { data: write } = await importOnto(tx, { by, round, label: name, ref: { type: "dialogue", id: existing.id }, edited }, existing, data);
+        const { data: write } = await importOnto(tx, { by, round, label: name, ref: { type: "dialogue", id: existing.id }, edited, sync }, existing, data);
         saved = await tx.dialogue.update({ where: { id: existing.id }, data: write });
-        // The sentences only its old turns used go.
-        await dropUnusedSentences(tx, batch.language, turnSentenceIds(existing.turns));
+        // The sentences only its old turns used go (a pack's sync retires the ones that were live).
+        await dropUnusedSentences(tx, batch.language, turnSentenceIds(existing.turns), sync ? { by } : undefined);
         round.updated++;
       } else {
         saved = await tx.dialogue.create({ data: { language: batch.language, code, ...data } });

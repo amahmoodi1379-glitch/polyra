@@ -126,8 +126,13 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   made by `scripts/data/build-forms.ts`, Morphy, `closed.ts`), `analyze.ts` (tokens of a sentence, the usable-sentence rule),
   `distractors.ts` (automatic wrong options), `sentences.ts`, `grammar.ts`, `timing.ts` (`--timing`: word sentences that use grammar before its unit), `tables.ts` (tables from `standardTable` in
   `conjugation-check.ts`), `texts.ts`, `dialogues.ts` and `phonics.ts` (lesson checks shared with the panel in `src/server/content/phonics-check.ts`);
-  `--texts` lists how deep into the teaching order each text and dialogue reaches. `packs/load.ts` loads what is new through the importers at every start (ledger `content_pack_item`),
-  approves it and publishes it (`publishReady` with `only`), a level in parts that are each kept in their own transaction (`STEPS`); a
+  `--texts` lists how deep into the teaching order each text and dialogue reaches. `packs/load.ts` loads through the importers at every start what is new
+  or changed (ledger `content_pack_item` with each item's `hashOf`; a changed item goes through its importer as a sync, `ImportMode` in
+  `kinds/types.ts`: written onto the row whatever its status, hand edits ignored, what it no longer has set aside, `storeSentence`/`addTargets`
+  in `kinds/sentence-store.ts` write onto a stored sentence and target), approves it and publishes it (`publishReady` with `only`), a level
+  in parts that are each kept in their own transaction (`STEPS`); one sentence written in two levels loads with the later one
+  (`sentenceGroups`). `setAsideMissing` retires what the files no longer have (not while the pack has errors, nor a quarter of a language
+  at once) and `bringBack` approves it again when it returns; `sentence-change.ts` is what a changed sentence does to its audio and texts. A
   language that stops never keeps the other from loading and its error goes to «خطاها». Then `release.ts` makes level release and
   language live match `content/<language>/release.json` (`release-file.ts` reads and checks it without a database, also in
   `content:check`), at every start; a level opens only when `levelChecklist` has nothing blocking. What did not publish or open goes
@@ -197,7 +202,9 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   A teacher's text from «تنظیمات عمومی» is drawn by `src/components/plain-text.tsx`.
 - «گزارش اشکال» (PRD §13.10, T72): `src/engine/report.ts` («حق با تو بود»: the notebook entry, step and `fail_count`).
   `src/server/reports`: `file.ts` (`fileReport` from the feedback sheet, by the answer's `review_log` id; `takeReportNotices`),
-  `admin.ts` (accept the answer, fixed, suspend, reject, priority; no panel button since 3 Dec 2026), `list.ts` (queue, one report,
+  `admin.ts` (accept the answer, fixed, suspend, reject, priority; no panel button since 3 Dec 2026), `close-file.ts` (closes the reports
+  `content/reports.json` lists after the content load at every start: `right`, `fixed`, `rejected`; `report-file.ts` reads and checks the
+  file without a database, also in `content:check`), `list.ts` (queue, one report,
   open counts), `copy.ts` (`pendingReports`, `markReportsCopied`, `reportsText`: `content_report.copied_at` drives «کپی همه تازه‌ها»
   and «دوباره گزارش شد», like errors), `preview.ts` (the exercise rebuilt for the panel), `slugs.ts`. Browser:
   `src/components/learn/session/report.tsx` (the sheet), route `api/learn/report`, home notice bar in `home.tsx`. Panel:

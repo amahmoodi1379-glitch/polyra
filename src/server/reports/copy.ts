@@ -95,6 +95,7 @@ export function reportsText(rows: PendingReport[], more = 0): string {
       ? "A learner reported this problem with Polyra's content."
       : `Learners reported these ${n} problems with Polyra's content since the reports were last copied.`,
     "The content lives in the content packs (content/<language>/). For each report, check whether the learner is right. If so, fix the pack, and anything else with the same mistake; if not, say why and leave it.",
+    'Then list each report you settled in content/reports.json, in the same change: { "id": <Report>, "reported": "<Reported>", "outcome": "right" | "fixed" | "rejected" } ("right": the learner was right and is told so; "fixed": fixed, but the learner was not right; "rejected": nothing to fix). At the next start of the app the fix reaches it and the report is closed.',
   ];
   if (rows.some((row) => row.copiedBefore)) head.push("Some were reported again after an earlier copy, so the earlier fix did not hold.");
   if (more > 0) head.push(`${more} more are waiting; they come with the next copy.`);

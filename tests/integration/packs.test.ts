@@ -94,22 +94,21 @@ describe("content packs", () => {
     expect(await testDb.word.count({ where: { code: "chien" } })).toBe(0);
   });
 
-  it("brings in short translations added to a loaded unit's file, never back one a teacher deleted", async () => {
+  it("brings in a short translation added to a loaded unit's file, with the unit", async () => {
     await loadPack(pack());
     const unit = await testDb.grammarUnit.findFirstOrThrow({ where: { unit_code: "fr-a1-etre" } });
-    const [first] = await testDb.translateItem.findMany({ where: { grammar_unit_id: unit.id } });
-    expect((await removeItems("translations", "fr", [first.id], null)).state).toBe("deleted");
-
-    type Translation = { prompt_fa: string; accepted_outputs: string[]; tokens: unknown[] };
     const next = pack();
-    const list = (next.levels[0].units.find((item) => item.listItem.unit_code === "fr-a1-etre")!.answer as { translations: Translation[] }).translations;
-    list.push({ ...list[0], prompt_fa: "من خیلی بزرگم." });
+    const item = next.levels[0].units.find((unit) => unit.listItem.unit_code === "fr-a1-etre")!;
+    const answer = item.answer as { translations: { prompt_fa: string }[] };
+    item.answer = { ...answer, translations: [...answer.translations, { ...answer.translations[0], prompt_fa: "من خیلی بزرگم." }] };
     const report = await loadPack(next);
-    expect(report.levels[0].added).toEqual({ translations: 1 });
-    const after = await testDb.translateItem.findMany({ where: { grammar_unit_id: unit.id } });
-    expect(after.map((row) => row.prompt_fa)).toEqual(["من خیلی بزرگم."]);
-    expect(after[0].status).not.toBe("draft");
-    expect((await loadPack(next)).levels[0].added).toEqual({});
+    expect(report.levels[0]).toMatchObject({ added: {}, updated: { "grammar units": 1 }, rejected: [] });
+    const after = await testDb.translateItem.findMany({ where: { grammar_unit_id: unit.id }, orderBy: { id: "asc" } });
+    expect(after.map((row) => [row.prompt_fa, row.status])).toEqual([
+      ["من بزرگم.", "published"],
+      ["من خیلی بزرگم.", "published"],
+    ]);
+    expect((await loadPack(next)).levels[0]).toMatchObject({ added: {}, updated: {} });
   });
 
   it("new items in the files come in at the next start", async () => {
@@ -124,30 +123,205 @@ describe("content packs", () => {
     const sentence = await testDb.sentence.findFirstOrThrow({ where: { text: "Je vais à la maison." } });
     expect(sentence.status).toBe("published");
   });
+});
 
-  it("brings a note added to a loaded word's file onto it once, never over a teacher's edit", async () => {
+type Target = { marked_text: string; distractors: string[]; hint: string | null };
+type UnitAnswer = {
+  unit: { title_fa: string };
+  targets: (Target & { sentence: { text: string } })[];
+  translations: { prompt_fa: string; accepted_outputs: string[] }[];
+  transforms: unknown[];
+};
+const unitOf = (level: { units: { listItem: { unit_code: string }; answer: Record<string, unknown> }[] }, code: string) =>
+  level.units.find((unit) => unit.listItem.unit_code === code)!;
+
+describe("a fix in the files reaches the app (owner, 3 Dec 2026: the files are the content)", () => {
+  it("writes a changed word, sentence, unit, table, dialogue and the rest onto what is there, and keeps their rows", async () => {
     await loadPack(pack());
-    const note = "پیوند با فارسی: …";
+    const ids = {
+      word: (await testDb.word.findFirstOrThrow({ where: { code: "voiture" } })).id,
+      sentence: (await testDb.sentence.findFirstOrThrow({ where: { text: "J'ai une voiture." } })).id,
+      dialogue: (await testDb.dialogue.findFirstOrThrow({ where: { code: "fr-a1-d001" } })).id,
+    };
+    // An edit logged by hand before 3 Dec 2026 does not keep the file's fix out.
+    await testDb.adminLog.create({
+      data: { action: "edit", entity: "word", entity_id: String(ids.word), before: { meaning_fa: "ماشین" }, after: { meaning_fa: "ماشین سواری" } },
+    });
+
+    // Records are replaced, never changed in place: the loader remembers each record it hashed.
     const next = pack();
-    const words = next.levels[0].words;
-    const voiture = words.find((item) => item.word.code === "voiture")!;
-    const chien = words.find((item) => item.word.code === "chien")!;
-    voiture.word = { ...voiture.word, note_fa: note };
-    chien.word = { ...chien.word, note_fa: note };
-    // A teacher edited chien (any field): its note is left to the teacher.
-    const chienRow = await testDb.word.findFirstOrThrow({ where: { code: "chien" } });
-    await testDb.adminLog.create({ data: { action: "edit", entity: "word", entity_id: String(chienRow.id), before: { meaning_fa: "سگ" }, after: { meaning_fa: "سگ، توله" } } });
+    const level = next.levels[0];
+    const voiture = level.words.find((item) => item.word.code === "voiture")!;
+    voiture.word = { ...voiture.word, meaning_fa: "خودرو", note_fa: "پیوند با فارسی: …" };
+    const at = level.sentences.findIndex((record) => record.text === "J'ai une voiture.");
+    const sentence = level.sentences[at];
+    level.sentences[at] = { ...sentence, translation_fa: "یک خودرو دارم.", targets: [{ ...sentence.targets[0], distractors: ["maison", "fleur", "livre"] }] };
+    const etre = unitOf(level, "fr-a1-etre");
+    const answer = etre.answer as UnitAnswer;
+    etre.answer = {
+      ...answer,
+      targets: answer.targets.map((target, k) => (k === 0 ? { ...target, hint: "être، با je" } : target)),
+      translations: answer.translations.map((item, k) => (k === 0 ? { ...item, accepted_outputs: [...item.accepted_outputs, "Moi, je suis grand."] } : item)),
+    };
+    level.tables = level.tables.map((table, k) => (k === 0 ? { ...table, review_card: !table.review_card } : table));
+    const dialogue = level.dialogues[0];
+    const said = dialogue.answer as { dialogue: Record<string, unknown> };
+    dialogue.answer = { ...said, dialogue: { ...said.dialogue, title_fa: "خانه، حیوان‌ها و همسایه" } };
+    level.errorfix[0].record = { ...level.errorfix[0].record, translation_fa: "گربه کوچک است و ما سیبی می‌خوریم." };
+    level.writing[0].record = { ...level.writing[0].record, checklist_fa: ["دست‌کم سه صفت", "یک جمله با nous", "یک سؤال"] };
+    level.phonics[0].record = { ...level.phonics[0].record, tip_fa: "u فرانسوی در فارسی نیست." };
 
     const report = await loadPack(next);
-    expect(report.levels[0].added).toEqual({ "word notes": 1 });
-    expect((await testDb.word.findFirstOrThrow({ where: { code: "voiture" } })).note_fa).toBe(note);
-    expect((await testDb.word.findFirstOrThrow({ where: { code: "chien" } })).note_fa).toBeNull();
-    expect(await testDb.adminLog.count({ where: { entity: "word", entity_id: String((await testDb.word.findFirstOrThrow({ where: { code: "voiture" } })).id) } })).toBe(1);
+    expect(report.levels[0]).toMatchObject({ added: {}, rejected: [], skipped: [] });
+    expect(report.levels[0].updated).toEqual({
+      words: 1,
+      "grammar units": 1,
+      tables: 1,
+      sentences: 1,
+      dialogues: 1,
+      "find the mistake": 1,
+      "writing tasks": 1,
+      "phonics lessons": 1,
+    });
+    expect(report.retired).toEqual([]);
 
-    // Deleted by a teacher afterwards: the next start does not bring it back.
-    await testDb.word.updateMany({ where: { code: "voiture" }, data: { note_fa: null } });
-    expect((await loadPack(next)).levels[0].added).toEqual({});
-    expect((await testDb.word.findFirstOrThrow({ where: { code: "voiture" } })).note_fa).toBeNull();
+    const word = await testDb.word.findUniqueOrThrow({ where: { id: ids.word } });
+    expect(word).toMatchObject({ meaning_fa: "خودرو", note_fa: "پیوند با فارسی: …", status: "published" });
+    expect(await testDb.adminLog.count({ where: { action: "batch", entity: "word", entity_id: String(ids.word) } })).toBe(1);
+    const stored = await testDb.sentence.findUniqueOrThrow({ where: { id: ids.sentence }, include: { targets: true } });
+    expect(stored).toMatchObject({ translation_fa: "یک خودرو دارم.", status: "published" });
+    expect(stored.targets.map((target) => [target.distractors, target.status])).toEqual([[["maison", "fleur", "livre"], "published"]]);
+    const unit = await testDb.grammarUnit.findFirstOrThrow({ where: { unit_code: "fr-a1-etre" } });
+    const target = await testDb.sentenceTarget.findFirstOrThrow({
+      where: { target_type: "grammar", target_id: unit.id, marked_text: answer.targets[0].marked_text },
+    });
+    expect(target).toMatchObject({ hint: "être، با je", status: "published" });
+    const translation = await testDb.translateItem.findFirstOrThrow({ where: { grammar_unit_id: unit.id, prompt_fa: answer.translations[0].prompt_fa } });
+    expect(translation.accepted_outputs).toContain("Moi, je suis grand.");
+    expect(await testDb.sentenceTarget.count({ where: { target_type: "grammar", target_id: unit.id, status: "retired" } })).toBe(0);
+    const table = await testDb.conjugationTable.findFirstOrThrow({ where: { tense: level.tables[0].tense, word: { code: level.tables[0].verb.word.code } } });
+    expect(table.review_card).toBe(level.tables[0].review_card);
+    expect(await testDb.dialogue.findUniqueOrThrow({ where: { id: ids.dialogue } })).toMatchObject({
+      title_fa: "خانه، حیوان‌ها و همسایه",
+      status: "published",
+    });
+    expect((await testDb.errorfixItem.findFirstOrThrow({ where: { language: "fr", marked_text: { startsWith: "Le chat" } } })).translation_fa).toBe(
+      "گربه کوچک است و ما سیبی می‌خوریم.",
+    );
+    expect((await testDb.writingTask.findFirstOrThrow({ where: { language: "fr" } })).checklist_fa).toEqual(["دست‌کم سه صفت", "یک جمله با nous", "یک سؤال"]);
+    expect((await testDb.phonicsLesson.findFirstOrThrow({ where: { language: "fr" } })).tip_fa).toBe("u فرانسوی در فارسی نیست.");
+
+    // The next start finds nothing new and nothing changed.
+    const again = pack();
+    Object.assign(again.levels[0], {
+      words: level.words,
+      sentences: level.sentences,
+      units: level.units,
+      tables: level.tables,
+      dialogues: level.dialogues,
+      errorfix: level.errorfix,
+      writing: level.writing,
+      phonics: level.phonics,
+    });
+    expect((await loadPack(again)).levels[0]).toMatchObject({ added: {}, updated: {} });
+  });
+
+  it("retires what the files no longer have, and brings it back when they have it again", async () => {
+    await loadPack(pack());
+    const next = pack();
+    const level = next.levels[0];
+    level.sentences = level.sentences.filter((record) => record.text !== "Il aime le chat.");
+    level.dialogues = [];
+    level.writing = [];
+    const etre = unitOf(level, "fr-a1-etre");
+    const answer = etre.answer as UnitAnswer;
+    etre.answer = { ...answer, targets: answer.targets.slice(1), translations: answer.translations.slice(1) };
+
+    const report = await loadPack(next);
+    expect(report.levels[0]).toMatchObject({ added: {}, updated: { "grammar units": 1 }, rejected: [] });
+    expect(report.retired.sort()).toEqual(["dialogue «fr-a1-d001»", "sentence «Il aime le chat.»", "writing «خانه و حیوان‌هایت را برای یک دوست توصیف کن.»"]);
+    const gone = await testDb.sentence.findFirstOrThrow({ where: { text: "Il aime le chat." }, include: { targets: true } });
+    expect([gone.status, ...gone.targets.map((target) => target.status)]).toEqual(["retired", "retired"]);
+    expect((await testDb.dialogue.findFirstOrThrow({ where: { code: "fr-a1-d001" } })).status).toBe("retired");
+    expect((await testDb.writingTask.findFirstOrThrow({ where: { language: "fr" } })).status).toBe("retired");
+    const unit = await testDb.grammarUnit.findFirstOrThrow({ where: { unit_code: "fr-a1-etre" } });
+    const first = await testDb.sentenceTarget.findFirstOrThrow({
+      where: { target_type: "grammar", target_id: unit.id, marked_text: answer.targets[0].marked_text },
+    });
+    expect(first.status).toBe("retired");
+    expect((await testDb.translateItem.findFirstOrThrow({ where: { grammar_unit_id: unit.id, prompt_fa: answer.translations[0].prompt_fa } })).status).toBe(
+      "retired",
+    );
+    // The target's sentence nothing else uses goes with it; the ledger forgets what was retired.
+    expect((await testDb.sentence.findUniqueOrThrow({ where: { id: first.sentence_id } })).status).toBe("retired");
+    expect(await testDb.contentPackItem.count({ where: { kind: "dialogue" } })).toBe(0);
+
+    // The files have them again: they come back, published, with their rows (and so their learners' progress).
+    const back = await loadPack(pack());
+    expect(back.levels[0]).toMatchObject({ added: { sentences: 1, dialogues: 1, "writing tasks": 1 }, updated: { "grammar units": 1 }, rejected: [] });
+    expect(back.retired).toEqual([]);
+    const again = await testDb.sentence.findUniqueOrThrow({ where: { id: gone.id }, include: { targets: true } });
+    expect([again.status, ...again.targets.map((target) => target.status)]).toEqual(["published", "published"]);
+    expect((await testDb.dialogue.findFirstOrThrow({ where: { code: "fr-a1-d001" } })).status).toBe("published");
+    expect((await testDb.writingTask.findFirstOrThrow({ where: { language: "fr" } })).status).toBe("published");
+    expect((await testDb.sentenceTarget.findUniqueOrThrow({ where: { id: first.id } })).status).toBe("published");
+    expect((await testDb.sentence.findUniqueOrThrow({ where: { id: first.sentence_id } })).status).toBe("published");
+    expect((await testDb.translateItem.findFirstOrThrow({ where: { grammar_unit_id: unit.id, prompt_fa: answer.translations[0].prompt_fa } })).status).toBe(
+      "published",
+    );
+  });
+
+  it("loads a sentence written in two levels once, with the targets of both", async () => {
+    // Loaded before with its A1 record only, as the real packs were.
+    await loadPack(pack());
+    const withCopy = () => {
+      const next = pack();
+      const record = next.levels[0].sentences.find((item) => item.text === "Le chat est dans la maison.")!;
+      const target = {
+        ...record.targets[0],
+        target: "maison",
+        marked_text: "Le chat est dans la {{maison}}.",
+        accepted: ["maison"],
+        distractors: ["voiture", "fleur", "livre"],
+      };
+      next.levels[1].sentences = [{ ...record, targets: [target] }];
+      return next;
+    };
+    const report = await loadPack(withCopy());
+    expect(report.levels.map((level) => [level.level, level.added, level.updated, level.rejected])).toEqual([
+      ["A1", {}, {}, []],
+      ["A2", {}, { sentences: 1 }, []],
+    ]);
+    const sentence = await testDb.sentence.findFirstOrThrow({ where: { text: "Le chat est dans la maison." }, include: { targets: { include: {} } } });
+    const words = await testDb.word.findMany({ where: { id: { in: sentence.targets.map((target) => target.target_id) } }, select: { id: true, code: true } });
+    expect(sentence.targets.map((target) => [words.find((word) => word.id === target.target_id)?.code, target.status]).sort()).toEqual([
+      ["chat", "published"],
+      ["maison", "published"],
+    ]);
+    expect((await loadPack(withCopy())).levels.map((level) => [level.added, level.updated])).toEqual([
+      [{}, {}],
+      [{}, {}],
+    ]);
+  });
+
+  it("retires nothing while the pack has errors, or when much of the language is missing at once", async () => {
+    await loadPack(pack());
+    const withError = pack();
+    withError.levels[0].dialogues = [];
+    withError.errors.push({ file: "dialogues/A1/01-maison.txt", line: 3, text: "a broken line" });
+    expect((await loadPack(withError)).retired).toEqual([]);
+    expect((await testDb.dialogue.findFirstOrThrow({ where: { code: "fr-a1-d001" } })).status).toBe("published");
+
+    // A broken word file: 35 of the 40 words and the sentences gone at once.
+    const broken = pack();
+    broken.levels[0].words = broken.levels[0].words.slice(0, 5);
+    broken.levels[0].sentences = [];
+    const report = await loadPack(broken);
+    expect(report.retired).toEqual([]);
+    expect(report.missing).toMatch(/none was retired/);
+    expect(await testDb.sentence.count({ where: { status: "retired" } })).toBe(0);
+    expect(await testDb.word.count({ where: { status: "retired" } })).toBe(0);
+    expect(await testDb.contentPackItem.count({ where: { kind: "sentence" } })).toBe(14);
   });
 });
 

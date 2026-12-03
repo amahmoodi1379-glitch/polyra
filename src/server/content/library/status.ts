@@ -65,14 +65,23 @@ export async function sentenceUses(tx: Tx, language: string, ids: number[]) {
 /**
  * Of these sentences, the drafts nothing uses any more (no target, text, dialogue or unit example)
  * are deleted: the sentences of a deleted text or dialogue, or the ones a re-imported one replaced.
+ * `setAside` (a content pack's sync): a target set aside no longer counts as a use, and the approved
+ * or published ones nothing uses are retired too (they may have been learned; a file may bring them back).
  */
-export async function dropUnusedSentences(tx: Tx, language: string, ids: number[]): Promise<number[]> {
+export async function dropUnusedSentences(tx: Tx, language: string, ids: number[], setAside?: { by: number | null }): Promise<number[]> {
   if (ids.length === 0) return [];
   const uses = await sentenceUses(tx, language, ids);
-  const targeted = new Set((await tx.sentenceTarget.findMany({ where: { sentence_id: { in: ids } }, select: { sentence_id: true } })).map((row) => row.sentence_id));
-  const drafts = await tx.sentence.findMany({ where: { id: { in: ids.filter((id) => !targeted.has(id) && !uses.has(id)) }, status: { in: ["draft", "needs_review"] } }, select: { id: true } });
+  const live = setAside ? { status: { not: "retired" as const } } : {};
+  const targeted = new Set((await tx.sentenceTarget.findMany({ where: { sentence_id: { in: ids }, ...live }, select: { sentence_id: true } })).map((row) => row.sentence_id));
+  const unused = ids.filter((id) => !targeted.has(id) && !uses.has(id));
+  const drafts = await tx.sentence.findMany({ where: { id: { in: unused }, status: { in: ["draft", "needs_review"] } }, select: { id: true } });
   const dropped = drafts.map((row) => row.id);
   if (dropped.length > 0) await tx.sentence.deleteMany({ where: { id: { in: dropped } } });
+  if (setAside) {
+    for (const row of await statusRows(tx, "sentences", language, unused)) {
+      if (row.status === "approved" || row.status === "published") await moveItem(tx, "sentences", row, { status: "retired" }, setAside.by, "batch");
+    }
+  }
   return dropped;
 }
 
