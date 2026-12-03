@@ -1,7 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { loadDemo } from "@/server/content/demo";
-import { suspectItems, textsOutOfPlace } from "@/server/content/health/suspects";
+import { healthReport, suspectItems, textsOutOfPlace } from "@/server/content/health/suspects";
 import { dashboard } from "@/server/insights/dashboard";
 import { learningReport } from "@/server/insights/learning";
 import { resetDb, testDb } from "./db";
@@ -190,7 +190,13 @@ describe("«سلامت محتوا» from answers (PRD §13.11)", () => {
     await answers(rows);
     const suspects = await suspectItems("fr");
     expect(suspects.map((row) => [row.id, row.step])).toEqual([[a.id, 2]]);
-    expect(suspects[0]).toMatchObject({ n: 30, ok: 10, idk: 0, href: `/admin/content/words/${a.id}` });
+    const { lemma } = await testDb.word.findUniqueOrThrow({ where: { id: a.id }, select: { lemma: true } });
+    expect(suspects[0]).toMatchObject({ n: 30, ok: 10, idk: 0, title: lemma });
+    // «کپی برای Claude Code»: the list as one text for Claude, who fixes the content pack.
+    const report = healthReport("fr", suspects, []);
+    expect(report).toContain("Learners of Polyra's French struggle with what is listed below");
+    expect(report).toContain(`- word ${a.id} «${lemma}», step 2: 33% right, 0% «I don't know», 30 answers`);
+    expect(healthReport("fr", [], [])).toBeNull();
     // Over 40% «نمی‌دانم» with enough right answers still counts.
     await answers(Array.from({ length: 13 }, () => ({ user: learners[1].id, item: c.id, result: "idk" as const, step: 3, ts: at(-1) })));
     expect((await suspectItems("fr")).map((row) => row.id)).toEqual(expect.arrayContaining([a.id, c.id]));

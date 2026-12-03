@@ -5,6 +5,7 @@ import { afterAll, beforeEach, describe, expect, it } from "vitest";
 import { removeItems } from "@/server/content/library/remove";
 import { buildPack } from "@/server/content/packs/build";
 import { loadPack, PACK_VERSION, packFingerprint } from "@/server/content/packs/load";
+import { applyRelease, readRelease } from "@/server/content/packs/release";
 import { resetDb, testDb } from "./db";
 
 /** The content packs (content/<language>/) load through the panel's importers and are published. */
@@ -175,5 +176,55 @@ describe("the pack fingerprint (DECISIONS.md 2 Dec 2026)", () => {
     } finally {
       rmSync(root, { recursive: true, force: true });
     }
+  });
+});
+
+describe("which levels are open comes from content/<language>/release.json (owner, 3 Dec 2026)", () => {
+  const levels = ["A1", "A2", "B1", "B2"];
+  const roots: string[] = [];
+  const releaseRoot = (value?: unknown) => {
+    const root = mkdtempSync(join(tmpdir(), "polyra-release-"));
+    roots.push(root);
+    mkdirSync(join(root, "content", "fr"), { recursive: true });
+    if (value !== undefined) writeFileSync(join(root, "content", "fr", "release.json"), typeof value === "string" ? value : JSON.stringify(value));
+    return root;
+  };
+  afterAll(() => roots.forEach((root) => rmSync(root, { recursive: true, force: true })));
+
+  it("reads the file, and refuses a gap, an unknown level, a live language with nothing open and a broken file", () => {
+    expect(readRelease("fr", levels, releaseRoot({ open: ["A1", "A2"], live: true }))).toEqual({ release: { open: ["A1", "A2"], live: true }, errors: [] });
+    expect(readRelease("fr", levels, releaseRoot())).toEqual({ release: null, errors: [] });
+    expect(readRelease("fr", levels, releaseRoot({ open: ["A1", "B1"], live: true })).errors[0]).toMatch(/without a gap/);
+    expect(readRelease("fr", levels, releaseRoot({ open: ["A1", "C1"], live: true })).errors[0]).toMatch(/C1 not among the levels/);
+    expect(readRelease("fr", levels, releaseRoot({ open: [], live: true })).errors[0]).toMatch(/needs its first level open/);
+    expect(readRelease("fr", levels, releaseRoot("{")).errors[0]).toMatch(/is not JSON/);
+    expect(readRelease("fr", levels, releaseRoot({ open: "A1", live: 1 })).errors).toHaveLength(2);
+  });
+
+  it("the repository's own files are valid", () => {
+    for (const language of ["fr", "de"]) {
+      const { release, errors } = readRelease(language, levels);
+      expect(errors).toEqual([]);
+      expect(release?.open[0]).toBe("A1");
+    }
+  });
+
+  it("opens what the file lists when nothing blocks it, shows the language, and closes what the file leaves out", async () => {
+    await loadPack(pack());
+    expect(await applyRelease("fr", { open: ["A1"], live: true }, levels)).toEqual({ opened: ["A1"], closed: [], live: { from: false, to: true }, problems: [] });
+    expect(await testDb.levelRelease.findMany({ select: { level: true, released_by: true } })).toEqual([{ level: "A1", released_by: null }]);
+    expect((await testDb.language.findUniqueOrThrow({ where: { code: "fr" } })).live).toBe(true);
+    // Applied again, nothing changes.
+    expect(await applyRelease("fr", { open: ["A1"], live: true }, levels)).toEqual({ opened: [], closed: [], live: null, problems: [] });
+
+    // The fixture has nothing in A2: its checklist blocks it, and the reason goes to «خطاها».
+    const blocked = await applyRelease("fr", { open: ["A1", "A2"], live: true }, levels);
+    expect(blocked.opened).toEqual([]);
+    expect(blocked.problems).toHaveLength(1);
+    expect(blocked.problems[0]).toMatch(/^A2 did not open/);
+
+    expect(await applyRelease("fr", { open: [], live: false }, levels)).toEqual({ opened: [], closed: ["A1"], live: { from: true, to: false }, problems: [] });
+    expect(await testDb.levelRelease.count()).toBe(0);
+    expect(await testDb.adminLog.count({ where: { entity: { in: ["level_release", "language"] } } })).toBe(4);
   });
 });

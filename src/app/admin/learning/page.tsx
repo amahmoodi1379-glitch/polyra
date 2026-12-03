@@ -1,7 +1,6 @@
 import Form from "next/form";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import Link from "@/components/admin/link";
 import { LanguageTabs } from "@/components/admin/language-tabs";
 import { PageHeader } from "@/components/admin/page-header";
 import { Button } from "@/components/ui/button";
@@ -288,9 +287,7 @@ export default async function LearningPage({ searchParams }: PageProps<"/admin/l
                     <li key={`${row.kind}:${row.id}`} className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-2" data-prod={`${row.kind}:${row.id}`}>
                       <span className="flex min-w-0 items-baseline gap-2">
                         <span className="text-ink-3 text-[12.5px]">{t(`admin.learning.production.kinds.${row.kind}`)}</span>
-                        <Link href={`/admin/content/${row.kind === "dialogue" ? "dialogues" : "errorfix"}/${row.id}`} className="text-ink hover:text-brand-text min-w-0 truncate font-semibold hover:underline">
-                          {isolateLatin(row.title)}
-                        </Link>
+                        <span className="text-ink min-w-0 truncate font-semibold">{isolateLatin(row.title)}</span>
                       </span>
                       <span className={cn("tabular-nums", flagged ? (share < ITEM_LOW ? "text-bad font-bold" : "text-gender-m font-bold") : "text-ink-2")}>
                         {t("admin.learning.pct", { n: formatNumber(pct(row.ok, row.n)) })} · {t("admin.learning.grid.answers", { n: formatNumber(row.n) })}

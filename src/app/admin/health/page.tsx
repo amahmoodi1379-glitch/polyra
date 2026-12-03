@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "@/components/admin/link";
 import { Check } from "lucide-react";
+import { CopyButton } from "@/components/admin/copy-button";
 import { LanguageTabs } from "@/components/admin/language-tabs";
 import { PageHeader } from "@/components/admin/page-header";
 import { formatNumber, t } from "@/i18n";
@@ -8,7 +9,7 @@ import { isolateLatin } from "@/lib/bidi";
 import { cn } from "@/lib/utils";
 import { requireAdmin } from "@/server/auth/session";
 import { pickLanguage } from "@/server/content/languages";
-import { SUSPECT_MIN, SUSPECT_SHARE, suspectItems, TEXT_LOW, TEXT_HIGH, TEXT_MIN, textsOutOfPlace } from "@/server/content/health/suspects";
+import { healthReport, SUSPECT_MIN, SUSPECT_SHARE, suspectItems, TEXT_LOW, TEXT_HIGH, TEXT_MIN, textsOutOfPlace } from "@/server/content/health/suspects";
 import { reportSlug } from "@/server/reports/slugs";
 
 export const metadata: Metadata = { title: t("admin.health.title") };
@@ -18,7 +19,8 @@ const one = (value: string | string[] | undefined) => (Array.isArray(value) ? va
 /**
  * «سلامت محتوا» (PRD §13.11), from learners' answers: the items they cannot get right and the texts too
  * hard or too easy for their place. `?testers=1` counts testers' and teachers' answers too. (The
- * usable-sentence count went with content making in the panel; `npm run content:check` covers it.)
+ * usable-sentence count went with content making in the panel; `npm run content:check` covers it.) Nothing is fixed
+ * here: «کپی برای Claude Code» takes the whole list to Claude, who fixes the content packs (owner, 3 Dec 2026).
  */
 export default async function HealthPage({ searchParams }: PageProps<"/admin/health">) {
   const admin = await requireAdmin();
@@ -26,13 +28,21 @@ export default async function HealthPage({ searchParams }: PageProps<"/admin/hea
   const language = pickLanguage(query.lang, admin.admin_language);
   const testers = one(query.testers) === "1";
   const [suspects, texts] = await Promise.all([suspectItems(language, testers), textsOutOfPlace(language, testers)]);
+  const report = healthReport(language, suspects, texts);
 
   return (
     <>
       <PageHeader
         title={t("admin.health.title")}
         lead={t("admin.health.lead")}
-        actions={admin.admin_language === "all" ? <LanguageTabs current={language} path="/admin/health" /> : null}
+        actions={
+          admin.admin_language === "all" || report ? (
+            <div className="flex flex-wrap items-center gap-3">
+              {report ? <CopyButton text={report} label={t("admin.health.copy")} failedText={t("admin.errors.copyFailed")} data-health-copy /> : null}
+              {admin.admin_language === "all" ? <LanguageTabs current={language} path="/admin/health" /> : null}
+            </div>
+          ) : null
+        }
       />
 
       <section aria-labelledby="answers" className="flex flex-col gap-4" data-health-answers>
@@ -63,10 +73,8 @@ export default async function HealthPage({ searchParams }: PageProps<"/admin/hea
             {suspects.map((row) => (
               <li key={`${row.type}:${row.id}:${row.step}`} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-5 py-3.5" data-suspect={`${row.type}:${row.id}`}>
                 <span className="flex min-w-0 flex-wrap items-baseline gap-x-3">
-                  {row.href ? (
-                    <Link href={row.href} className="text-ink hover:text-brand-text text-[15px] font-bold underline-offset-4 hover:underline">
-                      {isolateLatin(row.title ?? "")}
-                    </Link>
+                  {row.title ? (
+                    <span className="text-ink text-[15px] font-bold">{isolateLatin(row.title)}</span>
                   ) : (
                     <span className="text-ink-3">{t("admin.health.answers.gone")}</span>
                   )}
@@ -99,9 +107,7 @@ export default async function HealthPage({ searchParams }: PageProps<"/admin/hea
             {texts.map((row) => (
               <li key={`${row.id}:${row.track}`} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-5 py-3.5" data-text-flag={row.id}>
                 <span className="flex min-w-0 flex-wrap items-baseline gap-x-3">
-                  <Link href={row.href} className="text-ink hover:text-brand-text text-[15px] font-bold underline-offset-4 hover:underline">
-                    {isolateLatin(row.title)}
-                  </Link>
+                  <span className="text-ink text-[15px] font-bold">{isolateLatin(row.title)}</span>
                   <span className="text-ink-3 text-[13px]">
                     <bdi className="lat">{row.level}</bdi> · {t(`admin.health.texts.tracks.${row.track}`)}
                   </span>

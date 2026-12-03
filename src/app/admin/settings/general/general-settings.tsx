@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useMemo, useState, useTransition } from "react";
-import { AddButton, AreaBox, Field, FormContext, move, RowTools, SelectBox, TextBox } from "@/app/admin/content/[type]/[id]/form-kit";
+import { AddButton, AreaBox, Field, FormContext, move, RowTools, SelectBox, TextBox } from "@/components/admin/form-kit";
 import { NumberBox } from "@/components/admin/number-box";
 import { formatNumber, t, type MessageKey } from "@/i18n";
 import { cn } from "@/lib/utils";

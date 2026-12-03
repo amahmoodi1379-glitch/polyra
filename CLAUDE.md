@@ -77,23 +77,24 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `history.ts` writes their log lines. Pages: `src/app/admin/settings/{engine,general}`.
 - `src/server/auth`: SMS codes (§15.5 limits), devices and the session cookie; `requireAdmin()` guards `/admin`.
 - `src/app/login`, `src/app/admin`: login flow and the teacher panel shell (`admin-nav.tsx` holds the menu). Since 3 Dec 2026
-  the panel only edits and watches (DECISIONS.md): no content making, batches, «ترتیب» or adding by hand; old addresses
-  open «خانه» (`src/app/admin/[...section]`). «خانه» (`src/app/admin/page.tsx`) lists what waits (`src/server/insights/attention.ts`)
-  above the numbers (`overview.tsx`); «بازبینی» and «موارد منتظر تصمیم» are reached from it only when something waits.
-- `src/server/content/library`: «همه محتوا» lists, status changes, edit forms (`edit/`), delete, the change log
-  (`log.ts` writes, `history.ts` shows, `revert.ts` puts back). `src/server/content/order.ts`: list orders (its page left the panel).
-- `src/server/content/publish`: «انتشار» (PRD §13.5). `checks.ts` holds every type's publish conditions,
-  `run.ts` publishes the ready ones with their child rows, `levels.ts` the level checklist, level release and language live.
-- «بازبینی» (PRD §13.4, §13.9 step 4; approving happens only here): `src/server/content/review` — `queue.ts` sends a batch
-  to review after QA (the B1+ sentence sample), `decide.ts` approve, reject and what blocks approval, `list.ts` the queue,
-  `preview.ts` the learner's screens built with the engine's own builders (dialogues, find the mistake and writing also at the
-  bottom of their item page, any status), `findings.ts` the «مشکوک» marks. Page
-  `src/app/admin/review`, phone frame `src/components/admin/review/learner-preview.tsx`.
+  the panel only watches (DECISIONS.md): content lives in the code, so no content making, editing, voicing, publishing or
+  reviewing; old addresses open «خانه» (`src/app/admin/[...section]` and `redirects()` in `next.config.ts`). What the panel still
+  changes: users, sales, engine settings, the app's texts in «تنظیمات عمومی» (`panelSections`), and the backup. «خانه»
+  (`src/app/admin/page.tsx`) lists what waits (`src/server/insights/attention.ts`: errors, reports to copy, a language without
+  content, a stopped machine voice) above the numbers (`overview.tsx`). Shared form controls: `src/components/admin/form-kit.tsx`.
+- `src/server/content/library`: lists, status changes, edit forms (`edit/`) and delete (their pages left the panel on 3 Dec
+  2026; the importers and tests still use them), and the change log (`log.ts` writes, `history.ts` shows, `revert.ts` puts back;
+  the panel's «تاریخچه تغییرها» shows and reverts only `panelLogKinds`: settings, users, sales). `src/server/content/order.ts`: list orders.
+- `src/server/content/publish` (PRD §13.5; no page since 3 Dec 2026): `checks.ts` holds every type's publish conditions,
+  `run.ts` publishes the ready ones with their child rows and says what it held back, `levels.ts` the level checklist.
+- Review rules (PRD §13.4; no page since 3 Dec 2026, the content loader approves): `src/server/content/review` — `queue.ts`,
+  `decide.ts` approve, reject and what blocks approval, `list.ts`, `preview.ts` the learner's screens built with the engine's own
+  builders, `findings.ts`. Phone frame `src/components/admin/review/learner-preview.tsx` (used by a report's page).
 - Audio (PRD §13.8; the phone's voice reads anything without a file). `src/lib/audio`: the file format, loudness and
   mp3 (shared by browser and server). `src/server/content/audio`: `slots.ts` (keys like `word:12`, `phonics:3:pair-a:0`),
-  `store.ts` (save, remove, heard, text sync and join), `view.ts`, `lists.ts` (the `/admin/audio` tabs), `match.ts`
-  (bulk upload names). `src/components/admin/audio`: player, recorder, browser preparation (a Web Worker), slot
-  controls, text sync. Files are stored on disk by `src/server/storage.ts` and served from `/media`.
+  `store.ts` (save, remove, heard, text sync and join), `view.ts`, `lists.ts`, `match.ts` (the «صدا» page and teacher recordings
+  left the panel on 3 Dec 2026). `src/components/admin/audio/player.ts` plays in the panel. Files are stored on disk by
+  `src/server/storage.ts` and served from `/media`.
 - Machine voice (DECISIONS.md 19 Nov 2026): every approved or published item gets a file from our own Piper voices; a teacher's
   file plays first. `src/lib/audio/voices.ts` (the four voices, their credits, `spokenLine`), `wav.ts`, `resample.ts`.
   `src/server/content/audio/machine.ts` (`planMachineAudio`: what to make and in which order, `sentenceRoles`: the second
@@ -101,8 +102,8 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `generate.ts` (`MachineGenerator.pass`, `makeMachineFile`), `store.ts` (`storeMachineAudio` keeps a file only if the slot still
   says `made_from`, `joinMachineText`, `removeMachineAudio`/`allowMachineAudio` with `audio_declined`). Piper itself:
   `scripts/audio/piper.ts` (one process per voice), `scripts/audio/worker.ts` (the loop), `scripts/audio/voices` (the models,
-  in the repository), `scripts/audio/requirements.txt` (pinned for the Dockerfile). Panel: the «صدای ماشینی» tab and
-  `src/app/admin/audio/generator-card.tsx`; credits on «درباره». Tests use a tone in place of Piper.
+  in the repository), `scripts/audio/requirements.txt` (pinned for the Dockerfile). Panel: a line on «خانه» while it works,
+  a row when it stopped; credits on «درباره». Tests use a tone in place of Piper.
 - Errors (PRD §15.9): `src/server/errors.ts` `logError()` stores a row and returns its short code (`src/lib/error-code.ts`;
   repeats share the code). The kind is the start of `where` (`KIND_PREFIX` in `src/server/error-report.ts`): `browser `, `sound `,
   `slow `, `job `, anything else is the server. `src/instrumentation.ts` sends uncaught server errors there through
@@ -126,13 +127,17 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `distractors.ts` (automatic wrong options), `sentences.ts`, `grammar.ts`, `timing.ts` (`--timing`: word sentences that use grammar before its unit), `tables.ts` (tables from `standardTable` in
   `conjugation-check.ts`), `texts.ts`, `dialogues.ts` and `phonics.ts` (lesson checks shared with the panel in `src/server/content/phonics-check.ts`);
   `--texts` lists how deep into the teaching order each text and dialogue reaches. `packs/load.ts` loads what is new through the importers at every start (ledger `content_pack_item`),
-  approves it and publishes it (`publishReady` with `only`). Fixture pack: `tests/fixtures/packs`.
-- «سلامت محتوا» (PRD §13.11): the page shows learners' answers only (`health/suspects.ts`). `src/server/content/health/usable.ts`
+  approves it and publishes it (`publishReady` with `only`). Then `release.ts` makes level release and language live match
+  `content/<language>/release.json` (`release-file.ts` reads and checks it without a database, also in `content:check`), at
+  every start; a level opens only when `levelChecklist` has nothing blocking. What did not publish or open goes to «خطاها» as
+  `job content-publish` / `job content-release`. Fixture pack: `tests/fixtures/packs`.
+- «سلامت محتوا» (PRD §13.11): the page shows learners' answers only (`health/suspects.ts`, `healthReport` the text «کپی برای
+  Claude Code» copies). `src/server/content/health/usable.ts`
   is the pure usable-sentence count, `sentences.ts` loads it per level (no page since 3 Dec 2026).
 - «راهنمای پنل»: `src/app/admin/guide` (texts in `admin.guide` of fa.json, written in the small markup of
   `src/lib/guide-markup.ts`; `links.ts` maps `{{page}}` names to panel pages). Public «درباره»: `src/app/about`.
-- «پشتیبان و خروجی» (`src/app/admin/transfer`, downloads from `file/route.ts`): the full backup, and `src/server/content/transfer/export.ts`
-  turns every list into CSV or JSON (`src/lib/csv.ts`). `words-csv.ts` (the PRD §14.7 word file import) has no page since 3 Dec 2026.
+- «پشتیبان» (`src/app/admin/transfer`): the full backup. `src/server/content/transfer/export.ts` (lists as CSV or JSON, `src/lib/csv.ts`)
+  and `words-csv.ts` (the PRD §14.7 word file import) have no page since 3 Dec 2026.
 - «کاربران» (`src/app/admin/users`): `src/server/accounts.ts` searches by phone, lists teachers and testers, sets
   `is_admin`/`is_tester` and adds accounts; its log rows (entity `user`) show in the change log under «کاربران».
 - Sentence listening (PRD §7.6): `src/engine/drill.ts` (suitable sentences, L1–L3, the gate and the home counts),
@@ -191,9 +196,11 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   A teacher's text from «تنظیمات عمومی» is drawn by `src/components/plain-text.tsx`.
 - «گزارش اشکال» (PRD §13.10, T72): `src/engine/report.ts` («حق با تو بود»: the notebook entry, step and `fail_count`).
   `src/server/reports`: `file.ts` (`fileReport` from the feedback sheet, by the answer's `review_log` id; `takeReportNotices`),
-  `admin.ts` (accept the answer, fixed, suspend, reject, priority), `list.ts` (queue, one report, open counts), `preview.ts` (the
-  exercise rebuilt for the panel), `slugs.ts`. Browser: `src/components/learn/session/report.tsx` (the sheet), route `api/learn/report`,
-  home notice bar in `home.tsx`. Panel: `src/app/admin/reports` (list, `[id]` page, `report-actions.tsx`).
+  `admin.ts` (accept the answer, fixed, suspend, reject, priority; no panel button since 3 Dec 2026), `list.ts` (queue, one report,
+  open counts), `copy.ts` (`pendingReports`, `markReportsCopied`, `reportsText`: `content_report.copied_at` drives «کپی همه تازه‌ها»
+  and «دوباره گزارش شد», like errors), `preview.ts` (the exercise rebuilt for the panel), `slugs.ts`. Browser:
+  `src/components/learn/session/report.tsx` (the sheet), route `api/learn/report`, home notice bar in `home.tsx`. Panel:
+  `src/app/admin/reports` (list with «کپی همه تازه‌ها», `[id]` page, `copy-reports.tsx`); the panel decides nothing.
 - Learner sessions (PRD §10, §15.4): `src/engine/session` builds and plays a plan (`build.ts`, `play.ts`, `advance.ts`);
   the browser and the server run the same functions. `src/server/learn`: `content.ts` (what a learner or tester may
   see, cached 30s), `learner.ts` (the snapshot the engine needs), `session.ts` (start, resume, close, preview),

@@ -12,11 +12,14 @@ import {
   editedShape,
   generalField,
   generalFields,
+  generalSections,
+  panelSections,
   fieldLanguage,
   fieldTitle,
   logTarget,
   type GeneralField,
   type GeneralFieldView,
+  type GeneralSection,
   type GeneralValue,
   type Lesson,
 } from "./general-fields";
@@ -86,19 +89,24 @@ async function writeStored(tx: Tx, field: GeneralField, value: unknown, adminId:
 
 export async function generalSettingsView(): Promise<GeneralFieldView[]> {
   return Promise.all(
-    generalFields.map(async (field) => ({ ...field, title: fieldTitle(field), language: fieldLanguage(field), value: editedShape(field, await storedValue(db, field)) })),
+    generalFields
+      .filter((field) => panelSections.includes(field.section))
+      .map(async (field) => ({ ...field, title: fieldTitle(field), language: fieldLanguage(field), value: editedShape(field, await storedValue(db, field)) })),
   );
 }
 
 export type GeneralSaveResult = { state: "saved"; changed: string[]; values: Record<string, GeneralValue> } | { state: "invalid"; errors: SettingError[] };
 
-/** Saves the fields a teacher changed, all or none, cleaned as every saved text is. */
-export async function saveGeneralSettings(raw: Record<string, unknown>, adminId: number): Promise<GeneralSaveResult> {
+/**
+ * Saves the fields a teacher changed, all or none, cleaned as every saved text is. `sections` limits what may be
+ * saved: the panel passes `panelSections`, so only the app's texts change there.
+ */
+export async function saveGeneralSettings(raw: Record<string, unknown>, adminId: number, sections: readonly GeneralSection[] = generalSections): Promise<GeneralSaveResult> {
   const changes = cleanDeep(raw);
   const errors: SettingError[] = [];
   for (const [id, value] of Object.entries(changes)) {
     const field = generalField(id);
-    if (!field) errors.push({ key: id, message: t("admin.settings.general.errors.unknown") });
+    if (!field || !sections.includes(field.section)) errors.push({ key: id, message: t("admin.settings.general.errors.unknown") });
     else errors.push(...checkField(field, value));
   }
   if (errors.length > 0) return { state: "invalid", errors };

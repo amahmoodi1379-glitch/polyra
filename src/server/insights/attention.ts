@@ -1,58 +1,29 @@
 import { db } from "@/server/db";
 import { machineProgress } from "@/server/content/audio/machine";
 import type { LanguageCode } from "@/server/content/languages";
-import { typeCounts } from "@/server/content/library/list";
-import { librarySlugs } from "@/server/content/library/slugs";
-import { openCounts } from "@/server/content/resolve";
-import { openReportCount } from "@/server/reports/list";
-import { appSetting } from "@/server/settings/read";
+import { pendingReportCount } from "@/server/reports/copy";
 
 /**
- * What waits for the owner in one language, for «خانه» (owner, 3 Dec 2026: the panel only edits and
- * watches). Each line is cheap to count; the details are on the page each line opens.
+ * What waits for the owner in one language, for «خانه» (owner, 3 Dec 2026: content lives in the code and the panel
+ * only watches). Each line is cheap to count; the details are on the page each line opens.
  */
 export type Attention = {
   language: LanguageCode;
-  reports: { open: number; high: number };
-  /** Words already published: content is in, even before a level is open. */
+  /** Learners' reports not copied for Claude Code yet. */
+  reports: number;
+  /** Words already published: the content packs have come in. */
   published: number;
-  live: boolean;
-  /** Levels whose content is published but which learners cannot reach yet, lowest first. */
-  closedLevels: string[];
-  /** Approved and ready to publish, or waiting on «بازبینی» or «موارد منتظر تصمیم». */
-  approved: number;
-  reviewing: number;
-  open: { candidates: number; suspects: number; duplicates: number };
   /** The machine voice: off or unable to speak means learners hear the phone's voice, or nothing. */
-  voice: { phase: "working" | "idle" | "unavailable" | "off"; waiting: number; failed: number };
+  voice: { phase: "working" | "idle" | "unavailable" | "off"; waiting: number; made: number; failed: number };
 };
 
-const total = (counts: Record<string, number>) => librarySlugs.reduce((sum, slug) => sum + (counts[slug] ?? 0), 0);
+const sum = (counts: Record<string, number>) => Object.values(counts).reduce((total, n) => total + n, 0);
 
 export async function attention(language: LanguageCode): Promise<Attention> {
-  const [reports, levels, releases, row, byLevel, approved, reviewing, open, voice] = await Promise.all([
-    openReportCount(language),
-    appSetting<string[]>(`levels.${language}`),
-    db.levelRelease.findMany({ where: { language }, select: { level: true } }),
-    db.language.findUnique({ where: { code: language }, select: { live: true } }),
-    db.word.groupBy({ by: ["level"], where: { language, status: "published" }, _count: { _all: true } }),
-    typeCounts(language, "approved"),
-    typeCounts(language, "needs_review"),
-    openCounts(language),
+  const [reports, published, voice] = await Promise.all([
+    pendingReportCount(language),
+    db.word.count({ where: { language, status: "published" } }),
     machineProgress(language),
   ]);
-  const released = new Set(releases.map((release) => release.level));
-  const publishedIn = new Map(byLevel.map((item) => [item.level, item._count._all]));
-  const waiting = Object.values(voice.waiting).reduce((sum, n) => sum + n, 0);
-  return {
-    language,
-    reports,
-    published: [...publishedIn.values()].reduce((sum, n) => sum + n, 0),
-    live: row?.live ?? false,
-    closedLevels: levels.filter((level) => !released.has(level) && (publishedIn.get(level) ?? 0) > 0),
-    approved: total(approved),
-    reviewing: total(reviewing),
-    open,
-    voice: { phase: voice.phase, waiting, failed: voice.failed },
-  };
+  return { language, reports, published, voice: { phase: voice.phase, waiting: sum(voice.waiting), made: sum(voice.made), failed: voice.failed } };
 }

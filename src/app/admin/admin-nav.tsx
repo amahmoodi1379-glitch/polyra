@@ -5,15 +5,12 @@ import { usePathname, useRouter } from "next/navigation";
 import { useOptimistic, useState, useTransition } from "react";
 import {
   Activity,
-  AudioLines,
-  BookCheck,
   BookOpen,
   DatabaseBackup,
   Flag,
   FlaskConical,
   History,
   House,
-  Library,
   LogOut,
   MessageSquareText,
   ReceiptText,
@@ -36,20 +33,12 @@ type NavItem = { href: string; label: MessageKey; icon: LucideIcon; exact?: bool
 type NavGroup = { label?: MessageKey; items: NavItem[] };
 
 /**
- * The panel's menu (owner, 3 Dec 2026): Claude Code writes the content, so the panel only edits and
- * watches. «بازبینی» and «موارد منتظر تصمیم» are not in the menu; «خانه» links to them when something waits there.
+ * The panel's menu (owner, 3 Dec 2026): content lives in the code and Claude Code writes and fixes it, so the panel
+ * only watches. What learners and the app report goes to Claude through «کپی همه تازه‌ها».
  */
 function navGroups(showTestCodes: boolean): NavGroup[] {
   return [
     { items: [{ href: "/admin", label: "admin.nav.workbench", icon: House, exact: true }] },
-    {
-      label: "admin.nav.content",
-      items: [
-        { href: "/admin/content", label: "admin.nav.library", icon: Library },
-        { href: "/admin/audio", label: "admin.nav.audio", icon: AudioLines },
-        { href: "/admin/publish", label: "admin.nav.publish", icon: BookCheck },
-      ],
-    },
     {
       label: "admin.nav.quality",
       items: [

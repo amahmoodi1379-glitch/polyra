@@ -1,7 +1,6 @@
 import { Prisma } from "@/generated/prisma/client";
 import { db } from "@/server/db";
 import { itemTitles } from "@/server/reports/list";
-import { reportSlug } from "@/server/reports/slugs";
 
 /**
  * «سلامت محتوا» from learners' answers (PRD §13.11): items whose answers at one step are mostly wrong or
@@ -18,8 +17,8 @@ export const TEXT_HIGH = 0.95;
 /** First attempts a text needs before its mean says anything. */
 export const TEXT_MIN = 10;
 
-export type SuspectRow = { type: string; id: number; step: number; n: number; ok: number; idk: number; title: string | null; href: string | null };
-export type TextRow = { id: number; title: string; level: string; track: "listening" | "reading"; n: number; mean: number; href: string };
+export type SuspectRow = { type: string; id: number; step: number; n: number; ok: number; idk: number; title: string | null };
+export type TextRow = { id: number; title: string; level: string; track: "listening" | "reading"; n: number; mean: number };
 
 const learnersOnly = Prisma.sql`AND r.user_id IN (SELECT id FROM "user" WHERE NOT is_tester AND NOT is_admin)`;
 
@@ -35,20 +34,15 @@ export async function suspectItems(language: string, testers = false): Promise<S
       AND (COUNT(*) FILTER (WHERE r.result IN ('correct', 'near')) < ${SUSPECT_SHARE}::float8 * COUNT(*) OR COUNT(*) FILTER (WHERE r.result = 'idk') > ${SUSPECT_SHARE}::float8 * COUNT(*))
     ORDER BY COUNT(*) FILTER (WHERE r.result IN ('correct', 'near'))::float / COUNT(*) ASC LIMIT 200`;
   const named = await itemTitles(rows.map((row) => ({ type: row.type, id: row.id })));
-  return rows.map((row) => {
-    const key = `${row.type}:${row.id}`;
-    const slug = reportSlug[row.type];
-    return {
-      type: row.type,
-      id: row.id,
-      step: row.step,
-      n: Number(row.n),
-      ok: Number(row.ok),
-      idk: Number(row.idk),
-      title: named.get(key)?.title ?? null,
-      href: slug && named.has(key) ? `/admin/content/${slug}/${row.id}` : null,
-    };
-  });
+  return rows.map((row) => ({
+    type: row.type,
+    id: row.id,
+    step: row.step,
+    n: Number(row.n),
+    ok: Number(row.ok),
+    idk: Number(row.idk),
+    title: named.get(`${row.type}:${row.id}`)?.title ?? null,
+  }));
 }
 
 export async function textsOutOfPlace(language: string, testers = false): Promise<TextRow[]> {
@@ -59,5 +53,31 @@ export async function textsOutOfPlace(language: string, testers = false): Promis
     GROUP BY 1, 2, 3, 4
     HAVING COUNT(*) >= ${TEXT_MIN} AND (AVG(s.first_score) < ${TEXT_LOW}::float8 OR AVG(s.first_score) > ${TEXT_HIGH}::float8)
     ORDER BY 6 ASC`;
-  return rows.map((row) => ({ ...row, n: Number(row.n), mean: Number(row.mean), href: `/admin/content/texts/${row.id}` }));
+  return rows.map((row) => ({ ...row, n: Number(row.n), mean: Number(row.mean) }));
+}
+
+const percent = (part: number, whole: number) => `${Math.round((part / whole) * 100)}%`;
+const LANGUAGE_NAMES: Record<string, string> = { fr: "French", de: "German" };
+
+/**
+ * What «سلامت محتوا» shows, as one text for Claude Code (owner, 3 Dec 2026: content lives in the content packs
+ * and is fixed there, never in the panel). Null when nothing is flagged.
+ */
+export function healthReport(language: string, suspects: SuspectRow[], texts: TextRow[]): string | null {
+  if (suspects.length === 0 && texts.length === 0) return null;
+  const name = LANGUAGE_NAMES[language] ?? language;
+  const lines = [
+    `Learners of Polyra's ${name} struggle with what is listed below (from their answers). Check each in content/${language}/ and fix what is wrong in the pack: a wrong meaning, a misleading sentence, a wrong option, a text in the wrong place. If an item is right and only hard, say so and leave it.`,
+  ];
+  if (suspects.length > 0) {
+    lines.push("", `Items mostly answered wrong or with «I don't know» at one step (at least ${SUSPECT_MIN} answers):`);
+    for (const row of suspects) {
+      lines.push(`- ${row.type} ${row.id}${row.title ? ` «${row.title}»` : " (no longer in the database)"}, step ${row.step}: ${percent(row.ok, row.n)} right, ${percent(row.idk, row.n)} «I don't know», ${row.n} answers`);
+    }
+  }
+  if (texts.length > 0) {
+    lines.push("", `Texts whose first attempt is far too hard (under ${percent(TEXT_LOW, 1)}) or too easy (over ${percent(TEXT_HIGH, 1)}) for their place (at least ${TEXT_MIN} learners):`);
+    for (const row of texts) lines.push(`- text ${row.id} «${row.title}», ${row.level}, ${row.track}: mean ${percent(row.mean, 1)} over ${row.n} first attempts`);
+  }
+  return lines.join("\n");
 }

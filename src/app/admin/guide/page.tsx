@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import Link from "@/components/admin/link";
 import type { ReactNode } from "react";
-import { ArrowLeft } from "lucide-react";
 import { PageHeader } from "@/components/admin/page-header";
-import { StatusChip, SuspendedChip } from "@/components/admin/status-chip";
 import { formatNumber, t } from "@/i18n";
 import { isolateLatin } from "@/lib/bidi";
 import { parseBlocks, type Block, type Inline } from "@/lib/guide-markup";
@@ -14,13 +12,9 @@ import { guidePages } from "./links";
 
 export const metadata: Metadata = { title: t("admin.guide.title") };
 
-/** Content is written by Claude Code (owner, 3 Dec 2026): the guide covers editing and watching only. */
-const sections = ["glance", "errors", "edit", "statuses", "publish", "audio", "reports", "health", "insights", "rehearse", "engine", "settings", "sales"] as const;
+/** Content lives in the code and Claude Code writes and fixes it (owner, 3 Dec 2026): the guide covers watching only. */
+const sections = ["glance", "errors", "reports", "health", "insights", "rehearse", "engine", "settings", "sales"] as const;
 type Section = (typeof sections)[number];
-type PlainSection = Exclude<Section, "statuses">;
-
-const path = ["draft", "needs_review", "approved", "published"] as const;
-const statuses = [...path, "suspended", "retired"] as const;
 
 /**
  * «راهنمای پنل» (PRD §13.2): every task of the panel in plain Persian. The texts live in fa.json under
@@ -42,7 +36,7 @@ export default async function GuidePage() {
         <article className="flex min-w-0 flex-col">
           {sections.map((id) => (
             <GuideSection key={id} id={id}>
-              {id === "statuses" ? <Statuses /> : <Rich text={t(`admin.guide.sections.${id as PlainSection}.body`)} />}
+              <Rich text={t(`admin.guide.sections.${id}.body`)} />
             </GuideSection>
           ))}
         </article>
@@ -61,37 +55,6 @@ function GuideSection({ id, children }: { id: Section; children: ReactNode }) {
       {children}
     </section>
   );
-}
-
-function Statuses() {
-  return (
-    <>
-      <Rich text={t("admin.guide.sections.statuses.lead")} />
-      <ol aria-hidden className="my-1 flex flex-wrap items-center gap-x-2 gap-y-2">
-        {path.map((status, index) => (
-          <li key={status} className="flex items-center gap-2">
-            {index > 0 ? <ArrowLeft className="text-ink-3 size-4 ltr:rotate-180" strokeWidth={2} /> : null}
-            <StatusChip status={status} />
-          </li>
-        ))}
-      </ol>
-      <dl className="bg-surface divide-line flex flex-col divide-y rounded-[22px] shadow-[var(--shadow-1)]">
-        {statuses.map((status) => (
-          <div key={status} className="grid gap-x-6 gap-y-2 px-5 py-4 sm:grid-cols-[9.5rem_minmax(0,1fr)] sm:px-6">
-            <dt className="flex items-start">{status === "suspended" ? <SuspendedChip /> : <StatusChip status={status} />}</dt>
-            <dd className="text-ink text-[15px] leading-7">
-              <Inlines items={parseInlineOnly(t(`admin.guide.sections.statuses.items.${status}`))} />
-            </dd>
-          </div>
-        ))}
-      </dl>
-    </>
-  );
-}
-
-function parseInlineOnly(text: string): Inline[] {
-  const [block] = parseBlocks(text);
-  return block?.kind === "p" ? block.inline : [{ kind: "text", text }];
 }
 
 function Rich({ text }: { text: string }) {

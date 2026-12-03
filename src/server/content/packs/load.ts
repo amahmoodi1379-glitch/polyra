@@ -28,6 +28,7 @@ import { publishReady } from "../publish/run";
 import { refreshDifficulty } from "../text-difficulty";
 import { mergeRound, type RoundResult } from "../report";
 import { buildPack, hashOf, type Pack, type PackLevel } from "./build";
+import { applyRelease, readRelease, type ReleaseResult } from "./release";
 
 /**
  * Loads the content packs into the database at server start (owner, 18 Nov 2026: Claude writes the
@@ -35,7 +36,8 @@ import { buildPack, hashOf, type Pack, type PackLevel } from "./build";
  * the panel's own importer, so it passes the same checks as any other content. Each item is loaded
  * once: `content_pack_item` remembers it, so an item a teacher deleted or changed is left alone. New
  * items in the files come in at the next start. Rows of this run are approved and then published when
- * their publish conditions hold; opening a level to learners stays the teacher's step (PRD §13.5).
+ * their publish conditions hold. Which levels are open and whether the language is shown come from
+ * `content/<language>/release.json` (`release.ts`, owner 3 Dec 2026: the panel changes no content).
  */
 
 export const PACK_VERSION = "pack-1";
@@ -50,7 +52,13 @@ export type LanguageReport = {
   levels: LevelReport[];
   published: number;
   blocked: number;
+  /** What kept items of this load from being published: one line each, the first ones. */
+  held: string[];
   demoRemoved: boolean;
+  /** True when the pack was not built again (nothing changed); the release file is applied all the same. */
+  unchanged?: boolean;
+  release?: ReleaseResult;
+  releaseErrors?: string[];
 };
 
 type Ledger = Set<string>;
@@ -386,7 +394,7 @@ async function rowsOf(language: string): Promise<Partial<Record<LibrarySlug, Set
 export async function loadPack(pack: Pack, options: { adminId?: number | null; log?: (line: string) => void } = {}): Promise<LanguageReport> {
   const log = options.log ?? (() => {});
   const language = pack.language;
-  const report: LanguageReport = { language, packErrors: pack.errors.length, levels: [], published: 0, blocked: 0, demoRemoved: false };
+  const report: LanguageReport = { language, packErrors: pack.errors.length, levels: [], published: 0, blocked: 0, held: [], demoRemoved: false };
   if (pack.words.length === 0) return report;
 
   // The French demo's words share codes with the real ones; it goes before the real content comes in.
@@ -422,7 +430,8 @@ export async function loadPack(pack: Pack, options: { adminId?: number | null; l
     const result = await publishReady(language, options.adminId ?? null, await rowsOf(language));
     report.published = result.published;
     report.blocked = result.blocked;
-    log(`${language}: published ${result.published}, ${result.blocked} not ready (see «انتشار»)`);
+    report.held = result.held;
+    log(`${language}: published ${result.published}, ${result.blocked} not ready (sent to «خطاها»)`);
   }
   forgetContent();
   return report;
@@ -474,15 +483,22 @@ export async function loadPacks(
       const demo = language === "fr" && (await demoStatus()).loaded;
       if (last?.hash === fingerprint && !demo) {
         options.log?.(`${language}: nothing changed since the last load`);
+        const report: LanguageReport = { language, packErrors: 0, levels: [], published: 0, blocked: 0, held: [], demoRemoved: false, unchanged: true };
+        await releaseStep(report, levels, options);
+        out.push(report);
         continue;
       }
     }
     const pack = buildPack(language, { levels, tenses });
     if (pack.errors.length > 0) options.log?.(`${language}: the pack has ${pack.errors.length} errors (npm run content:check); what is clean is loaded`);
     const report = await loadPack(pack, options);
+    await releaseStep(report, levels, options);
     out.push(report);
-    // Only a clean load is remembered: anything rejected or skipped is tried again at the next start.
-    const clean = report.levels.every((level) => level.rejected.length === 0 && level.skipped.length === 0);
+    // Only a clean load is remembered: anything rejected or skipped, or a level that did not open, is tried again at the next start.
+    const clean =
+      report.levels.every((level) => level.rejected.length === 0 && level.skipped.length === 0) &&
+      !report.releaseErrors?.length &&
+      !report.release?.problems.length;
     if (fingerprint && clean) {
       await db.contentPackItem.upsert({
         where: { language_kind_key: { language, ...FINGERPRINT } },
@@ -492,4 +508,18 @@ export async function loadPacks(
     }
   }
   return out;
+}
+
+/** Applies `content/<language>/release.json` after a load (or a skipped one), and says what changed. */
+async function releaseStep(report: LanguageReport, levels: string[], options: { adminId?: number | null; log?: (line: string) => void }) {
+  const { release, errors } = readRelease(report.language, levels);
+  report.releaseErrors = errors;
+  for (const error of errors) options.log?.(error);
+  if (!release) return;
+  report.release = await applyRelease(report.language, release, levels, options.adminId ?? null);
+  const { opened, closed, live, problems } = report.release;
+  if (opened.length) options.log?.(`${report.language}: opened ${opened.join(", ")}`);
+  if (closed.length) options.log?.(`${report.language}: closed ${closed.join(", ")}`);
+  if (live) options.log?.(`${report.language}: ${live.to ? "shown in the app" : "hidden from the app"}`);
+  for (const problem of problems) options.log?.(`${report.language}: ${problem.split("\n")[0]}`);
 }

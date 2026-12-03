@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CircleCheck } from "lucide-react";
 import Link from "@/components/admin/link";
 import { LanguageTabs } from "@/components/admin/language-tabs";
 import { PageHeader } from "@/components/admin/page-header";
@@ -6,68 +7,47 @@ import { formatNumber, t } from "@/i18n";
 import { isolateLatin } from "@/lib/bidi";
 import { formatDateTimeFa } from "@/lib/format";
 import { formatMobileFa } from "@/lib/phone";
-import { cn } from "@/lib/utils";
 import { requireAdmin } from "@/server/auth/session";
 import { pickLanguage } from "@/server/content/languages";
-import { reportQueue, type ReportView } from "@/server/reports/list";
-import { RawAnswer, ReportBadges } from "./kit";
+import { pendingReports, reportsText, withCopiedBefore } from "@/server/reports/copy";
+import { reportQueue } from "@/server/reports/list";
+import { CopyReports } from "./copy-reports";
+import { RawAnswer, ReportState } from "./kit";
 
 export const metadata: Metadata = { title: t("admin.reports.title") };
 
-const views: ReportView[] = ["open", "done"];
-
-/** «گزارش‌های اشکال» (PRD §13.10): open reports, urgent first and then the oldest; or the last ones closed. */
+/**
+ * «گزارش‌های اشکال» (PRD §13.10): what learners reported from an exercise's feedback, newest first. Nothing is
+ * decided here (owner, 3 Dec 2026: content lives in the code): «کپی همه تازه‌ها» takes the reports not sent yet
+ * to Claude Code, who fixes the content packs.
+ */
 export default async function ReportsPage({ searchParams }: PageProps<"/admin/reports">) {
   const admin = await requireAdmin();
   const params = await searchParams;
   const language = pickLanguage(params.lang, admin.admin_language);
-  const view: ReportView = params.view === "done" ? "done" : "open";
-  const data = await reportQueue(view, language);
-  const href = (next: ReportView) => `/admin/reports?lang=${language}${next === "done" ? "&view=done" : ""}`;
+  const [data, pending] = await Promise.all([reportQueue(language), pendingReports(language)]);
+  const rows = await withCopiedBefore(data.rows);
 
   return (
     <>
       <PageHeader
         title={t("admin.reports.title")}
         lead={t("admin.reports.lead")}
-        actions={admin.admin_language === "all" ? <LanguageTabs current={language} path={view === "done" ? "/admin/reports?view=done" : "/admin/reports"} /> : null}
+        actions={admin.admin_language === "all" ? <LanguageTabs current={language} path="/admin/reports" /> : null}
       />
 
       <div className="flex flex-col gap-4">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <nav aria-label={t("admin.reports.viewsLabel")}>
-            <ul className="flex gap-1.5">
-              {views.map((item) => (
-                <li key={item}>
-                  <Link
-                    href={href(item)}
-                    scroll={false}
-                    aria-current={item === view ? "page" : undefined}
-                    className={cn(
-                      "flex h-9 items-center rounded-[12px] px-3.5 text-[13.5px] font-bold whitespace-nowrap transition-[background-color,color] duration-150",
-                      item === view ? "bg-tint text-brand-text" : "bg-surface text-ink-2 hover:text-ink shadow-[var(--shadow-1)]",
-                    )}
-                  >
-                    {t(`admin.reports.views.${item}`)}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          <span className="text-ink-3 text-[13px]" data-report-count>
-            {t("admin.reports.count", { open: formatNumber(data.open), high: formatNumber(data.high) })}
-          </span>
-        </div>
+        {rows.length > 0 ? <CopyAll pending={pending} /> : null}
 
-        {data.rows.length === 0 ? (
-          <p className="bg-surface text-ink-2 rounded-[22px] px-6 py-10 text-center shadow-[var(--shadow-1)]">{t(view === "open" ? "admin.reports.noneOpen" : "admin.reports.noneDone")}</p>
+        {rows.length === 0 ? (
+          <p className="bg-surface text-ink-2 rounded-[22px] px-6 py-10 text-center shadow-[var(--shadow-1)]">{t("admin.reports.noneOpen")}</p>
         ) : (
           <ul className="bg-surface divide-line flex flex-col divide-y rounded-[22px] shadow-[var(--shadow-1)]">
-            {data.rows.map((report) => (
-              <li key={report.id} data-report-row={report.id} data-status={report.status}>
+            {rows.map((report) => (
+              <li key={report.id} data-report-row={report.id}>
                 <Link href={`/admin/reports/${report.id}`} className="hover:bg-tint/40 flex flex-col gap-2 px-5 py-4 transition-colors sm:px-6">
                   <span className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-                    <ReportBadges report={report} />
+                    <ReportState report={report} />
                     <span className="text-ink text-[15px] font-extrabold">{t(`admin.reports.reasons.${report.reason}`)}</span>
                     <span className="text-ink-3 text-[13px]">
                       {report.item.slug ? t(`admin.library.types.${report.item.slug}`) : report.item.type}
@@ -107,5 +87,38 @@ export default async function ReportsPage({ searchParams }: PageProps<"/admin/re
         )}
       </div>
     </>
+  );
+}
+
+/** The top of the list: every report not sent yet, in one copy. */
+function CopyAll({ pending }: { pending: Awaited<ReturnType<typeof pendingReports>> }) {
+  const count = pending.items.length + pending.more;
+  if (count === 0) {
+    return (
+      <p className="bg-surface text-ink-2 flex items-center gap-3 rounded-[22px] px-5 py-4 text-[14.5px] shadow-[var(--shadow-1)] sm:px-6" data-reports-pending="0">
+        <CircleCheck className="text-ok size-5 shrink-0" strokeWidth={1.75} aria-hidden />
+        {t("admin.reports.allSent")}
+      </p>
+    );
+  }
+  const again = pending.items.filter((report) => report.copiedBefore).length;
+  return (
+    <section
+      aria-labelledby="reports-pending"
+      className="bg-surface flex flex-col gap-4 rounded-[22px] px-5 py-5 shadow-[var(--shadow-1)] sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:px-6"
+      data-reports-pending={count}
+    >
+      <div className="flex min-w-0 flex-col gap-1">
+        <h2 id="reports-pending" className="text-ink text-[17px] font-extrabold">
+          {t("admin.reports.pending", { count })}
+        </h2>
+        <p className="text-ink-2 max-w-[60ch] text-[13.5px] leading-6">
+          {again > 0 ? `${t("admin.reports.pendingAgain", { count: again })} ` : ""}
+          {pending.more > 0 ? `${t("admin.errors.pendingMore", { count: pending.items.length, more: pending.more })} ` : ""}
+          {t("admin.reports.pendingHint")}
+        </p>
+      </div>
+      <CopyReports text={reportsText(pending.items, pending.more)} ids={pending.items.map((report) => report.id)} label={t("admin.errors.copyAll")} className="shrink-0" />
+    </section>
   );
 }

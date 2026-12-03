@@ -2,8 +2,9 @@
 
 Everything a learner studies, written by Claude for every level of both languages (owner, 18 Nov 2026:
 DECISIONS.md). The files here are the source; the server loads what is new at start, through the
-panel's own importers and checks, and publishes it. After loading, the database is the truth: a
-teacher may edit or delete anything, and a later load never brings back or overwrites what they changed.
+panel's own importers and checks, and publishes it. Since 3 Dec 2026 the panel makes and edits no content
+(owner): everything about content, including which levels are open, is set here, and problems come back
+to Claude from «خطاها», «گزارش‌های اشکال» and «سلامت محتوا» as text to fix in these files.
 
 ```
 content/
@@ -18,7 +19,20 @@ content/
     errorfix/B1/01-….txt …  find-the-mistake items, B1 and B2 (PRD §8b.5)
     writing/B1/01-….txt …   guided writing tasks, B1 and B2 (PRD §8b.6)
     phonics/01-….txt …    phonics lessons of the teacher's list (PRD §8), not tied to a level
+    release.json          which levels learners can reach, and whether the language shows in the app
 ```
+
+## Open levels: `content/<language>/release.json`
+
+```json
+{ "open": ["A1", "A2", "B1"], "live": true }
+```
+
+`open` runs from the first level without a gap; `live` shows the language in the app (it needs the first level
+open). The loader applies it at every server start (`src/server/content/packs/release.ts`): a level opens only when
+its release checklist (PRD §13.5) has nothing blocking, and a level left out is closed. What stops a level goes to
+«خطاها» under «پس‌زمینه» (`job content-release`), as do loaded items that could not be published
+(`job content-publish`). Add a level here only in the PR that finishes it.
 
 Conjugation tables are not written: the loader builds them from the open data (Lefff for French,
 Morphy for German) for every verb and every tense of `conjugation.tenses.<language>`.

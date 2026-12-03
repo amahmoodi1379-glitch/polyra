@@ -70,21 +70,14 @@ export const E2E_ACCOUNT_ADMINS = { "learner-phone": "09120000099", "learner-des
 export const E2E_PLAN = { name: "یک‌ماهه", days: 30, price: 290_000, badge: "پرفروش" } as const;
 
 /**
- * Admin accounts created by prepare-db: one per browser project, and one each for the order, publish,
- * audio, settings, errors, users and review tests, since a phone may ask for only 3 codes in 10 minutes (PRD §15.5).
+ * Admin accounts created by prepare-db: one per browser project, and one each for the settings, errors, users
+ * and backup tests, since a phone may ask for only 3 codes in 10 minutes (PRD §15.5).
  */
 export const E2E_ADMINS = {
   phone: "09120000001",
   desktop: "09120000003",
-  order: "09120000005",
-  publish: "09120000007",
-  audio: "09120000009",
   settings: "09120000011",
   errors: "09120000013",
   users: "09120000015",
-  review: "09120000017",
-  library: "09120000019",
+  backup: "09120000019",
 } as const;
-
-/** The French frequency list of the browser-test database (prepare-db). */
-export const E2E_FREQUENCY = ["être", "maison", "une", "manger", "petit", "aller"] as const;

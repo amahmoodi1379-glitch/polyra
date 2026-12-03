@@ -1,9 +1,8 @@
 import { expect, test } from "@playwright/test";
 import { E2E_ADMINS } from "./database";
 
-// «کاربران» and «خروجی و ورود فایل» (PRD §13.2, §14.7). A new phone becomes a tester, then a teacher,
-// and both changes show in «تاریخچه تغییرها». A word file is checked, then imported. They change the
-// shared database, so they run once, on the desktop, from their own address (PRD §15.5).
+// «کاربران» (PRD §13.2). A new phone becomes a tester, then a teacher, and both changes show in «تاریخچه تغییرها».
+// It changes the shared database, so it runs once, on the desktop, from its own address (PRD §15.5).
 test.use({ extraHTTPHeaders: { "x-forwarded-for": "10.0.0.15" } });
 
 const signIn = async (page: import("@playwright/test").Page, path: string, heading: string) => {
@@ -39,15 +38,4 @@ test("an admin adds a tester, makes them a teacher and finds both changes in the
   await page.goto("/admin/users");
   await page.getByRole("link", { name: /۰۹۱۲ ۰۰۰ ۰۰۱۵/ }).click();
   await expect(page.getByRole("switch", { name: "معلم (دسترسی به پنل)" })).toBeDisabled();
-});
-
-test("a word list downloads as CSV, and no word file is imported from the panel", async ({ page }, testInfo) => {
-  test.skip(testInfo.project.name !== "desktop", "the words are shared");
-  await signIn(page, "/admin/transfer?lang=fr", "پشتیبان و خروجی");
-  // Content comes from Claude Code's packs only (owner, 3 Dec 2026).
-  await expect(page.getByRole("region", { name: "ورود فایل کلمه‌ها" })).toHaveCount(0);
-
-  const response = await page.request.get("/admin/transfer/file?lang=fr&type=words&format=csv");
-  expect(response.headers()["content-disposition"]).toMatch(/polyra-fr-words-\d{4}-\d{2}-\d{2}\.csv/);
-  expect(await response.text()).toContain("pomme,pomme,noun,f,");
 });
