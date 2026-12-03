@@ -76,9 +76,12 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   reverts. `general-fields.ts` lists the «تنظیمات عمومی» fields and their checks, `general.ts` stores them,
   `history.ts` writes their log lines. Pages: `src/app/admin/settings/{engine,general}`.
 - `src/server/auth`: SMS codes (§15.5 limits), devices and the session cookie; `requireAdmin()` guards `/admin`.
-- `src/app/login`, `src/app/admin`: login flow and the teacher panel shell (`admin-nav.tsx` holds the menu).
+- `src/app/login`, `src/app/admin`: login flow and the teacher panel shell (`admin-nav.tsx` holds the menu). Since 3 Dec 2026
+  the panel only edits and watches (DECISIONS.md): no content making, batches, «ترتیب» or adding by hand; old addresses
+  open «خانه» (`src/app/admin/[...section]`). «خانه» (`src/app/admin/page.tsx`) lists what waits (`src/server/insights/attention.ts`)
+  above the numbers (`overview.tsx`); «بازبینی» and «موارد منتظر تصمیم» are reached from it only when something waits.
 - `src/server/content/library`: «همه محتوا» lists, status changes, edit forms (`edit/`), delete, the change log
-  (`log.ts` writes, `history.ts` shows, `revert.ts` puts back). `src/server/content/order.ts`: the «ترتیب» page.
+  (`log.ts` writes, `history.ts` shows, `revert.ts` puts back). `src/server/content/order.ts`: list orders (its page left the panel).
 - `src/server/content/publish`: «انتشار» (PRD §13.5). `checks.ts` holds every type's publish conditions,
   `run.ts` publishes the ready ones with their child rows, `levels.ts` the level checklist, level release and language live.
 - «بازبینی» (PRD §13.4, §13.9 step 4; approving happens only here): `src/server/content/review` — `queue.ts` sends a batch
@@ -101,10 +104,16 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   in the repository), `scripts/audio/requirements.txt` (pinned for the Dockerfile). Panel: the «صدای ماشینی» tab and
   `src/app/admin/audio/generator-card.tsx`; credits on «درباره». Tests use a tone in place of Piper.
 - Errors (PRD §15.9): `src/server/errors.ts` `logError()` stores a row and returns its short code (`src/lib/error-code.ts`;
-  repeats share the code). `src/instrumentation.ts` sends uncaught server errors there through `src/server/request-error.ts` (render errors are coded from their
-  digest), `src/instrumentation-client.ts` and `src/lib/report-error.ts` send browser errors to `/api/errors`. Error screens:
+  repeats share the code). The kind is the start of `where` (`KIND_PREFIX` in `src/server/error-report.ts`): `browser `, `sound `,
+  `slow `, `job `, anything else is the server. `src/instrumentation.ts` sends uncaught server errors there through
+  `src/server/request-error.ts` (render errors are coded from their digest) and, at start, `src/server/process-errors.ts`; slow queries
+  of the running app come from `src/server/db.ts`; `scripts/content/load.ts` and `scripts/audio/worker.ts` write `job` rows.
+  `src/instrumentation-client.ts`, `src/lib/report-error.ts` (`reportError`, `reportProblem`) and `src/lib/watch-browser.ts` (files that did
+  not load, 500 answers, slow calls and pages, console errors) send browser problems to `/api/errors`; the player
+  (`src/components/admin/audio/player.ts`, `src/components/learn/speak.ts`) reports sounds. Error screens:
   `src/components/error-screen.tsx` from `src/app/{error,global-error}.tsx` and `src/app/admin/error.tsx`. The «خطاها» page
-  reads `src/server/errors-list.ts`; `src/server/error-report.ts` builds the text copied for Claude Code.
+  reads `src/server/errors-list.ts` (`pendingErrors`, `markErrorsCopied`: `error_log.copied_at` drives «کپی همه تازه‌ها» and
+  «دوباره رخ داد»); `src/server/error-report.ts` builds the texts copied for Claude Code.
 - Content checks on import and edit: `src/schemas/common.ts` (`persian`, `persianMeaning`, `target`: a Persian field holds
   Persian, target-language text has no Persian letter), `src/server/content/distractor-check.ts` (W3b wrong options: a synonym
   is refused, a grammar cue warned), `src/server/content/lexicon.ts` (gender, plural and level against `data/lexicon` and the
@@ -118,13 +127,12 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `conjugation-check.ts`), `texts.ts`, `dialogues.ts` and `phonics.ts` (lesson checks shared with the panel in `src/server/content/phonics-check.ts`);
   `--texts` lists how deep into the teaching order each text and dialogue reaches. `packs/load.ts` loads what is new through the importers at every start (ledger `content_pack_item`),
   approves it and publishes it (`publishReady` with `only`). Fixture pack: `tests/fixtures/packs`.
-- «سلامت محتوا» (PRD §13.11): `src/server/content/health/usable.ts` is the pure usable-sentence count, `sentences.ts`
-  loads it per level; its button opens P-S with `PlanOptions.wordIds`.
+- «سلامت محتوا» (PRD §13.11): the page shows learners' answers only (`health/suspects.ts`). `src/server/content/health/usable.ts`
+  is the pure usable-sentence count, `sentences.ts` loads it per level (no page since 3 Dec 2026).
 - «راهنمای پنل»: `src/app/admin/guide` (texts in `admin.guide` of fa.json, written in the small markup of
   `src/lib/guide-markup.ts`; `links.ts` maps `{{page}}` names to panel pages). Public «درباره»: `src/app/about`.
-- «خروجی و ورود فایل» (`src/app/admin/transfer`, downloads from `file/route.ts`): `src/lib/csv.ts` reads and writes
-  CSV; `src/server/content/transfer/export.ts` turns every list into CSV or JSON; `words-csv.ts` is the PRD §14.7
-  word file import (check first, then import; `csvOrder` sets the lesson order from the file).
+- «پشتیبان و خروجی» (`src/app/admin/transfer`, downloads from `file/route.ts`): the full backup, and `src/server/content/transfer/export.ts`
+  turns every list into CSV or JSON (`src/lib/csv.ts`). `words-csv.ts` (the PRD §14.7 word file import) has no page since 3 Dec 2026.
 - «کاربران» (`src/app/admin/users`): `src/server/accounts.ts` searches by phone, lists teachers and testers, sets
   `is_admin`/`is_tester` and adds accounts; its log rows (entity `user`) show in the change log under «کاربران».
 - Sentence listening (PRD §7.6): `src/engine/drill.ts` (suitable sentences, L1–L3, the gate and the home counts),
@@ -171,7 +179,7 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `/api/cron/orders` (`CRON_SECRET`); panel `/admin/sales`, `/admin/orders`, and the «اشتراک و خریدها» section of `/admin/users/[id]`
   (`subscription-tools.tsx`). Separate modules filter content in `learnerContent` (`moduleFilter`).
 - Insights (PRD §13.2, §13.11): `src/server/insights/learning.ts` («یادگیری واقعی»: step × interval, first review, codes,
-  learners, production, funnel; page `src/app/admin/learning`), `dashboard.ts` (page `src/app/admin/dashboard`),
+  learners, production, funnel; page `src/app/admin/learning`), `dashboard.ts` (the numbers on «خانه», `src/app/admin/overview.tsx`),
   `src/server/content/health/suspects.ts` (items learners fail, texts out of place, on «سلامت محتوا»). Testers and teachers
   are left out unless `testers=1`.
 - Install (PRD §3.11 row 7, §15.6): `src/app/manifest.ts`, `public/icons` (placeholders), the service worker `src/app/sw.js/route.ts`

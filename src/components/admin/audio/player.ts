@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { reportProblem } from "@/lib/report-error";
 
 /**
  * One sound at a time across the panel: a stored file, a stretch of one (a sentence of a text), or the
@@ -20,6 +21,22 @@ const subscribe = (listener: () => void) => {
 };
 
 const voiceTag: Record<string, string> = { fr: "fr-FR", de: "de-DE" };
+
+const MEDIA_ERRORS: Record<number, string> = { 1: "aborted", 2: "network", 3: "decode", 4: "format not supported or file missing" };
+
+/** The path of a file's address, without the host, for a report. */
+const pathOf = (url: string) => {
+  try {
+    return new URL(url, window.location.href).pathname;
+  } catch {
+    return url;
+  }
+};
+
+/** A sound that did not play goes to «خطاها» under «صدا» (PRD §15.9): learners only hear silence. */
+function soundFailed(message: string, detail: string) {
+  void reportProblem("sound", message, detail);
+}
 
 function finish(id: string, of: number) {
   if (current !== id || of !== generation) return;
@@ -56,11 +73,24 @@ export function playFile(id: string, url: string, fromMs = 0, untilMs?: number, 
     onEnd?.();
   };
   player.onended = ended;
-  player.onerror = () => finish(id, mine);
+  player.onerror = () => {
+    if (mine === generation) {
+      const code = player.error?.code ?? 0;
+      soundFailed(`A sound file did not play (${MEDIA_ERRORS[code] ?? "unknown"})`, `${pathOf(url)}\n${player.error?.message ?? ""}`.trim());
+    }
+    finish(id, mine);
+  };
   const start = () => {
     if (mine !== generation) return;
     player.currentTime = fromMs / 1000;
-    player.play().catch(() => finish(id, mine));
+    player.play().catch((error: unknown) => {
+      // Stopped on purpose before it began: another sound took its place.
+      const name = error instanceof DOMException ? error.name : "";
+      if (name !== "AbortError" && mine === generation) {
+        soundFailed(`The browser refused to play a sound file (${name || "error"})`, `${pathOf(url)}\n${error instanceof Error ? error.message : String(error)}`);
+      }
+      finish(id, mine);
+    });
     if (untilMs === undefined) return;
     const watch = () => {
       if (current !== id || mine !== generation) return;
@@ -84,19 +114,31 @@ export const fileAtMs = () => (audio ? audio.currentTime * 1000 : 0);
 /** Reads a text with the device's own voice for the language, as the app does when there is no file; `onEnd` as in `playFile`. */
 export function speakText(id: string, text: string, language: string, rate = 1, onEnd?: () => void) {
   stopPlaying();
-  if (typeof speechSynthesis === "undefined") return;
+  if (typeof speechSynthesis === "undefined" || typeof SpeechSynthesisUtterance === "undefined") {
+    soundFailed("This browser has no voice of its own: an item without a sound file stayed silent", `language: ${language}\n${navigator.userAgent}`);
+    return;
+  }
   const mine = generation;
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = voiceTag[language] ?? language;
   utterance.rate = rate;
-  const voice = speechSynthesis.getVoices().find((item) => item.lang.toLowerCase().startsWith(language));
+  const voices = speechSynthesis.getVoices();
+  const voice = voices.find((item) => item.lang.toLowerCase().startsWith(language));
   if (voice) utterance.voice = voice;
+  // Without a voice for the language the phone reads with another one, or not at all.
+  else if (voices.length > 0) soundFailed(`The phone has no ${language} voice for items without a sound file`, `voices: ${voices.length}\n${navigator.userAgent}`);
   utterance.onend = () => {
     if (current !== id || mine !== generation) return;
     finish(id, mine);
     onEnd?.();
   };
-  utterance.onerror = () => finish(id, mine);
+  utterance.onerror = (event) => {
+    // Stopped on purpose: another sound or the end of the screen.
+    if (event.error !== "interrupted" && event.error !== "canceled" && mine === generation) {
+      soundFailed(`The phone's voice failed (${event.error})`, `language: ${language}, voice: ${utterance.voice?.name ?? "default"}\n${navigator.userAgent}`);
+    }
+    finish(id, mine);
+  };
   current = id;
   emit();
   speechSynthesis.speak(utterance);

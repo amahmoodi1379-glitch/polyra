@@ -17,18 +17,6 @@ export function ItemAside({ slug, language, view, context, top }: { slug: Librar
   const info: Line[] = [
     { label: t("admin.library.item.created"), value: formatDateTimeFa(new Date(view.createdAt)) },
     { label: t("admin.library.item.updated"), value: formatDateTimeFa(new Date(view.updatedAt)) },
-    {
-      label: t("admin.library.item.batch"),
-      value: view.importBatchId ? (
-        <Link href={`/admin/batches/${view.importBatchId}`} className="text-brand-text font-bold underline-offset-4 hover:underline">
-          {t("admin.library.item.batchLink", { id: formatNumber(view.importBatchId) })}
-        </Link>
-      ) : (
-        t("admin.library.item.byHand")
-      ),
-    },
-    ...(view.modelName ? [{ label: t("admin.library.item.model"), value: <bdi className="lat">{view.modelName}</bdi> }] : []),
-    ...(view.promptVersion ? [{ label: t("admin.library.item.prompt"), value: <bdi className="lat">{view.promptVersion}</bdi> }] : []),
   ];
   const related = relatedOf(slug, context);
 

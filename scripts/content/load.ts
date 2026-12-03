@@ -1,5 +1,6 @@
 import "dotenv/config";
 import { db } from "@/server/db";
+import { logError } from "@/server/errors";
 import type { LanguageCode } from "@/server/content/languages";
 import { loadPacks } from "@/server/content/packs/load";
 
@@ -17,17 +18,29 @@ async function main() {
   const args = process.argv.slice(2);
   const languages = args.filter((arg): arg is LanguageCode => arg === "fr" || arg === "de");
   const started = Date.now();
-  await loadPacks({
+  const reports = await loadPacks({
     languages: languages.length ? languages : undefined,
     skipUnchanged: args.includes("--skip-unchanged"),
     log: (line) => console.log(`[content] ${line}`),
   });
   console.log(`[content] done in ${Math.round((Date.now() - started) / 1000)} s`);
+  // What the importers refused stays out of the app: «خطاها» shows it under «پس‌زمینه» (PRD §15.9).
+  for (const report of reports) {
+    const refused = report.levels.flatMap((level) => level.rejected.map((line) => `${level.level} refused: ${line}`));
+    const skipped = report.levels.flatMap((level) => level.skipped.map((line) => `${level.level} skipped: ${line}`));
+    if (refused.length + skipped.length + report.packErrors === 0) continue;
+    const error = new Error(
+      `Content packs for ${report.language}: ${refused.length} items refused, ${skipped.length} skipped, ${report.packErrors} pack errors (npm run content:check -- ${report.language})`,
+    );
+    error.stack = [...refused, ...skipped].slice(0, 200).join("\n") || error.message;
+    await logError("job content-load", error);
+  }
 }
 
 main()
-  .catch((error) => {
+  .catch(async (error) => {
     console.error("[content] the content packs were not loaded:", error);
+    await logError("job content-load", error).catch(() => undefined);
     process.exitCode = 1;
   })
   .finally(() => db.$disconnect());

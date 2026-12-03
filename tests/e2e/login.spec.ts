@@ -24,7 +24,7 @@ test("an admin reaches the panel with the SMS code", async ({ page }, testInfo) 
   await page.locator("[data-test-code]").click();
 
   await expect(page).toHaveURL(/\/admin$/);
-  await expect(page.getByRole("heading", { name: "میز کار", level: 1 })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "خانه", level: 1 })).toBeVisible();
 });
 
 test("a wrong code is explained, and a learner without admin rights cannot open the panel", async ({ page }, testInfo) => {

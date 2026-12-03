@@ -26,6 +26,41 @@ async function main() {
   await db.frequencyItem.createMany({ data: E2E_FREQUENCY.map((lemma, index) => ({ language: "fr", rank: index + 1, lemma })) });
   await openGermanItems();
   await waitingWord();
+  await forkWithSentence();
+}
+
+/** A French B2 word with a practice sentence made only for it, as a word and sentence from the content packs (flexible.spec deletes both). */
+async function forkWithSentence() {
+  const fork = await db.word.create({
+    data: { language: "fr", code: "fourchette", lemma: "fourchette", pos: "noun", gender: "f", level: "B2", meaning_fa: "چنگال" },
+  });
+  const text = "La fourchette est sale.";
+  const sentence = await db.sentence.create({
+    data: {
+      language: "fr",
+      text,
+      translation_fa: "چنگال کثیف است.",
+      text_hash: text,
+      level: "B2",
+      words: {
+        create: ["La", "fourchette", "est", "sale"].map((surface, position) => {
+          const start = text.indexOf(surface);
+          return { position, surface, spans: [[start, start + surface.length]], kind: "word" as const, ...(surface === "fourchette" ? { word_id: fork.id } : {}) };
+        }),
+      },
+    },
+  });
+  await db.sentenceTarget.create({
+    data: {
+      language: "fr",
+      sentence_id: sentence.id,
+      target_type: "word",
+      target_id: fork.id,
+      marked_text: "La [fourchette] est sale.",
+      accepted: ["fourchette"],
+      distractors: ["chaise", "porte", "table"],
+    },
+  });
 }
 
 /** A French word waiting for review, with what the quality check found in it (review.spec). */

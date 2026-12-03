@@ -580,7 +580,7 @@ export async function listLog(kind: LogKind | null, page: number): Promise<LogPa
           actionLabel: t(`admin.log.actions.${row.action}` as MessageKey),
           kindLabel: t("admin.log.entities.import_batch"),
           title: shown(t("admin.log.batchTitle", { kind: t(`admin.batch.kind.${info.kind}` as MessageKey), id: Number(row.entity_id) }), "fa"),
-          href: row.action === "cancel" ? null : `/admin/batches/${row.entity_id}`,
+          href: null,
           language: info.language ?? null,
           who: phone ? t("admin.log.by", { who: formatMobileFa(phone) }) : t("admin.log.byUnknown"),
           lines: batchLines(row, info),
@@ -624,9 +624,7 @@ export async function listLog(kind: LogKind | null, page: number): Promise<LogPa
           : snapshot
             ? withMore(titleOf(row.entity, snapshot), row.action === "delete" ? removedCount - 1 : 0)
             : shown(t("admin.log.unknownItem", { id: formatNumber(Number(row.entity_id)) }), "fa"),
-        href: order
-          ? `/admin/order?${new URLSearchParams({ lang: orderLanguage, list, ...(orderLevel ? { level: orderLevel } : {}) })}`
-          : item && isLibrarySlug(slug)
+        href: !order && item && isLibrarySlug(slug)
             ? `/admin/content/${slug}/${row.entity_id}`
             : null,
         language: order ? orderLanguage : ((snapshot?.language as string | undefined) ?? null),

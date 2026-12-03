@@ -1,15 +1,9 @@
-import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { PageHeader } from "@/components/admin/page-header";
 import { formatNumber, t } from "@/i18n";
 import { formatDateFa } from "@/lib/format";
-import { requireAdmin } from "@/server/auth/session";
-import { languageCodes } from "@/server/content/languages";
+import type { LanguageCode } from "@/server/content/languages";
 import { contentStatuses, librarySlugs } from "@/server/content/library/slugs";
 import { DASH_DAYS, dashboard, ENDING_HOURS } from "@/server/insights/dashboard";
-
-export const metadata: Metadata = { title: t("admin.dashboard.title") };
-export const dynamic = "force-dynamic";
 
 const languageName = (code: string) => t(`common.languages.${code as "fr"}`);
 
@@ -23,18 +17,17 @@ function Tile({ label, value, sub }: { label: string; value: ReactNode; sub?: Re
   );
 }
 
-/** «داشبورد» (PRD §13.2): sign-ups, free periods ending, subscriptions, sessions per day and content counts. */
-export default async function DashboardPage() {
-  const admin = await requireAdmin();
+/**
+ * The numbers of «خانه» (PRD §13.2 «داشبورد»): sign-ups, free periods ending, subscriptions, sessions
+ * per day and content counts.
+ */
+export async function Overview({ languages }: { languages: LanguageCode[] }) {
   const data = await dashboard();
-  const languages = admin.admin_language && admin.admin_language !== "all" ? languageCodes.filter((code) => code === admin.admin_language) : [...languageCodes];
   const days = [...new Set(data.sessions.map((row) => row.day))].sort().reverse();
   const most = Math.max(1, ...days.map((day) => data.sessions.filter((row) => row.day === day).reduce((sum, row) => sum + row.n, 0)));
 
   return (
     <>
-      <PageHeader title={t("admin.dashboard.title")} lead={t("admin.dashboard.lead")} />
-
       <section aria-labelledby="signups" className="flex flex-col gap-3" data-dash="signups">
         <h2 id="signups" className="text-ink text-[17px] font-extrabold">
           {t("admin.dashboard.signups.title")}

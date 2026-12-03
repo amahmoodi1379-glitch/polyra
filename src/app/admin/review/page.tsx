@@ -55,12 +55,7 @@ export default async function ReviewPage({ searchParams }: PageProps<"/admin/rev
   const index = Math.max(0, wanted ? queue.findIndex((ref) => ref.slug === wanted.slug && ref.id === wanted.id) : 0);
   const current = queue[index] ?? null;
   const scope = { language, batch, type };
-  const back = batch
-    ? {
-        href: `/admin/batches/${batch}`,
-        label: t("admin.review.backBatch", { id: formatNumber(batch) }),
-      }
-    : { href: "/admin", label: t("admin.review.back") };
+  const back = { href: "/admin", label: t("admin.review.back") };
 
   const header = (
     <div className="flex flex-col gap-3">

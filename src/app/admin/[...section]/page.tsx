@@ -1,7 +1,9 @@
-import { PageHeader } from "@/components/admin/page-header";
-import { t } from "@/i18n";
+import { redirect } from "next/navigation";
 
-/** Sections that are still being built (PRD §16.4 phase 1 lands them one by one). */
-export default function SoonPage() {
-  return <PageHeader title={t("admin.soon.title")} lead={t("admin.soon.body")} />;
+/**
+ * Any other panel address, among them the pages that went with content making in the panel (owner,
+ * 3 Dec 2026: «ساخت محتوا»، دسته‌ها، «ترتیب»، «داشبورد»), opens «خانه».
+ */
+export default function OtherPage(): never {
+  redirect("/admin");
 }

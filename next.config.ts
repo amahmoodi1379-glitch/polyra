@@ -9,12 +9,20 @@ const nextConfig: NextConfig = {
     cpus: 2,
     // The staging gate (src/proxy.ts) buffers request bodies; a text's audio file can pass 10 MB.
     proxyClientMaxBodySize: "16mb",
-    // The word file of «خروجی و ورود فایل» comes in as the text of a Server Action (up to 3 MB).
+    // A Server Action may carry a few MB (a long text edited in the panel).
     serverActions: { bodySizeLimit: "4mb" },
     // A page fetched ahead of the click (the other language tab, a panel menu item under the pointer) is
     // kept one minute, not five: another teacher's change shows up soon. Pages fetched on the click are
     // never kept (the default), because the learner app must show a left-half-way exam as it is now.
     staleTimes: { static: 60 },
+  },
+  // Panel pages that went with content making in the panel (owner, 3 Dec 2026): old links and bookmarks open «خانه».
+  async redirects() {
+    return ["/admin/create/:rest*", "/admin/batches/:rest*", "/admin/order/:rest*", "/admin/dashboard/:rest*"].map((source) => ({
+      source,
+      destination: "/admin",
+      permanent: false,
+    }));
   },
 };
 

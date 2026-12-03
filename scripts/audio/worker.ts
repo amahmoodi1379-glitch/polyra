@@ -42,20 +42,30 @@ async function main() {
   // Without the program no voice speaks; without a model only that voice is silent.
   const noProgram = missing.includes(piperBin());
   const silent = new Set(allVoices.filter((voice) => noProgram || missing.some((part) => part.startsWith(modelPath(voice)))).map((voice) => voice.id));
-  if (missing.length > 0) console.warn(`Machine voice: not found: ${missing.join(", ")}`);
+  if (missing.length > 0) {
+    console.warn(`Machine voice: not found: ${missing.join(", ")}`);
+    // Without these, items get no machine voice and learners hear the phone's voice, or nothing.
+    await logError("job machine-voice", new Error(`Machine voice: parts not found, so ${noProgram ? "no voice" : "some voices"} can speak: ${missing.join(", ")}`));
+  }
 
   const pool = new VoicePool();
   const generator = new MachineGenerator(owner, async (voice, line) => (await pool.get(voice)).say(line), {
     rest: REST,
     silent,
     missing,
-    onError: async (job, error) => void (await logError("audio.machine", error, { seed: `audio.machine:${job.key}` })),
+    // One entry per kind of failure (the item's id is left out of the code), with the item in the message.
+    onError: async (job, error) => {
+      const failure = error instanceof Error ? error : new Error(String(error));
+      const wrapped = new Error(`Machine voice failed for ${job.key}: ${failure.message}`);
+      wrapped.stack = failure.stack ?? wrapped.message;
+      await logError("job machine-voice", wrapped);
+    },
   });
 
   let idleSince = Date.now();
   while (!stopping) {
     const result = await generator.pass(stop).catch(async (error) => {
-      await logError("audio.machine", error);
+      await logError("job machine-voice", error);
       return null;
     });
     if (result && result.made + result.failed > 0) {
@@ -72,7 +82,8 @@ async function main() {
   await db.$disconnect();
 }
 
-main().catch((error) => {
+main().catch(async (error) => {
   console.error(error);
+  await logError("job machine-voice", error).catch(() => undefined);
   process.exitCode = 1;
 });

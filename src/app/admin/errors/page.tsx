@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/components/admin/link";
-import { ChevronDown, ChevronLeft, ChevronRight, ShieldCheck } from "lucide-react";
-import { CopyButton } from "@/components/admin/copy-button";
+import { ChevronDown, ChevronLeft, ChevronRight, CircleCheck, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/admin/page-header";
 import { Button } from "@/components/ui/button";
 import { t } from "@/i18n";
@@ -9,8 +8,9 @@ import { formatAgoFa, formatDateTimeFa } from "@/lib/format";
 import { formatMobileFa } from "@/lib/phone";
 import { cn } from "@/lib/utils";
 import { requireAdmin } from "@/server/auth/session";
-import { errorReport, isErrorKind, type ErrorGroup } from "@/server/error-report";
-import { errorCounts, listErrors } from "@/server/errors-list";
+import { copyStateOf, errorReport, errorsReport, isErrorKind, placeOfWhere, type CopyState, type ErrorGroup } from "@/server/error-report";
+import { errorCounts, listErrors, pendingErrors } from "@/server/errors-list";
+import { CopyErrors } from "./copy-errors";
 import { ErrorsFilter } from "./errors-filter";
 import { errorsHref } from "./links";
 
@@ -18,13 +18,20 @@ export const metadata: Metadata = { title: t("admin.errors.title") };
 
 const one = (value: string | string[] | undefined) => (Array.isArray(value) ? value[0] : value);
 
-/** «خطاها» (PRD §15.9): each error once, with its repeats, and the text to give Claude Code. */
+/**
+ * «خطاها» (PRD §15.9): each problem once, with its repeats, and the text to give Claude Code. On top,
+ * «کپی همه تازه‌ها» takes every error not sent yet (or seen again since it was sent) in one text.
+ */
 export default async function ErrorsPage({ searchParams }: PageProps<"/admin/errors">) {
   await requireAdmin();
   const query = await searchParams;
   const kindParam = one(query.kind);
   const kind = isErrorKind(kindParam) ? kindParam : null;
-  const [data, counts] = await Promise.all([listErrors({ kind, q: one(query.q) ?? "", page: Number(one(query.page)) || 1 }), errorCounts()]);
+  const [data, counts, pending] = await Promise.all([
+    listErrors({ kind, q: one(query.q) ?? "", page: Number(one(query.page)) || 1 }),
+    errorCounts(),
+    pendingErrors(),
+  ]);
   const state = { kind, q: data.q };
   const now = new Date();
 
@@ -33,6 +40,7 @@ export default async function ErrorsPage({ searchParams }: PageProps<"/admin/err
       <PageHeader title={t("admin.errors.title")} lead={t("admin.errors.lead")} />
 
       <div className="flex flex-col gap-4">
+        {counts.all > 0 ? <CopyAll pending={pending} /> : null}
         {counts.all > 0 ? <ErrorsFilter state={state} counts={counts} /> : null}
 
         {data.items.length === 0 ? (
@@ -77,21 +85,77 @@ export default async function ErrorsPage({ searchParams }: PageProps<"/admin/err
   );
 }
 
+const KIND_CHIP: Record<ErrorGroup["kind"], string> = {
+  server: "bg-tint text-brand-text",
+  browser: "bg-tint-2 text-ink",
+  sound: "bg-ok-soft text-ok",
+  slow: "bg-idk-soft text-ink",
+  job: "border-line-2 text-ink-2 border",
+};
+
+const STATE_CHIP: Record<CopyState, string> = {
+  new: "bg-brand text-on-brand",
+  again: "bg-bad-soft text-bad",
+  sent: "text-ink-3",
+};
+
+/** The top of the list: every error not sent yet, in one copy. */
+function CopyAll({ pending }: { pending: Awaited<ReturnType<typeof pendingErrors>> }) {
+  const count = pending.items.length + pending.more;
+  if (count === 0 || !pending.until) {
+    return (
+      <p className="bg-surface text-ink-2 flex items-center gap-3 rounded-[22px] px-5 py-4 text-[14.5px] shadow-[var(--shadow-1)] sm:px-6" data-errors-pending="0">
+        <CircleCheck className="text-ok size-5 shrink-0" strokeWidth={1.75} aria-hidden />
+        {t("admin.errors.allSent")}
+      </p>
+    );
+  }
+  const again = pending.items.filter((group) => copyStateOf(group) === "again").length;
+  return (
+    <section
+      aria-labelledby="errors-pending"
+      className="bg-surface flex flex-col gap-4 rounded-[22px] px-5 py-5 shadow-[var(--shadow-1)] sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:px-6"
+      data-errors-pending={count}
+    >
+      <div className="flex min-w-0 flex-col gap-1">
+        <h2 id="errors-pending" className="text-ink text-[17px] font-extrabold">
+          {t("admin.errors.pending", { count })}
+        </h2>
+        <p className="text-ink-2 max-w-[60ch] text-[13.5px] leading-6">
+          {again > 0 ? `${t("admin.errors.pendingAgain", { count: again })} ` : ""}
+          {pending.more > 0 ? `${t("admin.errors.pendingMore", { count: pending.items.length, more: pending.more })} ` : ""}
+          {t("admin.errors.pendingHint")}
+        </p>
+      </div>
+      <CopyErrors
+        text={errorsReport(pending.items, pending.more)}
+        codes={pending.items.map((group) => group.code)}
+        until={pending.until.toISOString()}
+        label={t("admin.errors.copyAll")}
+        className="shrink-0"
+      />
+    </section>
+  );
+}
+
 function Entry({ group, now, open }: { group: ErrorGroup; now: Date; open: boolean }) {
-  const place = group.kind === "browser" ? group.where.slice("browser ".length) : group.where;
+  const place = placeOfWhere(group.where);
+  const state = copyStateOf(group);
   return (
     <li id={group.code} className="border-line flex scroll-mt-24 flex-col gap-3 border-b px-5 py-4 last:border-b-0">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
         <div className="flex min-w-0 flex-wrap items-center gap-x-2.5 gap-y-1">
-          <span
-            className={cn(
-              "flex h-6 items-center rounded-[8px] px-2 text-[12px] font-bold whitespace-nowrap",
-              group.kind === "browser" ? "bg-tint-2 text-ink" : "bg-tint text-brand-text",
-            )}
-          >
+          <span className={cn("flex h-6 items-center rounded-[8px] px-2 text-[12px] font-bold whitespace-nowrap", KIND_CHIP[group.kind])}>
             {t(`admin.errors.kinds.${group.kind}`)}
           </span>
           <bdi className="lat text-ink text-[17px] font-semibold tracking-[0.12em]">{group.code}</bdi>
+          <span
+            className={cn("flex h-6 items-center rounded-full px-2.5 text-[12px] font-bold whitespace-nowrap", STATE_CHIP[state])}
+            title={group.copiedAt ? t("admin.errors.copiedAt", { at: formatDateTimeFa(group.copiedAt) }) : undefined}
+            data-copy-state={state}
+          >
+            {state === "again" ? t("admin.errors.states.again", { count: group.fresh }) : t(`admin.errors.states.${state}`)}
+          </span>
           <span className="text-ink-3 flex flex-wrap items-center gap-x-2 text-[12.5px] tabular-nums">
             <span className={cn(group.count > 1 && "text-ink-2 font-bold")}>{t("admin.errors.times", { count: group.count })}</span>
             {group.users > 1 ? (
@@ -106,7 +170,14 @@ function Entry({ group, now, open }: { group: ErrorGroup; now: Date; open: boole
             </time>
           </span>
         </div>
-        <CopyButton text={errorReport(group)} label={t("admin.errors.copy")} failedText={t("admin.errors.copyFailed")} variant="secondary" size="sm" />
+        <CopyErrors
+          text={errorReport(group)}
+          codes={[group.code]}
+          until={group.last.toISOString()}
+          label={t("admin.errors.copy")}
+          variant="secondary"
+          size="sm"
+        />
       </div>
 
       <p dir="ltr" className="text-ink line-clamp-3 font-mono text-[13.5px] leading-6 break-words">

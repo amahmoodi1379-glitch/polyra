@@ -4,26 +4,22 @@ import Link from "@/components/admin/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useOptimistic, useState, useTransition } from "react";
 import {
-  ArrowDownUp,
+  Activity,
   AudioLines,
   BookCheck,
   BookOpen,
-  FlaskConical,
+  DatabaseBackup,
   Flag,
-  ClipboardPaste,
-  ListChecks,
+  FlaskConical,
   History,
-  Inbox,
-  LayoutDashboard,
+  House,
   Library,
-  ListOrdered,
-  ReceiptText,
-  TicketPercent,
   LogOut,
   MessageSquareText,
-  Activity,
+  ReceiptText,
   Settings2,
   SlidersHorizontal,
+  TicketPercent,
   TrendingUp,
   TriangleAlert,
   Users,
@@ -36,42 +32,38 @@ import { cn } from "@/lib/utils";
 import { setAdminLanguage, signOut } from "./actions";
 
 type NavItem = { href: string; label: MessageKey; icon: LucideIcon; exact?: boolean };
-type NavGroup = { label: MessageKey; items: NavItem[] };
+/** A group without a label stands first, on its own («خانه»). */
+type NavGroup = { label?: MessageKey; items: NavItem[] };
 
+/**
+ * The panel's menu (owner, 3 Dec 2026): Claude Code writes the content, so the panel only edits and
+ * watches. «بازبینی» and «موارد منتظر تصمیم» are not in the menu; «خانه» links to them when something waits there.
+ */
 function navGroups(showTestCodes: boolean): NavGroup[] {
   return [
-    {
-      label: "admin.nav.today",
-      items: [
-        { href: "/admin", label: "admin.nav.workbench", icon: Inbox, exact: true },
-        { href: "/admin/dashboard", label: "admin.nav.dashboard", icon: LayoutDashboard },
-      ],
-    },
+    { items: [{ href: "/admin", label: "admin.nav.workbench", icon: House, exact: true }] },
     {
       label: "admin.nav.content",
       items: [
-        { href: "/admin/create", label: "admin.nav.create", icon: ClipboardPaste },
-        { href: "/admin/review", label: "admin.nav.review", icon: ListChecks },
         { href: "/admin/content", label: "admin.nav.library", icon: Library },
-        { href: "/admin/order", label: "admin.nav.order", icon: ListOrdered },
         { href: "/admin/audio", label: "admin.nav.audio", icon: AudioLines },
         { href: "/admin/publish", label: "admin.nav.publish", icon: BookCheck },
-        { href: "/admin/transfer", label: "admin.nav.transfer", icon: ArrowDownUp },
       ],
     },
     {
       label: "admin.nav.quality",
       items: [
-        { href: "/admin/health", label: "admin.nav.health", icon: Activity },
-        { href: "/admin/learning", label: "admin.nav.learning", icon: TrendingUp },
-        { href: "/admin/try", label: "admin.nav.rehearse", icon: FlaskConical },
         { href: "/admin/reports", label: "admin.nav.reports", icon: Flag },
+        { href: "/admin/errors", label: "admin.nav.errors", icon: TriangleAlert },
+        { href: "/admin/learning", label: "admin.nav.learning", icon: TrendingUp },
+        { href: "/admin/health", label: "admin.nav.health", icon: Activity },
+        { href: "/admin/try", label: "admin.nav.rehearse", icon: FlaskConical },
       ],
     },
-    { label: "admin.nav.people", items: [{ href: "/admin/users", label: "admin.nav.users", icon: Users }] },
     {
-      label: "admin.nav.money",
+      label: "admin.nav.people",
       items: [
+        { href: "/admin/users", label: "admin.nav.users", icon: Users },
         { href: "/admin/sales", label: "admin.nav.sales", icon: TicketPercent },
         { href: "/admin/orders", label: "admin.nav.orders", icon: ReceiptText },
       ],
@@ -82,13 +74,13 @@ function navGroups(showTestCodes: boolean): NavGroup[] {
         { href: "/admin/settings/engine", label: "admin.nav.engine", icon: SlidersHorizontal },
         { href: "/admin/settings/general", label: "admin.nav.general", icon: Settings2 },
         { href: "/admin/log", label: "admin.nav.log", icon: History },
+        { href: "/admin/transfer", label: "admin.nav.transfer", icon: DatabaseBackup },
       ],
     },
     {
       label: "admin.nav.help",
       items: [
         { href: "/admin/guide", label: "admin.nav.guide", icon: BookOpen },
-        { href: "/admin/errors", label: "admin.nav.errors", icon: TriangleAlert },
         ...(showTestCodes ? [{ href: "/admin/test-codes", label: "admin.nav.testCodes", icon: MessageSquareText } as NavItem] : []),
       ],
     },
@@ -156,8 +148,8 @@ export function AdminNav({ showTestCodes, onNavigate }: { showTestCodes: boolean
   return (
     <nav className="flex flex-col gap-5">
       {navGroups(showTestCodes).map((group) => (
-        <div key={group.label} className="flex flex-col gap-0.5">
-          <p className="text-ink-3 px-3 pb-1 text-[12.5px] font-bold">{t(group.label)}</p>
+        <div key={group.label ?? "home"} className="flex flex-col gap-0.5">
+          {group.label ? <p className="text-ink-3 px-3 pb-1 text-[12.5px] font-bold">{t(group.label)}</p> : null}
           {group.items.map((item) => {
             const active = item.exact ? current === item.href : current === item.href || current.startsWith(`${item.href}/`);
             const Icon = item.icon;

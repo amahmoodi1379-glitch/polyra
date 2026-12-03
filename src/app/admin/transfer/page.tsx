@@ -7,16 +7,15 @@ import { cn } from "@/lib/utils";
 import { requireAdmin } from "@/server/auth/session";
 import { pickLanguage, type LanguageCode } from "@/server/content/languages";
 import { librarySlugs, type LibrarySlug } from "@/server/content/library/slugs";
-import { exportCounts, wordCsvColumns } from "@/server/content/transfer/export";
+import { exportCounts } from "@/server/content/transfer/export";
 import { savedBackups } from "@/server/backup/jobs";
 import { FullBackup } from "./full-backup";
-import { WordImport } from "./word-import";
 
 export const metadata: Metadata = { title: t("admin.transfer.title") };
 
 const fileHref = (language: LanguageCode, type: LibrarySlug | "all", format: "csv" | "json") => `/admin/transfer/file?${new URLSearchParams({ lang: language, type, format })}`;
 
-/** «خروجی» (PRD §13.2): every list as CSV or JSON, and the word file import of PRD §14.7. */
+/** «پشتیبان و خروجی» (PRD §13.2): the full backup, and every list as CSV or JSON. Content is not added from here. */
 export default async function TransferPage({ searchParams }: PageProps<"/admin/transfer">) {
   const admin = await requireAdmin();
   const language = pickLanguage((await searchParams).lang, admin.admin_language);
@@ -101,31 +100,6 @@ export default async function TransferPage({ searchParams }: PageProps<"/admin/t
         </ul>
       </section>
 
-      <section aria-labelledby="import" className="flex flex-col gap-4">
-        <div className="flex flex-col gap-1">
-          <h2 id="import" className="text-ink text-[19px] font-extrabold">
-            {t("admin.transfer.import.title")}
-          </h2>
-          <p className="text-ink-2 max-w-[68ch] text-[14.5px] leading-7">{t("admin.transfer.import.lead", { language: languageName })}</p>
-        </div>
-        <ul className="text-ink-2 flex max-w-[72ch] flex-col gap-1.5 text-[14px] leading-7">
-          {t("admin.transfer.import.rules")
-            .split("\n")
-            .map((line) => (
-              <li key={line} className="grid grid-cols-[1.1rem_minmax(0,1fr)]">
-                <span className="bg-brand/70 mt-[0.7rem] size-1.5 rounded-full" aria-hidden />
-                <span>{line.replace(/^- /, "")}</span>
-              </li>
-            ))}
-        </ul>
-        <div className="flex flex-col gap-1.5">
-          <p className="text-ink-3 text-[12.5px] font-bold">{t("admin.transfer.import.columns")}</p>
-          <p dir="ltr" className="bg-tint/60 text-ink-2 overflow-x-auto rounded-[12px] px-3 py-2 font-mono text-[12.5px] whitespace-nowrap">
-            {wordCsvColumns.join(",")}
-          </p>
-        </div>
-        <WordImport language={language} languageName={languageName} />
-      </section>
     </>
   );
 }

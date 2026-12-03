@@ -254,8 +254,8 @@ describe("a new answer for items the admin changed by hand", () => {
     // The change log has each paste under «ساخت محتوا», and what the fix changed on the unit.
     const pastes = await listLog("batches", 1);
     expect(pastes.items.map((item) => [item.title?.text, item.lines[0].label, item.lines[0].note, item.href, item.revert])).toEqual([
-      [`فهرست واحدهای دستوری، دسته ${batch.id.toLocaleString("fa-IR")}`, "دور ۲", "۱ تازه، ۱ به‌روز", `/admin/batches/${batch.id}`, "no"],
-      [`فهرست واحدهای دستوری، دسته ${batch.id.toLocaleString("fa-IR")}`, "دور ۱", "۱ تازه، ۱ رد شد", `/admin/batches/${batch.id}`, "no"],
+      [`فهرست واحدهای دستوری، دسته ${batch.id.toLocaleString("fa-IR")}`, "دور ۲", "۱ تازه، ۱ به‌روز", null, "no"],
+      [`فهرست واحدهای دستوری، دسته ${batch.id.toLocaleString("fa-IR")}`, "دور ۱", "۱ تازه، ۱ رد شد", null, "no"],
     ]);
     const unitLog = await listLog("units", 1);
     expect(unitLog.items[0]).toMatchObject({ actionLabel: "ورود جواب چت‌بات", revert: "ready" });

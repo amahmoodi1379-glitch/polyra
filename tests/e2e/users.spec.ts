@@ -41,19 +41,13 @@ test("an admin adds a tester, makes them a teacher and finds both changes in the
   await expect(page.getByRole("switch", { name: "معلم (دسترسی به پنل)" })).toBeDisabled();
 });
 
-test("a word file is checked first, then imported", async ({ page }, testInfo) => {
+test("a word list downloads as CSV, and no word file is imported from the panel", async ({ page }, testInfo) => {
   test.skip(testInfo.project.name !== "desktop", "the words are shared");
-  await signIn(page, "/admin/transfer?lang=fr", "خروجی و ورود فایل");
-
-  const file = ["code,lemma,pos,gender,number,meaning_fa,level,concept_fa", "chaise,chaise,noun,f,sg,صندلی,A1,صندلی", "lune,lune,noun,x,sg,ماه,A1,ماه"].join("\n");
-  await page.getByRole("region", { name: "ورود فایل کلمه‌ها" }).locator('input[type="file"]').setInputFiles({ name: "mots.csv", mimeType: "text/csv", buffer: Buffer.from(file) });
-  await expect(page.getByText("اگر وارد کنی:")).toBeVisible();
-  await expect(page.getByText("۱ کلمه تازه")).toBeVisible();
-  await expect(page.getByText("۱ ردیف رد می‌شود")).toBeVisible();
-  await page.getByRole("button", { name: "وارد کن" }).click();
-  await expect(page.getByText("فایل وارد شد.")).toBeVisible();
+  await signIn(page, "/admin/transfer?lang=fr", "پشتیبان و خروجی");
+  // Content comes from Claude Code's packs only (owner, 3 Dec 2026).
+  await expect(page.getByRole("region", { name: "ورود فایل کلمه‌ها" })).toHaveCount(0);
 
   const response = await page.request.get("/admin/transfer/file?lang=fr&type=words&format=csv");
   expect(response.headers()["content-disposition"]).toMatch(/polyra-fr-words-\d{4}-\d{2}-\d{2}\.csv/);
-  expect(await response.text()).toContain("chaise,chaise,noun,f,sg");
+  expect(await response.text()).toContain("pomme,pomme,noun,f,");
 });
