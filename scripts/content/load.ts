@@ -17,12 +17,14 @@ async function main() {
   const args = process.argv.slice(2);
   const languages = args.filter((arg): arg is LanguageCode => arg === "fr" || arg === "de");
   const started = Date.now();
-  await loadPacks({
+  const reports = await loadPacks({
     languages: languages.length ? languages : undefined,
     skipUnchanged: args.includes("--skip-unchanged"),
     log: (line) => console.log(`[content] ${line}`),
   });
   console.log(`[content] done in ${Math.round((Date.now() - started) / 1000)} s`);
+  // A language that stopped is on «خطاها»; the other was loaded all the same.
+  if (reports.some((report) => report.failed)) process.exitCode = 1;
 }
 
 main()

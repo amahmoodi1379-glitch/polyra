@@ -117,7 +117,8 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `distractors.ts` (automatic wrong options), `sentences.ts`, `grammar.ts`, `timing.ts` (`--timing`: word sentences that use grammar before its unit), `tables.ts` (tables from `standardTable` in
   `conjugation-check.ts`), `texts.ts`, `dialogues.ts` and `phonics.ts` (lesson checks shared with the panel in `src/server/content/phonics-check.ts`);
   `--texts` lists how deep into the teaching order each text and dialogue reaches. `packs/load.ts` loads what is new through the importers at every start (ledger `content_pack_item`),
-  approves it and publishes it (`publishReady` with `only`). Fixture pack: `tests/fixtures/packs`.
+  approves it and publishes it (`publishReady` with `only`), a level in parts that are each kept in their own transaction (`STEPS`); a
+  language that stops never keeps the other from loading and its error goes to «خطاها». Fixture pack: `tests/fixtures/packs`.
 - «سلامت محتوا» (PRD §13.11): `src/server/content/health/usable.ts` is the pure usable-sentence count, `sentences.ts`
   loads it per level; its button opens P-S with `PlanOptions.wordIds`.
 - «راهنمای پنل»: `src/app/admin/guide` (texts in `admin.guide` of fa.json, written in the small markup of
@@ -188,7 +189,8 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   home notice bar in `home.tsx`. Panel: `src/app/admin/reports` (list, `[id]` page, `report-actions.tsx`).
 - Learner sessions (PRD §10, §15.4): `src/engine/session` builds and plays a plan (`build.ts`, `play.ts`, `advance.ts`);
   the browser and the server run the same functions. `src/server/learn`: `content.ts` (what a learner or tester may
-  see, cached 30s), `learner.ts` (the snapshot the engine needs), `session.ts` (start, resume, close, preview),
+  see: built once per process on `globalThis`, warmed at start by `src/instrumentation.ts`, rebuilt in the background when the
+  content tables change; `content-changes.ts` marks a teacher's edit), `learner.ts` (the snapshot the engine needs), `session.ts` (start, resume, close, preview),
   `answer.ts` (one answer: checked, graded again, written), `finish.ts` (end screen, with the one PRD §3.11 message picked by
   `src/engine/messages.ts`), `home.ts`, `enroll.ts`. Routes:
   `src/app/api/learn/*` (`tap` queues a touched word, PRD §5.9, via `tap.ts`). `lists.ts` feeds the reading pages.
@@ -201,7 +203,8 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `outbox.ts`, a localStorage queue that survives a lost connection; `exercise.tsx` draws every answer kind,
   `cards.tsx` the word card, lesson and tables, `feedback.tsx`, `end.tsx`, `keyboard.tsx` the in-app keyboard),
   and the reading pages `notebook`, `words`, `words/[id]`, `lessons`, `lessons/[id]`, `texts`, `texts/[id]`, `phonics`, `phonics/[id]`. Sounds, haptics and motion:
-  `src/components/learn/{sfx,motion,speak}.ts`; Latin words inside Persian text: `mixed.tsx`. Brand: `src/components/brand/`
+  `src/components/learn/{sfx,motion,speak}.ts` (`sound-unlock.tsx` opens the browser's sound at the first touch; the player in
+  `src/components/admin/audio/player.ts` falls back to the phone's own voice); Latin words inside Persian text: `mixed.tsx`. Brand: `src/components/brand/`
   (`wordmark.tsx` the round logo as an SVG path, `octo.tsx` with `OctoArt` for the owner's drawings in `public/brand` and
   `OctoMini`/`OctoFace` with moods, `octo.css`); learner icons are round duotone in `src/components/learn/icons.tsx`.
 - `src/i18n/fa.json`: every Persian interface string; `t("key", vars)` from `@/i18n`.
