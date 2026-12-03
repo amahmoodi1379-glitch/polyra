@@ -90,17 +90,17 @@ describe("the machine voice's to-do list (DECISIONS.md, 18 Nov 2026)", () => {
     expect(keys([text(6, [])])).toEqual([]);
   });
 
-  it("does places nothing plays for first, then by level, kind and lesson order", () => {
+  it("does places nothing plays for first, then by level and along the learner's path (DECISIONS.md 3 Dec 2026)", () => {
     const slots = [
-      sentence(1, "Une phrase A1."),
-      word(2, "un mot B1", { level: "B1" }),
-      word(3, "un mot A1 enregistré", { humanPlays: true }),
+      sentence(1, "Une phrase A1.", { order: 4 }),
+      word(2, "un mot B1", { level: "B1", order: 1 }),
+      word(3, "un mot A1 enregistré", { humanPlays: true, order: 1 }),
       word(4, "un mot A1 plus tard", { order: 40 }),
       word(5, "un mot A1 plus tôt", { order: 4 }),
-      { ...word(6, "rue", { level: null }), slot: { kind: "phonics" as const, id: 6, part: "pair-a" as const, index: 0 } },
+      { ...word(6, "rue", { level: null, order: 25 }), slot: { kind: "phonics" as const, id: 6, part: "pair-a" as const, index: 0 } },
     ];
-    // The alphabet lessons count as A1, after its words and before its sentences.
-    expect(keys(slots)).toEqual(["word:5", "word:4", "phonics:6:pair-a:0", "sentence:1", "word:2", "word:3"]);
+    // The sentence comes right after the last of its words, the alphabet lessons count as A1 and sit between words.
+    expect(keys(slots)).toEqual(["word:5", "sentence:1", "phonics:6:pair-a:0", "word:4", "word:2", "word:3"]);
   });
 
   it("never plans anything for the human file", () => {

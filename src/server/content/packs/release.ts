@@ -1,5 +1,4 @@
 import { db } from "@/server/db";
-import { forgetContent } from "@/server/learn/content";
 import { logChange } from "../library/log";
 import { levelChecklist } from "../publish/levels";
 import type { Release } from "./release-file";
@@ -32,7 +31,13 @@ export async function applyRelease(language: string, release: Release, levels: s
     }
     await db.$transaction(async (tx) => {
       await tx.levelRelease.create({ data: { language, level, released_by: adminId } });
-      await logChange(tx, adminId, { action: "release", entity: "level_release", entityId: `${language}:${level}`, before: { released: false }, after: { released: true } });
+      await logChange(tx, adminId, {
+        action: "release",
+        entity: "level_release",
+        entityId: `${language}:${level}`,
+        before: { released: false },
+        after: { released: true },
+      });
     });
     released.add(level);
     result.opened.push(level);
@@ -43,7 +48,13 @@ export async function applyRelease(language: string, release: Release, levels: s
     if (!released.has(level) || wanted.has(level)) continue;
     await db.$transaction(async (tx) => {
       await tx.levelRelease.deleteMany({ where: { language, level } });
-      await logChange(tx, adminId, { action: "release", entity: "level_release", entityId: `${language}:${level}`, before: { released: true }, after: { released: false } });
+      await logChange(tx, adminId, {
+        action: "release",
+        entity: "level_release",
+        entityId: `${language}:${level}`,
+        before: { released: true },
+        after: { released: false },
+      });
     });
     released.delete(level);
     result.closed.push(level);
@@ -59,6 +70,6 @@ export async function applyRelease(language: string, release: Release, levels: s
     });
     result.live = { from: now, to: live };
   }
-  if (result.opened.length + result.closed.length > 0 || result.live) forgetContent();
+  // Each change went through `logChange`, which tells the learner content kept in memory to read itself again.
   return result;
 }

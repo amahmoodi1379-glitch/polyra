@@ -24,7 +24,7 @@ fi
 (
   if [ "${CONTENT_PACKS:-on}" != "off" ]; then
     NODE_OPTIONS="--max-old-space-size=448" nice -n 10 node node_modules/tsx/dist/cli.mjs scripts/content/load.ts --skip-unchanged \
-      || echo "The content packs were not loaded."
+      || echo "Some content packs were not loaded (see «خطاها»); the next start goes on from where they stopped."
   fi
   if [ "${AUDIO_GENERATOR:-on}" != "off" ]; then
     low="nice -n 19"
@@ -37,5 +37,8 @@ fi
     done
   fi
 ) &
-# exec: Next.js becomes the main process and shuts down cleanly when the host stops it.
+# exec: Next.js becomes the main process and shuts down cleanly when the host stops it. Its heap is held at 768 MB
+# (APP_HEAP_MB changes it) so the app, the content loader and the voice generator fit the service's memory together;
+# with the learner content kept once per process the app needs about 300 MB (DECISIONS.md 3 Dec 2026).
+export NODE_OPTIONS="${NODE_OPTIONS:-} --max-old-space-size=${APP_HEAP_MB:-768}"
 exec node node_modules/next/dist/bin/next start --port "${PORT:-3000}"

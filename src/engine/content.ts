@@ -266,14 +266,18 @@ export function indexContent(input: Omit<Content, Indexes | "dialogues" | "error
   for (const word of base.words.values()) {
     wordByCode.set(word.code, word);
     const key = word.lemma.toLowerCase();
-    lemmaIndex.set(key, [...(lemmaIndex.get(key) ?? []), word.id]);
+    const ids = lemmaIndex.get(key);
+    if (ids) ids.push(word.id);
+    else lemmaIndex.set(key, [word.id]);
   }
   const wordTargets = new Map<number, TargetC[]>();
   const unitTargets = new Map<number, TargetC[]>();
   for (const target of base.targets.values()) {
     if (!base.sentences.has(target.sentenceId)) continue;
     const map = target.type === "word" ? wordTargets : unitTargets;
-    map.set(target.targetId, [...(map.get(target.targetId) ?? []), target]);
+    const list = map.get(target.targetId);
+    if (list) list.push(target);
+    else map.set(target.targetId, [target]);
   }
   for (const list of [...wordTargets.values(), ...unitTargets.values()]) list.sort((a, b) => a.id - b.id);
   const wordSentences = new Map<number, number[]>();
@@ -283,7 +287,10 @@ export function indexContent(input: Omit<Content, Indexes | "dialogues" | "error
     for (const token of sentence.tokens) {
       if (token.kind !== "word" || token.wordId === null || seen.has(token.wordId)) continue;
       seen.add(token.wordId);
-      wordSentences.set(token.wordId, [...(wordSentences.get(token.wordId) ?? []), sentence.id]);
+      // Appended in place: a common word has thousands of sentences, and copying the list each time was quadratic.
+      const list = wordSentences.get(token.wordId);
+      if (list) list.push(sentence.id);
+      else wordSentences.set(token.wordId, [sentence.id]);
     }
   }
   const units = [...base.units].sort((a, b) => a.orderNo - b.orderNo || a.id - b.id);

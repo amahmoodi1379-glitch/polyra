@@ -5,7 +5,7 @@ import { changeStatus } from "@/server/content/library/status";
 import { targetColumns } from "@/server/content/library/edit/sentences";
 import { logEdit } from "@/server/content/library/edit/shared";
 import { db } from "@/server/db";
-import { forgetContent } from "@/server/learn/content";
+import { contentChanged } from "@/server/learn/content-changes";
 import { reportSlug } from "./slugs";
 
 /**
@@ -118,7 +118,7 @@ export async function acceptAnswer(adminId: number, id: number, now = new Date()
     await tx.contentReport.update({ where: { id }, data: { status: "fixed", resolved_by: adminId } });
     return { ok: true, right: await rightAfterAllFor(tx, report, log, now) };
   });
-  if (reply.ok) forgetContent();
+  if (reply.ok) contentChanged();
   return reply;
 }
 
@@ -158,6 +158,6 @@ export async function suspendReported(adminId: number, id: number): Promise<Repo
   const result = await changeStatus(target.slug, log.language, [target.id], "suspend", adminId);
   if (result.refused.length > 0) return { ok: false, reason: "cannot" };
   if (result.changed + result.unchanged === 0) return { ok: false, reason: "gone" };
-  forgetContent();
+  contentChanged();
   return { ok: true, right: false };
 }

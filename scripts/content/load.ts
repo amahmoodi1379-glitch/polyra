@@ -49,6 +49,8 @@ async function main() {
       await logError("job content-release", error);
     }
   }
+  // A language that stopped is on «خطاها» too; the other was loaded all the same.
+  if (reports.some((report) => report.failed)) process.exitCode = 1;
 }
 
 main()

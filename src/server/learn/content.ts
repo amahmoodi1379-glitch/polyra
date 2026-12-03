@@ -18,22 +18,69 @@ import {
   type WordC,
 } from "@/engine/content";
 import type { Lang } from "@/engine/text";
-import type { ContentStatus } from "@/generated/prisma/client";
+import { Prisma, type ContentStatus } from "@/generated/prisma/client";
 import { spokenWord } from "@/lib/spoken";
+import { languageCodes } from "@/server/content/languages";
 import { db } from "@/server/db";
 import { appSetting } from "@/server/settings/read";
+import { lastLocalChange } from "./content-changes";
 
 /**
  * The content a learner may see, in the engine's shape (PRD §4.1, §13.5): published and not
  * suspended, texts only of released levels; a tester or an admin also sees approved content, in every level (PRD §13.5,
- * «حساب آزمایش‌کننده»). Kept in memory for a short while, since every session build needs it.
+ * «حساب آزمایش‌کننده»).
+ *
+ * Reading a whole language takes seconds and hundreds of megabytes on a small server (A1 to B1 French is about 28,000
+ * sentences with 230,000 mapped words), so it is kept in memory and shared by every request (DECISIONS.md 3 Dec 2026).
+ * A request never waits for it again once it is there: every `CHECK_MS` one request asks the database, with one small
+ * query, whether any content table was written, and if so the content is read again in the background and swapped in.
+ * A change made in the panel of this server is picked up within seconds; a change from the content loader or the
+ * machine voice, which write thousands of rows over hours, at most every `RELOAD_MIN_MS`.
  */
 
 /** `review` is «بازبینی» in the panel: drafts too, every level, never cached (src/server/content/review/preview.ts). */
 export type Audience = "public" | "tester" | "review";
 
-const CACHE_MS = 30_000;
-const cache = new Map<string, { at: number; content: Promise<Content> }>();
+/** How often a request may look for a change (one query on the database's own write counters). */
+const CHECK_MS = 15_000;
+/** A change from outside the panel (the content loader, the machine voice) is read in at most this often. */
+const RELOAD_MIN_MS = 3 * 60_000;
+/** A panel change is read in once its transaction has had this long to commit. */
+const LOCAL_SETTLE_MS = 1_500;
+/** Without the write counters (a database that hides them), the content is read again this often. */
+const FALLBACK_MS = 5 * 60_000;
+
+type Entry = {
+  /** The first read; later reads are swapped into `ready` when done. */
+  first: Promise<Content>;
+  ready: Content | null;
+  /** The write counters when the content in `ready` started to be read; null when they could not be read. */
+  stamp: string | null;
+  startedAt: number;
+  checkedAt: number;
+  busy: boolean;
+};
+/**
+ * Kept on `globalThis`: Next.js gives the pages, the API routes and the start-up hook their own copy of this module, and
+ * each copy would otherwise read and keep the whole content again (three copies were measured on 3 Dec 2026).
+ */
+const shared = globalThis as unknown as {
+  polyraContent?: {
+    cache: Map<string, Entry>;
+    queue: Promise<unknown>;
+    tokens: Map<number, { hash: string; tokens: TokenC[] }>;
+    words: Map<string, Promise<ReadonlySet<string>>>;
+  };
+};
+const state = (shared.polyraContent ??= { cache: new Map(), queue: Promise.resolve(), tokens: new Map(), words: new Map() });
+const cache = state.cache;
+
+/** One read at a time, so two copies of a language are never being built at once on a small server. */
+function oneAtATime<T>(run: () => Promise<T>): Promise<T> {
+  const next = state.queue.then(run, run);
+  state.queue = next.catch(() => undefined);
+  return next;
+}
 
 /**
  * `modules`: the separate modules (PRD §12.2) the learner's plan opens. Content of a separate module
@@ -41,23 +88,114 @@ const cache = new Map<string, { at: number; content: Promise<Content> }>();
  */
 export function learnerContent(language: string, audience: Audience, modules: readonly string[] = []): Promise<Content> {
   const key = `${language}:${audience}:${[...modules].sort().join(",")}`;
-  const hit = cache.get(key);
-  if (hit && Date.now() - hit.at < CACHE_MS) return hit.content;
-  const content = loadContent(language, audience, modules);
-  cache.set(key, { at: Date.now(), content });
-  content.catch(() => cache.delete(key));
-  return content;
+  const entry = cache.get(key);
+  if (entry?.ready) {
+    refresh(key, entry, language, audience, modules);
+    return Promise.resolve(entry.ready);
+  }
+  if (entry) return entry.first;
+  const startedAt = Date.now();
+  const created: Entry = { first: Promise.resolve(null as unknown as Content), ready: null, stamp: null, startedAt, checkedAt: startedAt, busy: false };
+  created.first = oneAtATime(async () => {
+    const stamp = await writeStamp();
+    const content = await loadContent(language, audience, modules);
+    if (cache.get(key) === created) Object.assign(created, { ready: content, stamp });
+    return content;
+  });
+  created.first.catch(() => {
+    if (cache.get(key) === created) cache.delete(key);
+  });
+  cache.set(key, created);
+  return created.first;
 }
 
-/** Forgets the cached content, after the tester's demo content is loaded or removed. */
+/** Looks for a change now and then, and reads the content again in the background when there is one. */
+function refresh(key: string, entry: Entry, language: string, audience: Audience, modules: readonly string[]) {
+  const now = Date.now();
+  if (entry.busy) return;
+  const local = lastLocalChange();
+  const localDue = local > entry.startedAt && now - local >= LOCAL_SETTLE_MS;
+  if (!localDue && now - entry.checkedAt < CHECK_MS) return;
+  entry.checkedAt = now;
+  entry.busy = true;
+  void (async () => {
+    try {
+      const stamp = await writeStamp();
+      const due = localDue || (stamp === null ? now - entry.startedAt >= FALLBACK_MS : stamp !== entry.stamp && now - entry.startedAt >= RELOAD_MIN_MS);
+      if (!due) return;
+      const startedAt = Date.now();
+      const content = await oneAtATime(() => loadContent(language, audience, modules));
+      if (cache.get(key) === entry) Object.assign(entry, { ready: content, stamp, startedAt });
+    } catch {
+      // The content in hand stays; the next look tries again.
+    } finally {
+      entry.busy = false;
+    }
+  })();
+}
+
+/** Forgets the cached content (tests, and the demo loaded or removed): the next request reads it afresh. */
 export function forgetContent() {
   cache.clear();
+  tokenMemo.clear();
 }
+
+/**
+ * Reads the content of each language once, soon after the server starts, so the first learner does not wait
+ * for it (src/instrumentation.ts). Errors are left to the first request.
+ */
+export async function warmContent() {
+  for (const language of languageCodes) {
+    for (const audience of ["tester", "public"] as const) {
+      try {
+        await learnerContent(language, audience);
+      } catch {
+        return;
+      }
+    }
+  }
+}
+
+/** Tables whose rows make up the learner's content; a write to any of them changes the stamp. */
+const CONTENT_TABLES = [
+  "word",
+  "sentence",
+  "sentence_word",
+  "sentence_target",
+  "grammar_unit",
+  "transform_item",
+  "translate_item",
+  "conjugation_table",
+  "text",
+  "question",
+  "dialogue",
+  "phonics_lesson",
+  "errorfix_item",
+  "audio_asset",
+  "level_release",
+  "module",
+  "app_setting",
+];
+
+/** The database's own count of rows written to the content tables since it started (any process, any write); null when unreadable. */
+async function writeStamp(): Promise<string | null> {
+  try {
+    const rows = await db.$queryRaw<{ n: string | null }[]>`
+      SELECT sum(n_tup_ins + n_tup_upd + n_tup_del)::text AS n FROM pg_stat_user_tables
+      WHERE schemaname = current_schema() AND relname = ANY(${CONTENT_TABLES}::text[])`;
+    return rows[0]?.n ?? null;
+  } catch {
+    return null;
+  }
+}
+
+/** Lets requests waiting on this process go first between the steps of a long read. */
+const breathe = () => new Promise<void>((resolve) => setImmediate(resolve));
 
 const MEANING_SPLIT = /[،,]/;
 
 /** The language's open word list (`frequency_item`, loaded by the seed), lower case; read once per language. */
-const wordLists = new Map<string, Promise<ReadonlySet<string>>>();
+const wordLists = state.words;
 function languageWords(language: string): Promise<ReadonlySet<string>> {
   let found = wordLists.get(language);
   if (!found) {
@@ -77,6 +215,53 @@ export async function moduleFilter(language: string, audience: Audience, modules
   return hidden.length > 0 ? { OR: [{ module_code: null }, { module_code: { notIn: hidden } }] } : {};
 }
 
+/**
+ * The mapped words of each sentence, kept between reads: a sentence whose stored words are unchanged (same hash of
+ * its `sentence_word` rows) keeps its token list, so a read after a small change fetches only what changed, and the
+ * learner's and the tester's content share one copy.
+ */
+const tokenMemo = state.tokens;
+
+type TokenTuple = [TokenC["kind"], number | null, string, unknown, string | null];
+const tokenList = (json: string): TokenC[] =>
+  (JSON.parse(json) as TokenTuple[]).map(([kind, wordId, surface, spans, meaningCtx]) => ({
+    kind,
+    wordId,
+    surface,
+    spans: (Array.isArray(spans) ? spans : []) as [number, number][],
+    meaningCtx,
+  }));
+
+/** The token lists of these sentences, from the memo when their rows are unchanged. */
+async function sentenceTokens(ids: number[]): Promise<Map<number, TokenC[]>> {
+  const out = new Map<number, TokenC[]>();
+  if (ids.length === 0) return out;
+  const agg = Prisma.sql`json_agg(json_build_array(w.kind, w.word_id, w.surface, w.spans, w.meaning_fa_ctx) ORDER BY w.position)::text`;
+  let fetch = ids;
+  if (ids.some((id) => tokenMemo.has(id))) {
+    const hashes = await db.$queryRaw<{ id: number; hash: string }[]>`
+      SELECT w.sentence_id AS id, md5(${agg}) AS hash FROM sentence_word w WHERE w.sentence_id = ANY(${ids}::int[]) GROUP BY w.sentence_id`;
+    fetch = [];
+    for (const row of hashes) {
+      const kept = tokenMemo.get(row.id);
+      if (kept && kept.hash === row.hash) out.set(row.id, kept.tokens);
+      else fetch.push(row.id);
+    }
+  }
+  if (fetch.length > 0) {
+    const rows = await db.$queryRaw<{ id: number; hash: string; json: string }[]>`
+      SELECT id, md5(json) AS hash, json FROM (
+        SELECT w.sentence_id AS id, ${agg} AS json FROM sentence_word w WHERE w.sentence_id = ANY(${fetch}::int[]) GROUP BY w.sentence_id
+      ) t`;
+    for (const row of rows) {
+      const tokens = tokenList(row.json);
+      tokenMemo.set(row.id, { hash: row.hash, tokens });
+      out.set(row.id, tokens);
+    }
+  }
+  return out;
+}
+
 export async function loadContent(language: string, audience: Audience, modules: readonly string[] = []): Promise<Content> {
   const statuses: ContentStatus[] = audience === "review" ? ["draft", "needs_review", "approved", "published"] : audience === "tester" ? ["approved", "published"] : ["published"];
   const ofModules = await moduleFilter(language, audience, modules);
@@ -84,29 +269,67 @@ export async function loadContent(language: string, audience: Audience, modules:
   const levels = await appSetting<string[]>(`levels.${language}`);
   const released = audience !== "public" ? levels : (await db.levelRelease.findMany({ where: { language }, select: { level: true } })).map((row) => row.level);
 
+  // Only the columns the engine uses: the full rows of a language are several times larger.
   const [wordRows, sentenceRows, targetRows, unitRows, transformRows, translateRows, conjRows, texts, dialogues, phonicsRows] = await Promise.all([
-    db.word.findMany({ where: { ...visible, meaning_fa: { not: null } } }),
-    db.sentence.findMany({ where: visible, include: { words: { orderBy: { position: "asc" } } } }),
-    db.sentenceTarget.findMany({ where: visible }),
+    db.word.findMany({
+      where: { ...visible, meaning_fa: { not: null } },
+      select: {
+        id: true,
+        code: true,
+        language: true,
+        lemma: true,
+        pos: true,
+        gender: true,
+        number: true,
+        plural: true,
+        register: true,
+        concept_id: true,
+        meaning_fa: true,
+        level: true,
+        intro_order: true,
+        no_card: true,
+        mastery: true,
+        sense_of: true,
+        parts: true,
+        homophones: true,
+        image: true,
+        note_fa: true,
+        family: true,
+        collocations: true,
+        audio_id: true,
+        human_audio_id: true,
+      },
+    }),
+    db.sentence.findMany({ where: visible, select: { id: true, text: true, translation_fa: true, level: true, tts_text: true, audio_id: true, human_audio_id: true } }),
+    db.sentenceTarget.findMany({
+      where: visible,
+      select: { id: true, sentence_id: true, target_type: true, target_id: true, marked_text: true, blanks: true, accepted: true, distractors: true, hint: true, accepted_full: true },
+    }),
     db.grammarUnit.findMany({ where: visible }),
-    db.transformItem.findMany({ where: visible }),
-    db.translateItem.findMany({ where: visible }),
-    db.conjugationTable.findMany({ where: visible }),
+    db.transformItem.findMany({ where: visible, select: { id: true, grammar_unit_id: true, instruction_fa: true, source_sentence: true, accepted_outputs: true } }),
+    db.translateItem.findMany({ where: visible, select: { id: true, grammar_unit_id: true, prompt_fa: true, accepted_outputs: true } }),
+    db.conjugationTable.findMany({ where: visible, select: { id: true, word_id: true, tense: true, unit_code: true, forms: true, accepted_variants: true, review_card: true } }),
     db.text.findMany({ where: { language, ...ofModules }, include: { questions: { where: { status: { in: statuses }, suspended: false }, orderBy: { order_no: "asc" } } } }),
     db.dialogue.findMany({ where: { language, ...ofModules }, select: { id: true, code: true, level: true, title_fa: true, situation_fa: true, turns: true, status: true, suspended: true } }),
     db.phonicsLesson.findMany({ where: visible }),
   ]);
   const errorfixRows = await db.errorfixItem.findMany({ where: visible });
+  const tokensOf = await sentenceTokens(sentenceRows.map((row) => row.id));
 
   const phonicsFiles = phonicsRows.flatMap((row) => [...entries(row.example_words), ...entries(row.liaison_sentences), ...entries(row.minimal_pairs).flatMap((pair) => [side(pair, "a"), side(pair, "b")])]);
-  const assetIds = [...wordRows, ...sentenceRows, ...texts, ...phonicsFiles].flatMap((row) => [row.audio_id, row.human_audio_id]).filter((id): id is number => id !== null);
-  const assetRows = await db.audioAsset.findMany({ where: { id: { in: assetIds }, stale: false }, select: { id: true, url: true, duration_ms: true } });
+  const assetIds = [...new Set([...wordRows, ...sentenceRows, ...texts, ...phonicsFiles].flatMap((row) => [row.audio_id, row.human_audio_id]).filter((id): id is number => id !== null))];
+  const assetRows =
+    assetIds.length === 0
+      ? []
+      : await db.$queryRaw<{ id: number; url: string; duration_ms: number | null }[]>`
+          SELECT id, url, duration_ms FROM audio_asset WHERE NOT stale AND id = ANY(${assetIds}::int[])`;
   const assets = new Map(assetRows.map((row) => [row.id, row.url]));
   const durations = new Map(assetRows.map((row) => [row.id, row.duration_ms]));
   /** The file learners hear: the teacher's recording first, never a stale one (PRD §13.8). */
   const fileOf = (row: { audio_id: number | null; human_audio_id: number | null }) =>
     (row.human_audio_id !== null && assets.get(row.human_audio_id)) || (row.audio_id !== null && assets.get(row.audio_id)) || null;
   const lang = language as Lang;
+  await breathe();
 
   const words = new Map<number, WordC>();
   for (const row of wordRows) {
@@ -157,15 +380,9 @@ export async function loadContent(language: string, audience: Audience, modules:
   }
   const sentences = new Map<number, SentenceC>();
   for (const row of sentenceRows) {
+    const tokens = tokensOf.get(row.id) ?? [];
     // A sentence with a word the learner cannot see yet is left out (its candidates are unresolved).
-    if (row.words.some((token) => token.kind === "word" && (token.word_id === null || !words.has(token.word_id)))) continue;
-    const tokens: TokenC[] = row.words.map((token) => ({
-      kind: token.kind,
-      wordId: token.word_id,
-      surface: token.surface,
-      spans: (Array.isArray(token.spans) ? token.spans : []) as [number, number][],
-      meaningCtx: token.meaning_fa_ctx,
-    }));
+    if (tokens.some((token) => token.kind === "word" && (token.wordId === null || !words.has(token.wordId)))) continue;
     sentences.set(row.id, {
       id: row.id,
       text: row.text,
@@ -178,6 +395,7 @@ export async function loadContent(language: string, audience: Audience, modules:
       ...(wrongChoice.has(row.id) ? { wrongChoice: true } : {}),
     });
   }
+  await breathe();
 
   const units: UnitC[] = unitRows.map((row) => ({
     id: row.id,

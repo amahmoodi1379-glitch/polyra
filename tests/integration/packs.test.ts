@@ -1,10 +1,11 @@
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterAll, beforeEach, describe, expect, it } from "vitest";
+import { afterAll, afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { sentences } from "@/server/content/kinds/sentences";
 import { removeItems } from "@/server/content/library/remove";
 import { buildPack } from "@/server/content/packs/build";
-import { loadPack, PACK_VERSION, packFingerprint } from "@/server/content/packs/load";
+import { loadPack, loadPacks, PACK_VERSION, packFingerprint } from "@/server/content/packs/load";
 import { applyRelease, readRelease } from "@/server/content/packs/release";
 import { resetDb, testDb } from "./db";
 
@@ -20,6 +21,7 @@ beforeEach(async () => {
     await testDb.engineSetting.upsert({ where: { key }, create: { key, value, default_value: value, description_fa: key }, update: { value } });
   }
 });
+afterEach(() => vi.restoreAllMocks());
 afterAll(() => testDb.$disconnect());
 
 const pack = () => buildPack("fr", { contentRoot: "tests/fixtures/packs" });
@@ -149,14 +151,48 @@ describe("content packs", () => {
   });
 });
 
-describe("the pack fingerprint (DECISIONS.md 2 Dec 2026)", () => {
-  it("is the same while the app build, the files and the settings stay; anything else changes it", () => {
+describe("a load that stops (DECISIONS.md 3 Dec 2026)", () => {
+  it("keeps the parts it finished, the next language still loads, the error is on «خطاها», and the next start goes on", async () => {
+    vi.spyOn(sentences, "importRecords").mockRejectedValueOnce(new Error("the disk is full"));
+    const reports = await loadPacks({ languages: ["fr", "de"], contentRoot: "tests/fixtures/packs" });
+    expect(reports.map((report) => [report.language, report.failed ?? null])).toEqual([
+      ["fr", expect.stringMatching(/the disk is full/)],
+      ["de", null],
+    ]);
+    expect(await testDb.errorLog.count({ where: { where: "job content-load fr" } })).toBe(1);
+    // Words, units and their lessons were kept; the words wait for their sentences to be published.
+    expect(await testDb.word.count({ where: { language: "fr" } })).toBe(40);
+    expect((await testDb.word.findFirstOrThrow({ where: { code: "voiture" } })).status).toBe("approved");
+    expect((await testDb.grammarUnit.findFirstOrThrow({ where: { unit_code: "fr-a1-etre" } })).status).toBe("published");
+    expect(await testDb.sentence.count({ where: { text: "La maison est petite." } })).toBe(0);
+
+    const next = await loadPack(pack());
+    expect(next.levels[0].added).toMatchObject({ sentences: 14, dialogues: 1 });
+    expect(next.levels[0].added).not.toHaveProperty("words");
+    expect(next.levels[0].rejected).toEqual([]);
+    expect((await testDb.word.findFirstOrThrow({ where: { code: "voiture" } })).status).toBe("published");
+  });
+
+  it("approves a unit only with its lesson, which a later part writes onto it", async () => {
+    const report = await loadPack(pack());
+    expect(report.levels[0].rejected).toEqual([]);
+    const units = await testDb.grammarUnit.findMany({ where: { language: "fr" }, select: { status: true, lesson_fa: true } });
+    expect(units.every((unit) => unit.lesson_fa && unit.status === "published")).toBe(true);
+  });
+});
+
+describe("the pack fingerprint (DECISIONS.md 2 and 3 Dec 2026)", () => {
+  it("is the same while the pack's code, files and settings stay; a new build of the screens keeps it", () => {
     const root = mkdtempSync(join(tmpdir(), "polyra-pack-"));
     try {
       const levels = ["A1", "A2"];
       const tenses = { A1: ["present"] };
       mkdirSync(join(root, "content", "fr", "words"), { recursive: true });
       writeFileSync(join(root, "content", "fr", "words", "A1.txt"), "voiture\n");
+      mkdirSync(join(root, "src", "server", "content"), { recursive: true });
+      writeFileSync(join(root, "src", "server", "content", "words.ts"), "export const rule = 1;\n");
+      mkdirSync(join(root, "src", "app"), { recursive: true });
+      writeFileSync(join(root, "src", "app", "page.tsx"), "export default 1;\n");
       // Outside a built app (a developer's machine) there is none, so the pack is always built.
       expect(packFingerprint("fr", levels, tenses, root)).toBeNull();
 
@@ -168,7 +204,12 @@ describe("the pack fingerprint (DECISIONS.md 2 Dec 2026)", () => {
 
       expect(packFingerprint("fr", ["A1"], tenses, root)).not.toBe(first);
       expect(packFingerprint("fr", levels, { A1: ["present", "passe"] }, root)).not.toBe(first);
+      // A new build whose changes are only screens.
       writeFileSync(join(root, ".next", "BUILD_ID"), "build-2\n");
+      writeFileSync(join(root, "src", "app", "page.tsx"), "export default 2;\n");
+      expect(packFingerprint("fr", levels, tenses, root)).toBe(first);
+      // The code that builds packs changed.
+      writeFileSync(join(root, "src", "server", "content", "words.ts"), "export const rule = 2;\n");
       const rebuilt = packFingerprint("fr", levels, tenses, root);
       expect(rebuilt).not.toBe(first);
       writeFileSync(join(root, "content", "fr", "words", "A2.txt"), "maison\n");
