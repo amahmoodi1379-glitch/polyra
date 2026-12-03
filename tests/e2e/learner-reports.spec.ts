@@ -74,7 +74,8 @@ test("a learner reports an exercise, and a teacher sees it and copies it for Cla
   const row = panel.locator("[data-report-row]").filter({ hasText: note });
   await expect(row).toContainText("جوابی که اپ درست می‌داند غلط است");
   await expect(row).toContainText("«نمی‌دانم» زد");
-  await expect(row.locator("[data-copy-state]")).toHaveText("تازه");
+  // Not sent yet: «تازه», or «دوباره گزارش شد» when the other browser size's learner reported the same exercise and it was copied.
+  await expect(row.locator("[data-copy-state]")).toHaveText(/^(تازه|دوباره گزارش شد)$/);
   await row.locator("a").click();
   await expect(panel).toHaveURL(/\/admin\/reports\/\d+$/);
   await expect(panel.getByText(note)).toBeVisible();

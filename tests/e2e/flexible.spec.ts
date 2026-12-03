@@ -15,12 +15,14 @@ test("old content addresses open «خانه», and the full backup downloads wit
   await page.getByLabel("شماره موبایل").fill(E2E_ADMINS.backup);
   await page.getByRole("button", { name: "دریافت کد" }).click();
   await page.locator("[data-test-code]").click();
-  await expect(page).toHaveURL(/\/admin$/);
+  // A redirect keeps the query: /admin?lang=fr&type=words.
+  const home = /\/admin(\?.*)?$/;
+  await expect(page).toHaveURL(home);
   await expect(page.getByRole("heading", { name: "خانه", level: 1 })).toBeVisible();
 
   for (const gone of ["/admin/audio", "/admin/publish?lang=fr", "/admin/review", "/admin/resolve", "/admin/content/words/1"]) {
     await page.goto(gone);
-    await expect(page, gone).toHaveURL(/\/admin$/);
+    await expect(page, gone).toHaveURL(home);
   }
   const menu = page.getByRole("navigation").first();
   await expect(menu.getByRole("link", { name: "خطاها" })).toBeVisible();
@@ -37,5 +39,7 @@ test("old content addresses open «خانه», and the full backup downloads wit
   expect(lines.some((line) => line.startsWith("T\tword\t") && line.includes('"lemma": "fourchette"'))).toBe(true);
   expect(lines.filter(Boolean).at(-1)).toMatch(/^E\t/);
   // The content lists are no longer exported from the panel: they are files in the code.
-  expect((await page.request.get("/admin/transfer/file?lang=fr&type=words&format=csv")).url()).toMatch(/\/admin$/);
+  const old = await page.request.get("/admin/transfer/file?lang=fr&type=words&format=csv");
+  expect(old.headers()["content-type"]).not.toContain("csv");
+  expect(old.headers()["content-disposition"]).toBeUndefined();
 });
