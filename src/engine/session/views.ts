@@ -1,4 +1,6 @@
 import { glossesOf, knownShare, sentenceViewOf, wordView, type BuildEnv } from "../build";
+import { entryOf, glossaryOf, type Glossary } from "../gloss";
+import { fold } from "../tokens";
 import { PRONOUNS, type ConjC, type Content, type TextC, type Track, type UnitC, type WordC } from "../content";
 import { levelIndex } from "../content";
 import { strongestPartner } from "../answer";
@@ -52,7 +54,10 @@ export function tableView(content: Content, table: ConjC): TableView {
   const verb = content.words.get(table.wordId);
   const rows = PRONOUNS[content.language].filter((item) => table.forms[item.key]).map((item) => ({ pronoun: item.label, form: table.forms[item.key] }));
   const text = rows.map((row) => `${row.pronoun.split("/")[0]} ${row.form}`).join(", ");
-  return { id: table.id, verb: verb?.lemma ?? "", tense: table.tense, rows, speak: { text, lang: content.language, url: null } };
+  // Each form is the table's verb, whatever else it could be read as (est: être, not «east»), and so is its lemma.
+  const forms: Glossary = verb ? Object.fromEntries([verb.lemma, ...rows.map((row) => row.form)].map((form) => [fold(form), entryOf(verb, form, content.language)])) : {};
+  const glossary = glossaryOf(content, [verb?.lemma, ...rows.flatMap((row) => [row.pronoun, row.form])], forms);
+  return { id: table.id, verb: verb?.lemma ?? "", tense: table.tense, rows, speak: { text, lang: content.language, url: null }, glossary };
 }
 
 export function wordCard(env: BuildEnv, word: WordC): WordCard {
@@ -63,6 +68,7 @@ export function wordCard(env: BuildEnv, word: WordC): WordCard {
     knownMeaning: base?.meanings[0] ?? null,
     collocations: word.collocations,
     tables: word.pos === "verb" ? env.content.conjugations.filter((table) => table.wordId === word.id).map((table) => tableView(env.content, table)) : [],
+    glossary: glossaryOf(env.content, [word.noteFa, ...word.collocations.map((item) => item.text)]),
   };
 }
 
@@ -79,6 +85,7 @@ export function lessonView(env: BuildEnv, unit: UnitC): LessonView {
     ruleLine: unit.ruleLineFa,
     commonMistake: unit.commonMistakeFa,
     canDo: unit.canDoFa,
+    glossary: glossaryOf(env.content, [unit.titleFa, unit.lessonFa, ...(unit.buildTable ?? []).flat(), unit.ruleLineFa, unit.commonMistakeFa, unit.canDoFa]),
   };
 }
 

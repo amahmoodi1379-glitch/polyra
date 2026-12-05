@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
 import { genderClass } from "@/components/learn/gender";
+import { GlossText, useGlossBubble } from "@/components/learn/gloss";
 import { Icon } from "@/components/learn/icons";
 import { Mixed } from "@/components/learn/mixed";
 import { squish } from "@/components/learn/motion";
@@ -10,11 +11,12 @@ import { Sheet } from "@/components/learn/sheet";
 import { say, usePlaying } from "@/components/learn/speak";
 import { useToast } from "@/components/learn/toast";
 import type { Speak } from "@/engine/content";
-import type { SentenceView, WordView } from "@/engine/ex";
+import type { Gloss, SentenceView, WordView } from "@/engine/ex";
 import type { PhonicsView } from "@/engine/phonics";
 import type { LessonView, TableView, WordCard } from "@/engine/session";
 import { t } from "@/i18n";
 import { cn } from "@/lib/utils";
+import { glossPieces } from "./sentence";
 
 /**
  * The cards without a score (PRD §9.2): a new word, a grammar lesson, a new conjugation table,
@@ -86,17 +88,10 @@ export function MiniPlay({ id, speak, label }: { id: string; speak: Speak; label
 }
 
 /** A sentence with the learned word in italics, its translation and its sound. */
-export function Example({ id, sentence, wordId, label }: { id: string; sentence: SentenceView; wordId?: number; label?: string }) {
-  const marks = sentence.glosses.filter((gloss) => wordId !== undefined && gloss.wordId === wordId);
-  const parts: ReactNode[] = [];
-  let at = 0;
-  for (const mark of marks) {
-    if (mark.start < at) continue;
-    parts.push(sentence.text.slice(at, mark.start));
-    parts.push(<em key={mark.start}>{sentence.text.slice(mark.start, mark.end)}</em>);
-    at = mark.end;
-  }
-  parts.push(sentence.text.slice(at));
+/** A sentence that shows a word in use, the word in italics and every word touchable for its meaning here (PRD §5.9). */
+export function Example({ id, sentence, wordId, label, onTap }: { id: string; sentence: SentenceView; wordId?: number; label?: string; onTap?: (gloss: Gloss) => void }) {
+  const bubble = useGlossBubble();
+  const parts = glossPieces(sentence.text, 0, sentence.glosses, bubble, sentence.speak.lang, onTap, (gloss) => wordId !== undefined && gloss.wordId === wordId);
   return (
     <div className="example">
       <div className="h">
@@ -107,6 +102,7 @@ export function Example({ id, sentence, wordId, label }: { id: string; sentence:
         {parts}
       </p>
       {sentence.translation ? <p className="fa">{sentence.translation}</p> : null}
+      {bubble.bubble}
     </div>
   );
 }
@@ -186,12 +182,17 @@ function Recorder({ seconds = 5 }: { seconds?: number }) {
 }
 
 export function ConjTable({ table }: { table: TableView }) {
+  const lang = table.speak?.lang;
   return (
     <div className="conj" dir="ltr">
       {table.rows.map((row) => (
         <div key={row.pronoun}>
-          <span className="p lat">{row.pronoun}</span>
-          <span className="f lat">{row.form}</span>
+          <span className="p lat" lang={lang}>
+            <GlossText text={row.pronoun} glossary={table.glossary} lang={lang} latin />
+          </span>
+          <span className="f lat" lang={lang}>
+            <GlossText text={row.form} glossary={table.glossary} lang={lang} latin />
+          </span>
         </div>
       ))}
     </div>
@@ -213,7 +214,7 @@ export function WordFace({ id, card, muted, autoplay, animate }: { id: string; c
         {word.meanings.length > 1 ? <p className="note">{word.meanings.slice(1).join("، ")}</p> : null}
         {word.noteFa ? (
           <p className="note">
-            <Mixed text={word.noteFa} />
+            <GlossText text={word.noteFa} glossary={card.glossary} lang={word.speak.lang} />
           </p>
         ) : null}
         {word.image ? <img className="word-img" src={word.image} alt="" /> : null}
@@ -248,7 +249,7 @@ export function WordFace({ id, card, muted, autoplay, animate }: { id: string; c
           {card.collocations.map((item) => (
             <div key={item.text}>
               <span className="lat" lang={word.speak.lang} dir="ltr">
-                {item.text}
+                <GlossText text={item.text} glossary={card.glossary} lang={word.speak.lang} latin />
               </span>
               <span>{item.translation_fa}</span>
             </div>
@@ -273,19 +274,21 @@ export function WordFace({ id, card, muted, autoplay, animate }: { id: string; c
   );
 }
 
-export function LessonFace({ id, lesson }: { id: string; lesson: LessonView }) {
+export function LessonFace({ id, lesson, lang }: { id: string; lesson: LessonView; lang?: string }) {
   const [head, ...rows] = lesson.buildTable ?? [];
+  // Every French or German word of the lesson is touchable for its meaning (owner, 5 Dec 2026).
+  const text = (value: string) => <GlossText text={value} glossary={lesson.glossary} lang={lang ?? lesson.examples[0]?.speak.lang} />;
   return (
     <div className="lesson">
       <h1>
-        <Mixed text={lesson.title} />
+        {text(lesson.title)}
       </h1>
       {lesson.lesson
         .split(/\n{2,}/)
         .filter(Boolean)
         .map((paragraph, index) => (
           <p key={index} className="body">
-            <Mixed text={paragraph} />
+            {text(paragraph)}
           </p>
         ))}
       {head ? (
@@ -295,7 +298,7 @@ export function LessonFace({ id, lesson }: { id: string; lesson: LessonView }) {
               <tr>
                 {head.map((cell, index) => (
                   <th key={index}>
-                    <Mixed text={cell} />
+                    {text(cell)}
                   </th>
                 ))}
               </tr>
@@ -305,7 +308,7 @@ export function LessonFace({ id, lesson }: { id: string; lesson: LessonView }) {
                 <tr key={index}>
                   {row.map((cell, column) => (
                     <td key={column}>
-                      <Mixed text={cell} />
+                      {text(cell)}
                     </td>
                   ))}
                 </tr>
@@ -315,7 +318,7 @@ export function LessonFace({ id, lesson }: { id: string; lesson: LessonView }) {
         </div>
       ) : null}
       <p className="rule">
-        <Mixed text={lesson.ruleLine} />
+        {text(lesson.ruleLine)}
       </p>
       {lesson.examples.length > 0 ? (
         <div className="examples">
@@ -329,7 +332,7 @@ export function LessonFace({ id, lesson }: { id: string; lesson: LessonView }) {
           <Icon name="l-info" className="i s" />
           <span>
             <b>{t("learn.session.commonMistake")}: </b>
-            <Mixed text={lesson.commonMistake} />
+            {text(lesson.commonMistake)}
           </span>
         </p>
       ) : null}

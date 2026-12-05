@@ -15,6 +15,18 @@ async function signIn(page: Page, phone: string) {
   await page.locator("[data-test-code]").click();
 }
 
+/** Whether the feedback sheet covers the bottom of the answered card's last part (its options, tiles or field). */
+const coveredBySheet = (page: Page) =>
+  page.evaluate(() => {
+    const sheet = document.querySelector<HTMLElement>(".fb-card");
+    const body = document.querySelector<HTMLElement>(".screen-body.answered");
+    if (!sheet || !body) return false;
+    const parts = [...body.children].filter((el): el is HTMLElement => el instanceof HTMLElement && !el.classList.contains("ex-grow") && el.offsetHeight > 0);
+    const last = parts[parts.length - 1];
+    const top = (sheet.parentElement ?? sheet).getBoundingClientRect().bottom - sheet.offsetHeight;
+    return !!last && last.getBoundingClientRect().bottom > top + 1;
+  });
+
 test("a tester starts French, plays a whole session through a lost connection and finds the new words", async ({ page, context }, testInfo) => {
   test.setTimeout(240_000);
   await signIn(page, E2E_TESTERS[testInfo.project.name as keyof typeof E2E_TESTERS]);
@@ -44,10 +56,19 @@ test("a tester starts French, plays a whole session through a lost connection an
     await expect(end.or(next).or(seen).or(option).or(idk).first()).toBeVisible();
     if (await end.isVisible()) break;
     if (await next.isVisible()) {
+      // The sheet never covers what was answered, and arranged tiles leave no empty row under them (owner, 5 Dec 2026).
+      await expect.poll(() => coveredBySheet(page)).toBe(false);
+      await expect(page.locator(".bank")).toHaveCount(0);
       await next.click();
       continue;
     }
     if (await seen.isVisible()) {
+      // Every French word of a lesson is touchable for its meaning.
+      const lessonWord = page.locator(".lesson .gl").first();
+      if (await lessonWord.isVisible()) {
+        await lessonWord.click();
+        await expect(page.locator(".gloss")).toBeVisible();
+      }
       await seen.click();
       continue;
     }

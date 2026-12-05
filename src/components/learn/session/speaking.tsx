@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useGlossBubble } from "@/components/learn/gloss";
 import { Icon } from "@/components/learn/icons";
 import { squish } from "@/components/learn/motion";
 import { sfx } from "@/components/learn/sfx";
@@ -12,6 +13,7 @@ import type { Lang } from "@/engine/text";
 import { t } from "@/i18n";
 import { cn } from "@/lib/utils";
 import { MiniPlay, PlayButton } from "./cards";
+import { glossPieces } from "./sentence";
 
 /**
  * The speaking screens (PRD §8b): «بگو، بعد بشنو» (S1), a situational dialogue turn by turn (S3) and
@@ -122,6 +124,17 @@ const Latin = ({ text, lang, className }: { text: string; lang: string; classNam
   </span>
 );
 
+/** A sentence shown to read, every word touchable for its meaning in it (PRD §5.9). */
+function GlossedLine({ sentence, className }: { sentence: SentenceView; className?: string }) {
+  const bubble = useGlossBubble();
+  return (
+    <span className={cn("lat", className)} lang={sentence.speak.lang} dir="ltr">
+      {glossPieces(sentence.text, 0, sentence.glosses, bubble, sentence.speak.lang)}
+      {bubble.bubble}
+    </span>
+  );
+}
+
 // ───────────────────────────── S1 ─────────────────────────────
 
 /** «بگو، بعد بشنو» (PRD §8b.2): say the Persian sentence aloud, then see and hear it and judge yourself. */
@@ -139,7 +152,7 @@ export function SpeakStage({ id, view, languageName, muted, onFinish }: { id: st
           <div className="reveal">
             <div className="prod-line">
               <PlayButton id={`${id}:s`} speak={sentence.speak} autoplay={!muted} />
-              <Latin text={sentence.text} lang={sentence.speak.lang} className="tl" />
+              <GlossedLine sentence={sentence} className="tl" />
             </div>
           </div>
         ) : null}
@@ -240,7 +253,7 @@ export function DialogueStage({
           {sound ? <MiniPlay id={`${id}:l${turn}`} speak={current.line.speak} /> : null}
           <div>
             {current.speaker ? <span className="speaker lat">{current.speaker}</span> : null}
-            <Latin text={current.line.text} lang={lang} className="tl" />
+            <GlossedLine sentence={current.line} className="tl" />
             {attempt === 1 ? (
               showFa || answered ? (
                 <p className="fa">{current.line.translation}</p>

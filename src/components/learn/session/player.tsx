@@ -778,7 +778,7 @@ export function Player({ language, languageName, scope: firstScope }: { language
     cta = seen(t("learn.session.learned"));
   } else if (card.t === "lesson") {
     const lesson = plan.lessons[Number(card.item.slice(2))];
-    body = lesson ? <LessonFace id={card.id} lesson={lesson} /> : null;
+    body = lesson ? <LessonFace id={card.id} lesson={lesson} lang={language} /> : null;
     cta = seen(t("learn.session.understood"));
   } else if (card.t === "table") {
     const table = plan.tables[Number(card.item.slice(2))];
