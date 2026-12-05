@@ -1,7 +1,7 @@
 import "dotenv/config";
 import { hostname } from "node:os";
 import { allVoices } from "@/lib/audio/voices";
-import { appBusyAgo } from "@/server/app-busy";
+import { waitForQuiet } from "@/server/app-busy";
 import { MachineGenerator } from "@/server/content/audio/generate";
 import { releaseLease } from "@/server/content/audio/machine";
 import { db } from "@/server/db";
@@ -21,12 +21,15 @@ const REST = 1;
 /** A voice not used for this long is closed, to give its memory back. */
 const CLOSE_AFTER_MS = 2 * 60_000;
 /**
- * While the app has worked in the last `BUSY_MS` (someone is learning or in the panel), each file waits for a quiet
- * moment, at most `BUSY_WAIT_MS`: people get the server's one processor first, and the voice still goes on slowly
- * when the app is busy all day (DECISIONS.md 5 Dec 2026).
+ * While the app is busy (someone is learning or in the panel), each file and each look at the list waits for a quiet
+ * moment, at most `BUSY_WAIT_MS`: people get the server's processor and database first, and the voice still goes on
+ * slowly when the app is busy all day (DECISIONS.md 5 Dec 2026).
  */
-const BUSY_MS = 10_000;
 const BUSY_WAIT_MS = 20_000;
+/** The whole to-do list is read again after this long even when the content did not change (a file taken out by hand). */
+const LIST_FRESH_MS = 15 * 60_000;
+/** The machine voice's connections carry this name in the database, so a slow moment of the app can name it. */
+process.env.PGAPPNAME ??= "polyra-voice";
 
 const sleep = (ms: number, stop: () => boolean) =>
   new Promise<void>((resolve) => {
@@ -62,10 +65,8 @@ async function main() {
     silent,
     missing,
     // One entry per kind of failure (the item's id is left out of the code), with the item in the message.
-    pause: async () => {
-      const started = Date.now();
-      while (!stopping && appBusyAgo() < BUSY_MS && Date.now() - started < BUSY_WAIT_MS) await new Promise((resolve) => setTimeout(resolve, 1_000));
-    },
+    pause: () => waitForQuiet(BUSY_WAIT_MS, stop),
+    listFreshMs: LIST_FRESH_MS,
     onError: async (job, error) => {
       const failure = error instanceof Error ? error : new Error(String(error));
       const wrapped = new Error(`Machine voice failed for ${job.key}: ${failure.message}`);

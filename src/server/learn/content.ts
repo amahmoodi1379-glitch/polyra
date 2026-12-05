@@ -23,6 +23,7 @@ import { Prisma, type ContentStatus } from "@/generated/prisma/client";
 import { spokenWord } from "@/lib/spoken";
 import { languageCodes } from "@/server/content/languages";
 import { db } from "@/server/db";
+import { logError } from "@/server/errors";
 import { appSetting } from "@/server/settings/read";
 import { lastLocalChange } from "./content-changes";
 import type { PathBody } from "@/server/content/kinds/path";
@@ -38,7 +39,7 @@ import { isStored, lessonSentences } from "@/server/content/kinds/path-body";
  * A request never waits for it again once it is there: every `CHECK_MS` one request asks the database, with one small
  * query, for the content version (`content_version`, raised by database triggers on every committed content write) and
  * the newest sound file. A new version reads the language again in the background and swaps it in, at most every
- * `RELOAD_MIN_MS` (the content loader writes for a long time after a deploy). New machine-voice files are not a new
+ * `RELOAD_MIN_MS`, and not while the start-up content load is still writing (`LOADER_HOLD_MAX_MS`). New machine-voice files are not a new
  * version: they are put into the kept content in place, with a small query, at most every `AUDIO_EVERY_MS`
  * (DECISIONS.md 5 Dec 2026). Before that, every file the voice made counted as a change, and on the live server the
  * whole language was read again every three minutes for days.
@@ -58,8 +59,18 @@ const AUDIO_EVERY_MS = 60_000;
  * would otherwise be missed until the next read. Putting a file in twice changes nothing.
  */
 const AUDIO_OVERLAP = 50;
-/** A panel change is read in once its transaction has had this long to commit. */
+/** After a change logged on this server, the version is looked at once its transaction has had this long to commit. */
 const LOCAL_SETTLE_MS = 1_500;
+/**
+ * While the start-up content load is connected (its connections carry `LOADER_APP_NAME`), a new version waits: the load
+ * writes for a long time, and reading every language again after each of its steps kept the live server busy for an
+ * hour after a deploy (DECISIONS.md 5 Dec 2026). The content is read once when the load is done, or after this long.
+ */
+const LOADER_HOLD_MAX_MS = 60 * 60_000;
+/** The database connection name of the start-up content load (scripts/content/load.ts). */
+export const LOADER_APP_NAME = "polyra-content-load";
+/** A read of the content that takes this long goes to «خطاها», with why it was read. */
+const SLOW_READ_MS = 3_000;
 /** Without the version (a database without the migration), the content is read again this often. */
 const FALLBACK_MS = 5 * 60_000;
 
@@ -80,15 +91,46 @@ type Entry = {
  * Kept on `globalThis`: Next.js gives the pages, the API routes and the start-up hook their own copy of this module, and
  * each copy would otherwise read and keep the whole content again (three copies were measured on 3 Dec 2026).
  */
-const shared = globalThis as unknown as {
-  polyraContent?: {
-    cache: Map<string, Entry>;
-    queue: Promise<unknown>;
-    tokens: Map<number, { hash: string; tokens: TokenC[] }>;
-    words: Map<string, Promise<ReadonlySet<string>>>;
-  };
+type Kept = {
+  cache: Map<string, Entry>;
+  queue: Promise<unknown>;
+  tokens: Map<number, { hash: string; tokens: TokenC[] }>;
+  words: Map<string, Promise<ReadonlySet<string>>>;
+  reads: ContentRead[];
 };
-const state = (shared.polyraContent ??= { cache: new Map(), queue: Promise.resolve(), tokens: new Map(), words: new Map() });
+const shared = globalThis as unknown as { polyraContent?: Kept };
+const state: Kept = (shared.polyraContent ??= { cache: new Map(), queue: Promise.resolve(), tokens: new Map(), words: new Map(), reads: [] as ContentRead[] });
+// A copy kept from before this field existed (development reloads) gets it here.
+(state as { reads?: ContentRead[] }).reads ??= [];
+
+/** One read of a language's content: when, which and why (for the slow-server report, src/server/slow-queries.ts). */
+export type ContentRead = { key: string; reason: string; startedAt: number; endedAt: number | null };
+const READS_KEPT = 40;
+
+/** Reads a language and remembers when and why, so a slow moment of the server can name it. */
+async function readContent(key: string, reason: string, language: string, audience: Audience, modules: readonly string[]): Promise<Content> {
+  const read: ContentRead = { key, reason, startedAt: Date.now(), endedAt: null };
+  state.reads.push(read);
+  if (state.reads.length > READS_KEPT) state.reads.splice(0, state.reads.length - READS_KEPT);
+  try {
+    return await loadContent(language, audience, modules);
+  } finally {
+    read.endedAt = Date.now();
+    const ms = read.endedAt - read.startedAt;
+    // One line in the server's log for each read, so the host's log shows when and why the app read its content.
+    console.info(`[content] read ${key} in ${(ms / 1000).toFixed(1)} s (${reason})`);
+    if (ms >= SLOW_READ_MS && reason !== "start") {
+      void logError("slow content read", new Error(`The app took ${(ms / 1000).toFixed(1)} s to read the ${key.split(":")[0]} content again (${reason})`), {
+        seed: `slow content read ${key}`,
+      }).catch(() => undefined);
+    }
+  }
+}
+
+/** The reads of the content that overlapped this moment, for the slow-server report. */
+export function contentReadsBetween(from: number, to: number): ContentRead[] {
+  return state.reads.filter((read) => read.startedAt <= to && (read.endedAt ?? Date.now()) >= from);
+}
 const cache = state.cache;
 
 /** One read at a time, so two copies of a language are never being built at once on a small server. */
@@ -123,7 +165,7 @@ export function learnerContent(language: string, audience: Audience, modules: re
   };
   created.first = oneAtATime(async () => {
     const stamps = await readStamps();
-    const content = await loadContent(language, audience, modules);
+    const content = await readContent(key, "start", language, audience, modules);
     if (cache.get(key) === created) Object.assign(created, { ready: content, stamp: stamps?.version ?? null, audioMark: stamps?.audio ?? 0 });
     return content;
   });
@@ -141,18 +183,19 @@ export function learnerContent(language: string, audience: Audience, modules: re
 function refresh(key: string, entry: Entry, language: string, audience: Audience, modules: readonly string[]) {
   const now = Date.now();
   if (entry.busy) return;
+  // A change logged on this server only means: look now. The version says whether the content really changed.
   const local = lastLocalChange();
-  const localDue = local > entry.startedAt && now - local >= LOCAL_SETTLE_MS;
+  const localDue = local > entry.checkedAt && now - local >= LOCAL_SETTLE_MS;
   if (!localDue && now - entry.checkedAt < CHECK_MS) return;
   entry.checkedAt = now;
   entry.busy = true;
   void (async () => {
     try {
       const stamps = await readStamps();
-      const due = localDue || (stamps === null ? now - entry.startedAt >= FALLBACK_MS : stamps.version !== entry.stamp && now - entry.startedAt >= RELOAD_MIN_MS);
-      if (due) {
+      if (reloadDue({ stamp: entry.stamp, age: now - entry.startedAt, localDue }, stamps)) {
         const startedAt = Date.now();
-        const content = await oneAtATime(() => loadContent(language, audience, modules));
+        const reason = stamps === null ? "no content version" : `content changed, version ${entry.stamp} to ${stamps.version}`;
+        const content = await oneAtATime(() => readContent(key, reason, language, audience, modules));
         if (cache.get(key) === entry) Object.assign(entry, { ready: content, stamp: stamps?.version ?? null, audioMark: stamps?.audio ?? 0, startedAt, audioAt: startedAt });
         return;
       }
@@ -167,6 +210,21 @@ function refresh(key: string, entry: Entry, language: string, audience: Audience
       entry.busy = false;
     }
   })();
+}
+
+/**
+ * Whether kept content is read again: when the version moved and the start-up content load is not still writing (or
+ * has written for over an hour), at most every `RELOAD_MIN_MS` unless this server just logged a change; without a
+ * version (a database without the migration) every `FALLBACK_MS`.
+ */
+export function reloadDue(
+  kept: { stamp: string | null; age: number; localDue: boolean },
+  stamps: { version: string; loading: boolean } | null,
+): boolean {
+  if (stamps === null) return kept.age >= FALLBACK_MS;
+  if (stamps.version === kept.stamp) return false;
+  if (stamps.loading && kept.age < LOADER_HOLD_MAX_MS) return false;
+  return kept.localDue || kept.age >= RELOAD_MIN_MS;
 }
 
 /** Forgets the cached content (tests, and the demo loaded or removed): the next request reads it afresh. */
@@ -189,15 +247,17 @@ export async function warmContent() {
 }
 
 /**
- * The content version (raised by the database on every committed content write, except new sound files; migration
- * 20261205090000_content_version) and the newest sound file; null when unreadable.
+ * The content version (raised by the database on every content row that changed, except new sound files; migrations
+ * 20261205090000_content_version and 20261205130000_content_version_rows), the newest sound file, and whether the
+ * start-up content load is connected; null when unreadable.
  */
-async function readStamps(): Promise<{ version: string; audio: number } | null> {
+async function readStamps(): Promise<{ version: string; audio: number; loading: boolean } | null> {
   try {
-    const rows = await db.$queryRaw<{ version: string | null; audio: number }[]>`
-      SELECT (SELECT n::text FROM content_version WHERE id = 1) AS version, (SELECT coalesce(max(id), 0) FROM audio_asset)::int AS audio`;
+    const rows = await db.$queryRaw<{ version: string | null; audio: number; loading: boolean }[]>`
+      SELECT (SELECT n::text FROM content_version WHERE id = 1) AS version, (SELECT coalesce(max(id), 0) FROM audio_asset)::int AS audio,
+        EXISTS (SELECT 1 FROM pg_stat_activity WHERE application_name = ${LOADER_APP_NAME}) AS loading`;
     const row = rows[0];
-    return row?.version ? { version: row.version, audio: Number(row.audio) } : null;
+    return row?.version ? { version: row.version, audio: Number(row.audio), loading: Boolean(row.loading) } : null;
   } catch {
     return null;
   }

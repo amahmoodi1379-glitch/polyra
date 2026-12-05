@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { causeOf, LoopWatch, reportSlow, type SlowContext, type SlowQuery } from "@/server/slow-queries";
+import { causeOf, factLines, LoopWatch, reportSlow, type SlowContext, type SlowQuery } from "@/server/slow-queries";
 
 /** Slow queries of the running app go to «خطاها» as one line per stall, with what held them up (DECISIONS.md 5 Dec 2026). */
 
@@ -47,5 +47,32 @@ describe("the processor watch", () => {
     expect(watch.blockedBetween(0, 10_000)).toBe(2_800);
     expect(watch.blockedBetween(2_000, 2_500)).toBe(500);
     expect(watch.blockedBetween(3_200, 9_000)).toBe(0);
+  });
+});
+
+describe("what a slow moment says about the server (DECISIONS.md 5 Dec 2026, second look)", () => {
+  const processor = { limit: 1, visible: 4, spanMs: 6000, appMs: 400, serviceMs: 5600, throttledMs: 1200, others: [{ name: "machine voice", ms: 300 }, { name: "Piper", ms: 4900 }] };
+
+  it("names who used the processor, the content the app was reading and what the database ran", () => {
+    const lines = factLines({
+      ...context,
+      blockedMs: 4000,
+      processor,
+      memory: { usedMb: 1400, limitMb: 2048 },
+      reads: [{ key: "fr:public:", reason: "content changed, version 85 to 86", ms: 6200, running: false }],
+      activity: [{ app: "polyra-voice", state: "active", wait: null, runningMs: 4100, query: "SELECT t.id, t.language FROM word t" }],
+    });
+    expect(lines[0]).toBe(
+      "Processor in these 6.0 s: the service may use 1 of 4 visible processors; used app 0.4 s, machine voice 0.3 s, Piper 4.9 s (the whole service 5.6 s); the host held the service back for 1.2 s.",
+    );
+    expect(lines).toContain("Service memory in use (files kept in memory included): 1400 of 2048 MB.");
+    expect(lines).toContain("The app was reading the fr:public: content (content changed, version 85 to 86): 6.2 s.");
+    expect(lines).toContain("  4.1 s  polyra-voice  active  SELECT t.id, t.language FROM word t");
+  });
+
+  it("says when the app could not run although it hardly used the processor itself", () => {
+    const queries = [query("SELECT user", 3600, 10_000), query("SELECT a", 1900, 9_900), query("SELECT b", 3200, 10_000)];
+    const [report] = reportSlow(queries, { ...context, blockedMs: 3000, processor });
+    expect(report.kind === "busy" && report.details).toContain("used only 0.4 s of processor itself: other work on the service, or the host, took the processor");
   });
 });

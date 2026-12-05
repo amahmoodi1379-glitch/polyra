@@ -1,4 +1,5 @@
 import { clientIp, getCurrentUser } from "@/server/auth/session";
+import { checkReportedFile } from "@/server/content/audio/check-file";
 import { KIND_PREFIX } from "@/server/error-report";
 import { logError } from "@/server/errors";
 
@@ -44,6 +45,11 @@ export async function POST(request: Request) {
 
   const error = new Error(message);
   error.stack = text(body.stack, 12_000) || `${message}\n    (no stack)`;
+  // A sound file that did not play: what the server's own copy is like, and a broken one is made again.
+  if (prefix === KINDS.sound) {
+    const found = await checkReportedFile(error.stack).catch(() => null);
+    if (found) error.stack = `${error.stack}\n${found}`;
+  }
   const user = await getCurrentUser().catch(() => null);
   const code = await logError(`${prefix}${where}`, error, { userId: user?.id ?? null });
   return Response.json({ ok: true, code });

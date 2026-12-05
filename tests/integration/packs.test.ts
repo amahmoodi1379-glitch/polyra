@@ -355,16 +355,20 @@ describe("a load that stops (DECISIONS.md 3 Dec 2026)", () => {
   });
 });
 
-describe("the pack fingerprint (DECISIONS.md 2 and 3 Dec 2026)", () => {
-  it("is the same while the pack's code, files and settings stay; a new build of the screens keeps it", () => {
+describe("the pack fingerprint (DECISIONS.md 2, 3 and 5 Dec 2026)", () => {
+  it("is the same while the loader's code, the pack's files and settings stay; a new build of other code keeps it", () => {
     const root = mkdtempSync(join(tmpdir(), "polyra-pack-"));
     try {
       const levels = ["A1", "A2"];
       const tenses = { A1: ["present"] };
       mkdirSync(join(root, "content", "fr", "words"), { recursive: true });
       writeFileSync(join(root, "content", "fr", "words", "A1.txt"), "voiture\n");
+      mkdirSync(join(root, "scripts", "content"), { recursive: true });
+      writeFileSync(join(root, "scripts", "content", "load.ts"), 'import { rule } from "@/server/content/words";\n');
       mkdirSync(join(root, "src", "server", "content"), { recursive: true });
       writeFileSync(join(root, "src", "server", "content", "words.ts"), "export const rule = 1;\n");
+      mkdirSync(join(root, "src", "server", "learn"), { recursive: true });
+      writeFileSync(join(root, "src", "server", "learn", "session.ts"), "export const session = 1;\n");
       mkdirSync(join(root, "src", "app"), { recursive: true });
       writeFileSync(join(root, "src", "app", "page.tsx"), "export default 1;\n");
       // Outside a built app (a developer's machine) there is none, so the pack is always built.
@@ -378,9 +382,10 @@ describe("the pack fingerprint (DECISIONS.md 2 and 3 Dec 2026)", () => {
 
       expect(packFingerprint("fr", ["A1"], tenses, root)).not.toBe(first);
       expect(packFingerprint("fr", levels, { A1: ["present", "passe"] }, root)).not.toBe(first);
-      // A new build whose changes are only screens.
+      // A new build whose changes are screens and server code the loader does not run.
       writeFileSync(join(root, ".next", "BUILD_ID"), "build-2\n");
       writeFileSync(join(root, "src", "app", "page.tsx"), "export default 2;\n");
+      writeFileSync(join(root, "src", "server", "learn", "session.ts"), "export const session = 2;\n");
       expect(packFingerprint("fr", levels, tenses, root)).toBe(first);
       // The code that builds packs changed.
       writeFileSync(join(root, "src", "server", "content", "words.ts"), "export const rule = 2;\n");

@@ -13,17 +13,18 @@ elif [ "${DEMO_CONTENT:-}" = "remove" ]; then
 fi
 # In the background, one after the other so their memory never adds up (DECISIONS.md 2 Dec 2026):
 #
-# 1. The content packs (content/<language>/, written by Claude), at a low CPU priority: only what is new since
-#    the last start, approved and published when ready. A language whose files and app build are the ones of its
-#    last complete load is not built again (--skip-unchanged). The heap is held small: the first load into an
-#    empty database otherwise grows to about 1.5 GB. CONTENT_PACKS=off skips it.
+# 1. The content packs (content/<language>/, written by Claude), at the lowest CPU priority and waiting before each
+#    part while people use the app: only what is new since the last start, approved and published when ready. A
+#    language whose files and loader code are the ones of its last complete load is not built again
+#    (--skip-unchanged). The heap is held small: the first load into an empty database otherwise grows to about
+#    1.5 GB. CONTENT_PACKS=off skips it.
 # 2. The machine-voice generator (scripts/audio/worker.ts), so learners never wait for it: on one processor
 #    (Piper then speaks with one thread), at the lowest CPU priority, using the disk only when nothing else
 #    does, and resting between files. If it stops it starts again a minute later and carries on where it left
 #    off. AUDIO_GENERATOR=off keeps it from starting.
 (
   if [ "${CONTENT_PACKS:-on}" != "off" ]; then
-    NODE_OPTIONS="--max-old-space-size=448" nice -n 10 node node_modules/tsx/dist/cli.mjs scripts/content/load.ts --skip-unchanged \
+    NODE_OPTIONS="--max-old-space-size=448" nice -n 19 node node_modules/tsx/dist/cli.mjs scripts/content/load.ts --skip-unchanged \
       || echo "Some content packs were not loaded (see «خطاها»); the next start goes on from where they stopped."
   fi
   if [ "${AUDIO_GENERATOR:-on}" != "off" ]; then

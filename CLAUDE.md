@@ -101,7 +101,9 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   speaker's voice, `loadPlanSlots`, the lease and the state row `audio_generator`, `machineProgress` for the page),
   `generate.ts` (`MachineGenerator.pass`, `makeMachineFile`), `store.ts` (`storeMachineAudio` keeps a file only if the slot still
   says `made_from`, `joinMachineText`, `removeMachineAudio`/`allowMachineAudio` with `audio_declined`). Piper itself:
-  `scripts/audio/piper.ts` (one process per voice), `scripts/audio/worker.ts` (the loop; it waits up to 20 s while the app is busy, from the file `src/server/app-busy.ts` touches), `scripts/audio/voices` (the models,
+  `scripts/audio/piper.ts` (one process per voice), `scripts/audio/worker.ts` (the loop; `waitForQuiet` in `src/server/app-busy.ts` holds each
+  file and each look at the list up to 20 s while the app is busy; the list is kept between looks until `content_version` moves or 15 min
+  pass, `listFreshMs`), `scripts/audio/voices` (the models,
   in the repository), `scripts/audio/requirements.txt` (pinned for the Dockerfile). Panel: a line on «خانه» while it works,
   a row when it stopped; credits on «درباره». Tests use a tone in place of Piper.
 - Errors (PRD §15.9): `src/server/errors.ts` `logError()` stores a row and returns its short code (`src/lib/error-code.ts`;
@@ -109,10 +111,13 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `slow `, `job `, anything else is the server. `src/instrumentation.ts` sends uncaught server errors there through
   `src/server/request-error.ts` (render errors are coded from their digest) and, at start, `src/server/process-errors.ts`; slow queries
   of the running app come from `src/server/db.ts` (pool settings; a burst of slow queries becomes one `slow server` row with its cause
-  from `src/server/slow-queries.ts`: an event loop that stood still, connections waited for, or the database); `scripts/content/load.ts` and `scripts/audio/worker.ts` write `job` rows.
+  from `src/server/slow-queries.ts`: an event loop that stood still, connections waited for, or the database; a stall without a slow query
+  too; `factLines` adds who used the processor and memory from `src/server/server-facts.ts` (cgroup and /proc), the content reads of that
+  moment and `pg_stat_activity`, where the app, `polyra-content-load` and `polyra-voice` name their connections); `scripts/content/load.ts` and `scripts/audio/worker.ts` write `job` rows.
   `src/instrumentation-client.ts`, `src/lib/report-error.ts` (`reportError`, `reportProblem`) and `src/lib/watch-browser.ts` (files that did
   not load, 500 answers, slow calls and pages, console errors) send browser problems to `/api/errors`; the player
-  (`src/components/admin/audio/player.ts`, `src/components/learn/speak.ts`) reports sounds. Error screens:
+  (`src/components/admin/audio/player.ts`, `src/components/learn/speak.ts`) reports sounds; `/api/errors` has the server look at its own
+  copy of a reported file (`src/server/content/audio/check-file.ts`) and marks a missing or broken one stale. Error screens:
   `src/components/error-screen.tsx` from `src/app/{error,global-error}.tsx` and `src/app/admin/error.tsx`. The «خطاها» page
   reads `src/server/errors-list.ts` (`pendingErrors`, `markErrorsCopied`: `error_log.copied_at` drives «کپی همه تازه‌ها» and
   «دوباره رخ داد»); `src/server/error-report.ts` builds the texts copied for Claude Code.
@@ -127,7 +132,8 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   made by `scripts/data/build-forms.ts`, Morphy, `closed.ts`), `analyze.ts` (tokens of a sentence, the usable-sentence rule),
   `distractors.ts` (automatic wrong options), `sentences.ts`, `grammar.ts`, `timing.ts` (`--timing`: word sentences that use grammar before its unit), `tables.ts` (tables from `standardTable` in
   `conjugation-check.ts`), `texts.ts`, `dialogues.ts` and `phonics.ts` (lesson checks shared with the panel in `src/server/content/phonics-check.ts`);
-  `--texts` lists how deep into the teaching order each text and dialogue reaches. `packs/load.ts` loads through the importers at every start what is new
+  `--texts` lists how deep into the teaching order each text and dialogue reaches. `packs/load.ts` loads through the importers at every start (skipped when `packFingerprint`, from the loader's own code in
+  `packs/code-files.ts`, the data and the pack's files, is unchanged; it waits for a quiet app before each part) what is new
   or changed (ledger `content_pack_item` with each item's `hashOf`; a changed item goes through its importer as a sync, `ImportMode` in
   `kinds/types.ts`: written onto the row whatever its status, hand edits ignored, what it no longer has set aside, `storeSentence`/`addTargets`
   in `kinds/sentence-store.ts` write onto a stored sentence and target), approves it and publishes it (`publishReady` with `only`), a level
@@ -221,8 +227,9 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
 - Learner sessions (PRD §10, §15.4): `src/engine/session` builds and plays a plan (`build.ts`, `play.ts`, `advance.ts`);
   the browser and the server run the same functions. `src/server/learn`: `content.ts` (what a learner or tester may
   see: built once per process on `globalThis`, warmed at start by `src/instrumentation.ts`, rebuilt in the background when
-  `content_version` goes up (database triggers raise it on every content write except the machine voice's audio ids; not in the
-  backup), while new sound files are put into the kept content in place every minute by `patchAudio`; `content-changes.ts` marks a teacher's edit), `learner.ts` (the snapshot the engine needs), `session.ts` (start, resume, close, preview),
+  `content_version` goes up (row triggers raise it on every content row that changed except the machine voice's audio ids; not in the
+  backup; `reloadDue` holds it while the start-up content load is connected), while new sound files are put into the kept content in
+  place every minute by `patchAudio`; each read is noted for the slow-server rows and one of 3 s or more is a `slow content read` row; `content-changes.ts` marks a teacher's edit), `learner.ts` (the snapshot the engine needs), `session.ts` (start, resume, close, preview),
   `answer.ts` (one answer: checked, graded again, written), `finish.ts` (end screen, with the one PRD §3.11 message picked by
   `src/engine/messages.ts`), `home.ts`, `enroll.ts`. Routes:
   `src/app/api/learn/*` (`tap` queues a touched word, PRD §5.9, via `tap.ts`). `lists.ts` feeds the reading pages.
