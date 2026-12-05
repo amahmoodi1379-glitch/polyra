@@ -15,11 +15,9 @@ and for every finished part to be committed and pushed at once.
 
 ## Still to do, in this order
 1. ~~Independent review of the grammar units~~: done for all 34 units (1 Dec 2026).
-2. **Word sentences.** File 01 (cards 1–97, 582 sentences) is done (1 Dec 2026); continue with 02-098-195.
-   - Follow `de-b1-sentences.md` exactly. It holds the 17 file ranges, the unit arrival numbers and the reading marks.
-   - The card list is `de-b1-cards.tsv`, regenerated after the list change.
-   - Use two writers at a time, about two files per writer run.
-   - Commit and push each file.
+2. ~~Word sentences~~: all 17 files done (5 Dec 2026), 9942 sentences for the 1657 cards, 6 per card; `content:check`
+   passes and `--timing` lists no B1 line. The writers read every wrong option. Paused here by the owner on 5 Dec 2026
+   (A1 comes first); continue only when the owner says so.
 3. **Independent review of 10% of the sentences.** Read the wrong options too (`--options`), then fix, commit and push.
 4. **Second half of B1.** Do it like French B1 (see its files and DECISIONS.md 28–29 Nov):
    - texts (`content/de/texts/B1`, 100 like French);
@@ -38,3 +36,14 @@ zurückschicken, mitgehen, bellen, Autorin, notieren, Schultasche, iranisch, sau
 (added as no-card), laden. Spanien is not in names.txt. «da» meaning «because» (conjunction) is not in the lists; worth adding to B1.
 Reader gaps with a mark instead: Beamter{Beamte}, neuesten{neu}, fitter{fit}. darum/danach/nach/doch have one card
 sense only.
+
+## Found while writing the sentences (5 Dec 2026)
+- Code gap: `addGermanVerb` in `src/server/content/packs/morph.ts` treats any two-string Morphy entry of a separable verb
+  as [form, particle], so a verb with two participles loses one (aufhängen: «aufgehängt» is unreadable). Fix before B2.
+- The reader cannot read participles used as adjectives (bezahlter, gebrochenes), some dative plurals (Granatäpfeln,
+  Verkehrsmitteln), «Auszubildender» after «ein», nouns from language names (das Persische), «Na ja».
+- A list phrase is found only when its words stand together and with its own article: «einen guten Eindruck machen» and
+  «die Bedingungen erfüllen» are not found.
+- No-card words and names added for the writers: DECISIONS.md, 5 Dec 2026. Words still missing that writers asked for
+  often: streiken, zurückbekommen, zurückschicken, zurückzahlen, Glühwein, Geige, Album, Spielzeug/Spielsachen, Techniker,
+  Webseite, Marktplatz, Baustelle and Schlaf (B2), «da» as «because».
