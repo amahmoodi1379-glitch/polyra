@@ -1,3 +1,4 @@
+import type { Glossary } from "./gloss";
 import type { Gender, Pos, Speak, WordC } from "./content";
 import type { DictWord } from "./dictation";
 import type { QuestionAnswer } from "./questions";
@@ -26,8 +27,11 @@ export type WordView = {
   speak: Speak;
 };
 
-/** A word the learner can touch in a sentence to see its meaning (PRD §5.9). */
-export type Gloss = { start: number; end: number; kind: "word" | "name" | "number" | "other"; wordId: number | null; meaning: string | null };
+/**
+ * A word the learner can touch in a sentence to see its meaning (PRD §5.9): its meaning in this sentence
+ * (`tokenMeaning`) and its dictionary form when the sentence has another (suis: être; maisons: la maison).
+ */
+export type Gloss = { start: number; end: number; kind: "word" | "name" | "number" | "other"; wordId: number | null; meaning: string | null; lemma?: string | null };
 
 export type Segment = { t: "text"; s: string } | { t: "blank"; i: number; first?: string; size: number };
 
@@ -63,6 +67,8 @@ export type Question = {
   /** G6: what to do and the sentence to change. */
   instruction?: string;
   source?: string;
+  /** The words of `source` a learner can touch for their meaning (PRD §5.9). */
+  glossary?: Glossary;
   /** G6b: the Persian sentence to translate. */
   promptFa?: string;
   /** Conjugation: the verb, the tense and the pronoun or table rows. */

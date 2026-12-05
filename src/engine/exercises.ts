@@ -95,6 +95,9 @@ export function exerciseDef(code: string): ExerciseDef {
   return found;
 }
 
+/** The exercise's definition, or none for a code outside the ladders (G0, the warm-ups after a new unit's lesson). */
+export const findExerciseDef = (code: string): ExerciseDef | undefined => byCode.get(code);
+
 export const codesAt = (family: ExerciseFamily, step: number) => exerciseDefs.filter((item) => item.family === family && item.step === step).map((item) => item.code);
 
 /** Grammar rounds from step 5 on are typed; their first round is the unit's first typing (PRD §9.2). */

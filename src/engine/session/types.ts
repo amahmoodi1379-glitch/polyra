@@ -1,6 +1,7 @@
 import type { QuestionC, QuestionSetName, Speak, Track } from "../content";
 import type { Ex, Gloss, SentenceView, WordView } from "../ex";
 import type { RoundAnswer } from "../answer";
+import type { Glossary } from "../gloss";
 import type { Graded } from "../grade";
 import type { PhonicsView } from "../phonics";
 import type { DialogueView, ErrorfixView, SpeakView } from "../production";
@@ -166,9 +167,12 @@ export type WordCard = {
   collocations: { text: string; translation_fa: string }[];
   /** Conjugation tables of a verb, for the «صرف» link. */
   tables: TableView[];
+  /** French or German words of the note and the collocations, to touch for their meaning (PRD §5.9). */
+  glossary?: Glossary;
 };
 
-export type TableView = { id: number; verb: string; tense: string; rows: { pronoun: string; form: string }[]; speak: Speak | null };
+/** `glossary`: the meaning of the verb's forms and the pronouns, to touch (PRD §5.9); absent in plans saved before it. */
+export type TableView = { id: number; verb: string; tense: string; rows: { pronoun: string; form: string }[]; speak: Speak | null; glossary?: Glossary };
 
 export type LessonView = {
   unitId: number;
@@ -179,6 +183,8 @@ export type LessonView = {
   ruleLine: string;
   commonMistake: string | null;
   canDo: string | null;
+  /** French or German words of the lesson's own text and table, to touch for their meaning (PRD §5.9). */
+  glossary?: Glossary;
 };
 
 export type Counters = {

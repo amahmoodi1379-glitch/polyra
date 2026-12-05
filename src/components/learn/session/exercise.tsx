@@ -7,7 +7,8 @@ import { buzz, sfx } from "@/components/learn/sfx";
 import { say, usePlaying } from "@/components/learn/speak";
 import type { Speak } from "@/engine/content";
 import { scoreDictation } from "@/engine/dictation";
-import { exerciseDef } from "@/engine/exercises";
+import { findExerciseDef } from "@/engine/exercises";
+import { GlossText } from "@/components/learn/gloss";
 import type { AnswerSpec, Choice, Ex, Gloss, RawAnswer } from "@/engine/ex";
 import type { Graded } from "@/engine/grade";
 import { cleanAnswer, matchAny, type Lang } from "@/engine/text";
@@ -40,8 +41,11 @@ export type ExerciseProps = {
   pretest?: boolean;
 };
 
-/** Sentence listening (PRD §7.6): the sentence is heard, and its text and translation come only with the answer. */
-const isDrill = (ex: Ex) => exerciseDef(ex.code).family === "drill";
+/**
+ * Sentence listening (PRD §7.6): the sentence is heard, and its text and translation come only with the answer.
+ * G0 (the warm-ups after a new unit's lesson) is on no ladder, so it has no definition: it is no drill.
+ */
+const isDrill = (ex: Ex) => findExerciseDef(ex.code)?.family === "drill";
 
 const iconOf = (ex: Ex): IconName => (isDrill(ex) ? "i-listen" : ex.item.startsWith("w:") ? "i-vocab" : "i-gram");
 const lat = (text: string, language: string) => (
@@ -118,7 +122,7 @@ function Prompt({
       {q.instruction ? <p className="prompt-fa md">{t("learn.session.change", { instruction: q.instruction })}</p> : null}
       {q.source ? (
         <p className="ex-sentence sm lat" lang={language} dir="ltr">
-          {q.source}
+          <GlossText text={q.source} glossary={q.glossary} lang={language} latin onTap={onTap} />
         </p>
       ) : null}
       {q.promptFa ? <p className="prompt-fa md">{q.promptFa}</p> : null}
@@ -576,30 +580,33 @@ function TilesEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "til
       </div>
       <div className="ex-grow" />
       <div className="answers">
-        <div className="bank lat" lang={language}>
-          {spec.tiles.map((tile, index) =>
-            line.includes(index) ? (
-              <span key={index} className="tile ghost-tile" aria-hidden="true">
-                {tile}
-              </span>
-            ) : (
-              <button
-                key={index}
-                type="button"
-                className="tile"
-                disabled={!!verdict}
-                onPointerDown={(event) => squish(event.currentTarget)}
-                onClick={() => {
-                  sfx("press", 0.35);
-                  buzz(4);
-                  setLine((before) => [...before, index]);
-                }}
-              >
-                {tile}
-              </button>
-            ),
-          )}
-        </div>
+        {/* After the answer the bank has nothing left to give: its empty places would read as another row to fill. */}
+        {verdict ? null : (
+          <div className="bank lat" lang={language}>
+            {spec.tiles.map((tile, index) =>
+              line.includes(index) ? (
+                <span key={index} className="tile ghost-tile" aria-hidden="true">
+                  {tile}
+                </span>
+              ) : (
+                <button
+                  key={index}
+                  type="button"
+                  className="tile"
+                  disabled={!!verdict}
+                  onPointerDown={(event) => squish(event.currentTarget)}
+                  onClick={() => {
+                    sfx("press", 0.35);
+                    buzz(4);
+                    setLine((before) => [...before, index]);
+                  }}
+                >
+                  {tile}
+                </button>
+              ),
+            )}
+          </div>
+        )}
         {verdict ? null : <Check disabled={line.length === 0} onClick={() => submit({ tiles: built })} />}
         <Idk {...props} />
       </div>
