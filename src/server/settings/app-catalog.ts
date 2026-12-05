@@ -68,6 +68,9 @@ export const appSettingDefaults: Record<string, unknown> = {
    * Phonics lessons in teaching order, each with its kind (PRD §8.1, §16.2: set by the teacher). The
    * label is the lesson's sound_label; P-H makes them one at a time in this order.
    */
+  // Who sees the A1 path (PRD §8ج.1): written at every start from content/<language>/path/release.json.
+  "path.release.fr": { testers: false, live: false },
+  "path.release.de": { testers: false, live: false },
   "phonics.lessons.fr": [
     { label: "حرف‌های خاموش: آخر کلمه و h", kind: "rule" },
     { label: "u و ou", kind: "contrast" },

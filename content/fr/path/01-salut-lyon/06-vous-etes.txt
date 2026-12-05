@@ -4,7 +4,7 @@ can_do: با آدم بزرگ‌تر یا غریبه مؤدبانه حرف بزن
 
 scene: سارا در راه‌پله تند می‌دود و نزدیک است به همسایهٔ طبقه‌اش بخورد.
 image: A spiral stone staircase in an old Lyon building. Sara, in a hurry, almost bumps into Madame Roux who is coming up with her small dog; Sara raises her hands apologetically, Madame Roux looks surprised but kind.
-Sara: Pardon, madame ! | ببخشید، خانم!
+Sara: Pardon, madame ! | ببخشید خانم!
 - Salut ! Ça va ? | سلام! خوبی؟
 - Au revoir, madame ! | خداحافظ، خانم!
 why: سارا نزدیک بود به او بخورد؛ اول عذرخواهی می‌کند. salut هم برای یک خانم مسنِ غریبه زیادی خودمانی است.
@@ -21,7 +21,7 @@ why: salut خودمانی است؛ با خانم رو، au revoir بهتر اس�
 role: Sara
 
 new:
-pardon | Pardon, madame ! | ببخشید، خانم! | tip: n آخر خوانده نمی‌شود؛ صدا از بینی است.
+pardon | Pardon, madame ! | ببخشید خانم! | tip: n آخر خوانده نمی‌شود؛ صدا از بینی است.
 vous êtes | Vous êtes madame Roux ? | شما خانم رو هستید؟ | tip: s آخرِ vous معمولاً خوانده نمی‌شود، ولی اینجا به êtes می‌چسبد و صدای «ز» می‌دهد.
 et vous | Et vous ? | شما چی؟ | tip: مثل et toi، ولی مؤدبانه.
 
@@ -39,7 +39,7 @@ row: tu | es | تو ... هستی
 row: vous | êtes | شما ... هستید
 
 practice:
-Pardon, madame ! | ببخشید، خانم!
+Pardon, madame ! | ببخشید خانم!
 Vous êtes madame Roux ? | شما خانم رو هستید؟
 Merci, monsieur ! Au revoir ! | ممنون، آقا! خداحافظ!
 Je suis Sara. Et vous ? | من سارا هستم. شما چی؟

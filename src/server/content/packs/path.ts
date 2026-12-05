@@ -73,6 +73,13 @@ function readCharacters(file: string, text: string, errors: Note[]) {
   return { people, style };
 }
 
+/** `content/<language>/path/release.json`, read without building the pack (the loader applies it at every start). */
+export function readPathRelease(language: string, contentRoot = process.cwd()): { release: PathRelease; errors: string[] } {
+  const errors: Note[] = [];
+  const release = readRelease("", join(contentRoot, "content", language, "path", "release.json"), errors);
+  return { release, errors: errors.map((error) => `content/${language}/path/release.json: ${error.text}`) };
+}
+
 function readRelease(file: string, path: string, errors: Note[]): PathRelease {
   if (!existsSync(path)) return { testers: false, live: false };
   try {

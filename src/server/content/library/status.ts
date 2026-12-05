@@ -1,3 +1,4 @@
+import { pathSentenceIds } from "../kinds/path-body";
 import type { ContentStatus } from "@/generated/prisma/client";
 import { db } from "@/server/db";
 import type { Tx } from "../kinds/types";
@@ -39,20 +40,23 @@ export type StatusResult = { changed: number; unchanged: number; refused: Refusa
 /** Where a sentence is used besides its own targets: texts, dialogues and grammar unit examples. */
 export async function sentenceUses(tx: Tx, language: string, ids: number[]) {
   const wanted = new Set(ids);
-  const [texts, dialogues, units] = await Promise.all([
+  const [texts, dialogues, units, path] = await Promise.all([
     tx.text.findMany({ where: { language, sentence_ids: { hasSome: ids } }, select: { id: true, sentence_ids: true } }),
     tx.dialogue.findMany({ where: { language }, select: { id: true, turns: true } }),
     tx.grammarUnit.findMany({ where: { language, example_sentence_ids: { hasSome: ids } }, select: { id: true, example_sentence_ids: true } }),
+    tx.pathLesson.findMany({ where: { language, status: { not: "retired" } }, select: { id: true, body: true } }),
   ]);
-  const used = new Map<number, { texts: number[]; dialogues: number[]; units: number[] }>();
-  const add = (sentenceId: number, kind: "texts" | "dialogues" | "units", ownerId: number) => {
+  const used = new Map<number, { texts: number[]; dialogues: number[]; units: number[]; path: number[] }>();
+  const add = (sentenceId: number, kind: "texts" | "dialogues" | "units" | "path", ownerId: number) => {
     if (!wanted.has(sentenceId)) return;
-    const entry = used.get(sentenceId) ?? { texts: [], dialogues: [], units: [] };
+    const entry = used.get(sentenceId) ?? { texts: [], dialogues: [], units: [], path: [] };
     if (!entry[kind].includes(ownerId)) entry[kind].push(ownerId);
     used.set(sentenceId, entry);
   };
   for (const text of texts) for (const id of text.sentence_ids) add(id, "texts", text.id);
   for (const unit of units) for (const id of unit.example_sentence_ids) add(id, "units", unit.id);
+  // The A1 path's lessons (PRD §8ج) hold their sentences in their body.
+  for (const lesson of path) for (const id of pathSentenceIds(lesson.body)) add(id, "path", lesson.id);
   for (const dialogue of dialogues) {
     for (const turn of (dialogue.turns ?? []) as { sentence_id?: number; choices?: { sentence_id?: number }[] }[]) {
       if (turn.sentence_id) add(turn.sentence_id, "dialogues", dialogue.id);

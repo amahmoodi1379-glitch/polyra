@@ -13,7 +13,8 @@ export type EntityRef = {
     | "text"
     | "dialogue"
     | "errorfix_item"
-    | "writing_task";
+    | "writing_task"
+    | "path_lesson";
   id: number;
 };
 

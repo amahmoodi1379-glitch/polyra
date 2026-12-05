@@ -179,6 +179,8 @@ enum PromptKind {
   P_E  @map("P-E")
   P_WR @map("P-WR")
   P_QA @map("P-QA")
+  /// A lesson of the A1 path (PRD §8ج), loaded from the content pack only.
+  P_A  @map("P-A")
 
   @@map("prompt_kind")
 }
@@ -819,6 +821,62 @@ model Dialogue {
   @@map("dialogue")
 }
 
+/// A lesson of the A1 path (PRD §8ج; not in §4, DECISIONS.md 5 Dec 2026). Written only by the content pack
+/// (`content/<language>/path`). Its sentences are rows of `sentence`: `body` is the lesson with their ids.
+model PathLesson {
+  id              Int           @id @default(autoincrement())
+  language        String        @db.VarChar(8)
+  status          ContentStatus @default(draft)
+  suspended       Boolean       @default(false)
+  prompt_version  String?
+  model_name      String?
+  import_batch_id Int?
+  created_at      DateTime      @default(now()) @db.Timestamptz(3)
+  updated_at      DateTime      @updatedAt @db.Timestamptz(3)
+
+  code      String
+  /// Place in the language's path, from 1.
+  order_no  Int
+  unit_no   Int
+  lesson_no Int
+  title_fa  String
+  /// The lesson as written, each sentence replaced by `{ sentence_id }` (`src/server/content/kinds/path.ts`).
+  body      Json
+
+  @@unique([language, code])
+  @@index([language, order_no])
+  @@map("path_lesson")
+}
+
+/// A finished lesson of the A1 path: one row per learner and lesson (PRD §8ج.2).
+model PathState {
+  id        Int      @id @default(autoincrement())
+  user_id   Int
+  lesson_id Int
+  done_at   DateTime @default(now()) @db.Timestamptz(3)
+
+  user User @relation(fields: [user_id], references: [id], onDelete: Cascade)
+
+  @@unique([user_id, lesson_id])
+  @@map("path_state")
+}
+
+/// A picture the owner uploaded for a place in the content (PRD §8ج.7), such as a path scene: `path:<lesson code>`.
+model ContentImage {
+  id          Int      @id @default(autoincrement())
+  language    String   @db.VarChar(8)
+  slot        String
+  /// Under the storage folder, served from `/media`.
+  file_path   String
+  width       Int
+  height      Int
+  uploaded_by Int?
+  created_at  DateTime @default(now()) @db.Timestamptz(3)
+
+  @@unique([language, slot])
+  @@map("content_image")
+}
+
 model ErrorfixItem {
   id              Int           @id @default(autoincrement())
   language        String        @db.VarChar(8)
@@ -1023,6 +1081,7 @@ model User {
   sentence_drill_states SentenceDrillState[]
   speak_states          SpeakState[]
   dialogue_states       DialogueState[]
+  path_states           PathState[]
   errorfix_states       ErrorfixState[]
   writing_entries       WritingEntry[]
   notebook_entries      NotebookEntry[]

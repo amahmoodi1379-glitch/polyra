@@ -1,3 +1,4 @@
+import { isStored, lessonSentences } from "../kinds/path-body";
 import { Prisma, type ContentStatus } from "@/generated/prisma/client";
 import { spokenLine, voiceFor, type VoiceRole } from "@/lib/audio/voices";
 import { spokenWord } from "@/lib/spoken";
@@ -134,6 +135,7 @@ export function planMachineAudio(slots: PlanSlot[]): MachinePlan {
 export function sentenceRoles(
   texts: { id: number; sentence_ids: number[]; speakers: unknown }[],
   dialogues: { id: number; turns: unknown }[],
+  path: { id: number; body: unknown }[] = [],
 ): Map<number, VoiceRole> {
   const roles = new Map<number, VoiceRole>();
   for (const text of [...texts].sort((a, b) => a.id - b.id)) {
@@ -152,6 +154,10 @@ export function sentenceRoles(
       if (typeof turn.sentence_id === "number" && !roles.has(turn.sentence_id)) roles.set(turn.sentence_id, 1);
       for (const choice of turn.choices ?? []) if (typeof choice.sentence_id === "number" && !roles.has(choice.sentence_id)) roles.set(choice.sentence_id, 0);
     }
+  }
+  // The A1 path (PRD §8ج.8): each line in its speaker's voice (a woman, a man), as `characters.txt` says; texts and dialogues first.
+  for (const lesson of [...path].sort((a, b) => a.id - b.id)) {
+    for (const item of lessonSentences(lesson.body, isStored)) if (item.role !== null && !roles.has(item.sentence_id)) roles.set(item.sentence_id, item.role);
   }
   return roles;
 }
@@ -181,6 +187,7 @@ export async function loadPlanSlots(): Promise<PlanSlot[]> {
     SELECT t.id, t.language, t.level, t.sentence_ids, t.speakers, ${fileColumns}
     FROM "text" t ${files} WHERE ${live} AND t.media_type = 'audio'`;
   const dialogues = await db.dialogue.findMany({ where: { status: { in: LIVE } }, select: { id: true, turns: true } });
+  const path = await db.pathLesson.findMany({ where: { status: { in: LIVE } }, select: { id: true, body: true } });
   const needed = [...new Set([...texts.flatMap((row) => row.sentence_ids), ...dialogues.flatMap((row) => dialogueSentenceIds(row.turns))])];
   const sentences = await db.$queryRaw<(FileColumns & { id: number; language: string; level: string | null; text: string; tts_text: string | null })[]>`
     SELECT t.id, t.language, t.level, t.text, t.tts_text, ${fileColumns}
@@ -195,7 +202,7 @@ export async function loadPlanSlots(): Promise<PlanSlot[]> {
     ).map((row) => [row.id, row.at ?? Number.MAX_SAFE_INTEGER]),
   );
 
-  const roles = sentenceRoles(texts, dialogues);
+  const roles = sentenceRoles(texts, dialogues, path);
   const slots: PlanSlot[] = [];
   const declinedOf = (slot: Slot) => declined.get(slotKey(slot)) ?? null;
   for (const row of words) {

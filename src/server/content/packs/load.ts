@@ -12,6 +12,8 @@ import { conjugation } from "../kinds/conjugation";
 import { dialogues } from "../kinds/dialogues";
 import { errorfix } from "../kinds/errorfix";
 import { grammar } from "../kinds/grammar";
+import { pathLessons } from "../kinds/path";
+import { pathSentenceIds } from "../kinds/path-body";
 import { phonics, type PlannedLesson } from "../kinds/phonics";
 import { sentenceHash, setAsideTargets, tidy } from "../kinds/sentence-store";
 import { sentences } from "../kinds/sentences";
@@ -31,6 +33,7 @@ import { publishReady } from "../publish/run";
 import { refreshDifficulty } from "../text-difficulty";
 import { mergeRound, type RoundResult } from "../report";
 import { buildPack, hashOf, type Pack, type PackLevel } from "./build";
+import { readPathRelease } from "./path";
 import { applyRelease, readRelease, type ReleaseResult } from "./release";
 import type { SentenceRecord } from "./sentences";
 
@@ -52,7 +55,7 @@ const SENTENCE_BATCH = 200;
  * How much one transaction takes on (DECISIONS.md 3 Dec 2026). A whole level in one transaction ran past its hour on
  * a busy server and was rolled back every time, so a level is loaded in parts and each part is kept when it is done.
  */
-const PART = { grammar: 6, tables: 1000, sentences: 1000, texts: 30, dialogues: 10 } as const;
+const PART = { grammar: 6, tables: 1000, sentences: 1000, texts: 30, dialogues: 10, path: 8 } as const;
 const PART_TIMEOUT = 30 * 60_000;
 
 export type LevelReport = { level: string; added: Record<string, number>; updated: Record<string, number>; rejected: string[]; skipped: string[] };
@@ -438,6 +441,24 @@ async function phonicsStep(run: Run, level: PackLevel) {
     if (round.accepted.length > 0) tally(run.report, "phonics lessons", [remember(run, "phonics", fold(lesson.label), lesson.record)]);
   }
 }
+/**
+ * The A1 path's lessons (P-A, PRD §8ج), one per batch, in the path's order; a lesson waits for its words. The ledger
+ * keeps the whole source, so a lesson that moves in the order is written again with its new place.
+ */
+async function pathStep(run: Run, level: PackLevel, tried: Tried) {
+  const { tx, language } = run;
+  const unloaded = level.path.filter((lesson) => due(run, "path", lesson.code, lesson));
+  if (unloaded.length === 0) return false;
+  const codes = await wordCodes(tx, language);
+  const { part, more, waiting } = nextPart(tried, "path", unloaded, (lesson) => lesson.code, PART.path, (lesson) => lesson.codes.every((code) => codes.has(code)));
+  if (waiting > 0) run.report.skipped.push(`${waiting} path lessons use words not in the database`);
+  for (const lesson of part) {
+    const round = await importAnswer(run, pathLessons, await newBatch(run, "P_A", { code: lesson.code, order_no: lesson.order }), { lesson: lesson.record });
+    if (round.accepted.length > 0 && round.rejected.length === 0) tally(run.report, "path lessons", [remember(run, "path", lesson.code, lesson)]);
+  }
+  return more;
+}
+
 const samePhonics = (a: string, b: string) => fold(a).replace(/\s+/g, " ").trim() === fold(b).replace(/\s+/g, " ").trim();
 
 /** A level's steps in order: what each one needs is in by the time it runs. */
@@ -452,6 +473,7 @@ const STEPS: [string, Step][] = [
   ["dialogues", dialogueStep],
   ["find the mistake and writing", errorfixAndWriting],
   ["phonics", phonicsStep],
+  ["path", pathStep],
 ];
 
 /**
@@ -686,6 +708,7 @@ function packKeys(pack: Pack): Set<string> {
     for (const item of level.errorfix) add("errorfix", item.key);
     for (const task of level.writing) add("writing", task.key);
     for (const lesson of level.phonics) add("phonics", fold(lesson.label));
+    for (const lesson of level.path) add("path", lesson.code);
   }
   return keys;
 }
@@ -718,6 +741,16 @@ async function setAsideMissing(pack: Pack, report: LanguageReport, adminId: numb
       }
       for (const kind of new Set(missing.map((row) => row.kind))) {
         const keys = missing.filter((row) => row.kind === kind).map((row) => row.key);
+        if (kind === "path") {
+          // A path lesson is not an item of the library: it is retired here, with the sentences only it used.
+          for (const lesson of await tx.pathLesson.findMany({ where: { language, code: { in: keys }, status: { not: "retired" } } })) {
+            await tx.pathLesson.update({ where: { id: lesson.id }, data: { status: "retired" } });
+            await dropUnusedSentences(tx, language, pathSentenceIds(lesson.body), { by: adminId });
+            report.retired.push(`path «${lesson.code}»`);
+          }
+          done.push(...missing.filter((row) => row.kind === kind));
+          continue;
+        }
         const found = await itemsOf(tx, language, kind, kind === "sentence" ? keys.filter((key) => !stillThere.has(sentenceHash(key))) : keys);
         const outside = new Set(found.filter((item) => item.level && !levels.includes(item.level)).map((item) => item.key));
         for (const item of found) {
@@ -914,6 +947,15 @@ async function releaseStep(report: LanguageReport, levels: string[], options: { 
   const { release, errors } = readRelease(report.language, levels, options.contentRoot);
   report.releaseErrors = errors;
   for (const error of errors) options.log?.(error);
+  // The A1 path's own release (PRD §8ج.1), written only when it changed: every write of app_setting reloads the content.
+  const path = readPathRelease(report.language, options.contentRoot);
+  report.releaseErrors.push(...path.errors);
+  const key = `path.release.${report.language}`;
+  const stored = await db.appSetting.findUnique({ where: { key } });
+  if (path.errors.length === 0 && JSON.stringify(stored?.value ?? null) !== JSON.stringify(path.release)) {
+    await db.appSetting.upsert({ where: { key }, create: { key, value: path.release, updated_by: options.adminId ?? null }, update: { value: path.release } });
+    options.log?.(`${report.language}: path ${path.release.live ? "open to everyone" : path.release.testers ? "open to testers" : "closed"}`);
+  }
   if (!release) return;
   report.release = await applyRelease(report.language, release, levels, options.adminId ?? null);
   const { opened, closed, live, problems } = report.release;

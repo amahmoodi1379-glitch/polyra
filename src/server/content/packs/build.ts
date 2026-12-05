@@ -9,6 +9,7 @@ import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { isCardRegister } from "@/engine/content";
+import { fold } from "@/engine/tokens";
 import { appSettingDefaults } from "@/server/settings/app-catalog";
 import { levelRank, type LanguageCode } from "../languages";
 import { Analyzer } from "./analyze";
@@ -129,7 +130,8 @@ export function buildPack(language: LanguageCode, options: BuildOptions = {}): P
   const analyzer = new Analyzer(language, words, morph, names);
   const firstWords = new Set(
     words
-      .filter((item) => !item.word.no_card && isCardRegister(item.word.register))
+      // The A1 path's chunks are taught by the path, not in the list's order (PRD §8ج).
+      .filter((item) => !item.word.no_card && isCardRegister(item.word.register) && !item.path)
       .sort((a, b) => levelRank(a.level) - levelRank(b.level) || a.order - b.order)
       .slice(0, FIRST_WORDS),
   );
@@ -208,6 +210,9 @@ export function buildPack(language: LanguageCode, options: BuildOptions = {}): P
   );
   pack.timing = grammarTiming(language, [...built.flatMap(({ sentences }) => sentences.lines), ...readLines], unitTables, cardOrder, gate, { words, forms: tenseForms(language, tables.tables) });
 
+  // One text is one stored sentence (PRD §14.9): a path sentence must read and translate as it does elsewhere.
+  if (path) pack.errors.push(...sharedSentenceClashes(path.lessons, built));
+
   const unique = (list: Exception[]) => [...new Map(list.map((item) => [`${item.code}|${item.surface}`, item])).values()];
   for (const [index, { level, grammar, sentences, texts, dialogues }] of built.entries()) {
     pack.levels.push({
@@ -226,6 +231,47 @@ export function buildPack(language: LanguageCode, options: BuildOptions = {}): P
     });
   }
   return pack;
+}
+
+type Written = { text: string; translation_fa: string; tokens: { code: string | null; kind: string }[] };
+const isWritten = (value: unknown): value is Written =>
+  !!value && typeof value === "object" && typeof (value as Written).text === "string" && typeof (value as Written).translation_fa === "string" && Array.isArray((value as Written).tokens);
+function writtenIn(value: unknown, out: Written[] = []): Written[] {
+  if (isWritten(value)) out.push(value);
+  else if (Array.isArray(value)) for (const item of value) writtenIn(item, out);
+  else if (value && typeof value === "object") for (const item of Object.values(value)) writtenIn(item, out);
+  return out;
+}
+const sameText = (text: string) => fold(text).replace(/\s+/g, " ").trim();
+const reading = (item: Written) => item.tokens.map((token) => `${token.kind}:${token.code ?? ""}`).join(" ");
+
+/**
+ * A path lesson's sentence that is also a sentence of the word files, a unit, a text or a dialogue is one stored sentence:
+ * it needs the same translation and the same words there, or loading one would rewrite the other. The path joins its
+ * chunks («je suis») where the other files read word by word, so such a sentence is written differently in one of them.
+ */
+function sharedSentenceClashes(lessons: PathSource[], built: { sentences: { records: unknown[] }; grammar: { units: { answer: unknown; file: string }[] }; texts: { texts: { answer: unknown; file: string }[] }; dialogues: { dialogues: { answer: unknown; file: string }[] } }[]): Note[] {
+  const seen = new Map<string, { item: Written; file: string }>();
+  for (const level of built) {
+    for (const record of level.sentences.records) for (const item of writtenIn(record)) seen.set(sameText(item.text), { item, file: `the sentence files (${level.sentences.records.length ? "content/…/sentences" : ""})` });
+    for (const source of [...level.grammar.units, ...level.texts.texts, ...level.dialogues.dialogues]) for (const item of writtenIn(source.answer)) seen.set(sameText(item.text), { item, file: source.file });
+  }
+  const errors: Note[] = [];
+  for (const lesson of lessons) {
+    for (const item of writtenIn(lesson.record)) {
+      const key = sameText(item.text);
+      const other = seen.get(key);
+      if (!other) {
+        seen.set(key, { item, file: lesson.file });
+        continue;
+      }
+      if (other.item.translation_fa !== item.translation_fa)
+        errors.push({ file: lesson.file, line: 1, text: `«${item.text}» is also in ${other.file} with another translation («${other.item.translation_fa}»): write the same one` });
+      else if (reading(other.item) !== reading(item))
+        errors.push({ file: lesson.file, line: 1, text: `«${item.text}» is also in ${other.file}, read there with other words (${reading(other.item)}): change one of them` });
+    }
+  }
+  return errors;
 }
 
 /** Counts for the checker's report. */
