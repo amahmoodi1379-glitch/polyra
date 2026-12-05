@@ -91,3 +91,16 @@ A gap never stands inside a phrase of the list (Recht haben, den Tisch decken): 
   ```
 - Final report (short, English): the files written, the words you missed, anything the checker could not read,
   any rule you decided.
+
+## Lessons from files 02–05 (5 Dec 2026)
+- New no-card words a sentence may use: Weihnachtsmarkt, Treppenhaus, Sportverein, Arbeitstag, Zugticket, Autofahrt,
+  Nachtbus, Samstagabend, Hochzeitsfoto, Gartenarbeit, persisch, iranisch. New names: Frankreich, Spanien, Italien, Europa.
+- No crime, weapon, war or death word as a wrong option (Waffe, Gewalt, Krieg, Gefängnis, tot, Tod): write `d:`.
+  No nationality or «Ausländer» word as a wrong option either.
+- For a profession or a person word, other professions often fit the sentence: give non-person nouns of the same
+  gender and case (Vertrag, Lohn, Feierabend) or person words that surely cannot fit.
+- n-declension nouns (Architekt, Kollege, Student, Präsident …) only in the nominative singular or the plural before 1238.
+- No genitive attribute («die Ergebnisse der Untersuchung») before 946; use «von».
+- The checker raises a few false grammar alarms («ohne Erfahrung einzustellen» as ohne … zu, «eins davon» as a da-word,
+  «Erwachsen zu werden» as the passive): rewrite the sentence rather than argue.
+- «Na ja», «vor allem» (card 1320), nouns made from language names (das Persische) are not readable: avoid them.
