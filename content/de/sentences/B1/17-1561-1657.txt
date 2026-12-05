@@ -1,21 +1,21 @@
-// German B1, card words 1561–1657: (themes).
-// Grammar: (to fill).
+// German B1, card words 1561–1657: property, people and time (Besitz … Eile), shopping, the home, attitudes and advice (Einkauf … Empfehlung), distance, rest, inventions, discounts and feelings (entfernt … Erwartung), stories, festivals, health, demands and looks (Erzählung … gebraucht), objects, enjoyment, founding and validity (Gegensatz … ungültig), secrets, background, institutes and shortage (Hauptsache … Mangel), materials, mixtures, misunderstandings, need and the public (Material … Organisation), phases, tension, sums, tempo and meeting points (Phase … Treffpunkt), overviews, relationships, attempts, changes and time spans (Übersicht … Zusammenhang), certificates, soul, honour, positions and storerooms (Zertifikat … Lager), and the last phrases: contrast, need, trying, impressions, conditions, wishes, contact, everyday life, pressure, invitations, appointments, greetings, files, deadlines, visas, orders and saving electricity (im Gegensatz zu … Strom sparen).
+// Grammar: units 1–32 (relative clause, Konjunktiv II, zu-infinitive, um … zu / damit, relative Dativ, advice with Konjunktiv II, unreal condition, obwohl/trotzdem, passive present, Futur I, Plusquamperfekt, nachdem/bevor, während/seit/bis/sobald, relative clause with a preposition, passive past, guesses, wishes, B1 verbs with a preposition, darauf/worauf, Genitiv, wegen/trotz + Genitiv, sowohl … als auch / weder … noch, lassen, alles, was / wo, passive with a modal, n-declension, je … desto, sodass, falls/sonst, indem / ohne … zu / statt … zu, dessen/deren, adjective as a noun) arrived by word 1561; unit 33 (comparative and superlative before a noun) arrives at word 1580 (Erzählung) and unit 34 (brauchen … zu, scheinen … zu) at word 1628 (Qualifikation), so all 34 B1 units are free from 1628 to the end. No comparative or superlative before a noun before 1580, no brauchen/scheinen … zu before 1628.
 
 # Besitz
 Das Haus ist seit 80 Jahren im [Besitz] unserer Familie. | این خانه ۸۰ سال است که در مالکیت خانواده‌ی ماست.
 Nach dem Umzug passte sein ganzer [Besitz] in ein kleines Auto. | بعد از اسباب‌کشی همه‌ی دارایی‌اش در یک ماشین کوچک جا شد.
-Sie hat ihren ganzen [Besitz] verkauft und ist nach Spanien gezogen. | همه‌ی دارایی‌اش را فروخت و به اسپانیا رفت.
-Geld und [Besitz] machen nicht immer glücklich. | پول و دارایی همیشه آدم را خوشبخت نمی‌کنند.
+Sie hat ihren ganzen [Besitz] verkauft und ist nach Spanien gezogen. | همه‌ی دارایی‌اش را فروخت و به اسپانیا رفت. | d: Kredit, Service, Kontoauszug
+Geld und [Besitz] machen nicht immer glücklich. | پول و دارایی همیشه آدم را خوشبخت نمی‌کنند. | d: Kontoauszug, Import, Geldautomat
 Die Wohnung ist nicht mein [Besitz], ich wohne hier nur zur Miete. | آپارتمان مال من نیست، من اینجا فقط اجاره‌نشینم.
-Der Bauer hat einen Teil von seinem [Besitz] an die Stadt verkauft. | کشاورز بخشی از ملکش را به شهرداری فروخت.
+Der Bauer hat einen Teil von seinem [Besitz] an die Stadt verkauft. | کشاورز بخشی از ملکش را به شهرداری فروخت. | d: Schein, Kontoauszug, Geldautomat
 
 # blass
-Du bist heute so [blass], geht es dir nicht gut? | امروز خیلی رنگت پریده، حالت خوب نیست؟
-Nach der langen Krankheit sah er noch sehr [blass] aus. | بعد از بیماری طولانی هنوز خیلی رنگ‌پریده به نظر می‌رسید.
+Du bist heute so [blass], geht es dir nicht gut? | امروز خیلی رنگت پریده، حالت خوب نیست؟ | d: gesund, fit, allergisch
+Nach der langen Krankheit sah er noch sehr [blass] aus. | بعد از بیماری طولانی هنوز خیلی رنگ‌پریده به نظر می‌رسید. | d: schwindlig, allergisch, verletzt
 Als sie die Nachricht hörte, wurde sie plötzlich ganz [blass]. | وقتی خبر را شنید، ناگهان رنگش کاملاً پرید.
-Im Winter ist meine Haut immer etwas [blass]. | زمستان‌ها پوستم همیشه کمی رنگ‌پریده است.
-Das Kind hat ein [blasses] Gesicht und isst kaum etwas. | بچه صورتش رنگ‌پریده است و تقریباً هیچ چیز نمی‌خورد.
-Der Arzt hat gefragt, warum ich so [blass] bin. | دکتر پرسید چرا این‌قدر رنگم پریده است. | d: schwindlig, verletzt, fit
+Im Winter ist meine Haut immer etwas [blass]. | زمستان‌ها پوستم همیشه کمی رنگ‌پریده است. | d: verletzt, schwindlig, fit
+Das Kind hat ein [blasses] Gesicht und isst kaum etwas. | بچه صورتش رنگ‌پریده است و تقریباً هیچ چیز نمی‌خورد. | d: gesundes, fittes, allergisches
+Der Arzt hat gefragt, warum ich so [blass] bin. | دکتر پرسید چرا این‌قدر رنگم پریده است. | d: schwindlig, fit, gesund
 
 # Dame
 Meine [Damen] und Herren, willkommen in Berlin! | خانم‌ها و آقایان، به برلین خوش آمدید! | d: Lampen, Brücken, Uhren
@@ -28,14 +28,14 @@ Die [Damen] spielen jeden Dienstag im Café zusammen Karten. | این خانم�
 # Dauer
 Der Kurs hat eine [Dauer] von sechs Monaten. | مدت این دوره شش ماه است.
 Die [Dauer] der Fahrt hängt vom Verkehr ab. | مدت سفر به ترافیک بستگی دارد.
-Die Miete bleibt für die ganze [Dauer] des Vertrags gleich. | اجاره‌بها در تمام مدت قرارداد ثابت می‌ماند.
+Die Miete bleibt für die ganze [Dauer] des Vertrags gleich{gleich-adj}. | اجاره‌بها در تمام مدت قرارداد ثابت می‌ماند.
 Auf der Internetseite steht die [Dauer] jeder Führung. | مدت هر بازدید با راهنما در وب‌سایت نوشته شده است. | d: Gegenwart, Weile, Vergangenheit
 Bitte geben{angeben} Sie im Formular auch die [Dauer] Ihres Aufenthalts an{angeben}. | لطفاً در فرم مدت اقامتتان را هم بنویسید.
 Die [Dauer] der Behandlung ist bei jedem Patienten anders. | مدت درمان برای هر بیماری فرق می‌کند. | d: Gegenwart, Weile, Vergangenheit
 
 # durchschnittlich
-[Durchschnittlich] schlafe ich nur sechs Stunden pro Nacht. | به طور میانگین فقط شش ساعت در شب می‌خوابم.
-Die [durchschnittliche] Miete in München ist sehr hoch. | میانگین اجاره‌بها در مونیخ خیلی بالاست. | d: doppelte, halbe, gesamte
+[Durchschnittlich] schlafe ich nur sechs Stunden pro Nacht. | به طور میانگین فقط شش ساعت در شب می‌خوابم. | d: Doppelt, Halb, Gestern
+Die [durchschnittliche] Miete in München ist sehr hoch. | میانگین اجاره‌بها در مونیخ خیلی بالاست. | d: doppelte, halbe, dritte
 Er ist ein [durchschnittlicher] Schüler, nicht schlecht, aber auch nicht sehr gut. | دانش‌آموز متوسطی است، نه بد، ولی نه خیلی خوب. | d: idealer, perfekter, kluger
 Im Juli ist es hier [durchschnittlich] 35 Grad warm. | در ژوئیه اینجا به طور میانگین ۳۵ درجه گرم است. | d: doppelt, halb, gestern
 Wie viele Stunden arbeitest du [durchschnittlich] pro Woche? | به طور میانگین هفته‌ای چند ساعت کار می‌کنی؟ | d: doppelt, halb, gestern
@@ -50,16 +50,16 @@ Bei der [Eile] am Morgen vergesse ich oft das Frühstück. | با عجله‌ی 
 In großer [Eile] packte sie ihren Koffer und fuhr zum Flughafen. | با عجله‌ی زیاد چمدانش را بست و به فرودگاه رفت.
 
 # Einkauf
-Kannst du mir beim [Einkauf] für die Party helfen? | می‌توانی در خرید برای مهمانی کمکم کنی؟
+Kannst du mir beim [Einkauf] für die Party helfen? | می‌توانی در خرید برای مهمانی کمکم کنی؟ | d: Preis, Kassenbon, Cent
 Den wöchentlichen [Einkauf] machen wir immer am Samstag. | خرید هفتگی را همیشه شنبه‌ها انجام می‌دهیم.
 Nach dem [Einkauf] waren die Taschen so schwer, dass ich ein Taxi genommen habe. | بعد از خرید کیسه‌ها آن‌قدر سنگین بودند که تاکسی گرفتم.
-Die [Einkäufe] liegen noch im Auto, kannst du sie holen? | خریدها هنوز توی ماشین است، می‌توانی بیاوری‌شان؟
+Die [Einkäufe] liegen noch im Auto, kannst du sie holen? | خریدها هنوز توی ماشین است، می‌توانی بیاوری‌شان؟ | d: Märkte, Preise, Kunden
 Beim [Einkauf] im Supermarkt vergleiche ich immer die Preise. | موقع خرید در سوپرمارکت همیشه قیمت‌ها را مقایسه می‌کنم.
-Für den [Einkauf] von Lebensmitteln gebe{ausgeben} ich etwa 300 Euro im Monat aus{ausgeben}. | برای خرید مواد غذایی ماهی حدود ۳۰۰ یورو خرج می‌کنم.
+Für den [Einkauf] von Lebensmitteln gebe{ausgeben} ich etwa 300 Euro im Monat aus{ausgeben}. | برای خرید مواد غذایی ماهی حدود ۳۰۰ یورو خرج می‌کنم. | d: Kunde, Markt, Kassenbon
 
 # einmalig
-Der Blick von diesem Berg ist wirklich [einmalig]. | منظره از این کوه واقعاً بی‌نظیر است.
-Das ist eine [einmalige] Chance, die solltest du nicht verpassen. | این فرصتی بی‌نظیر است، نباید از دستش بدهی.
+Der Blick von diesem Berg ist wirklich [einmalig]. | منظره از این کوه واقعاً بی‌نظیر است. | d: billig, möglich, pünktlich
+Das ist eine [einmalige] Chance, die solltest du nicht verpassen. | این فرصتی بی‌نظیر است، نباید از دستش بدهی. | d: alltägliche, laute, schmutzige
 Für die Anmeldung zahlen Sie eine [einmalige] Gebühr von 20 Euro. | برای ثبت‌نام فقط یک بار ۲۰ یورو هزینه می‌پردازید.
 Das Konzert gestern war ein [einmaliges] Erlebnis. | کنسرت دیروز تجربه‌ای بی‌نظیر بود.
 Unsere Reise nach Italien war einfach [einmalig]. | سفرمان به ایتالیا واقعاً بی‌نظیر بود. | d: kompliziert, langweilig, anstrengend
@@ -76,7 +76,7 @@ Die alte [Einrichtung] haben wir beim Umzug verkauft. | اثاثیه‌ی قدی
 # Einstellung
 Er hat eine positive [Einstellung] zur Arbeit. | او نگرش مثبتی به کار دارد. | d: Gefahr, Schwierigkeit, Krise
 Du kannst die Sprache in den [Einstellungen] vom Handy ändern. | می‌توانی زبان را در تنظیمات گوشی عوض کنی.
-Mit dieser [Einstellung] wirst du die Prüfung nicht bestehen. | با این طرز فکر امتحان را قبول نمی‌شوی. | d: Gefahr, Kritik, Wahrheit
+Mit dieser [Einstellung] wirst du die Prüfung nicht bestehen. | با این طرز فکر امتحان را قبول نمی‌شوی. | d: Gefahr, Wahrheit, Stufe
 Ich habe die [Einstellungen] am Drucker geändert, jetzt druckt er in Farbe. | تنظیمات چاپگر را عوض کردم، حالا رنگی چاپ می‌کند.
 Seine [Einstellung] zum Thema Umwelt hat sich stark geändert. | نگرشش به موضوع محیط زیست خیلی تغییر کرده است.
 Meine Eltern haben eine sehr offene [Einstellung]. | پدر و مادرم طرز فکر خیلی بازی دارند. | d: Schwierigkeit, Lage, Gefahr
@@ -84,18 +84,18 @@ Meine Eltern haben eine sehr offene [Einstellung]. | پدر و مادرم طرز
 # Einzelheit
 Die [Einzelheiten] besprechen wir morgen im Büro. | جزئیات را فردا در دفتر بررسی می‌کنیم. | d: Gewohnheiten, Stufen, Wahrheiten
 Ich erinnere mich an jede [Einzelheit] von diesem Tag. | تک‌تک جزئیات آن روز را به یاد دارم.
-Weitere [Einzelheiten] finden Sie auf unserer Internetseite. | جزئیات بیشتر را در وب‌سایت ما پیدا می‌کنید.
-Erzähl mir alle [Einzelheiten], ich will alles wissen! | همه‌ی جزئیات را برایم تعریف کن، می‌خواهم همه چیز را بدانم!
+Weitere [Einzelheiten] finden Sie auf unserer Internetseite. | جزئیات بیشتر را در وب‌سایت ما پیدا می‌کنید. | d: Spuren, Gewohnheiten, Stufen
+Erzähl mir alle [Einzelheiten], ich will alles wissen! | همه‌ی جزئیات را برایم تعریف کن، می‌خواهم همه چیز را بدانم! | d: Spuren, Gewohnheiten, Stufen
 Im Vertrag ist jede [Einzelheit] wichtig, lies ihn genau. | در قرارداد هر جزئی مهم است، دقیق بخوانش.
-Über die [Einzelheiten] der Reise wissen wir noch nichts. | از جزئیات سفر هنوز چیزی نمی‌دانیم.
+Über die [Einzelheiten] der Reise wissen wir noch nichts. | از جزئیات سفر هنوز چیزی نمی‌دانیم. | d: Fähigkeiten, Wahrheiten, Gewohnheiten
 
 # Empfehlung
-Auf [Empfehlung] meines Arztes mache ich jetzt mehr Sport. | به توصیه‌ی دکترم حالا بیشتر ورزش می‌کنم.
+Auf [Empfehlung] meines Arztes mache ich jetzt mehr Sport. | به توصیه‌ی دکترم حالا بیشتر ورزش می‌کنم. | d: Begrüßung, Freundschaft, Gemeinschaft
 Kannst du mir eine [Empfehlung] für ein gutes Restaurant geben? | می‌توانی یک رستوران خوب به من معرفی کنی؟ | d: Gemeinschaft, Begrüßung, Freundschaft
 Für die Bewerbung brauche ich eine [Empfehlung] von meinem alten Chef. | برای درخواست کار یک معرفی‌نامه از رئیس قبلی‌ام لازم دارم.
 Wir sind deiner [Empfehlung] gefolgt und haben das Hotel am See gebucht. | به توصیه‌ات عمل کردیم و هتل کنار دریاچه را رزرو کردیم. | d: Heimat, Jugend, Freundschaft
-Das Buch war eine super [Empfehlung], vielen Dank! | این کتاب پیشنهاد عالی‌ای بود، خیلی ممنون!
-Die [Empfehlung] der Ärzte ist klar: weniger Zucker und mehr Bewegung. | توصیه‌ی پزشکان روشن است: شکر کمتر و تحرک بیشتر.
+Das Buch war eine super [Empfehlung], vielen Dank! | این کتاب پیشنهاد عالی‌ای بود، خیلی ممنون! | d: Sprache, Begrüßung, Gemeinschaft
+Die [Empfehlung] der Ärzte ist klar: weniger Zucker und mehr Bewegung. | توصیه‌ی پزشکان روشن است: شکر کمتر و تحرک بیشتر. | d: Begrüßung, Rücksicht, Gemeinschaft
 
 # entfernt
 Das Hotel ist nur 5 Minuten vom Bahnhof [entfernt]. | هتل فقط ۵ دقیقه با ایستگاه قطار فاصله دارد.
@@ -107,11 +107,11 @@ Der Strand liegt etwa zwei Kilometer vom Hotel [entfernt]. | ساحل حدود �
 
 # Entspannung
 Zur [Entspannung] höre ich abends ruhige Musik. | برای آرامش، شب‌ها موسیقی آرام گوش می‌دهم.
-Nach der Arbeit brauche ich ein bisschen [Entspannung]. | بعد از کار کمی آرامش لازم دارم.
+Nach der Arbeit brauche ich ein bisschen [Entspannung]. | بعد از کار کمی آرامش لازم دارم. | d: Panik, Sorge, Träne
 Ein warmes Bad ist gut zur [Entspannung]. | یک حمام گرم برای رفع خستگی خوب است.
-Im Urlaub wollen wir nur Ruhe und [Entspannung]. | در تعطیلات فقط سکوت و آرامش می‌خواهیم.
-Für mich ist Kochen eine Art [Entspannung]. | برای من آشپزی نوعی رفع خستگی است.
-Ein Spaziergang im Wald bringt mir mehr [Entspannung] als Fernsehen. | یک پیاده‌روی در جنگل بیشتر از تلویزیون دیدن به من آرامش می‌دهد.
+Im Urlaub wollen wir nur Ruhe und [Entspannung]. | در تعطیلات فقط سکوت و آرامش می‌خواهیم. | d: Sorge, Panik, Laune
+Für mich ist Kochen eine Art [Entspannung]. | برای من آشپزی نوعی رفع خستگی است. | d: Stimmung, Laune, Panik
+Ein Spaziergang im Wald bringt mir mehr [Entspannung] als Fernsehen. | یک پیاده‌روی در جنگل بیشتر از تلویزیون دیدن به من آرامش می‌دهد. | d: Träne, Panik, Sorge
 
 # Erfindung
 Das Telefon war eine sehr wichtige [Erfindung]. | تلفن اختراع خیلی مهمی بود.
@@ -123,33 +123,33 @@ Mit seiner [Erfindung] hat der junge Ingenieur viel Geld verdient. | مهندس 
 
 # Ermäßigung
 Studenten bekommen im Museum eine [Ermäßigung]. | دانشجوها در موزه تخفیف می‌گیرند.
-Gibt es auch eine [Ermäßigung] für Kinder? | برای بچه‌ها هم تخفیف هست؟
+Gibt es auch eine [Ermäßigung] für Kinder? | برای بچه‌ها هم تخفیف هست؟ | d: Dose, Drogerie, Quittung
 Mit diesem Ausweis bekommst du 50 Prozent [Ermäßigung]. | با این کارت ۵۰ درصد تخفیف می‌گیری.
-Für Gruppen ab 10 Personen gibt es eine [Ermäßigung]. | برای گروه‌های ۱۰ نفر به بالا تخفیف هست.
-Rentner zahlen mit [Ermäßigung] nur 5 Euro. | بازنشسته‌ها با تخفیف فقط ۵ یورو می‌پردازند.
+Für Gruppen ab 10 Personen gibt es eine [Ermäßigung]. | برای گروه‌های ۱۰ نفر به بالا تخفیف هست. | d: Dose, Buchhandlung, Tüte
+Rentner zahlen mit [Ermäßigung] nur 5 Euro. | بازنشسته‌ها با تخفیف فقط ۵ یورو می‌پردازند. | d: Dose, Tüte, Drogerie
 Leider gilt die [Ermäßigung] nicht am Wochenende. | متأسفانه این تخفیف آخر هفته‌ها اعتبار ندارد.
 
 # Ersatz
 Weil die Strecke repariert wird, fährt ein Bus als [Ersatz]. | چون مسیر را تعمیر می‌کنند، یک اتوبوس به‌جای قطار حرکت می‌کند.
-Wir suchen einen [Ersatz] für unseren Kollegen, der in Rente geht. | دنبال جایگزینی برای همکارمان هستیم که بازنشسته می‌شود.
+Wir suchen einen [Ersatz] für unseren Kollegen, der in Rente geht. | دنبال جایگزینی برای همکارمان هستیم که بازنشسته می‌شود. | d: Wert, Umstand, Zweifel
 Wenn die Batterie leer ist, habe ich immer [Ersatz] dabei. | اگر باتری تمام شود، همیشه یک یدکی همراهم دارم.
 Honig ist ein guter [Ersatz] für Zucker. | عسل جایگزین خوبی برای شکر است.
 Für die kaputte Lampe hat der Laden kostenlos [Ersatz] geschickt. | مغازه به‌جای چراغ خراب، رایگان یکی دیگر فرستاد. | d: Fortschritt, Tipp, Zweifel
 Ein Film ist kein [Ersatz] für ein gutes Buch. | فیلم جای یک کتاب خوب را نمی‌گیرد.
 
 # erstaunt
-Ich war [erstaunt], wie gut sie schon Deutsch spricht. | تعجب کردم که چقدر خوب آلمانی حرف می‌زند.
-Er hat mich [erstaunt] angesehen, als ich ihm die Wahrheit gesagt habe. | وقتی حقیقت را به او گفتم، با تعجب نگاهم کرد. | d: erleichtert, gestresst, ehrlich
-Die Gäste waren [erstaunt] über das tolle Essen. | مهمان‌ها از غذای فوق‌العاده شگفت‌زده بودند.
+Ich war [erstaunt], wie gut sie schon Deutsch spricht. | تعجب کردم که چقدر خوب آلمانی حرف می‌زند. | d: peinlich, einsam, pünktlich
+Er hat mich [erstaunt] angesehen, als ich ihm die Wahrheit gesagt habe. | وقتی حقیقت را به او گفتم، با تعجب نگاهم کرد. | d: einsam, pünktlich, peinlich
+Die Gäste waren [erstaunt] über das tolle Essen. | مهمان‌ها از غذای فوق‌العاده شگفت‌زده بودند. | d: verzweifelt, überzeugt, einsam
 Mit [erstauntem] Gesicht las sie den Brief. | با چهره‌ای شگفت‌زده نامه را خواند. | d: besorgtem, traurigem, müdem
-Wir waren sehr [erstaunt], dass der Zug pünktlich war. | خیلی تعجب کردیم که قطار سر وقت بود.
-Die Lehrerin war [erstaunt] über die guten Noten der Klasse. | معلم از نمره‌های خوب کلاس شگفت‌زده بود.
+Wir waren sehr [erstaunt], dass der Zug pünktlich war. | خیلی تعجب کردیم که قطار سر وقت بود. | d: aufgeregt, interessiert, einsam
+Die Lehrerin war [erstaunt] über die guten Noten der Klasse. | معلم از نمره‌های خوب کلاس شگفت‌زده بود. | d: verzweifelt, überzeugt, einsam
 
 # Erwartung
 Das Konzert war viel besser als meine [Erwartungen]. | کنسرت خیلی بهتر از انتظاراتم بود. | d: Launen, Sorgen, Tränen
 Meine [Erwartungen] an den Kurs waren sehr hoch. | انتظاراتم از دوره خیلی زیاد بود.
 Gegen alle [Erwartungen] hat unser Team gewonnen. | برخلاف همه‌ی انتظارات، تیم ما برد.
-Hab keine zu{zu-adv} großen [Erwartungen], das Restaurant ist ganz einfach. | انتظار زیادی نداشته باش، رستوران خیلی ساده است.
+Hab keine zu{zu-adv} großen [Erwartungen], das Restaurant ist ganz einfach. | انتظار زیادی نداشته باش، رستوران خیلی ساده است. | d: Tränen, Launen, Überraschungen
 Viele Eltern haben hohe [Erwartungen] an ihre Kinder. | خیلی از پدر و مادرها از بچه‌هایشان انتظارات زیادی دارند. | d: Launen, Sorgen, Tränen
 Der Chef hat ganz klare [Erwartungen] an neue Mitarbeiter. | رئیس از کارمندان جدید انتظارات کاملاً روشنی دارد. | d: Launen, Tränen, Enttäuschungen
 
@@ -162,12 +162,12 @@ Seine [Erzählungen] über die Reise waren sehr lustig. | تعریف‌هایش 
 Die Kinder haben der [Erzählung] vom Großvater still zugehört. | بچه‌ها ساکت به داستان پدربزرگ گوش دادند.
 
 # Festival
-Im Sommer gibt es in unserer Stadt ein großes [Festival]. | تابستان در شهر ما یک جشنواره‌ی بزرگ برگزار می‌شود.
+Im Sommer gibt es in unserer Stadt ein großes [Festival]. | تابستان در شهر ما یک جشنواره‌ی بزرگ برگزار می‌شود. | d: Gedicht, Gemälde, Kostüm
 Die Tickets für das [Festival] waren nach einer Stunde schon weg. | بلیت‌های جشنواره بعد از یک ساعت تمام شده بود.
-Auf dem [Festival] spielen Musiker aus ganz Europa. | در این جشنواره نوازنده‌هایی از سراسر اروپا می‌نوازند.
+Auf dem [Festival] spielen Musiker aus ganz{ganz} Europa. | در این جشنواره نوازنده‌هایی از سراسر اروپا می‌نوازند.
 Beim [Festival] haben wir drei Nächte im Zelt geschlafen. | در جشنواره سه شب در چادر خوابیدیم.
 Das [Festival] wurde wegen des Sturms abgesagt. | جشنواره به خاطر توفان لغو شد.
-Das größte [Festival] des Landes findet im August statt. | بزرگ‌ترین جشنواره‌ی کشور در ماه اوت برگزار می‌شود.
+Das größte [Festival] des Landes findet im August statt. | بزرگ‌ترین جشنواره‌ی کشور در ماه اوت برگزار می‌شود. | d: Gemälde, Publikum, Gedicht
 
 # flexibel
 Meine Arbeitszeiten sind zum Glück sehr [flexibel]. | خوشبختانه ساعت‌های کاری‌ام خیلی انعطاف‌پذیر است.
@@ -179,7 +179,7 @@ Kannst du beim Termin ein bisschen [flexibel] sein? | می‌توانی در م�
 
 # Flüssigkeit
 Bei Fieber muss man viel [Flüssigkeit] trinken. | وقتی تب داری، باید مایعات زیادی بنوشی.
-Im Flugzeug darf man nur wenig [Flüssigkeit] mitnehmen. | در هواپیما فقط می‌شود مقدار کمی مایعات همراه برد.
+Im Flugzeug darf man nur wenig [Flüssigkeit] mitnehmen. | در هواپیما فقط می‌شود مقدار کمی مایعات همراه برد. | d: Gesundheit, Grippe, Krankenkasse
 Was ist das für eine grüne [Flüssigkeit] in der Flasche? | این مایع سبز توی بطری چیست؟
 Ältere Menschen trinken oft zu{zu-adv} wenig [Flüssigkeit]. | سالمندان اغلب مایعات خیلی کمی می‌نوشند.
 Die [Flüssigkeit] darf nicht in die Augen kommen. | این مایع نباید وارد چشم شود.
@@ -198,16 +198,16 @@ Du hast eine neue [Frisur]! Sie steht dir sehr gut. | مدل موی جدید د�
 Für die Hochzeit hat sie sich beim Friseur eine schöne [Frisur] machen lassen. | برای عروسی در آرایشگاه موهایش را مدل قشنگی درست کرد.
 Mit dieser [Frisur] siehst du viel jünger aus. | با این مدل مو خیلی جوان‌تر به نظر می‌رسی. | d: Zunge, Lunge, Stimme
 Meine Tochter wechselt fast jeden Monat ihre [Frisur]. | دخترم تقریباً هر ماه مدل مویش را عوض می‌کند.
-Bei diesem Wind ist meine [Frisur] sofort kaputt. | با این باد مدل مویم فوراً خراب می‌شود.
+Bei diesem Wind ist meine [Frisur] sofort kaputt. | با این باد مدل مویم فوراً خراب می‌شود. | d: Hand, Zunge, Nase
 Wie findest du meine neue [Frisur]? Sag ehrlich! | مدل موی جدیدم را چطور می‌بینی؟ راستش را بگو!
 
 # gebrauchen
 Kannst du diese alten Bücher noch [gebrauchen]? | این کتاب‌های قدیمی هنوز به دردت می‌خورند؟ | d: wecken, fangen, drehen | ok: brauchen
 Die Jacke ist mir zu{zu-adv} klein, ich kann sie nicht mehr [gebrauchen]. | این کاپشن برایم کوچک است، دیگر به کارم نمی‌آید. | d: wecken, fangen, drehen | ok: brauchen
 Eine Tasse Kaffee könnte ich jetzt gut [gebrauchen]. | الان یک فنجان قهوه حسابی به دردم می‌خورد. | d: wecken, fangen, drehen | ok: brauchen
-Dieses Wort [gebraucht] man nur in Österreich. | این کلمه را فقط در اتریش به کار می‌برند. | ok: benutzt, verwendet
+Dieses Wort [gebraucht] man nur in Österreich. | این کلمه را فقط در اتریش به کار می‌برند. | d: gebrauchst, gebrauchen, gebrauchtest | ok: benutzt, verwendet
 Bei dem Umzug könnten wir noch zwei Leute [gebrauchen]. | برای اسباب‌کشی هنوز دو نفر دیگر لازم داریم. | d: wecken, fangen, drehen | ok: brauchen
-Diesen Ausdruck [gebraucht] man nicht in einem Brief an den Chef. | این عبارت را در نامه به رئیس به کار نمی‌برند. | ok: benutzt, verwendet
+Diesen Ausdruck [gebraucht] man nicht in einem Brief an den Chef. | این عبارت را در نامه به رئیس به کار نمی‌برند. | d: gebrauchst, gebrauchen, gebrauchtest | ok: benutzt, verwendet
 
 # gebraucht
 Wir haben ein [gebrauchtes] Auto gekauft, es war viel billiger. | یک ماشین دست دوم خریدیم، خیلی ارزان‌تر بود. | d: teures, rundes, nasses
@@ -215,7 +215,7 @@ Wir haben ein [gebrauchtes] Auto gekauft, es war viel billiger. | یک ماشی�
 Das Fahrrad ist [gebraucht], aber noch in gutem Zustand. | دوچرخه دست دوم است، ولی هنوز سالم است. | d: neu, nass, schmal
 Für die Kinder kaufen wir oft [gebrauchte] Kleidung. | برای بچه‌ها اغلب لباس دست دوم می‌خریم. | d: nasse, runde, flache
 Ein [gebrauchter] Laptop ist für den Anfang genug. | یک لپ‌تاپ دست دوم برای شروع کافی است. | d: nasser, runder, flacher
-Im Internet verkauft er [gebrauchte] Möbel aus ganz Europa. | او در اینترنت مبل و اثاثیه‌ی دست دوم از سراسر اروپا می‌فروشد. | d: nasse, runde, flache
+Im Internet verkauft er [gebrauchte] Möbel aus ganz{ganz} Europa. | او در اینترنت مبل و اثاثیه‌ی دست دوم از سراسر اروپا می‌فروشد. | d: nasse, runde, flache
 
 # Gegensatz
 Die zwei Schwestern sind echte [Gegensätze]: die eine ist laut, die andere ganz still. | این دو خواهر کاملاً متضادند: یکی پرسروصداست و دیگری خیلی ساکت.
@@ -223,7 +223,7 @@ Der [Gegensatz] zwischen Stadt und Land ist hier sehr groß. | تفاوت بین
 Das Wort „heiß“ ist der [Gegensatz] von „kalt“. | کلمه‌ی «داغ» متضاد «سرد» است.
 Die Ruhe auf dem Land ist ein schöner [Gegensatz] zum Lärm der Stadt. | آرامش روستا تضاد قشنگی با سروصدای شهر دارد.
 Zwischen den beiden Meinungen gibt es keinen echten [Gegensatz]. | بین این دو نظر تضاد واقعی‌ای وجود ندارد.
-Trotz aller [Gegensätze] sind die beiden seit 20 Jahren gute Freunde. | با وجود همه‌ی تفاوت‌ها، این دو ۲۰ سال است که دوستان خوبی‌اند.
+Trotz aller [Gegensätze] sind die beiden seit 20 Jahren gute Freunde. | با وجود همه‌ی تفاوت‌ها، این دو ۲۰ سال است که دوستان خوبی‌اند. | d: Sinne, Zufälle, Beiträge
 
 # Gegenstand
 Bitte lassen Sie keine [Gegenstände] im Zug liegen. | لطفاً هیچ وسیله‌ای را در قطار جا نگذارید.
@@ -250,12 +250,12 @@ Schon eine [geringe] Menge Zucker reicht für den Tee. | همین مقدار ک�
 Der Unterschied zwischen den beiden Handys ist nur [gering]. | تفاوت بین این دو گوشی ناچیز است. | d: doppelt, rund, nass
 
 # gewöhnlich
-Das war kein [gewöhnlicher] Tag für mich. | آن روز برای من یک روز معمولی نبود. | d: sinnvoller, schneller, runder
+Das war kein [gewöhnlicher] Tag für mich. | آن روز برای من یک روز معمولی نبود. | d: schneller, runder, flacher
 [Gewöhnlich] stehe ich um sechs Uhr auf. | معمولاً ساعت شش بیدار می‌شوم. | d: Herrlich, Vollständig, Deutlich | ok: Normalerweise, Meistens
-Er ist ein ganz [gewöhnlicher] Mensch wie du und ich. | او یک آدم کاملاً معمولی است، مثل من و تو.
+Er ist ein ganz [gewöhnlicher] Mensch wie du und ich. | او یک آدم کاملاً معمولی است، مثل من و تو. | d: klarer, aktueller, runder
 Wie [gewöhnlich] kam der Bus zu spät. | مثل همیشه اتوبوس دیر آمد. | ok: immer
 Am Sonntag essen wir [gewöhnlich] bei meinen Eltern. | یکشنبه‌ها معمولاً پیش پدر و مادرم غذا می‌خوریم. | ok: normalerweise, meistens
-Das ist ein [gewöhnliches] Problem, das viele Studenten haben. | این مشکل معمولی‌ای است که خیلی از دانشجوها دارند. | d: teures, festes, rundes
+Das ist ein [gewöhnliches] Problem, das viele Studenten haben. | این مشکل معمولی‌ای است که خیلی از دانشجوها دارند. | d: festes, rundes, flaches
 
 # gründen
 Mein Onkel hat 1990 eine kleine Firma [gegründet]. | عمویم سال ۱۹۹۰ یک شرکت کوچک تأسیس کرد.
@@ -275,7 +275,7 @@ Die neuen Regeln sind ab 1. Januar [gültig]. | قوانین جدید از او�
 
 # ungültig
 Dein Ticket ist leider [ungültig], du musst ein neues kaufen. | بلیتت متأسفانه باطل است، باید یکی جدید بخری.
-Der Ausweis ist seit letztem Monat [ungültig]. | این کارت شناسایی از ماه پیش اعتبار ندارد.
+Der Ausweis ist seit letztem Monat [ungültig]. | این کارت شناسایی از ماه پیش اعتبار ندارد. | d: genau, übel, halb
 Ohne Unterschrift ist der Vertrag [ungültig]. | قرارداد بدون امضا باطل است.
 Mit einem [ungültigen] Pass kann man nicht reisen. | با گذرنامه‌ی نامعتبر نمی‌شود سفر کرد. | d: gültigen, dummen, runden
 Das Passwort ist [ungültig], bitte versuchen Sie es noch einmal. | رمز عبور نامعتبر است، لطفاً دوباره امتحان کنید.
@@ -291,7 +291,7 @@ Die Wohnung kann klein sein, [Hauptsache], sie ist ruhig. | آپارتمان م�
 
 # heimlich
 Die Kinder haben [heimlich] Schokolade gegessen. | بچه‌ها یواشکی شکلات خوردند. | d: speziell, möglich, allgemein
-Wir planen eine [heimliche] Party für den Geburtstag von Mama. | داریم یک جشن مخفیانه برای تولد مامان برنامه‌ریزی می‌کنیم.
+Wir planen eine [heimliche] Party für den Geburtstag von Mama. | داریم یک جشن مخفیانه برای تولد مامان برنامه‌ریزی می‌کنیم. | d: deutliche, allgemeine, mögliche
 Er hat [heimlich] geraucht, aber seine Frau hat es gemerkt. | او یواشکی سیگار می‌کشید، ولی زنش فهمید.
 Sie hat das Geschenk [heimlich] in ihrem Schrank versteckt. | هدیه را یواشکی در کمدش قایم کرد. | d: deutlich, allgemein, laut
 Die beiden haben sich lange [heimlich] getroffen. | آن دو مدت‌ها مخفیانه همدیگر را می‌دیدند.
@@ -311,7 +311,7 @@ Im [Hintergrund] hört man leise Musik. | در پس‌زمینه صدای آرا
 Für das Passfoto brauchen Sie einen hellen [Hintergrund]. | برای عکس پرسنلی پس‌زمینه‌ی روشن لازم دارید.
 Welchen [Hintergrund] willst du für deinen Bildschirm? | چه پس‌زمینه‌ای برای صفحه‌ات می‌خواهی؟
 Während{während-prep} des Gesprächs weinte im [Hintergrund] ein Baby. | در طول گفت‌وگو بچه‌ای در پس‌زمینه گریه می‌کرد.
-Der Film erklärt auch den [Hintergrund] der Geschichte. | فیلم پس‌زمینه‌ی ماجرا را هم توضیح می‌دهد.
+Der Film erklärt auch den [Hintergrund] der Geschichte. | فیلم پس‌زمینه‌ی ماجرا را هم توضیح می‌دهد. | d: Zustand, Hinweis, Ersatz
 
 # Höhe
 Der Berg hat eine [Höhe] von 4000 Metern. | این کوه ۴۰۰۰ متر ارتفاع دارد. | d: Mitte, Umgebung, Richtung
@@ -334,7 +334,7 @@ Wenn du zu spät kommst, hat das [Konsequenzen]. | اگر دیر بیایی، ع
 Er hat aus seinen Fehlern keine [Konsequenzen] gezogen. | از اشتباهاتش درس نگرفت.
 Die [Konsequenz] war, dass wir den Zug verpasst haben. | نتیجه‌اش این شد که از قطار جا ماندیم.
 Jede Entscheidung hat ihre{ihr-det} [Konsequenzen]. | هر تصمیمی پیامدهای خودش را دارد. | d: Spuren, Beschwerden, Listen
-Über die [Konsequenzen] habe ich damals nicht nachgedacht. | آن موقع به پیامدهایش فکر نکرده بودم.
+Über die [Konsequenzen] habe ich damals nicht nachgedacht. | آن موقع به پیامدهایش فکر نکرده بودم. | d: Angaben, Listen, Spuren
 Zu viel Zucker hat ernste [Konsequenzen] für die Gesundheit. | شکر زیاد پیامدهای جدی برای سلامتی دارد.
 
 # Mangel
@@ -347,10 +347,10 @@ Der Arzt hat bei mir einen [Mangel] an Vitaminen gefunden. | دکتر در من 
 
 # Material
 Aus welchem [Material] ist diese Tasche? | این کیف از چه جنسی است؟
-Alle Teilnehmer bekommen das [Material] für den Kurs kostenlos. | همه‌ی شرکت‌کنندگان وسایل دوره را رایگان می‌گیرند.
+Alle Teilnehmer bekommen das [Material] für den Kurs kostenlos. | همه‌ی شرکت‌کنندگان وسایل دوره را رایگان می‌گیرند. | d: Gehalt, Büro, Vorstellungsgespräch
 Die Möbel sind aus gutem [Material], deshalb waren sie teuer. | این مبل‌ها از جنس خوبی‌اند، برای همین گران بودند.
 Für das Haus braucht man viel [Material]: Holz, Steine und Sand. | برای این خانه مصالح زیادی لازم است: چوب، سنگ و ماسه.
-Der Lehrer hat neues [Material] für die Prüfung mitgebracht. | معلم برای امتحان مطالب جدیدی آورده است.
+Der Lehrer hat neues [Material] für die Prüfung mitgebracht. | معلم برای امتحان مطالب جدیدی آورده است. | d: Praktikum, Personal, Gehalt
 Das [Material] ist leicht und hält trotzdem lange. | این جنس سبک است و با این حال عمر طولانی دارد.
 
 # Mischung
@@ -359,11 +359,11 @@ Die Stadt ist eine interessante [Mischung] aus alten und modernen Häusern. | ا
 Seine Musik ist eine [Mischung] aus persischer und deutscher Musik. | موسیقی‌اش ترکیبی از موسیقی ایرانی و آلمانی است.
 In unserem Kurs sind wir eine bunte [Mischung] aus vielen Ländern. | در کلاسمان ترکیب رنگارنگی از کشورهای مختلفیم.
 Die [Mischung] aus Sonne und Wind hat meine Haut trocken gemacht. | ترکیب آفتاب و باد پوستم را خشک کرده است.
-Rühr die [Mischung] gut und stell sie dann in den Kühlschrank. | مخلوط را خوب هم بزن و بعد بگذارش توی یخچال.
+Rühr die [Mischung] gut und stell sie dann in den Kühlschrank. | مخلوط را خوب هم بزن و بعد بگذارش توی یخچال. | d: Vorspeise, Zwiebel, Serviette
 
 # Missverständnis
 Das war nur ein [Missverständnis], ich habe es nicht so gemeint. | فقط یک سوءتفاهم بود، منظورم این نبود. | d: Mädchen, Kind, Frühstück
-Um [Missverständnisse] zu vermeiden, schreibe ich alles auf. | برای اینکه سوءتفاهمی پیش نیاید، همه چیز را یادداشت می‌کنم.
+Um [Missverständnisse] zu vermeiden, schreibe ich alles auf. | برای اینکه سوءتفاهمی پیش نیاید، همه چیز را یادداشت می‌کنم. | d: Mädchen, Mitglieder, Kinder
 Durch ein [Missverständnis] haben wir am falschen Bahnhof gewartet. | به خاطر یک سوءتفاهم در ایستگاه اشتباهی منتظر ماندیم.
 Zwischen den beiden Kollegen gab es ein kleines [Missverständnis]. | بین آن دو همکار یک سوءتفاهم کوچک پیش آمد.
 Wegen eines [Missverständnisses] kam der Handwerker am falschen Tag. | به خاطر یک سوءتفاهم، تعمیرکار روز اشتباهی آمد. | d: Gesichts, Geschenks, Frühstücks
@@ -403,11 +403,11 @@ Viele Studenten helfen in ihrer Freizeit bei der [Organisation]. | خیلی از
 
 # Phase
 Das Projekt ist jetzt in der letzten [Phase]. | پروژه الان در مرحله‌ی آخر است.
-Jedes Kind hat eine [Phase], in der es immer „Nein“ sagt. | هر بچه‌ای دوره‌ای دارد که در آن همیشه «نه» می‌گوید.
-Nach der Trennung hatte sie eine schwere [Phase]. | بعد از جدایی دوره‌ی سختی را گذراند.
-In der ersten [Phase] lernen die Teilnehmer die wichtigsten Regeln. | در مرحله‌ی اول شرکت‌کنندگان مهم‌ترین قواعد را یاد می‌گیرند.
+Jedes Kind hat eine [Phase], in der es immer „Nein“ sagt. | هر بچه‌ای دوره‌ای دارد که در آن همیشه «نه» می‌گوید. | d: Mitternacht, Dauer, Uhrzeit
+Nach der Trennung hatte sie eine schwere [Phase]. | بعد از جدایی دوره‌ی سختی را گذراند. | d: Mitternacht, Uhrzeit, Sekunde
+In der ersten [Phase] lernen die Teilnehmer die wichtigsten Regeln. | در مرحله‌ی اول شرکت‌کنندگان مهم‌ترین قواعد را یاد می‌گیرند. | d: Mitternacht, Dauer, Uhrzeit
 Die heiße [Phase] vor den Prüfungen beginnt nächste Woche. | دوره‌ی فشرده‌ی قبل از امتحان‌ها هفته‌ی بعد شروع می‌شود.
-Das ist nur eine [Phase], bald wird es besser. | این فقط یک دوره است، به‌زودی بهتر می‌شود.
+Das ist nur eine [Phase], bald wird es besser. | این فقط یک دوره است، به‌زودی بهتر می‌شود. | d: Vergangenheit, Gegenwart, Uhrzeit
 
 # Rand
 Stell die Tasse nicht so nah an den [Rand] vom Tisch! | فنجان را این‌قدر نزدیک لبه‌ی میز نگذار!
@@ -418,12 +418,12 @@ Am [Rand] der Straße stand ein kaputtes Auto. | کنار خیابان یک ما
 Die Kinder sitzen am [Rand] des Schwimmbads und essen Eis. | بچه‌ها لبه‌ی استخر نشسته‌اند و بستنی می‌خورند.
 
 # Spannung
-Wir haben das Ende des Spiels mit großer [Spannung] erwartet. | با هیجان زیاد منتظر پایان بازی بودیم.
-Der Film hat bis zur letzten Minute viel [Spannung]. | فیلم تا آخرین دقیقه پر از هیجان است.
+Wir haben das Ende des Spiels mit großer [Spannung] erwartet. | با هیجان زیاد منتظر پایان بازی بودیم. | d: Dankbarkeit, Trauer, Langeweile
+Der Film hat bis zur letzten Minute viel [Spannung]. | فیلم تا آخرین دقیقه پر از هیجان است. | d: Einsamkeit, Trauer, Dankbarkeit
 Zwischen den beiden Kollegen gibt es seit Wochen [Spannungen]. | چند هفته است که بین آن دو همکار تنش وجود دارد.
-Vor der Prüfung war die [Spannung] in der Klasse groß. | قبل از امتحان تنش در کلاس زیاد بود.
+Vor der Prüfung war die [Spannung] in der Klasse groß. | قبل از امتحان تنش در کلاس زیاد بود. | d: Trauer, Langeweile, Dankbarkeit
 In der Familie gab es nach dem Streit lange [Spannungen]. | بعد از دعوا مدت‌ها در خانواده تنش بود.
-Mit [Spannung] warten alle auf die Ergebnisse der Prüfung. | همه با هیجان منتظر نتایج امتحان‌اند.
+Mit [Spannung] warten alle auf die Ergebnisse der Prüfung. | همه با هیجان منتظر نتایج امتحان‌اند. | d: Laune, Trauer, Dankbarkeit
 
 # Summe
 Die [Summe] von 15 und 20 ist 35. | جمع ۱۵ و ۲۰ می‌شود ۳۵.
@@ -436,7 +436,7 @@ Für arme Kinder spenden wir jedes Jahr eine kleine [Summe]. | هر سال مب�
 # Tempo
 Fahr nicht mit so hohem [Tempo], die Straße ist nass! | با این سرعت زیاد نران، خیابان خیس است!
 In der Stadt darf man nur [Tempo] 50 fahren. | در شهر فقط با سرعت ۵۰ می‌شود رانندگی کرد.
-Jeder lernt in seinem eigenen [Tempo]. | هر کس با سرعت خودش یاد می‌گیرد.
+Jeder lernt in seinem eigenen [Tempo]. | هر کس با سرعت خودش یاد می‌گیرد. | d: Ende, Jahrzehnt, Datum
 Der Lehrer spricht in einem langsamen [Tempo], damit alle ihn verstehen. | معلم آهسته حرف می‌زند تا همه حرفش را بفهمند.
 Das [Tempo] in Berlin ist mir zu{zu-adv} schnell. | سرعت زندگی در برلین برایم زیادی تند است.
 Beim Wandern bestimmt das langsamste Kind das [Tempo]. | در کوه‌پیمایی آهسته‌ترین بچه سرعت را تعیین می‌کند.
@@ -444,10 +444,10 @@ Beim Wandern bestimmt das langsamste Kind das [Tempo]. | در کوه‌پیما�
 # Treffpunkt
 Unser [Treffpunkt] ist um acht Uhr vor dem Kino. | محل قرارمان ساعت هشت جلوی سینماست.
 Der [Treffpunkt] für die Führung ist am Eingang des Museums. | محل قرار برای بازدید جلوی ورودی موزه است.
-Wir brauchen einen [Treffpunkt], den alle leicht finden. | یک محل قرار لازم داریم که همه به‌راحتی پیدایش کنند.
+Wir brauchen einen [Treffpunkt], den alle leicht finden. | یک محل قرار لازم داریم که همه به‌راحتی پیدایش کنند. | d: Vorort, Schalter, Gehweg
 Das Café an der Ecke ist ein beliebter [Treffpunkt] für Studenten. | کافه‌ی سر نبش پاتوق محبوب دانشجوهاست.
 Ich warte schon am [Treffpunkt], wo bist du? | من سر قرار منتظرم، کجایی؟
-Bitte kommen Sie pünktlich zum [Treffpunkt] am Bahnhof. | لطفاً سر وقت به محل قرار در ایستگاه بیایید.
+Bitte kommen Sie pünktlich zum [Treffpunkt] am Bahnhof. | لطفاً سر وقت به محل قرار در ایستگاه بیایید. | d: Personalausweis, Vorort, Stadtplan
 
 # Übersicht
 Hier ist eine [Übersicht] über alle Kurse im Herbst. | این یک فهرست کلی از همه‌ی دوره‌های پاییز است.
@@ -458,12 +458,12 @@ Kannst du mir eine kurze [Übersicht] über das Projekt geben? | می‌توان
 Bei so vielen Terminen verliere ich schnell die [Übersicht]. | با این همه قرار زود سررشته‌ی کارها از دستم در می‌رود.
 
 # Verbesserung
-Das neue Programm ist eine große [Verbesserung]. | برنامه‌ی جدید پیشرفت بزرگی است.
-Haben Sie Vorschläge zur [Verbesserung] unseres Service? | برای بهتر کردن خدمات ما پیشنهادی دارید؟
+Das neue Programm ist eine große [Verbesserung]. | برنامه‌ی جدید پیشرفت بزرگی است. | d: Diskussion, Erklärung, Warnung
+Haben Sie Vorschläge zur [Verbesserung] unseres Service? | برای بهتر کردن خدمات ما پیشنهادی دارید؟ | d: Bedingung, Situation, Warnung
 Nach der Behandlung gab es eine deutliche [Verbesserung]. | بعد از درمان بهبود محسوسی ایجاد شد.
 Der Lehrer hat mir ein paar [Verbesserungen] für meinen Text gezeigt. | معلم چند اصلاح برای متنم به من نشان داد.
 Der neue Bus ist eine echte [Verbesserung] für unser Dorf. | اتوبوس جدید بهبود واقعی برای روستای ماست.
-In Mathe sehe ich bei dir eine klare [Verbesserung]. | در ریاضی پیشرفت روشنی در تو می‌بینم.
+In Mathe sehe ich bei dir eine klare [Verbesserung]. | در ریاضی پیشرفت روشنی در تو می‌بینم. | d: Erklärung, Erinnerung, Warnung
 
 # Verhältnis
 Ich habe ein gutes [Verhältnis] zu meinen Eltern. | با پدر و مادرم رابطه‌ی خوبی دارم.
@@ -482,7 +482,7 @@ Ohne gegenseitiges [Verständnis] funktioniert keine Ehe. | بدون درک مت
 Für so ein Verhalten fehlt mir jedes [Verständnis]. | چنین رفتاری را اصلاً نمی‌توانم درک کنم.
 
 # Versuch
-Beim ersten [Versuch] habe ich die Prüfung nicht bestanden. | در تلاش اول امتحان را قبول نشدم.
+Beim ersten [Versuch] habe ich die Prüfung nicht bestanden. | در تلاش اول امتحان را قبول نشدم. | d: Zustand, Ersatz, Verlust
 Es war nur ein [Versuch], aber es hat funktioniert. | فقط یک امتحان بود، ولی جواب داد.
 Erst nach drei [Versuchen] hat er den Führerschein bekommen. | بعد از سه بار تلاش بالاخره گواهی‌نامه گرفت.
 In Chemie war der [Versuch] heute sehr spannend. | آزمایش امروز در کلاس شیمی خیلی هیجان‌انگیز بود.
@@ -502,7 +502,7 @@ Der [Wechsel] in die neue Schule war für unseren Sohn nicht leicht. | رفتن 
 Nach dem [Wechsel] zu einer anderen Firma verdient sie mehr. | بعد از رفتن به شرکت دیگر، درآمدش بیشتر شده است.
 Im Herbst ist der [Wechsel] vom Sommer zum Winter oft sehr schnell. | در پاییز تغییر از تابستان به زمستان اغلب خیلی سریع است.
 Beim [Wechsel] der Reifen hilft mir mein Bruder. | برادرم در عوض کردن لاستیک‌ها کمکم می‌کند.
-Der ständige [Wechsel] der Lehrer war schlecht für die Klasse. | عوض شدن مداوم معلم‌ها برای کلاس بد بود.
+Der ständige [Wechsel] der Lehrer war schlecht für die Klasse. | عوض شدن مداوم معلم‌ها برای کلاس بد بود. | d: Zustand, Alltag, Hinweis
 Ein [Wechsel] des Arbeitsplatzes kann neue Chancen bringen. | عوض کردن محل کار می‌تواند فرصت‌های تازه‌ای بیاورد.
 
 # Widerspruch
@@ -514,35 +514,35 @@ Ohne [Widerspruch] hat sie alle Aufgaben übernommen. | بدون اعتراض ه
 Seine Worte und sein Verhalten sind ein großer [Widerspruch]. | حرف‌ها و رفتارش با هم تناقض بزرگی دارند.
 
 # Zeitraum
-In diesem [Zeitraum] ist das Büro geschlossen. | در این بازه‌ی زمانی دفتر بسته است.
-Für welchen [Zeitraum] möchten Sie das Auto mieten? | ماشین را برای چه مدتی می‌خواهید اجاره کنید؟
+In diesem [Zeitraum] ist das Büro geschlossen. | در این بازه‌ی زمانی دفتر بسته است. | d: Kalender, Wecker, Termin
+Für welchen [Zeitraum] möchten Sie das Auto mieten? | ماشین را برای چه مدتی می‌خواهید اجاره کنید؟ | d: Augenblick, Kalender, Wecker
 Die Ausstellung läuft über einen [Zeitraum] von drei Monaten. | نمایشگاه در یک بازه‌ی سه‌ماهه دایر است.
-Innerhalb eines kurzen [Zeitraums] hat er sehr viel gelernt. | در مدت کوتاهی چیزهای خیلی زیادی یاد گرفت.
+Innerhalb eines kurzen [Zeitraums] hat er sehr viel gelernt. | در مدت کوتاهی چیزهای خیلی زیادی یاد گرفت. | d: Kalenders, Weckers, Fahrplans
 Im [Zeitraum] von Mai bis Juli gibt es keine Kurse. | در فاصله‌ی ماه مه تا ژوئیه هیچ دوره‌ای برگزار نمی‌شود.
-Bitte nennen Sie den [Zeitraum], in dem Sie Urlaub nehmen möchten. | لطفاً بازه‌ای را که می‌خواهید مرخصی بگیرید بنویسید.
+Bitte nennen Sie den [Zeitraum], in dem Sie Urlaub nehmen möchten. | لطفاً بازه‌ای را که می‌خواهید مرخصی بگیرید بنویسید. | d: Kalender, Wecker, Anfang
 
 # Zusammenhang
 Ich verstehe den [Zusammenhang] zwischen den beiden Themen nicht. | ارتباط بین این دو موضوع را نمی‌فهمم.
 Es gibt einen klaren [Zusammenhang] zwischen Stress und Kopfschmerzen. | بین استرس و سردرد ارتباط روشنی هست.
-Ohne den [Zusammenhang] kann man den Satz falsch verstehen. | بدون دانستن بافت متن ممکن است جمله را اشتباه فهمید.
+Ohne den [Zusammenhang] kann man den Satz falsch verstehen. | بدون دانستن بافت متن ممکن است جمله را اشتباه فهمید. | d: Wert, Zweck, Rest
 In welchem [Zusammenhang] hast du diesen Namen gehört? | این اسم را در چه رابطه‌ای شنیدی؟
-Der Arzt sieht keinen [Zusammenhang] zwischen dem Essen und meinen Kopfschmerzen. | دکتر هیچ ارتباطی بین غذا و سردردهای من نمی‌بیند.
+Der Arzt sieht keinen [Zusammenhang] zwischen dem Essen und meinen Kopfschmerzen. | دکتر هیچ ارتباطی بین غذا و سردردهای من نمی‌بیند. | d: Verlust, Fortschritt, Zweck
 Lies den ganzen Text, dann verstehst du den [Zusammenhang]. | کل متن را بخوان، آن وقت ارتباط را می‌فهمی.
 
 # Zertifikat
-Nach dem Kurs bekommt jeder Teilnehmer ein [Zertifikat]. | بعد از دوره هر شرکت‌کننده یک گواهی می‌گیرد.
+Nach dem Kurs bekommt jeder Teilnehmer ein [Zertifikat]. | بعد از دوره هر شرکت‌کننده یک گواهی می‌گیرد. | d: Studium, Gymnasium, Labor
 Für die Bewerbung brauche ich ein [Zertifikat] von der Sprachschule. | برای درخواست کار یک مدرک از آموزشگاه زبان لازم دارم.
 Das [Zertifikat] hat sie nach der Prüfung per Post bekommen. | مدرک را بعد از امتحان از طریق پست دریافت کرد.
-Bitte schicken Sie uns eine Kopie von dem [Zertifikat]. | لطفاً یک کپی از گواهی را برای ما بفرستید.
+Bitte schicken Sie uns eine Kopie von dem [Zertifikat]. | لطفاً یک کپی از گواهی را برای ما بفرستید. | d: Labor, Wohnheim, Gymnasium
 Mein [Zertifikat] hängt im Büro an der Wand. | مدرکم در دفتر به دیوار آویزان است.
 Ohne dieses [Zertifikat] kann man an der Uni nicht studieren. | بدون این مدرک نمی‌شود در دانشگاه تحصیل کرد.
 
 # Qualifikation
-Für diese Stelle haben Sie leider nicht die richtige [Qualifikation]. | متأسفانه برای این شغل صلاحیت لازم را ندارید.
+Für diese Stelle haben Sie leider nicht die richtige [Qualifikation]. | متأسفانه برای این شغل صلاحیت لازم را ندارید. | d: Gewerkschaft, Mittagspause, Besprechung
 Welche [Qualifikationen] braucht man für diesen Beruf? | برای این شغل چه مدارکی لازم است؟
-Mit ihrer [Qualifikation] findet sie bestimmt schnell eine Arbeit. | با مدرکی که دارد حتماً زود کار پیدا می‌کند.
-Seine [Qualifikationen] aus dem Iran werden in Deutschland nicht anerkannt. | مدارکش از ایران در آلمان به رسمیت شناخته نمی‌شود.
-Für eine bessere [Qualifikation] macht er abends einen Kurs. | برای گرفتن مدرک بهتر، عصرها در یک دوره شرکت می‌کند.
+Mit ihrer [Qualifikation] findet sie bestimmt schnell eine Arbeit. | با مدرکی که دارد حتماً زود کار پیدا می‌کند. | d: Arbeitszeit, Mittagspause, Besprechung
+Seine [Qualifikationen] aus dem Iran werden in Deutschland nicht anerkannt. | مدارکش از ایران در آلمان به رسمیت شناخته نمی‌شود. | d: Bewerberinnen, Mittagspausen, Besprechungen
+Für eine bessere [Qualifikation] macht er abends einen Kurs. | برای گرفتن مدرک بهتر، عصرها در یک دوره شرکت می‌کند. | d: Notiz, Mittagspause, Besprechung
 Du brauchst keine besondere [Qualifikation] zu haben, um hier zu helfen. | برای کمک کردن اینجا لازم نیست صلاحیت خاصی داشته باشی.
 
 # Seele
@@ -554,24 +554,24 @@ Ein Kind braucht Liebe für Körper und [Seele]. | یک بچه برای جسم �
 Diese Stadt hat keine [Seele], alles ist neu und kalt. | این شهر روح ندارد، همه چیز نو و سرد است.
 
 # Ehre
-Es ist mir eine große [Ehre], heute hier zu sprechen. | باعث افتخار من است که امروز اینجا صحبت می‌کنم.
+Es ist mir eine große [Ehre], heute hier zu sprechen. | باعث افتخار من است که امروز اینجا صحبت می‌کنم. | d: Liste, Reihe, Schwäche
 Zu [Ehren] meiner Großmutter haben wir ein Fest gemacht. | به افتخار مادربزرگم جشنی گرفتیم.
-Es war eine [Ehre] für uns, Sie als Gast zu haben. | افتخار ما بود که شما مهمانمان بودید.
+Es war eine [Ehre] für uns, Sie als Gast zu haben. | افتخار ما بود که شما مهمانمان بودید. | d: Kraft, Kritik, Liste
 Für den jungen Musiker war das Konzert in Wien eine große [Ehre]. | برای نوازنده‌ی جوان، کنسرت در وین افتخار بزرگی بود.
-Ihm war seine [Ehre] immer sehr wichtig. | آبرویش همیشه برایش خیلی مهم بود.
+Ihm war seine [Ehre] immer sehr wichtig. | آبرویش همیشه برایش خیلی مهم بود. | d: Bedingung, Reihe, Schwäche
 Wir haben die [Ehre], Sie zu unserer Hochzeit einzuladen. | افتخار داریم شما را به عروسی‌مان دعوت کنیم.
 
 # Feind
-Hunde und Katzen sind nicht immer [Feinde]. | سگ‌ها و گربه‌ها همیشه دشمن هم نیستند.
-Zucker ist der größte [Feind] der Zähne. | شکر بزرگ‌ترین دشمن دندان‌هاست.
-Früher waren die beiden Nachbarn [Feinde], heute sind sie Freunde. | آن دو همسایه قبلاً دشمن بودند، امروز دوست‌اند.
+Hunde und Katzen sind nicht immer [Feinde]. | سگ‌ها و گربه‌ها همیشه دشمن هم نیستند. | d: Kontakte, Bescheide, Geburtstage
+Zucker ist der größte [Feind] der Zähne. | شکر بزرگ‌ترین دشمن دندان‌هاست. | d: Einwohner, Gast, Bewohner
+Früher waren die beiden Nachbarn [Feinde], heute sind sie Freunde. | آن دو همسایه قبلاً دشمن بودند، امروز دوست‌اند. | d: Kontakte, Bescheide, Vornamen
 Mit seiner Art macht er sich viele [Feinde]. | با این رفتارش دشمنان زیادی برای خودش درست می‌کند.
-Stress ist ein [Feind] der Gesundheit. | استرس دشمن سلامتی است.
+Stress ist ein [Feind] der Gesundheit. | استرس دشمن سلامتی است. | d: Gast, Einwohner, Bewohner
 Ich habe keine [Feinde], nur Leute, die mich nicht kennen. | من دشمنی ندارم، فقط کسانی هستند که مرا نمی‌شناسند.
 
 # Position
 Sie hat eine gute [Position] in einer großen Firma. | او جایگاه خوبی در یک شرکت بزرگ دارد.
-Bitte bleiben Sie in dieser [Position], ich mache jetzt das Foto. | لطفاً در همین حالت بمانید، الان عکس را می‌گیرم.
+Bitte bleiben Sie in dieser [Position], ich mache jetzt das Foto. | لطفاً در همین حالت بمانید، الان عکس را می‌گیرم. | d: Ansicht, Spur, Seele
 Nach zehn Jahren in der Firma bekam er eine höhere [Position]. | بعد از ده سال در شرکت، جایگاه بالاتری گرفت.
 Auf der Karte sieht man unsere genaue [Position]. | روی نقشه موقعیت دقیق ما پیداست.
 Unser Team ist jetzt auf [Position] drei. | تیم ما الان در رتبه‌ی سوم است.
@@ -580,15 +580,199 @@ Die [Position] des Chefs ist seit Monaten frei. | جای رئیس ماه‌ها�
 # Gang
 Das Bad ist am Ende vom [Gang] links. | حمام ته راهرو سمت چپ است.
 Im [Gang] stehen so viele Schuhe, dass man kaum gehen kann. | در راهرو آن‌قدر کفش هست که به‌سختی می‌شود رد شد.
-Bitte warten Sie draußen im [Gang], bis der Arzt Sie ruft. | لطفاً بیرون در راهرو منتظر بمانید تا دکتر صدایتان کند.
+Bitte warten Sie draußen im [Gang], bis{bis-conj} der Arzt Sie ruft. | لطفاً بیرون در راهرو منتظر بمانید تا دکتر صدایتان کند. | d: Mieter, Stuhl, Fleck
 Im Flugzeug möchte ich lieber einen Platz{Platz-2} am [Gang]. | در هواپیما ترجیح می‌دهم صندلی کنار راهرو داشته باشم.
-Der lange [Gang] im Krankenhaus war dunkel und still. | راهروی طولانی بیمارستان تاریک و ساکت بود.
-Die Schüler dürfen in den [Gängen] nicht rennen. | دانش‌آموزان اجازه ندارند در راهروها بدوند.
+Der lange [Gang] im Krankenhaus war dunkel und still. | راهروی طولانی بیمارستان تاریک و ساکت بود. | d: Strom, Fleck, Föhn
+Die Schüler dürfen in den [Gängen] nicht rennen. | دانش‌آموزان اجازه ندارند در راهروها بدوند. | d: Haushalten, Balkonen, Flecken
 
 # Lager
 Die Ware liegt noch im [Lager]. | کالا هنوز در انبار است.
 Leider haben wir diese Größe nicht mehr auf [Lager]. | متأسفانه این سایز را دیگر در انبار نداریم.
 Mein Bruder arbeitet nachts in einem großen [Lager]. | برادرم شب‌ها در یک انبار بزرگ کار می‌کند.
-Die alten Möbel haben wir in ein [Lager] gebracht. | مبل‌های قدیمی را به یک انبار بردیم.
+Die alten Möbel haben wir in ein [Lager] gebracht. | مبل‌های قدیمی را به یک انبار بردیم. | d: Praktikum, Gehalt, Dokument
 Im [Lager] hinter dem Geschäft ist kaum noch Platz{Platz-2}. | در انبار پشت مغازه دیگر تقریباً جایی نیست.
 Der Verkäufer sieht{nachsehen} im [Lager] nach{nachsehen}, ob es die Schuhe noch gibt. | فروشنده در انبار نگاه می‌کند که آیا این کفش‌ها هنوز هست یا نه.
+
+# im Gegensatz zu
+Ich stehe [im Gegensatz zu] meinem Bruder gern früh auf. | من برخلاف برادرم دوست دارم صبح زود بیدار شوم. | d: im Gegenteil, ohne Zweifel, vor allem
+Heute ist es [im Gegensatz zu] gestern schön warm. | امروز برخلاف دیروز هوا حسابی گرم است. | d: auf keinen Fall, unter anderem, im Gegenteil
+[Im Gegensatz zu] vielen Kollegen fahre ich jeden Tag mit dem Fahrrad zur Arbeit. | برخلاف خیلی از همکارانم، من هر روز با دوچرخه سر کار می‌روم. | d: Ohne Zweifel, Auf keinen Fall, Im Gegenteil
+Die neue Wohnung ist [im Gegensatz zu] der alten sehr hell und ruhig. | آپارتمان جدید برخلاف قبلی خیلی روشن و آرام است.
+[Im Gegensatz zu] den Supermärkten haben viele Bäckereien auch am Sonntag geöffnet. | برخلاف سوپرمارکت‌ها، خیلی از نانوایی‌ها یکشنبه‌ها هم باز هستند.
+Die Busse waren heute [im Gegensatz zu] den Zügen pünktlich. | امروز اتوبوس‌ها برخلاف قطارها سر وقت بودند. | d: vor allem, im Gegenteil, unter anderem
+
+# in Not sein
+Wenn ein Freund [in Not ist], lasse ich alles liegen und helfe ihm. | وقتی دوستی در تنگناست، همه‌ی کارهایم را کنار می‌گذارم و کمکش می‌کنم.
+Als ich im Ausland [in Not war], haben mir fremde Menschen geholfen. | وقتی در خارج از کشور در تنگنا بودم، آدم‌های غریبه کمکم کردند.
+Der Verein sammelt Geld für Familien, die [in Not sind]. | این انجمن برای خانواده‌هایی که در تنگنا هستند پول جمع می‌کند.
+Ohne Arbeit wird er bald [in Not sein]. | بدون کار به‌زودی در تنگنا خواهد بود.
+Ruf mich an, falls du jemals [in Not bist]. | اگر یک وقت در تنگنا بودی، به من زنگ بزن.
+Die Bauern [sind in Not], weil es seit Monaten nicht geregnet hat. | کشاورزها در تنگنا هستند، چون ماه‌هاست باران نیامده.
+
+# einen Versuch machen
+Ich weiß nicht, ob es klappt, aber ich will [einen Versuch machen]. | نمی‌دانم جواب می‌دهد یا نه، ولی می‌خواهم امتحانش کنم. | d: Heimweh haben, Platz nehmen, Pech haben
+Er hat noch [einen Versuch gemacht], den Drucker zu reparieren, aber ohne Erfolg. | یک بار دیگر تلاش کرد چاپگر را تعمیر کند، ولی موفق نشد.
+Lass uns [einen Versuch machen] und einfach den Vermieter fragen. | بیا امتحان کنیم و خیلی ساده از صاحب‌خانه بپرسیم. | d: Heimweh haben, Pech haben, Recht haben
+Wir [machen einen Versuch] und fahren dieses Jahr mit dem Zug nach Italien. | این بار امتحان می‌کنیم و امسال با قطار به ایتالیا می‌رویم.
+Vielleicht solltest du noch [einen Versuch machen], mit deinem Vater zu sprechen. | شاید بهتر باشد یک بار دیگر تلاش کنی با پدرت حرف بزنی.
+Der Arzt möchte mit einem neuen Medikament [einen Versuch machen]. | دکتر می‌خواهد یک داروی جدید را امتحان کند.
+
+# ein Missverständnis klären
+Ich schreibe Ihnen, weil ich [ein Missverständnis klären] möchte. | برایتان می‌نویسم، چون می‌خواهم یک سوءتفاهم را برطرف کنم. | d: Heimweh haben, Platz nehmen, Pech haben
+Mit einem kurzen Anruf konnten wir schnell [ein Missverständnis klären]. | با یک تماس کوتاه توانستیم سوءتفاهمی را زود برطرف کنیم. | d: der Meinung sein, Heimweh haben, Platz nehmen
+Am Telefon hat die Bank [ein Missverständnis geklärt]: Ich muss doch keine Gebühr zahlen. | بانک پشت تلفن یک سوءتفاهم را برطرف کرد: لازم نیست هزینه‌ای بپردازم.
+Bevor wir weitermachen, müssen wir [ein Missverständnis klären]. | قبل از اینکه ادامه بدهیم، باید یک سوءتفاهم را برطرف کنیم. | d: Geburtstag haben, Heimweh haben, Pech haben
+Gestern habe ich mit meiner Nachbarin [ein Missverständnis geklärt], jetzt grüßt sie mich wieder. | دیروز با همسایه‌ام یک سوءتفاهم را برطرف کردم، حالا دوباره به من سلام می‌کند.
+Der Lehrer [klärte ein Missverständnis]: Die Prüfung ist am Montag, nicht am Dienstag. | معلم یک سوءتفاهم را برطرف کرد: امتحان دوشنبه است، نه سه‌شنبه.
+
+# einen Eindruck machen
+Die Stadt hat auf uns [einen Eindruck gemacht], den wir nie vergessen werden. | این شهر طوری روی ما تأثیر گذاشت که هیچ‌وقت فراموشش نمی‌کنیم.
+Die Wohnung hat beim ersten Besuch [einen Eindruck gemacht], der leider falsch war. | آپارتمان در اولین بازدید تأثیری گذاشت که متأسفانه اشتباه بود.
+Der Film hat auf mich so [einen Eindruck gemacht], dass ich danach das Buch gelesen habe. | این فیلم آن‌قدر روی من تأثیر گذاشت که بعدش کتابش را هم خواندم.
+Wer sich gut vorbereitet, kann im Vorstellungsgespräch [einen Eindruck machen], der überzeugt. | کسی که خوب آماده شود، می‌تواند در مصاحبه‌ی کاری تأثیری بگذارد که طرف را قانع کند. | d: Rücksicht nehmen, Heimweh haben, Platz nehmen
+Die alte Burg [macht einen Eindruck], den man mit Worten kaum beschreiben kann. | قلعه‌ی قدیمی تأثیری می‌گذارد که به‌سختی می‌شود با کلمات توصیفش کرد.
+Ein kleines Geschenk kann [einen Eindruck machen], der länger bleibt als viele Worte. | یک هدیه‌ی کوچک می‌تواند تأثیری بگذارد که از خیلی حرف‌ها ماندگارتر است. | d: ins Gespräch kommen, Heimweh haben, Platz nehmen
+
+# Bedingungen erfüllen
+Für das Stipendium muss man bestimmte [Bedingungen erfüllen]. | برای این بورسیه باید شرایط مشخصی را داشت. | d: Freunde finden, Schulden machen, Steuern zahlen
+Wer alle [Bedingungen erfüllt], kann sich für die Stelle bewerben. | هر کس همه‌ی شرایط را داشته باشد، می‌تواند برای این شغل درخواست بدهد.
+Unsere Familie hat alle [Bedingungen erfüllt] und bekommt bald eine größere Wohnung. | خانواده‌ی ما همه‌ی شرایط را داشت و به‌زودی آپارتمان بزرگ‌تری می‌گیرد.
+Der Hund darf im Hotel bleiben, wenn wir drei [Bedingungen erfüllen]. | سگ می‌تواند در هتل بماند، به شرطی که سه شرط را رعایت کنیم. | d: Freunde finden, Fehler machen, Steuern zahlen
+Glaubst du, dass wir die nötigen [Bedingungen erfüllen]? | فکر می‌کنی شرایط لازم را داریم؟ | d: Freunde finden, Fehler machen, Schulden machen
+Wenn nicht alle [Bedingungen erfüllt] werden, ist der Vertrag ungültig. | اگر همه‌ی شرایط رعایت نشود، قرارداد باطل است. | d: Bedingungen erfülle, Bedingungen erfüllst, Bedingungen erfüllte
+
+# einen Wunsch erfüllen
+Mit der Reise nach Italien hat sich mein Vater [einen Wunsch erfüllt]. | پدرم با سفر به ایتالیا به آرزویش رسید.
+Kannst du mir zum Geburtstag [einen Wunsch erfüllen]? | می‌توانی برای تولدم یکی از آرزوهایم را برآورده کنی؟
+Die Großeltern wollten ihrem Enkel [einen Wunsch erfüllen] und kauften ihm ein Fahrrad. | پدربزرگ و مادربزرگ می‌خواستند آرزوی نوه‌شان را برآورده کنند و برایش دوچرخه خریدند. | d: Recht haben, Heimweh haben, Lust haben
+Wenn ich dir [einen Wunsch erfüllen] könnte, was würdest du dir wünschen? | اگر می‌توانستم یکی از آرزوهایت را برآورده کنم، چه آرزویی می‌کردی؟ | d: Glück haben, Heimweh haben, Pech haben
+Es ist schön, wenn man anderen Menschen [einen Wunsch erfüllt]. | خیلی خوب است که آدم آرزوی دیگران را برآورده کند.
+Zu Weihnachten möchte ich meiner Tochter [einen Wunsch erfüllen], sie wünscht sich schon lange einen Hund. | برای کریسمس می‌خواهم آرزوی دخترم را برآورده کنم، مدت‌هاست که آرزوی یک سگ را دارد.
+
+# in Kontakt treten
+Bei Fragen können Sie jederzeit per E-Mail mit uns [in Kontakt treten]. | اگر سؤالی دارید، هر وقت خواستید می‌توانید با ایمیل با ما ارتباط برقرار کنید. | d: Rücksicht nehmen, Platz nehmen, Heimweh haben
+Über das Internet bin ich mit einer alten Freundin aus der Schule wieder [in Kontakt getreten]. | از طریق اینترنت دوباره با یکی از دوستان قدیمی مدرسه‌ام ارتباط برقرار کردم.
+Die Firma wird nächste Woche mit Ihnen [in Kontakt treten]. | شرکت هفته‌ی آینده با شما تماس خواهد گرفت. | d: einen Rat geben, nichts dagegen haben, Platz nehmen
+Nachdem ich mit dem Vermieter [in Kontakt getreten] war, wurde die Heizung schnell repariert. | بعد از اینکه با صاحب‌خانه تماس گرفتم، شوفاژ زود تعمیر شد.
+Im Verein kann man leicht mit anderen Leuten [in Kontakt treten]. | در انجمن آدم راحت می‌تواند با دیگران ارتباط برقرار کند. | d: dafür sein, Heimweh haben, Pech haben
+Die Ärztin ist mit dem Krankenhaus [in Kontakt getreten], um ein Bett für mich zu finden. | دکتر با بیمارستان تماس گرفت تا تختی برایم پیدا کند.
+
+# Verständnis haben
+Ich [habe Verständnis] für deine Lage, aber so geht es nicht weiter. | وضعت را درک می‌کنم، ولی این‌طوری نمی‌شود ادامه داد.
+Wir hoffen, dass unsere Nachbarn für den Lärm am Samstag [Verständnis haben]. | امیدواریم همسایه‌هایمان سروصدای شنبه را درک کنند.
+Meine Eltern [hatten Verständnis], als ich mein Studium abgebrochen habe. | وقتی تحصیلم را نیمه‌کاره رها کردم، پدر و مادرم درکم کردند.
+Eine gute Lehrerin sollte für Schüler mit Problemen viel [Verständnis haben]. | یک معلم خوب باید شاگردانی را که مشکل دارند خوب درک کند. | d: Heimweh haben, Pech haben, Glück haben
+Wer selbst Kinder hat, wird für müde Eltern mehr [Verständnis haben]. | کسی که خودش بچه دارد، پدر و مادرهای خسته را بهتر درک خواهد کرد. | d: Glück haben, Pech haben, Heimweh haben
+Die Ärztin [hatte Verständnis] und gab mir sofort einen Termin. | دکتر وضعم را درک کرد و فوراً به من وقت داد.
+
+# im Alltag
+[Im Alltag] spreche ich fast nur Deutsch. | در زندگی روزمره تقریباً فقط آلمانی حرف می‌زنم. | d: Im Voraus, Um die Ecke, Aus Versehen
+Viele Wörter aus dem Kurs braucht man [im Alltag] nicht. | خیلی از کلمه‌های کلاس را آدم در زندگی روزمره لازم ندارد. | d: im Voraus, um die Ecke, aus Versehen
+Das Fahrrad hilft mir [im Alltag] mehr als das Auto. | دوچرخه در زندگی روزمره بیشتر از ماشین به کارم می‌آید. | d: mit Absicht, im Voraus, aus Spaß
+Kleine Pausen [im Alltag] sind gut gegen Stress. | استراحت‌های کوتاه در زندگی روزمره برای کم کردن استرس خوب‌اند.
+In Deutschland ist Mülltrennung [im Alltag] ganz normal. | در آلمان جدا کردن زباله در زندگی روزمره کاملاً عادی است. | d: mit Absicht, im Voraus, um die Ecke
+Mit einem Baby ändert sich [im Alltag] fast alles. | با آمدن بچه تقریباً همه چیز در زندگی روزمره تغییر می‌کند. | d: im Voraus, um die Ecke, aus Spaß
+
+# auf Dauer
+So viel Stress ist [auf Dauer] nicht gesund. | این همه استرس در درازمدت سالم نیست.
+Die Wohnung ist schön, aber [auf Dauer] zu{zu-adv} klein für uns. | آپارتمان قشنگ است، ولی در درازمدت برای ما زیادی کوچک است. | d: im Voraus, Schritt für Schritt, aus Versehen
+Ich kann nicht [auf Dauer] bei meinen Eltern wohnen. | نمی‌توانم در درازمدت پیش پدر و مادرم زندگی کنم.
+[Auf Dauer] ist eine Fahrkarte für den ganzen Monat billiger. | در درازمدت بلیت یک‌ماهه ارزان‌تر درمی‌آید. | d: Nach und nach, Aus Versehen, Mit Absicht
+Die Arbeit in der Nacht macht [auf Dauer] krank. | کار شبانه در درازمدت آدم را بیمار می‌کند. | d: im Voraus, aus Versehen, um die Ecke
+Wenn du [auf Dauer] in Deutschland bleiben willst, brauchst du eine Aufenthaltserlaubnis. | اگر می‌خواهی برای مدت طولانی در آلمان بمانی، اجازه‌ی اقامت لازم داری.
+
+# in Wirklichkeit
+Auf den Fotos sieht das Hotel groß aus, aber [in Wirklichkeit] ist es sehr klein. | در عکس‌ها هتل بزرگ به نظر می‌رسد، ولی در واقع خیلی کوچک است.
+Er sagt, dass er krank ist, doch [in Wirklichkeit] hat er nur keine Lust. | می‌گوید مریض است، ولی در حقیقت فقط حوصله ندارد. | d: unter anderem, im Gegensatz zu, im Voraus
+[In Wirklichkeit] war die Prüfung viel leichter, als ich gedacht hatte. | در واقع امتحان خیلی آسان‌تر از چیزی بود که فکر کرده بودم. | d: Im Gegensatz zu, Unter anderem, Im Voraus
+Die Reise hat [in Wirklichkeit] doppelt so viel gekostet. | سفر در واقع دو برابر خرج برداشت.
+Sie wirkt streng, ist aber [in Wirklichkeit] sehr nett. | سخت‌گیر به نظر می‌رسد، ولی در واقع خیلی مهربان است. | d: unter anderem, im Gegensatz zu, auf diese Weise
+Ob das [in Wirklichkeit] so passiert ist, weiß{wissen} niemand. | هیچ‌کس نمی‌داند که آیا واقعاً این‌طور اتفاق افتاده یا نه.
+
+# unter Druck stehen
+Es ist normal, dass Studenten vor Prüfungen [unter Druck stehen]. | طبیعی است که دانشجوها قبل از امتحان‌ها زیر فشار باشند. | d: Recht haben, Mitleid haben, Geburtstag haben
+Ich weiß, dass du [unter Druck stehst], aber bitte bleib ruhig. | می‌دانم زیر فشاری، ولی لطفاً آرام باش.
+Wer ständig [unter Druck steht], schläft oft schlecht. | کسی که مدام زیر فشار است، اغلب بد می‌خوابد.
+Die Firma [stand unter Druck], weil sie viele Kunden verloren hatte. | شرکت زیر فشار بود، چون مشتری‌های زیادی را از دست داده بود.
+Vor der Hochzeit habe ich drei Wochen lang [unter Druck gestanden]. | قبل از عروسی سه هفته تمام زیر فشار بودم.
+Viele Verkäufer [stehen unter Druck], weil vor Weihnachten so viele Kunden kommen. | خیلی از فروشنده‌ها زیر فشارند، چون قبل از کریسمس مشتری خیلی زیاد است.
+
+# Erwartungen erfüllen
+Das neue Restaurant hat alle [Erwartungen erfüllt]. | رستوران جدید همه‌ی انتظارات را برآورده کرد.
+Kinder müssen nicht immer [Erwartungen erfüllen], sie dürfen auch Fehler machen. | بچه‌ها لازم نیست همیشه انتظارات را برآورده کنند، اجازه دارند اشتباه هم بکنند. | d: es kommt darauf an, eine Chance geben, Heimweh haben
+Ein neuer Mitarbeiter muss oft hohe [Erwartungen erfüllen]. | یک کارمند جدید اغلب باید انتظارات زیادی را برآورده کند. | d: Freunde finden, Fehler machen, Hausaufgaben machen
+Ich hoffe, dass ich im neuen Job alle [Erwartungen erfülle]. | امیدوارم در شغل جدید همه‌ی انتظارات را برآورده کنم.
+Der Urlaub am Meer hat unsere hohen [Erwartungen erfüllt]. | تعطیلات کنار دریا انتظارات زیاد ما را برآورده کرد.
+Niemand kann ständig fremde [Erwartungen erfüllen]. | هیچ‌کس نمی‌تواند مدام انتظارات دیگران را برآورده کند. | d: Freunde finden, Fehler machen, Steuern zahlen
+
+# eine Einladung annehmen
+Leider habe ich für Samstag schon [eine Einladung angenommen]. | متأسفانه برای شنبه قبلاً یک دعوت را پذیرفته‌ام. | d: eine Einladung annimmst, eine Einladung annimmt, eine Einladung annehmen
+Wenn man [eine Einladung annimmt], sollte man pünktlich sein. | وقتی آدم دعوتی را می‌پذیرد، باید سر وقت برود. | d: eine Einladung annimmst, eine Einladung annehmt, eine Einladung annehmen
+Darf ich als Lehrer von Eltern [eine Einladung annehmen]? | آیا من به‌عنوان معلم اجازه دارم دعوت پدر و مادر شاگردها را بپذیرم؟
+Bevor ich [eine Einladung annehme], schaue ich in meinen Kalender. | قبل از اینکه دعوتی را بپذیرم، به تقویمم نگاه می‌کنم. | d: eine Einladung annimmst, eine Einladung annimmt, eine Einladung annehmen
+In Deutschland bringt man Blumen oder Wein mit, wenn man [eine Einladung angenommen] hat. | در آلمان وقتی دعوتی را پذیرفته‌ای، گل یا شراب با خودت می‌بری. | d: eine Einladung annimmst, eine Einladung annimmt, eine Einladung annehmen
+Mein Mann hat [eine Einladung angenommen], ohne mich zu fragen. | شوهرم بدون اینکه از من بپرسد، یک دعوت را قبول کرده است. | d: eine Einladung annimmst, eine Einladung annimmt, eine Einladung annehmen
+
+# eine Einladung ablehnen
+Wie kann man höflich [eine Einladung ablehnen]? | چطور می‌شود مؤدبانه دعوتی را رد کرد؟ | d: Besuch haben, Heimweh haben, Pech haben
+Ich musste leider [eine Einladung ablehnen], weil ich krank war. | متأسفانه مجبور شدم یک دعوت را رد کنم، چون مریض بودم. | d: ein Versprechen halten, Geburtstag haben, Heimweh haben
+Wenn man [eine Einladung ablehnt], sollte man kurz erklären, warum. | وقتی آدم دعوتی را رد می‌کند، بهتر است کوتاه توضیح بدهد چرا. | d: eine Einladung ablehnst, eine Einladung ablehnen, eine Einladung ablehntest
+Er hat noch nie [eine Einladung abgelehnt], er geht auf jede Party. | او تا حالا هیچ‌وقت دعوتی را رد نکرده، به هر مهمانی‌ای می‌رود. | d: eine Einladung ablehnst, eine Einladung ablehnt, eine Einladung ablehnen
+Meine Nachbarin ist beleidigt, weil ich [eine Einladung abgelehnt] habe. | همسایه‌ام دلخور است، چون یک دعوتش را رد کرده‌ام. | d: eine Einladung ablehnst, eine Einladung ablehnt, eine Einladung ablehnen
+Bevor du [eine Einladung ablehnst], denk an die Gefühle deiner Freunde. | قبل از اینکه دعوتی را رد کنی، به احساسات دوستانت فکر کن. | d: eine Einladung ablehne, eine Einladung ablehnt, eine Einladung ablehnen
+
+# einen Termin verschieben
+Ich rufe an, weil ich [einen Termin verschieben] muss. | زنگ می‌زنم، چون باید یک وقت را عقب بیندازم. | d: Heimweh haben, Pech haben, Geburtstag haben
+Kann man beim Bürgeramt online [einen Termin verschieben]? | می‌شود در اداره‌ی امور شهروندی اینترنتی وقت را عقب انداخت؟
+Wenn Sie [einen Termin verschieben] möchten, rufen Sie bitte 24 Stunden vorher an. | اگر می‌خواهید وقتتان را عقب بیندازید، لطفاً ۲۴ ساعت قبل تماس بگیرید. | d: es eilig haben, Pause machen, Heimweh haben
+Mein Zahnarzt hat schon wieder [einen Termin verschoben], jetzt warte ich noch länger. | دندان‌پزشکم باز هم یک نوبت را عقب انداخت، حالا باید بیشتر منتظر بمانم.
+Wer zu{zu-adv} oft [einen Termin verschiebt], verliert das Vertrauen der Kunden. | کسی که زیادی قرارها را عقب می‌اندازد، اعتماد مشتری‌ها را از دست می‌دهد.
+Wegen des Streiks bei der Bahn musste ich [einen Termin verschieben]. | به خاطر اعتصاب راه‌آهن مجبور شدم یک قرار را عقب بیندازم. | d: Weihnachten feiern, sich Zeit nehmen, Heimweh haben
+
+# Grüße ausrichten
+Kannst du deiner Mutter bitte [Grüße ausrichten]? | می‌توانی لطفاً سلام مرا به مادرت برسانی؟ | d: ein Gespräch führen, dafür sein, Platz nehmen
+Ich soll dir von meinem Bruder [Grüße ausrichten]. | برادرم گفت سلامش را به تو برسانم. | d: ins Gespräch kommen, Freunde finden, Platz nehmen
+Herr Weber hat angerufen und lässt Ihnen [Grüße ausrichten]. | آقای وبر زنگ زد و سلام رساند.
+Hast du deinen Eltern von mir liebe [Grüße ausgerichtet]? | سلام مرا به پدر و مادرت رساندی؟ | d: Grüße ausrichtest, Grüße ausrichtet, Grüße ausrichten
+Wenn du morgen Anna triffst, kannst du ihr{sie} von uns [Grüße ausrichten]? | اگر فردا آنا را دیدی، می‌توانی سلام ما را به او برسانی؟
+Nachdem ich meiner Oma [Grüße ausgerichtet] hatte, wollte sie wissen, wie es dir geht. | بعد از اینکه سلامت را به مادربزرگم رساندم، خواست بداند حالت چطور است. | d: Grüße ausrichtest, Grüße ausrichtet, Grüße ausrichten
+
+# eine Datei speichern
+Weißt du, wie man hier [eine Datei speichert]? | می‌دانی اینجا چطور فایل را ذخیره می‌کنند؟ | d: eine Datei speicherst, eine Datei speichern, eine Datei speichertest
+Ich wollte gerade [eine Datei speichern], da war plötzlich der Strom weg. | داشتم یک فایل را ذخیره می‌کردم که ناگهان برق رفت. | d: Heimweh haben, Pech haben, Geburtstag haben
+Wenn man [eine Datei speichert], sollte man ihr{sie} einen klaren Namen geben. | وقتی آدم فایلی را ذخیره می‌کند، بهتر است اسم روشنی رویش بگذارد.
+Der Kollege hat [eine Datei gespeichert], die niemand mehr öffnen kann. | همکارم فایلی را ذخیره کرده که دیگر هیچ‌کس نمی‌تواند بازش کند.
+Hast du schon mal [eine Datei gespeichert] und sie danach nicht mehr gefunden? | تا حالا شده فایلی را ذخیره کنی و بعد دیگر پیدایش نکنی؟
+Erst nachdem ich [eine Datei gespeichert] hatte, ist mir der Fehler aufgefallen. | تازه بعد از اینکه فایل را ذخیره کرده بودم، متوجه اشتباه شدم.
+
+# eine Frist verlängern
+Wie oft kann man beim Bürgeramt [eine Frist verlängern]? | چند بار می‌شود در اداره‌ی امور شهروندی مهلت را تمدید کرد؟ | d: über die Straße gehen, den Weg zeigen, Heimweh haben
+Das Amt hat mir schon einmal [eine Frist verlängert], ein zweites Mal geht nicht. | اداره یک بار مهلتم را تمدید کرده، بار دوم نمی‌شود.
+Falls Sie [eine Frist verlängern] möchten, schreiben Sie uns bitte vorher. | اگر می‌خواهید مهلت را تمدید کنید، لطفاً از قبل برای ما بنویسید.
+Es kann sein, dass die Uni [eine Frist verlängert], wenn man krank ist. | ممکن است دانشگاه مهلت را تمدید کند، اگر آدم مریض باشد. | d: eine Frist verlängerst, eine Frist verlängern, eine Frist verlängertest
+Kann [eine Frist verlängert] werden, wenn ich eine Bescheinigung vom Arzt habe? | اگر گواهی پزشک داشته باشم، می‌شود مهلت را تمدید کرد؟
+Unser Lehrer hat für die Hausaufgaben noch nie [eine Frist verlängert]. | معلممان تا حالا هیچ‌وقت مهلت تکالیف را تمدید نکرده است.
+
+# ein Visum beantragen
+Für die Reise nach Amerika musste ich [ein Visum beantragen]. | برای سفر به آمریکا مجبور شدم درخواست ویزا بدهم. | d: in Urlaub fahren, eine Reise machen, Heimweh haben
+Meine Cousine aus Teheran [beantragt ein Visum], um ihren Bruder in Köln zu besuchen. | دخترخاله‌ام از تهران درخواست ویزا می‌دهد تا برادرش را در کلن ببیند.
+Wo kann man in Teheran [ein Visum beantragen]? | در تهران کجا می‌شود درخواست ویزا داد؟ | d: den Koffer packen, in Urlaub fahren, Heimweh haben
+Nachdem er [ein Visum beantragt] hatte, musste er drei Monate warten. | بعد از اینکه درخواست ویزا داده بود، مجبور شد سه ماه صبر کند.
+Wer in Deutschland studieren will, muss rechtzeitig [ein Visum beantragen]. | هر کس می‌خواهد در آلمان درس بخواند، باید به‌موقع درخواست ویزا بدهد. | d: eine Reise machen, in Urlaub fahren, Heimweh haben
+Hast du für die Hochzeit deiner Schwester schon [ein Visum beantragt]? | برای عروسی خواهرت درخواست ویزا داده‌ای؟
+
+# eine Bestellung aufgeben
+Ich habe gestern im Internet [eine Bestellung aufgegeben]. | دیروز اینترنتی سفارش دادم. | d: eine Bestellung aufgibst, eine Bestellung aufgibt, eine Bestellung aufgeben
+Kann ich bei Ihnen auch am Telefon [eine Bestellung aufgeben]? | می‌توانم پیش شما تلفنی هم سفارش بدهم؟ | d: einkaufen gehen, bar bezahlen, Heimweh haben
+Wer bis{bis-conj} 14 Uhr [eine Bestellung aufgibt], bekommt die Ware am nächsten Tag. | هر کس تا ساعت ۱۴ سفارش بدهد، کالا را روز بعد تحویل می‌گیرد. | d: eine Bestellung aufgibst, eine Bestellung aufgebt, eine Bestellung aufgeben
+Bevor Sie [eine Bestellung aufgeben], lesen Sie bitte die Bedingungen. | قبل از اینکه سفارش بدهید، لطفاً شرایط را بخوانید. | d: Heimweh haben, Geburtstag haben, Pech haben
+Für die Party hat mein Mann beim Bäcker [eine Bestellung aufgegeben]: drei Kuchen und 50 Brötchen. | شوهرم برای مهمانی از نانوایی سفارش داد: سه کیک و ۵۰ نان کوچک. | d: eine Bestellung aufgibst, eine Bestellung aufgibt, eine Bestellung aufgeben
+Die Firma will für das Büro [eine Bestellung aufgeben], aber der Chef muss noch unterschreiben. | شرکت می‌خواهد برای دفتر سفارش بدهد، ولی رئیس هنوز باید امضا کند. | d: Heimweh haben, Urlaub nehmen, Geburtstag haben
+
+# Strom sparen
+Mit neuen Lampen kann man viel [Strom sparen]. | با لامپ‌های جدید می‌شود خیلی در مصرف برق صرفه‌جویی کرد. | d: Zeit verschwenden, Gas geben, Wäsche waschen
+Wir [sparen Strom], indem wir das Licht immer ausschalten. | ما با خاموش کردن چراغ‌ها در مصرف برق صرفه‌جویی می‌کنیم.
+Seit letztem Jahr haben wir viel [Strom gespart], weil wir weniger fernsehen. | از پارسال خیلی در مصرف برق صرفه‌جویی کرده‌ایم، چون کمتر تلویزیون می‌بینیم.
+Wer [Strom sparen] will, sollte die Wäsche bei 30 Grad waschen. | هر کس می‌خواهد در مصرف برق صرفه‌جویی کند، بهتر است لباس‌ها را در ۳۰ درجه بشوید.
+Im Büro sollen alle Mitarbeiter [Strom sparen] und abends die Computer ausschalten. | در دفتر همه‌ی کارمندان باید در مصرف برق صرفه‌جویی کنند و شب‌ها کامپیوترها را خاموش کنند. | d: Wäsche waschen, das Bett machen, ins Bett gehen
+Ein neuer Kühlschrank [spart Strom] und ist besser für die Umwelt. | یخچال نو در مصرف برق صرفه‌جویی می‌کند و برای محیط زیست بهتر است.
