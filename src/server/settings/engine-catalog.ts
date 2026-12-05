@@ -38,7 +38,8 @@ export type SettingGroup =
   | "exercise"
   | "feature"
   | "publish"
-  | "account";
+  | "account"
+  | "path";
 
 export type EngineSettingDef = {
   key: string;
@@ -67,6 +68,7 @@ export const settingGroups: Record<SettingGroup, string> = {
   exercise: "روشن و خاموش کردن تمرین‌ها",
   feature: "قابلیت‌های پیشرفته",
   publish: "انتشار و سلامت محتوا",
+  path: "مسیر A1 برای شروع از صفر",
   account: "حساب، دوره رایگان و پرداخت",
 };
 
@@ -365,6 +367,12 @@ export const engineCatalog: EngineSettingDef[] = [
   flag("feature.pretest", false, "feature", "حالت پیش‌آزمون: کاربری که زیاد «این را بلدم» می‌زند، اول تست می‌شود."),
   flag("feature.confusion_card", false, "feature", "کارت «این دو را قاطی می‌کنی»."),
   flag("feature.leveldown", false, "feature", "پیشنهاد «یک سطح پایین‌تر»."),
+
+  // The A1 path (PRD §8ج)
+  int("path.warmup_sec", 180, 0, 900, "path", "در جلسهٔ زبان‌آموز مسیر، پیش از درس تازه حداکثر چند ثانیه مرور می‌آید."),
+  int("path.practice_count", 7, 3, 15, "path", "تمرین‌های بی‌نمرهٔ هر درس مسیر (بعد از تکه‌ها و نکته)."),
+  int("path.keyboard_unit", 3, 1, 20, "path", "تا پایان این واحد مسیر، تمرین تایپی با حروف آماده است نه صفحه‌کلید."),
+  int("path.lesson_sec", 240, 60, 900, "path", "زمان تخمینی یک درس مسیر، برای اینکه در جلسه جا بشود."),
 
   // Publishing and content health (PRD §5.10, §6.7, §13.11)
   int("publish.word_min_targets", 5, 1, 20, "publish", "هر کلمه برای انتشار حداقل چند جمله تمرینی لازم دارد."),

@@ -159,6 +159,8 @@ export type LearnerSnapshot = {
   speaks: SpeakStateE[];
   dialogues: DialogueStateE[];
   errorfixes: ErrorfixStateE[];
+  /** The A1 path lessons finished (PRD §8ج.2), by id; absent where the path is not loaded. */
+  pathDone?: number[];
   /** Finished mixed sessions in a row, newest first, without a text attempt (PRD §10.11 condition 3). */
   mixedWithoutText: number;
   history: Map<string, ItemHistory>;

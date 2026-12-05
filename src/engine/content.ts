@@ -202,6 +202,34 @@ export type ErrorfixC = {
   wordIds: number[];
 };
 
+/** One line of an A1 path scene (PRD §8ج.1): who says it, and the learner's two wrong choices when it is their role's line. */
+export type PathLineC = { speaker: string; speakerFa: string; sentenceId: number; wrong: number[]; whyFa: string | null };
+
+/**
+ * A lesson of the A1 path (PRD §8ج), in the path's order. Every sentence is in `Content.sentences`. `forms` are the written
+ * forms the lesson teaches first (`src/engine/pathforms.ts`): a path learner reads a sentence once every form of it is taught.
+ */
+export type PathLessonC = {
+  id: number;
+  code: string;
+  unit: { no: number; titleFa: string; canDoFa: string };
+  no: number;
+  titleFa: string;
+  canDoFa: string;
+  /** «این‌ها را از قبل بلدی»: words a Persian speaker knows already (taxi, hôtel), each a sentence with its sound. */
+  known: number[];
+  scene: { fa: string; image: string | null; lines: PathLineC[] } | null;
+  /** The speaker whose lines the learner picks in the role play. */
+  role: string | null;
+  /** New chunks: word cards, each with the sentence its card plays and a reading tip. */
+  chunks: { wordId: number; sayId: number; tipFa: string | null }[];
+  /** Small words the lesson shows without a card (madame, voilà). */
+  teaches: number[];
+  pattern: { titleFa: string; askFa: string | null; see: number[]; notesFa: string[]; rows: { cells: string[]; sentenceId: number }[] } | null;
+  practice: number[];
+  forms: string[];
+};
+
 export type Content = {
   language: Lang;
   /** The language's levels from lowest to highest (app_setting levels.xx). */
@@ -222,6 +250,8 @@ export type Content = {
   /** Situational dialogues and find-the-mistake texts of open levels (PRD §8b.4, §8b.5). */
   dialogues: DialogueC[];
   errorfixes: ErrorfixC[];
+  /** The A1 path (PRD §8ج) when the learner may see it, in order; empty otherwise. */
+  path?: PathLessonC[];
   // Indexes the loader fills once.
   wordByCode: Map<string, WordC>;
   /** Word targets of each word, grammar targets of each unit. */

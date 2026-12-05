@@ -230,6 +230,13 @@ export function loadTextStates(client: Client, userId: number, language: string)
     FROM text_state s JOIN text t ON t.id = s.text_id WHERE s.user_id = ${userId} AND t.language = ${language}`;
 }
 
+/** The A1 path lessons a learner finished in one language (PRD §8ج.2; `path_state` has no language of its own). */
+export async function loadPathDone(client: Client, userId: number, language: string): Promise<number[]> {
+  const rows = await client.$queryRaw<{ lesson_id: number }[]>`
+    SELECT s.lesson_id FROM path_state s JOIN path_lesson l ON l.id = s.lesson_id WHERE s.user_id = ${userId} AND l.language = ${language}`;
+  return rows.map((row) => row.lesson_id);
+}
+
 /** A learner's phonics lessons in one language (`phonics_state` has no language of its own). */
 export async function loadPhonicsStates(client: Client, userId: number, language: string): Promise<PhonicsStateE[]> {
   const rows = await client.$queryRaw<{ lesson_id: number; rounds_done: number; last_score: number | null; next_at: Date | null; done: boolean }[]>`
@@ -323,7 +330,7 @@ export async function loadLearner(
   if (!user || !enrollment) return null;
 
   // What the answer log says (PRD §5.7, §9.2, §9.3, §9.10).
-  const [counts, recent, seen, latency, pace, touched, drills, texts, withoutText, phonics, speaking] = await Promise.all([
+  const [counts, recent, seen, latency, pace, touched, drills, texts, withoutText, phonics, speaking, pathDone] = await Promise.all([
     client.$queryRaw<{ item_type: string; item_id: number; exercise_code: string; n: bigint }[]>`
       SELECT item_type, item_id, exercise_code, count(*) AS n FROM review_log
       WHERE user_id = ${userId} AND language = ${language} AND kind::text IN ('review', 'followup', 'practice') AND exercise_code IS NOT NULL AND item_id IS NOT NULL
@@ -364,6 +371,7 @@ export async function loadLearner(
     mixedWithoutText(client, userId, language, settings),
     loadPhonicsStates(client, userId, language),
     loadSpeaking(client, userId, language),
+    loadPathDone(client, userId, language),
   ]);
 
   const history = new Map<string, ItemHistory>();
@@ -398,6 +406,7 @@ export async function loadLearner(
     texts: texts.map(textStateOf),
     phonics,
     ...speaking,
+    pathDone,
     mixedWithoutText: withoutText,
     history,
     sentenceSeen: new Map(seen.map((row) => [row.sentence_id, Number(row.n)])),

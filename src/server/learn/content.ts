@@ -5,6 +5,7 @@ import {
   type DialogueC,
   type ErrorfixC,
   type Gender,
+  type PathLessonC,
   type PhonicsC,
   type PhonicsSound,
   type Pos,
@@ -24,6 +25,8 @@ import { languageCodes } from "@/server/content/languages";
 import { db } from "@/server/db";
 import { appSetting } from "@/server/settings/read";
 import { lastLocalChange } from "./content-changes";
+import type { PathBody } from "@/server/content/kinds/path";
+import { isStored, lessonSentences } from "@/server/content/kinds/path-body";
 
 /**
  * The content a learner may see, in the engine's shape (PRD §4.1, §13.5): published and not
@@ -324,6 +327,13 @@ export async function loadContent(language: string, audience: Audience, modules:
   const texts = await db.text.findMany({ where: { language, ...ofModules }, include: { questions: { where: { status: { in: statuses }, suspended: false }, orderBy: { order_no: "asc" } } } });
   const dialogues = await db.dialogue.findMany({ where: { language, ...ofModules }, select: { id: true, code: true, level: true, title_fa: true, situation_fa: true, turns: true, status: true, suspended: true } });
   const phonicsRows = await db.phonicsLesson.findMany({ where: visible });
+  // The A1 path (PRD §8ج): for everyone when its release.json says live, for testers and the panel when it says testers.
+  const pathRelease = await appSetting<{ testers: boolean; live: boolean }>(`path.release.${language}`);
+  const pathOpen = pathRelease.live || (audience !== "public" && pathRelease.testers);
+  const pathRows = pathOpen ? await db.pathLesson.findMany({ where: { language, status: { in: ["approved", "published"] }, suspended: false }, orderBy: { order_no: "asc" } }) : [];
+  const pathImages = pathRows.length
+    ? new Map((await db.contentImage.findMany({ where: { language, slot: { in: pathRows.map((row) => `path:${row.code}`) } } })).map((row) => [row.slot, row.file_path]))
+    : new Map<string, string>();
   const errorfixRows = await db.errorfixItem.findMany({ where: visible });
   const tokensOf = await sentenceTokens(sentenceRows.map((row) => row.id));
 
@@ -380,6 +390,14 @@ export async function loadContent(language: string, audience: Audience, modules:
       });
     }
   }
+  // A path lesson's scene lines, wrong choices, table rows and examples stay out of the bank; its practice sentences join it.
+  const pathBank = new Set<number>();
+  for (const row of pathRows) {
+    const body = row.body as unknown as PathBody;
+    for (const item of lessonSentences(body, isStored)) (item.bank ? pathBank : notBank).add(item.sentence_id);
+    for (const line of body.scene?.lines ?? []) for (const wrong of line.wrong) wrongChoice.add(wrong.sentence_id);
+  }
+  for (const id of pathBank) notBank.delete(id);
   const sentences = new Map<number, SentenceC>();
   for (const row of sentenceRows) {
     const tokens = tokensOf.get(row.id) ?? [];
@@ -447,6 +465,7 @@ export async function loadContent(language: string, audience: Audience, modules:
     }));
 
   const openLevels = levels.filter((level) => released.includes(level));
+  const path = pathRows.map((row) => pathLessonOf(row, sentences, words, pathImages.get(`path:${row.code}`) ?? null));
   const realWords = await languageWords(language);
   return indexContent({
     language: lang,
@@ -468,6 +487,7 @@ export async function loadContent(language: string, audience: Audience, modules:
       .filter((row) => statuses.includes(row.status) && !row.suspended && openLevels.includes(row.level) && row.sentence_ids.every((id) => sentences.has(id)))
       .map((row) => textOf(row, { sentences, words, assets, durations })),
     phonics: phonicsRows.map((row) => phonicsOf(row, lang, fileOf)),
+    path,
     dialogues: dialogues
       .filter((row) => statuses.includes(row.status) && !row.suspended && openLevels.includes(row.level))
       .flatMap((row): DialogueC[] => {
@@ -699,4 +719,50 @@ function questionOf(row: TextRow["questions"][number]): QuestionC | null {
     default:
       return null;
   }
+}
+
+/** A stored path lesson as the engine reads it (PRD §8ج); a sentence the learner cannot see yet is left out. */
+function pathLessonOf(
+  row: { id: number; code: string; unit_no: number; lesson_no: number; title_fa: string; body: unknown },
+  sentences: Map<number, SentenceC>,
+  words: Map<number, WordC>,
+  image: string | null,
+): PathLessonC {
+  const body = row.body as PathBody;
+  const ids = (list: { sentence_id: number }[] | undefined) => (list ?? []).map((item) => item.sentence_id).filter((id) => sentences.has(id));
+  const scene = body.scene;
+  return {
+    id: row.id,
+    code: row.code,
+    unit: { no: body.unit.no, titleFa: body.unit.title_fa, canDoFa: body.unit.can_do_fa },
+    no: row.lesson_no,
+    titleFa: row.title_fa,
+    canDoFa: body.can_do_fa,
+    known: ids(body.known),
+    scene: scene
+      ? {
+          fa: scene.fa,
+          image,
+          lines: scene.lines
+            .filter((line) => sentences.has(line.s.sentence_id))
+            .map((line) => ({ speaker: line.speaker, speakerFa: body.people[line.speaker] ?? line.speaker, sentenceId: line.s.sentence_id, wrong: ids(line.wrong), whyFa: line.why_fa })),
+        }
+      : null,
+    role: body.role,
+    chunks: body.chunks
+      .filter((chunk) => words.has(chunk.word_id) && sentences.has(chunk.say.sentence_id))
+      .map((chunk) => ({ wordId: chunk.word_id, sayId: chunk.say.sentence_id, tipFa: chunk.tip_fa })),
+    teaches: ids(body.teaches),
+    pattern: body.pattern
+      ? {
+          titleFa: body.pattern.title_fa,
+          askFa: body.pattern.ask_fa,
+          see: ids(body.pattern.see),
+          notesFa: body.pattern.notes_fa,
+          rows: body.pattern.rows.filter((item) => sentences.has(item.s.sentence_id)).map((item) => ({ cells: item.cells, sentenceId: item.s.sentence_id })),
+        }
+      : null,
+    practice: ids(body.practice),
+    forms: body.forms,
+  };
 }
