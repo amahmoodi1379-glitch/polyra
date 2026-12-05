@@ -235,7 +235,9 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `cards.tsx` the word card, lesson and tables, `feedback.tsx`, `end.tsx`, `keyboard.tsx` the in-app keyboard),
   and the reading pages `notebook`, `words`, `words/[id]`, `lessons`, `lessons/[id]`, `texts`, `texts/[id]`, `phonics`, `phonics/[id]`. Sounds, haptics and motion:
   `src/components/learn/{sfx,motion,speak}.ts` (`sound-unlock.tsx` opens the browser's sound at the first touch; the player in
-  `src/components/admin/audio/player.ts` falls back to the phone's own voice); Latin words inside Persian text: `mixed.tsx`. Brand: `src/components/brand/`
+  `src/components/admin/audio/player.ts` falls back to the phone's own voice); Latin words inside Persian text: `mixed.tsx`. A tapped word (PRD §5.9) shows its meaning in that sentence, chosen from the Persian translation or a `{=…}`
+  mark in the pack (`src/engine/gloss.ts`, also the glossaries that make Latin words inside Persian text tappable), in the bubble
+  of `src/components/learn/gloss.tsx`. Brand: `src/components/brand/`
   (`wordmark.tsx` the round logo as an SVG path, `octo.tsx` with `OctoArt` for the owner's drawings in `public/brand` and
   `OctoMini`/`OctoFace` with moods, `octo.css`); learner icons are round duotone in `src/components/learn/icons.tsx`.
 - `src/i18n/fa.json`: every Persian interface string; `t("key", vars)` from `@/i18n`.

@@ -74,6 +74,16 @@ describe("sentences of a pack", () => {
     expect(built.errors.map((item) => item.text).join()).toMatch(/«chien» .* is taught after/);
   });
 
+  it("keeps a word's meaning in its sentence when the file names it, and a code beside it (owner, 5 Dec 2026)", () => {
+    const list = words("fr", ["le\tdet\t\t\tحرف تعریف\tحرف تعریف\tfunction\tno_card:1", "à\tprep\t\t\tبه، در\tà: حرف اضافه\tfunction\tno_card:1", "maison\tnoun\tf\t\tخانه\tخانه\thome", "être\tverb\t\t\tبودن\tبودن\tactions"]);
+    const meanings = (text: string) => analyzerOf("fr", list).analyze(text, { level: "A1" }).tokens.map((token) => `${token.surface}=${token.code}:${token.meaning_fa}`);
+    // Without a mark the token keeps the word's first meaning; the app picks the one the translation uses.
+    expect(meanings("Marie est à la maison.")).toContain("à=à:به");
+    expect(meanings("Marie est à{=در} la maison.")).toContain("à=à:در");
+    expect(meanings("Marie est [à]{à=در} la maison.")).toContain("à=à:در");
+    expect(analyzerOf("fr", list).analyze("Marie est à{=dans} la maison.", { level: "A1" }).errors.join()).toMatch(/written in Persian/);
+  });
+
   it("refuses a wrong option that is also an accepted answer", () => {
     const list = words("fr", ["le\tdet\t\t\tحرف تعریف\tحرف تعریف\tfunction\tno_card:1", "chat\tnoun\tm\t\tگربه\tگربه\tanimals", "minou\tnoun\tm\t\tگربه\tپیشی\tanimals"]);
     const built = buildSentences(analyzerOf("fr", list), [{ file: "s.txt", text: "# chat\nLe [chat]. | گربه. | d: minou, chien, lit | ok: minou" }], "A1", new Set(list));

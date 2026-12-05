@@ -1,16 +1,17 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { Mixed } from "@/components/learn/mixed";
-import { pop, springIn, squish } from "@/components/learn/motion";
+import { GlossText, useGlossBubble } from "@/components/learn/gloss";
+import { pop, reducedMotion, springIn, squish } from "@/components/learn/motion";
 import { say } from "@/components/learn/speak";
-import type { Ex } from "@/engine/ex";
+import type { Ex, SentenceView } from "@/engine/ex";
 import type { Graded } from "@/engine/grade";
 import type { Card, SessionPlan } from "@/engine/session";
 import { isItemKey, parseItemKey } from "@/engine/state";
 import { t, tRich } from "@/i18n";
 import { MiniPlay, WordText } from "./cards";
 import { rightAnswer } from "./exercise";
+import { glossPieces } from "./sentence";
 
 /**
  * The sheet after every answer (PRD §3.5): the verdict, the right answer, why it was nearly right,
@@ -25,6 +26,37 @@ const marks = {
   bad: <path d="M17 7L7 17M7 7l10 10" />,
   idk: <path d="M12 7.5v6M12 16.8v.2" />,
 };
+
+/** The word's example under a mistake, its words touchable for their meaning (PRD §5.9). */
+function FbExample({ sentence, language }: { sentence: SentenceView; language: string }) {
+  const bubble = useGlossBubble();
+  return (
+    <p className="fb-ex">
+      <span className="lat" lang={language} dir="ltr">
+        {glossPieces(sentence.text, 0, sentence.glosses, bubble, language)}
+      </span>
+      {sentence.translation ? <span>{sentence.translation}</span> : null}
+      {bubble.bubble}
+    </p>
+  );
+}
+
+/**
+ * Scrolls the card's answers (its last part) above the sheet when the sheet covers them: the options with the
+ * right one marked, the tiles laid, the typed answer. The question at the top may move up under the bar.
+ */
+function keepAbove(card: HTMLElement, root: HTMLElement) {
+  const body = root.querySelector<HTMLElement>(".screen-body.answered");
+  const parts = body ? [...body.children].filter((el): el is HTMLElement => el instanceof HTMLElement && !el.classList.contains("ex-grow") && el.offsetHeight > 0) : [];
+  const last = parts[parts.length - 1];
+  if (!last) return;
+  // From the sheet's resting place, not where its spring is now.
+  const top = (card.parentElement ?? card).getBoundingClientRect().bottom - card.offsetHeight;
+  const over = last.getBoundingClientRect().bottom + 12 - top;
+  if (over <= 0) return;
+  const frame = root.querySelector<HTMLElement>(".phone-scroll");
+  (frame ?? window).scrollBy({ top: over, behavior: reducedMotion() ? "auto" : "smooth" });
+}
 
 export function Feedback({
   verdict,
@@ -55,6 +87,24 @@ export function Feedback({
   const next = useRef<HTMLButtonElement>(null);
   // A «پیش‌آزمون» missed is no mistake: the intro card comes next (PRD §11.5).
   const tone = pretest && verdict.result === "wrong" ? "idk" : tones[verdict.result];
+
+  // The sheet covers the bottom of the screen: the page makes room under the card for it (`--fb-h`, learner.css).
+  useEffect(() => {
+    const card = sheet.current;
+    const root = card?.closest<HTMLElement>(".lx");
+    if (!card || !root) return;
+    const measure = () => root.style.setProperty("--fb-h", `${card.offsetHeight}px`);
+    measure();
+    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(measure);
+    observer?.observe(card);
+    // Once the answers have moved up (`.answered .ex-grow`, half a second), what was answered stays above the sheet.
+    const timer = window.setTimeout(() => keepAbove(card, root), 520);
+    return () => {
+      observer?.disconnect();
+      window.clearTimeout(timer);
+      root.style.removeProperty("--fb-h");
+    };
+  }, []);
 
   useEffect(() => {
     springIn(sheet.current);
@@ -129,27 +179,13 @@ export function Feedback({
             </div>
           ) : null
         ) : null}
-        {pretest && !missed && word?.example ? (
-          <p className="fb-ex">
-            <span className="lat" lang={language} dir="ltr">
-              {word.example.text}
-            </span>
-            {word.example.translation ? <span>{word.example.translation}</span> : null}
-          </p>
-        ) : null}
+        {pretest && !missed && word?.example ? <FbExample sentence={word.example} language={language} /> : null}
         {pretest && !missed ? <p className="fb-why">{t("learn.fb.pretestOkNote")}</p> : null}
-        {missed && !pretest && word?.example && word.example.id !== sentence?.id ? (
-          <p className="fb-ex">
-            <span className="lat" lang={language} dir="ltr">
-              {word.example.text}
-            </span>
-            {word.example.translation ? <span>{word.example.translation}</span> : null}
-          </p>
-        ) : null}
+        {missed && !pretest && word?.example && word.example.id !== sentence?.id ? <FbExample sentence={word.example} language={language} /> : null}
         {missed && lesson ? (
           <p className="fb-why">
             <b>{t("learn.session.rule")}: </b>
-            <Mixed text={lesson.ruleLine} />
+            <GlossText text={lesson.ruleLine} glossary={lesson.glossary} lang={language} />
           </p>
         ) : null}
         {sentence?.translation && verdict.result !== "correct" && sentence.translation !== answer?.text ? <p className="fb-tr">{sentence.translation}</p> : null}

@@ -1,3 +1,4 @@
+import { glossaryOf, lemmaLine, sentenceMeanings } from "./gloss";
 import {
   displayWord,
   genderAnswer,
@@ -68,12 +69,20 @@ export function wordView(word: WordC, content: Content): WordView {
   };
 }
 
+/** The touchable words of a sentence, each with its meaning in this sentence (`tokenMeaning`, owner 5 Dec 2026). */
 export function glossesOf(sentence: SentenceC, content: Content): Gloss[] {
   const out: Gloss[] = [];
-  for (const token of sentence.tokens) {
-    const word = token.wordId !== null ? content.words.get(token.wordId) : undefined;
+  const wordOf = (token: SentenceC["tokens"][number]) => (token.wordId !== null ? content.words.get(token.wordId) : undefined);
+  const meanings = sentenceMeanings(
+    sentence.tokens.map((token) => ({ stored: token.meaningCtx, meanings: token.kind === "word" ? wordOf(token)?.meanings : undefined })),
+    sentence.translationFa,
+  );
+  for (const [index, token] of sentence.tokens.entries()) {
+    const word = wordOf(token);
+    const meaning = meanings[index];
+    const lemma = word && token.kind === "word" ? lemmaLine(word, token.surface, content.language) : null;
     for (const [start, end] of token.spans) {
-      out.push({ start, end, kind: token.kind, wordId: token.wordId, meaning: token.meaningCtx ?? word?.meanings[0] ?? null });
+      out.push({ start, end, kind: token.kind, wordId: token.wordId, meaning, ...(lemma ? { lemma } : {}) });
     }
   }
   return out.sort((a, b) => a.start - b.start);
@@ -801,7 +810,7 @@ export function buildGrammarEx(env: BuildEnv, unit: UnitC, code: string, source:
 
   if ("transform" in source) {
     const item = source.transform;
-    return baseEx(env, code, key, { instruction: item.instructionFa, source: item.source }, typedSpec(item.outputs, { multi: true, sentence: true, transformSource: item.source }));
+    return baseEx(env, code, key, { instruction: item.instructionFa, source: item.source, glossary: glossaryOf(env.content, [item.source]) }, typedSpec(item.outputs, { multi: true, sentence: true, transformSource: item.source }));
   }
   if ("translate" in source) {
     const item = source.translate;

@@ -21,7 +21,7 @@ export default async function MyLessonPage({ params }: PageProps<"/learn/[lang]/
     <main className="app">
       <div className="screen">
         <PageBar title={t("learn.lessons.title")} back={`/learn/${language}/lessons`} />
-        <LessonFace id={`lesson:${unitId}`} lesson={lesson} />
+        <LessonFace id={`lesson:${unitId}`} lesson={lesson} lang={language} />
       </div>
     </main>
   );

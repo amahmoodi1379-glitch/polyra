@@ -199,6 +199,12 @@ Je [mange] une pomme. | من یک سیب می‌خورم.
   (`J'[ai besoin d']eau.`, `Il [fait froid].`), German also with the verb first (`Ich [habe Hunger].`,
   `Gibt es …`), and a noun of several words in its plural (`les [pommes de terre]`). Outside the gap it may
   be split by other words of its clause (`Je n'ai pas faim.`, `Hast du morgen Zeit?`); a gap holds it whole.
+- **A word's meaning in the sentence.** A learner who touches a word sees its meaning in this sentence (owner, 5 Dec
+  2026): of the word's meanings in the list (`à` «به، در»), the app shows the one the Persian translation uses
+  («Montréal est au Canada. | مونترال در کاناداست.» shows «در»), and all of them when the translation has none or two
+  words claim the same one. When that is not the meaning here, name it after the word: `au{=در}`, `[au]{=در}`, with a
+  code `{à=در}`. The meaning is Persian; it is the one place a function word with no Persian twin can say so
+  (`de{=ـِ}`, `de{=(بعد از مقدار، ترجمه نمی‌شود)}`). Writing the word's first meaning is the same as no mark.
 - Names come from `names.txt`; numbers in digits are numbers. A sentence written for two words (the same text
   in two blocks, same translation) becomes one sentence with two targets.
 - **Grammar before its lesson.** A sentence may use only grammar the learner has met by then, apart from

@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import type { ReactNode } from "react";
+import { GlossWord, useGlossBubble } from "@/components/learn/gloss";
 import type { Gloss, SentenceView } from "@/engine/ex";
 import { formatNumber, t } from "@/i18n";
 import { cn } from "@/lib/utils";
@@ -12,16 +13,19 @@ import { cn } from "@/lib/utils";
 
 export type Fill = { text: string; state: "pick" | "ok" | "bad" } | null;
 
-type Open = { key: string; text: string; x: number; y: number } | null;
-
 function glossText(gloss: Gloss, surface: string): string | null {
   if (gloss.kind === "name") return t("learn.session.properName");
   if (gloss.kind === "number") return gloss.meaning ?? (/^\d+$/.test(surface) ? formatNumber(Number(surface)) : null);
   return gloss.meaning;
 }
 
-/** One text piece cut at its touchable words; `from` is where it starts in the whole sentence. */
-function pieces(text: string, from: number, glosses: Gloss[], open: Open, show: (key: string, value: string, el: HTMLElement) => void, onTap?: (gloss: Gloss) => void) {
+type Bubble = ReturnType<typeof useGlossBubble>;
+
+/**
+ * One text piece cut at its touchable words; `from` is where it starts in the whole sentence. `marked` words
+ * (the word a card is about) are set in italics.
+ */
+export function glossPieces(text: string, from: number, glosses: Gloss[], bubble: Bubble, lang: string, onTap?: (gloss: Gloss) => void, marked?: (gloss: Gloss) => boolean) {
   const out: ReactNode[] = [];
   let at = 0;
   for (const gloss of glosses) {
@@ -33,26 +37,12 @@ function pieces(text: string, from: number, glosses: Gloss[], open: Open, show: 
     if (!meaning) continue;
     if (start > at) out.push(text.slice(at, start));
     const key = `${gloss.start}`;
-    out.push(
-      <span
-        key={key}
-        className="gl"
-        role="button"
-        tabIndex={0}
-        aria-expanded={open?.key === key}
-        onClick={(event) => {
-          show(key, meaning, event.currentTarget);
-          onTap?.(gloss);
-        }}
-        onKeyDown={(event) => {
-          if (event.key !== "Enter" && event.key !== " ") return;
-          event.preventDefault();
-          show(key, meaning, event.currentTarget);
-        }}
-      >
+    const word = (
+      <GlossWord key={key} id={key} openKey={bubble.openKey} meaning={meaning} lemma={gloss.lemma} lang={lang} show={bubble.show} onTap={onTap ? () => onTap(gloss) : undefined}>
         {surface}
-      </span>,
+      </GlossWord>
     );
+    out.push(marked?.(gloss) ? <em key={key}>{word}</em> : word);
     at = end;
   }
   if (at < text.length) out.push(text.slice(at));
@@ -76,24 +66,7 @@ export function SentenceLine({
   onTap?: (gloss: Gloss) => void;
   onBlank?: (index: number) => void;
 }) {
-  const [open, setOpen] = useState<Open>(null);
-  useEffect(() => {
-    if (!open) return;
-    const hide = () => setOpen(null);
-    const timer = window.setTimeout(hide, 2600);
-    // Any scroll moves the word away from its label, the page's or a scrolling frame's.
-    document.addEventListener("scroll", hide, { passive: true, capture: true });
-    return () => {
-      window.clearTimeout(timer);
-      document.removeEventListener("scroll", hide, { capture: true });
-    };
-  }, [open]);
-  const show = (key: string, text: string, el: HTMLElement) => {
-    const box = el.getBoundingClientRect();
-    // Inside the panel's phone frame (`data-phone`, which holds fixed elements) the label is placed from its corner.
-    const frame = el.closest("[data-phone]")?.getBoundingClientRect();
-    setOpen(open?.key === key ? null : { key, text, x: box.left + box.width / 2 - (frame?.left ?? 0), y: box.top - (frame?.top ?? 0) });
-  };
+  const bubble = useGlossBubble();
 
   // Where each segment starts in the sentence text, a blank counted by its size.
   const sizes = view.segments.map((segment) => (segment.t === "text" ? segment.s.length : segment.size));
@@ -103,7 +76,7 @@ export function SentenceLine({
     <>
       <p className={cn("ex-sentence lat", small && "sm")} lang={language} dir="ltr">
         {view.segments.map((segment, index) => {
-          if (segment.t === "text") return <span key={index}>{pieces(segment.s, starts[index], glosses, open, show, onTap)}</span>;
+          if (segment.t === "text") return <span key={index}>{glossPieces(segment.s, starts[index], glosses, bubble, language, onTap)}</span>;
           const fill = fills[segment.i] ?? null;
           const label = view.segments.filter((item) => item.t === "blank").length > 1 ? t("learn.session.blankN", { n: segment.i + 1 }) : t("learn.session.blank");
           const body = fill ? fill.text : segment.first ? <span className="first">{segment.first}</span> : null;
@@ -119,11 +92,7 @@ export function SentenceLine({
           );
         })}
       </p>
-      {open ? (
-        <span className="gloss" role="status" style={{ left: open.x, top: open.y }}>
-          {open.text}
-        </span>
-      ) : null}
+      {bubble.bubble}
     </>
   );
 }

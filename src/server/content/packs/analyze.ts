@@ -10,13 +10,15 @@ import type { PackWord } from "./words";
  * word mapped to a word of the lists. The author marks only what the machine cannot know:
  *   [ ]       the gap (the word or words a learner fills in)
  *   {code}    right after a word or a gap: which word of the lists it is, when the guess is wrong
+ *   {=معنی}   right after a word or a gap: its Persian meaning in this sentence, when the translation does not show
+ *             which of the word's meanings it is (`au{=در}`); with a code, `{à=در}`
  * Names come from content/<language>/names.txt; digits are numbers.
  */
 
 export type Token = { surface: string; kind: "word" | "name" | "number"; code: string | null; meaning_fa: string | null };
 export type MappedToken = Token & { word: PackWord | null; start: number; end: number; inGap: number | null };
-export type Gap = { start: number; end: number; text: string; code: string | null };
-export type Parsed = { text: string; gaps: Gap[]; marks: { start: number; end: number; code: string }[] };
+export type Gap = { start: number; end: number; text: string; code: string | null; meaning?: string };
+export type Parsed = { text: string; gaps: Gap[]; marks: { start: number; end: number; code: string | null; meaning?: string }[] };
 export type Analysis = { text: string; tokens: MappedToken[]; gaps: Gap[]; errors: string[]; notes: string[] };
 
 const APOSTROPHE = /['’]/u;
@@ -47,11 +49,18 @@ export function parseMarked(source: string): Parsed | { error: string } {
     if (ch === "{") {
       const close = source.indexOf("}", i);
       if (close < 0) return { error: "a {code} is not closed" };
-      const code = source.slice(i + 1, close).trim();
-      if (!code || !lastWord) return { error: "a {code} must follow a word or a gap" };
+      const inner = source.slice(i + 1, close);
+      const split = inner.indexOf("=");
+      const code = (split < 0 ? inner : inner.slice(0, split)).trim() || null;
+      const meaning = split < 0 ? undefined : inner.slice(split + 1).trim();
+      if (meaning === "") return { error: "a {=meaning} has no meaning after «=»" };
+      if (meaning && (!/\p{Script=Arabic}/u.test(meaning) || /\p{Script=Latin}/u.test(meaning))) return { error: `{=${meaning}}: the meaning is written in Persian` };
+      if ((!code && !meaning) || !lastWord) return { error: "a {code} must follow a word or a gap" };
       const gap = gaps.find((item) => item.start === lastWord!.start && item.end === lastWord!.end);
-      if (gap) gap.code = code;
-      else marks.push({ ...lastWord, code });
+      if (gap) {
+        if (code) gap.code = code;
+        if (meaning) gap.meaning = meaning;
+      } else marks.push({ ...lastWord, code, ...(meaning ? { meaning } : {}) });
       i = close;
       continue;
     }
@@ -432,7 +441,7 @@ export class Analyzer {
         // A word the author marked with another code is that word, not a piece of the phrase (Bon{bon} week-end,
         // Am Anfang{Anfang}); a mark naming the phrase's own verb keeps it (c'est{être} un peu en retard).
         const own = [phrase.word.word.code, phrase.verb?.word.word.code];
-        if (run.some((unit) => marks.some((mark) => mark.start < unit.end && mark.end > unit.start && !own.includes(mark.code)))) continue;
+        if (run.some((unit) => marks.some((mark) => mark.code && mark.start < unit.end && mark.end > unit.start && !own.includes(mark.code)))) continue;
         if (hyphenated || wholeGap || this.knownBefore(phrase.word, scope)) {
           hit = { phrase, ...found };
           break;
@@ -478,7 +487,9 @@ export class Analyzer {
         tokens.push({ ...base, kind: "number", code: null, meaning_fa: persianNumber(unit.surface), word: null });
         continue;
       }
-      const forced = marks.find((mark) => mark.start <= unit.start && mark.end >= unit.end)?.code ?? (inGap !== null ? gaps[inGap].code : null);
+      const forced = marks.find((mark) => mark.code && mark.start <= unit.start && mark.end >= unit.end)?.code ?? (inGap !== null ? gaps[inGap].code : null);
+      // The meaning the author gave this word (or a piece of this phrase) in this sentence.
+      const meant = marks.find((mark) => mark.meaning && mark.start < unit.end && mark.end > unit.start)?.meaning ?? (inGap !== null ? gaps[inGap].meaning : undefined);
       if (forced) forcedAt.add(unit.start);
       let candidates = candidatesOf[index];
       let chosen: PackWord | null = null;
@@ -525,7 +536,7 @@ export class Analyzer {
         tokens.push({ ...base, kind: "word", code: null, meaning_fa: null, word: null });
         continue;
       }
-      tokens.push({ ...base, kind: "word", code: chosen.word.code, meaning_fa: firstMeaning(chosen.word.meaning_fa), word: chosen });
+      tokens.push({ ...base, kind: "word", code: chosen.word.code, meaning_fa: meant ?? firstMeaning(chosen.word.meaning_fa), word: chosen });
     }
 
     this.joinSeparable(tokens, list, candidatesOf, text, forcedAt);

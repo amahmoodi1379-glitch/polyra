@@ -54,7 +54,7 @@ export type TokenProblem =
 
 export type CheckTokensResult = { ok: true; rows: MappedRow[] } | { ok: false; problems: TokenProblem[] };
 
-type Piece = { text: string; start: number; end: number };
+export type Piece = { text: string; start: number; end: number };
 
 const letter = /[\p{L}\p{M}]/u;
 const digit = /\p{Nd}/u;
