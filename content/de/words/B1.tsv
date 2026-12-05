@@ -33,6 +33,18 @@ Computerspiel	noun	das	Computerspiele	بازی کامپیوتری	بازی کا�
 Fußballspiel	noun	das	Fußballspiele	مسابقه فوتبال	مسابقه فوتبال	leisure	no_card:1	checked:level
 Arbeitszimmer	noun	das	Arbeitszimmer	اتاق کار	اتاق کار	home	no_card:1	checked:level
 Passfoto	noun	das	Passfotos	عکس پرسنلی	عکس پرسنلی	city	no_card:1	checked:level
+Weihnachtsmarkt	noun	der	Weihnachtsmärkte	بازار کریسمس	بازار کریسمس	leisure	no_card:1	checked:level
+Treppenhaus	noun	das	Treppenhäuser	راه‌پله (ساختمان)	راه‌پله ساختمان	home	no_card:1	checked:level
+Sportverein	noun	der	Sportvereine	باشگاه ورزشی	باشگاه ورزشی	leisure	no_card:1	checked:level
+Arbeitstag	noun	der	Arbeitstage	روز کاری	روز کاری	work	no_card:1	checked:level
+Zugticket	noun	das	Zugtickets	بلیت قطار	بلیت قطار	transport	no_card:1	checked:level
+Autofahrt	noun	die	Autofahrten	سفر با ماشین	سفر با ماشین	transport	no_card:1	checked:level
+Nachtbus	noun	der	Nachtbusse	اتوبوس شبانه	اتوبوس شبانه	transport	no_card:1	checked:level
+Samstagabend	noun	der	Samstagabende	شنبه شب	شنبه شب	time	no_card:1	checked:level
+Hochzeitsfoto	noun	das	Hochzeitsfotos	عکس عروسی	عکس عروسی	leisure	no_card:1	checked:level
+Gartenarbeit	noun	die		کار در باغچه	کار باغچه	home	no_card:1	checked:level	number:sg_only
+persisch	adj			فارسی، ایرانی (مربوط به ایران یا زبان فارسی)	فارسی، ایرانی	people	no_card:1	checked:level
+iranisch	adj			ایرانی	ایرانی	people	no_card:1	checked:level
 
 # connectors and the words B1 sentences need first
 damit	conj			تا، برای اینکه	تا (هدف)	function	code:damit-conj	checked:level	note:damit هم «تا، برای اینکه» است و هم «با آن»؛ در جمله با فعل آخر یعنی هدف: Ich spare, damit ich reisen kann.
