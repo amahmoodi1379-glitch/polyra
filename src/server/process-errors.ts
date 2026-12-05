@@ -16,6 +16,9 @@ export function watchProcess() {
     void logError("server promise nobody waited for", reason).catch(() => undefined);
   });
   process.on("uncaughtExceptionMonitor", (error) => {
+    // A request whose browser went away mid-way ("aborted", seen nine times on 5 Dec 2026 while the server was stuck):
+    // the person's network or patience, not our code.
+    if (leftEarly(error)) return;
     void logError("server uncaught error", error).catch(() => undefined);
   });
 }

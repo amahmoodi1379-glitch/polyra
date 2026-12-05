@@ -37,3 +37,16 @@ export function appBusyAgo(now = Date.now()): number {
     return Infinity;
   }
 }
+
+/** The app counts as busy for this long after its last query. */
+export const BUSY_MS = 10_000;
+
+/**
+ * For background work beside the app (the machine voice, the start-up content load): waits while the app is busy, at
+ * most `maxMs`, so people get the processor and the database first, and the work still goes on when the app is busy
+ * all day.
+ */
+export async function waitForQuiet(maxMs: number, stop: () => boolean = () => false): Promise<void> {
+  const started = Date.now();
+  while (!stop() && appBusyAgo() < BUSY_MS && Date.now() - started < maxMs) await new Promise((resolve) => setTimeout(resolve, 1_000));
+}

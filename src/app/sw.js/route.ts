@@ -11,7 +11,7 @@ const PREFETCH_MAX = 120;
 
 const source = `
 const STATIC = "polyra-static-v1";
-const MEDIA = "polyra-media-v1";
+const MEDIA = "polyra-media-v2";
 const MEDIA_MAX = ${MEDIA_MAX};
 const PREFETCH_MAX = ${PREFETCH_MAX};
 
@@ -41,13 +41,20 @@ async function staticFile(request) {
   return response;
 }
 
+/** Only a whole sound file is kept: never a page the host answered with, nor an empty file. */
+function keepable(response) {
+  const type = response.headers.get("Content-Type") || "";
+  const length = response.headers.get("Content-Length");
+  return response.ok && response.status === 200 && !response.redirected && type.startsWith("audio/") && (length === null || Number(length) > 0);
+}
+
 /** The whole file, from the phone or once from the server. */
 async function wholeMedia(url) {
   const cache = await caches.open(MEDIA);
   const hit = await cache.match(url);
   if (hit) return hit;
   const response = await fetch(url, { credentials: "same-origin" });
-  if (response.ok && response.status === 200) {
+  if (keepable(response)) {
     await cache.put(url, response.clone());
     trim();
   }

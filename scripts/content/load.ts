@@ -1,4 +1,5 @@
 import "dotenv/config";
+import { waitForQuiet } from "@/server/app-busy";
 import { db } from "@/server/db";
 import { logError } from "@/server/errors";
 import type { LanguageCode } from "@/server/content/languages";
@@ -17,6 +18,14 @@ import { closeReportsFromFile } from "@/server/reports/close-file";
  *   --skip-unchanged                (the server start: a language whose files and app build are the ones of its
  *                                   last complete load is not built again)
  */
+/**
+ * The load's connections carry this name in the database: while one is open, the app keeps the content it has instead
+ * of reading every language again after each step (`LOADER_APP_NAME` in src/server/learn/content.ts).
+ */
+process.env.PGAPPNAME ??= "polyra-content-load";
+/** Before each part, the load waits up to this long while people use the app. */
+const QUIET_WAIT_MS = 30_000;
+
 async function main() {
   const args = process.argv.slice(2);
   const languages = args.filter((arg): arg is LanguageCode => arg === "fr" || arg === "de");
@@ -25,6 +34,7 @@ async function main() {
     languages: languages.length ? languages : undefined,
     skipUnchanged: args.includes("--skip-unchanged"),
     log: (line) => console.log(`[content] ${line}`),
+    pause: () => waitForQuiet(QUIET_WAIT_MS),
   });
   console.log(`[content] done in ${Math.round((Date.now() - started) / 1000)} s`);
   // What the importers refused stays out of the app: «خطاها» shows it under «پس‌زمینه» (PRD §15.9), and the owner

@@ -149,7 +149,9 @@ export function playFile(id: string, url: string, fromMs = 0, untilMs?: number, 
   player.onended = ended;
   player.onerror = () => failed(`A sound file did not play (${MEDIA_ERRORS[player.error?.code ?? 0] ?? "unknown"})`, player.error?.message ?? "");
   player.onloadedmetadata = null;
-  if (!sameFile(player, url)) {
+  // A file that failed once (a moment the server did not answer) is asked for again: the same element otherwise keeps
+  // the failure and every later play of that file failed at once ("no supported sources", 3–5 Dec 2026).
+  if (!sameFile(player, url) || player.error) {
     player.src = url;
     // Before the file's length is known the start is kept for later by the browser; some older ones ignore it.
     if (fromMs > 0) {
@@ -172,6 +174,14 @@ export function playFile(id: string, url: string, fromMs = 0, untilMs?: number, 
       // A newer sound or a stop took its place: nothing failed.
       const name = error instanceof DOMException ? error.name : "";
       if (name === "AbortError") return;
+      // The browser waits for a first tap on a page just opened: the learner taps the sound button, nothing to fix.
+      if (name === "NotAllowedError") {
+        if (current === id && mine === generation) {
+          finish(id, mine);
+          onFail?.();
+        }
+        return;
+      }
       failed(`The browser refused to play a sound file (${name || "error"})`, error instanceof Error ? error.message : String(error));
     },
   );
@@ -224,8 +234,9 @@ export function speakText(id: string, text: string, language: string, rate = 1, 
     onEnd?.();
   };
   spoken.onerror = (event) => {
-    // Stopped on purpose: another sound or the end of the screen.
-    if (event.error !== "interrupted" && event.error !== "canceled" && mine === generation) {
+    // Stopped on purpose (another sound, the end of the screen), or the browser waits for a first tap on a page just
+    // opened ("not-allowed"): the learner taps the sound button. Neither is a fault to fix.
+    if (event.error !== "interrupted" && event.error !== "canceled" && event.error !== "not-allowed" && mine === generation) {
       soundFailed(`The phone's voice failed (${event.error})`, `language: ${language}, voice: ${spoken.voice?.name ?? "default"}\n${navigator.userAgent}`);
     }
     finish(id, mine);

@@ -3,7 +3,9 @@ import { resample } from "@/lib/audio/resample";
 import { AUDIO_RATE } from "@/lib/audio/standard";
 import { voiceById, type MachineVoice } from "@/lib/audio/voices";
 import { readWav } from "@/lib/audio/wav";
-import { loadPlanSlots, planMachineAudio, saveGeneratorState, takeLease, type AudioType, type GeneratorState, type Job, type MachinePlan } from "./machine";
+import { db } from "@/server/db";
+import { loadPlanSlots, planMachineAudio, saveGeneratorState, takeLease, type AudioType, type GeneratorState, type Job, type MachinePlan, type PlanSlot } from "./machine";
+import { slotKey } from "./slots";
 import { joinMachineText, storeMachineAudio, type MachineResult } from "./store";
 
 /**
@@ -45,9 +47,25 @@ export type GeneratorOptions = {
   /** What could not be found, shown on the «صدا» page. */
   missing?: string[];
   onError?: (job: Job, error: unknown) => Promise<void>;
-  /** Waits before each file while the server is busy with people (scripts/audio/worker.ts). */
+  /** Waits before each file and each look at the list while the server is busy with people (scripts/audio/worker.ts). */
   pause?: () => Promise<void>;
+  /**
+   * The list is read whole (every word, sentence and text with their files: seconds of the database on the live
+   * server) only when the content version moved, or after this long; in between the generator keeps it and notes the
+   * files it made itself. 0 (tests) reads it at every look.
+   */
+  listFreshMs?: number;
 };
+
+/** The content version (raised by the database on every content change except sound files); null when unreadable. */
+async function contentVersion(): Promise<string | null> {
+  try {
+    const rows = await db.$queryRaw<{ n: string }[]>`SELECT n::text AS n FROM content_version WHERE id = 1`;
+    return rows[0]?.n ?? null;
+  } catch {
+    return null;
+  }
+}
 
 export type PassResult = { held: boolean; made: number; failed: number; left: number };
 
@@ -60,12 +78,31 @@ export class MachineGenerator {
   failed = 0;
   lastMadeAt: Date | null = null;
   private failures = new Map<string, number>();
+  private kept: { slots: PlanSlot[]; byKey: Map<string, PlanSlot>; version: string | null; at: number } | null = null;
 
   constructor(
     private readonly owner: string,
     private readonly speak: Speak,
     private readonly options: GeneratorOptions = {},
   ) {}
+
+  /** The list of slots: kept from the last look while the content is the same, read again otherwise. */
+  private async planSlots(): Promise<PlanSlot[]> {
+    const freshMs = this.options.listFreshMs ?? 0;
+    const version = freshMs > 0 ? await contentVersion() : null;
+    const kept = this.kept;
+    if (kept && version !== null && kept.version === version && Date.now() - kept.at < freshMs) return kept.slots;
+    const slots = await loadPlanSlots();
+    this.kept = freshMs > 0 ? { slots, byKey: new Map(slots.map((slot) => [slotKey(slot.slot), slot])), version, at: Date.now() } : null;
+    return slots;
+  }
+
+  /** A file this generator stored, written into the kept list as the database now has it. */
+  private noteMade(job: Job, assetId: number) {
+    const slot = this.kept?.byKey.get(job.key);
+    if (!slot) return;
+    slot.machine = { id: assetId, stale: false, madeFrom: job.kind === "say" ? job.text : job.madeFrom, voice: job.kind === "say" ? job.voice : slot.machine?.voice ?? null };
+  }
 
   private usable(job: Job) {
     if ((this.failures.get(jobId(job)) ?? 0) >= TRIES) return false;
@@ -88,7 +125,8 @@ export class MachineGenerator {
   async pass(shouldStop: () => boolean = () => false): Promise<PassResult> {
     const leaseMs = this.options.leaseMs ?? 3 * 60_000;
     if (!(await takeLease(this.owner, leaseMs))) return { held: false, made: 0, failed: 0, left: 0 };
-    const plan = planMachineAudio(await loadPlanSlots());
+    await this.options.pause?.();
+    const plan = planMachineAudio(await this.planSlots());
     const jobs = plan.jobs.filter((job) => this.usable(job));
     const unavailable = jobs.length === 0 && plan.jobs.some((job) => job.kind === "say" && this.options.silent?.has(job.voice));
     await this.save(plan, jobs.length > 0 ? "working" : unavailable ? "unavailable" : "idle");
@@ -116,6 +154,7 @@ export class MachineGenerator {
       try {
         const result = await makeMachineFile(job, this.speak);
         if (result.state === "saved") {
+          this.noteMade(job, result.assetId);
           made++;
           this.made++;
           this.lastMadeAt = new Date();
@@ -123,6 +162,8 @@ export class MachineGenerator {
           counts.waiting[typeOf[job.slot.kind]]--;
           counts.made[typeOf[job.slot.kind]]++;
         } else if (result.state === "invalid") throw new Error(`The machine file was not stored (${result.reason})`);
+        // The slot changed or went since the list was read: read it whole at the next look.
+        else this.kept = null;
       } catch (error) {
         failed++;
         this.failed++;

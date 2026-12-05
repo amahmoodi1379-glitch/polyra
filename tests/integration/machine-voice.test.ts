@@ -5,6 +5,7 @@ import { afterAll, beforeEach, describe, expect, it } from "vitest";
 import { encodeMp3, readMp3 } from "@/lib/audio/mp3";
 import { AUDIO_RATE } from "@/lib/audio/standard";
 import { spokenWord } from "@/lib/spoken";
+import { checkReportedFile } from "@/server/content/audio/check-file";
 import { MachineGenerator, type Speak } from "@/server/content/audio/generate";
 import { audioList } from "@/server/content/audio/lists";
 import { machineProgress, releaseLease, takeLease } from "@/server/content/audio/machine";
@@ -187,6 +188,56 @@ describe("the machine voice fills the panel's places (DECISIONS.md, 18 Nov 2026)
       testDb.sentence.update({ where: { id: first.id }, data: { translation_fa: "سلام، مارک." } }),
     ]);
     expect(await version()).toBe(before + 1n);
+  });
+
+  it("moves the content version only for rows that really changed (DECISIONS.md 5 Dec 2026, second look)", async () => {
+    const chat = await word("chat");
+    await sentence("Bonjour, Marc.");
+    const version = async () => (await testDb.contentVersion.findUnique({ where: { id: 1 } }))?.n ?? 0n;
+    const before = await version();
+    // A start-up check of the packs that found nothing new: statements that touch no row, a row written as it was.
+    await testDb.$executeRaw`UPDATE sentence_target SET status = status WHERE false`;
+    await testDb.sentenceWord.deleteMany({ where: { sentence_id: -1 } });
+    await testDb.word.update({ where: { id: chat.id }, data: { meaning_fa: "معنی" } });
+    await testDb.grammarUnit.updateMany({ where: { id: -1 }, data: { title_fa: "x" } });
+    expect(await version()).toBe(before);
+    await testDb.word.update({ where: { id: chat.id }, data: { meaning_fa: "گربه" } });
+    expect(await version()).toBe(before + 1n);
+  });
+
+  it("keeps its list between looks while the content is the same, and still sees new content at once", async () => {
+    await word("chat");
+    await sentence("Bonjour, Marc.");
+    const { said, speak } = voiceLog();
+    const generator = new MachineGenerator("test:1", speak, { listFreshMs: 15 * 60_000, batch: 1 });
+    // One file per look: the kept list knows what this generator made, so nothing is made twice.
+    expect(await runUntilDone(generator)).toBe(2);
+    expect(said).toHaveLength(2);
+    // A new word moves the content version: the next look reads the list again.
+    const chien = await word("chien");
+    expect((await generator.pass()).made).toBe(1);
+    expect(await machineOf(chien.id)).not.toBeNull();
+    expect((await generator.pass()).made).toBe(0);
+  });
+
+  it("looks at its own copy of a file a browser could not play, and has a broken one made again", async () => {
+    const chat = await word("chat");
+    const chien = await word("chien");
+    await runUntilDone(new MachineGenerator("test:1", voiceLog().speak));
+    const good = (await machineOf(chat.id))!;
+    const lost = (await machineOf(chien.id))!;
+    rmSync(join(storage, lost.url.replace(/^\/media\//, "")));
+
+    expect(await checkReportedFile(`${good.url}\nThe element has no supported sources.`)).toMatch(/^On the server: the file is there and is a whole mp3 of \d+\.\d s/);
+    expect(await checkReportedFile(`${lost.url}\nMEDIA_ELEMENT_ERROR: Format error`)).toBe(
+      `On the server: the file is not on the server's disk. It is marked stale (sound ${lost.id}), so the machine voice makes it again.`,
+    );
+    expect(await checkReportedFile("/media/audio/2026-12/nothing.mp3\nx")).toBe("On the server: no sound row has this address; the file is not on the server's disk.");
+    expect(await checkReportedFile("https://elsewhere.example/a.mp3")).toBeNull();
+    expect((await testDb.audioAsset.findUniqueOrThrow({ where: { id: lost.id } })).stale).toBe(true);
+    // The next look makes it again.
+    expect(await runUntilDone(new MachineGenerator("test:1", voiceLog().speak))).toBe(1);
+    expect((await machineOf(chien.id))!.id).not.toBe(lost.id);
   });
 
   it("keeps the teacher's file playing and makes the machine one again when the line changes", async () => {

@@ -9,7 +9,8 @@ export const dynamic = "force-dynamic";
 async function serve(request: Request, ctx: RouteContext<"/media/[...path]">, body: boolean) {
   const file = mediaFile((await ctx.params).path);
   const size = file ? await mediaSize(file) : null;
-  if (!file || size === null) return new Response("Not found", { status: 404 });
+  // An empty file plays as nothing and a phone would keep it: it is as good as missing.
+  if (!file || size === null || size === 0) return new Response("Not found", { status: 404 });
 
   const headers = new Headers({
     "Content-Type": mediaType(file),
@@ -30,7 +31,7 @@ async function serve(request: Request, ctx: RouteContext<"/media/[...path]">, bo
   }
   headers.set("Content-Length", String(end - start + 1));
   const status = range && (range[1] || range[2]) ? 206 : 200;
-  if (!body || size === 0) return new Response(null, { status, headers });
+  if (!body) return new Response(null, { status, headers });
   return new Response(new Uint8Array(await readMediaRange(file, start, end)), { status, headers });
 }
 

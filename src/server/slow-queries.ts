@@ -6,6 +6,8 @@
  * once, with what held them up (DECISIONS.md 5 Dec 2026).
  */
 
+import type { ProcessorReport } from "./server-facts";
+
 export type SlowQuery = { shape: string; ms: number; endedAt: number; waiting: number };
 
 /** What held a group of slow queries up. */
@@ -27,9 +29,48 @@ export type SlowContext = {
   heapLimitMb: number;
   /** Connections to the database: in the pool, and the most queries seen waiting for one. */
   connections: number;
+  /** Who used the processor meanwhile (src/server/server-facts.ts). */
+  processor?: ProcessorReport | null;
+  /** The whole service's memory. */
+  memory?: { usedMb: number; limitMb: number | null } | null;
+  /** The app's reads of the learner content that overlapped the moment (src/server/learn/content.ts). */
+  reads?: { key: string; reason: string; ms: number; running: boolean }[];
+  /** What the database was running when the first slow query of the moment came back. */
+  activity?: DatabaseActivity[] | null;
 };
 
+/** One query the database was running, from pg_stat_activity. */
+export type DatabaseActivity = { app: string; state: string; wait: string | null; runningMs: number; query: string };
+
 const seconds = (ms: number) => `${(ms / 1000).toFixed(1)} s`;
+
+/** Lines on who used the processor and memory, what the app was reading and what the database was running. */
+export function factLines(context: SlowContext): string[] {
+  const lines: string[] = [];
+  const cpu = context.processor;
+  if (cpu) {
+    const limit =
+      cpu.limit === null
+        ? `has no processor limit (${cpu.visible} visible)`
+        : `may use ${cpu.limit.toFixed(2).replace(/\.?0+$/, "")} of ${cpu.visible} visible processors`;
+    const parts = [`app ${seconds(cpu.appMs)}`, ...cpu.others.filter((other) => other.ms >= 50).map((other) => `${other.name} ${seconds(other.ms)}`)];
+    let line = `Processor in these ${seconds(cpu.spanMs)}: the service ${limit}; used ${parts.join(", ")}`;
+    if (cpu.serviceMs !== null) line += ` (the whole service ${seconds(cpu.serviceMs)})`;
+    if (cpu.throttledMs !== null) line += cpu.throttledMs > 0 ? `; the host held the service back for ${seconds(cpu.throttledMs)}` : "; the host never held it back";
+    lines.push(`${line}.`);
+  }
+  if (context.memory)
+    lines.push(`Service memory in use (files kept in memory included): ${context.memory.usedMb}${context.memory.limitMb ? ` of ${context.memory.limitMb}` : ""} MB.`);
+  for (const read of context.reads ?? []) lines.push(`The app was reading the ${read.key} content (${read.reason}): ${seconds(read.ms)}${read.running ? " so far" : ""}.`);
+  if (context.activity) {
+    if (context.activity.length === 0) lines.push("The database was running nothing else at that moment.");
+    else {
+      lines.push("The database was running:");
+      for (const one of context.activity) lines.push(`  ${seconds(one.runningMs)}  ${one.app || "?"}  ${one.state}${one.wait ? ` (waiting: ${one.wait})` : ""}  ${one.query.replace(/\s+/g, " ").slice(0, 160)}`);
+    }
+  }
+  return lines;
+}
 
 /** The window the queries ran in: from the earliest start to the last end. */
 export function windowOf(queries: SlowQuery[]): { from: number; to: number } {
@@ -45,8 +86,13 @@ export function causeOf(queries: SlowQuery[], blockedMs: number): SlowCause {
 
 function causeLine(cause: SlowCause, context: SlowContext, waiting: number): string {
   switch (cause) {
-    case "processor":
+    case "processor": {
+      const cpu = context.processor;
+      // The app could not run: it either worked itself (its own processor time) or waited for processor others used.
+      if (cpu && cpu.appMs < 0.5 * context.blockedMs)
+        return `The app could not run for ${seconds(context.blockedMs)} of it but used only ${seconds(cpu.appMs)} of processor itself: other work on the service, or the host, took the processor.`;
       return `The app's own processor was busy for ${seconds(context.blockedMs)} of it, so the database was not the slow part: something long ran in the app at the same time, or the server has too little processor.`;
+    }
     case "connections":
       return `All ${context.connections} connections to the database were in use and up to ${waiting} queries waited for one.`;
     case "database":
@@ -68,7 +114,7 @@ export function reportSlow(queries: SlowQuery[], context: SlowContext): SlowRepo
   const waiting = Math.max(...queries.map((query) => query.waiting));
   const shapes = [...new Set(queries.map((query) => query.shape))];
   if (cause === "database" && shapes.length < BUSY_SHAPES) {
-    const note = `${causeLine(cause, context, waiting)}\n${stateLine(context)}`;
+    const note = [causeLine(cause, context, waiting), stateLine(context), ...factLines(context)].join("\n");
     return shapes.map((shape) => ({ kind: "query", query: queries.filter((query) => query.shape === shape).sort((a, b) => b.ms - a.ms)[0], cause, note }));
   }
   const longest = Math.max(...queries.map((query) => query.ms));
@@ -84,7 +130,7 @@ export function reportSlow(queries: SlowQuery[], context: SlowContext): SlowRepo
     .sort((a, b) => b.ms - a.ms)
     .slice(0, 12)
     .map((query) => `${seconds(query.ms)}  ${query.shape.slice(0, 200)}`);
-  const details = [causeLine(cause, context, waiting), stateLine(context), "", "The slowest queries of that moment:", ...listed, ...(shapes.length > 12 ? [`… and ${shapes.length - 12} more`] : [])].join(
+  const details = [causeLine(cause, context, waiting), stateLine(context), ...factLines(context), "", "The slowest queries of that moment:", ...listed, ...(shapes.length > 12 ? [`… and ${shapes.length - 12} more`] : [])].join(
     "\n",
   );
   return [{ kind: "busy", cause, message, details }];

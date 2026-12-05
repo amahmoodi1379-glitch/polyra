@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
-import { join, relative, sep } from "node:path";
+import { join, relative } from "node:path";
 import type { ImportBatch, Prisma, PromptKind } from "@/generated/prisma/client";
 import { db } from "@/server/db";
 import { logError } from "@/server/errors";
@@ -28,6 +28,7 @@ import { correctedText } from "../production-rules";
 import { fold } from "@/engine/tokens";
 import { describeProblem } from "../problems";
 import { publishReady } from "../publish/run";
+import { packCodeFiles } from "./code-files";
 import { refreshDifficulty } from "../text-difficulty";
 import { mergeRound, type RoundResult } from "../report";
 import { buildPack, hashOf, type Pack, type PackLevel } from "./build";
@@ -459,11 +460,20 @@ const STEPS: [string, Step][] = [
  * imports is approved and written to the ledger with it, so a load that stops (a restart, an error) keeps what it
  * did and the next start goes on from there. `batches` gets the batches of each part once it is kept.
  */
-async function loadLevel(language: LanguageCode, level: PackLevel, pack: PackIndex, adminId: number | null, batches: number[]): Promise<LevelReport> {
+async function loadLevel(
+  language: LanguageCode,
+  level: PackLevel,
+  pack: PackIndex,
+  adminId: number | null,
+  batches: number[],
+  pause?: () => Promise<void>,
+): Promise<LevelReport> {
   const report: LevelReport = { level: level.level, added: {}, updated: {}, rejected: [], skipped: [] };
   const tried: Tried = new Set();
   for (const [name, step] of STEPS) {
     for (let more = true; more; ) {
+      // People using the app go first: the server start waits for a quiet moment before each part.
+      await pause?.();
       const part: LevelReport = { level: level.level, added: {}, updated: {}, rejected: [], skipped: [] };
       const kept = await db
         .$transaction(
@@ -755,7 +765,10 @@ async function setAsideMissing(pack: Pack, report: LanguageReport, adminId: numb
  * The levels of one language's pack, in parts (`loadLevel`); after each level what is ready is published. If a part
  * fails, what the level kept before it is still published and the error is thrown: the next start goes on from there.
  */
-export async function loadPack(pack: Pack, options: { adminId?: number | null; log?: (line: string) => void } = {}): Promise<LanguageReport> {
+export async function loadPack(
+  pack: Pack,
+  options: { adminId?: number | null; log?: (line: string) => void; pause?: () => Promise<void> } = {},
+): Promise<LanguageReport> {
   const log = options.log ?? (() => {});
   const language = pack.language;
   const adminId = options.adminId ?? null;
@@ -777,7 +790,7 @@ export async function loadPack(pack: Pack, options: { adminId?: number | null; l
       const batches: number[] = [];
       let failure: unknown = null;
       try {
-        const levelReport = await loadLevel(language, level, index, adminId, batches);
+        const levelReport = await loadLevel(language, level, index, adminId, batches, options.pause);
         report.levels.push(levelReport);
         const added = [
           ...Object.entries(levelReport.added).map(([kind, n]) => `${n} ${kind}`),
@@ -817,27 +830,25 @@ function filesUnder(dir: string): string[] {
     .sort();
 }
 
-/** What a pack is built and loaded with besides its own files: the code and data, not the screens (DECISIONS.md 3 Dec 2026). */
-const PACK_CODE = ["src", "data", "prisma/schema.prisma", "package-lock.json"];
-/** Code that never builds or loads a pack: pages, components, interface text and the generated database client. */
-const NOT_PACK_CODE = ["src/app", "src/components", "src/i18n", "src/generated"];
+/** What a pack is built and loaded with besides its own files and code: data, database shape and libraries. */
+const PACK_DATA = ["data", "prisma/schema.prisma", "package-lock.json"];
 
 /**
- * What a language's pack is built from at a server start: the code and data that build and load it, the pack's files
- * and the two settings the build reads. A deploy that changes only screens keeps it, so the start does not build every
- * pack again for minutes and hundreds of megabytes (DECISIONS.md 3 Dec 2026). Null outside a built app, so a
+ * What a language's pack is built from at a server start: the code the start-up load runs (`packCodeFiles`), the data
+ * and libraries it reads, the pack's files and the two settings the build reads. A deploy that changes anything else
+ * keeps it, so the start does not build and check every pack again: on the live server that took about an hour of the
+ * processor and the database after each deploy (DECISIONS.md 3 and 5 Dec 2026). Null outside a built app, so a
  * developer's `npm run content:load` always builds the pack.
  */
 export function packFingerprint(language: LanguageCode, levels: unknown, tenses: unknown, root = process.cwd()): string | null {
   if (!existsSync(join(root, ".next", "BUILD_ID"))) return null;
   const hash = createHash("sha256").update(`${PACK_VERSION}\n${language}\n${JSON.stringify(levels)}\n${JSON.stringify(tenses)}\n`);
-  const skip = NOT_PACK_CODE.map((part) => join(root, part));
-  for (const part of PACK_CODE) {
+  const data = PACK_DATA.flatMap((part) => {
     const path = join(root, part);
-    if (!existsSync(path)) continue;
-    const files = statSync(path).isDirectory() ? filesUnder(path).filter((file) => !skip.some((dir) => file.startsWith(dir + sep))) : [path];
-    for (const file of files) hash.update(`${relative(root, file)}\n`).update(readFileSync(file));
-  }
+    if (!existsSync(path)) return [];
+    return statSync(path).isDirectory() ? filesUnder(path).map((file) => relative(root, file)) : [part];
+  });
+  for (const file of [...packCodeFiles(root), ...data]) hash.update(`${file}\n`).update(readFileSync(join(root, file)));
   const dir = join(root, "content", language);
   for (const file of filesUnder(dir)) hash.update(`${relative(dir, file)}\n`).update(readFileSync(file));
   return hash.digest("hex").slice(0, 16);
@@ -850,7 +861,15 @@ export function packFingerprint(language: LanguageCode, levels: unknown, tenses:
  * that restarts would pay it every time (DECISIONS.md 2 Dec 2026).
  */
 export async function loadPacks(
-  options: { languages?: LanguageCode[]; adminId?: number | null; log?: (line: string) => void; skipUnchanged?: boolean; contentRoot?: string } = {},
+  options: {
+    languages?: LanguageCode[];
+    adminId?: number | null;
+    log?: (line: string) => void;
+    skipUnchanged?: boolean;
+    contentRoot?: string;
+    /** Waits for a quiet moment of the app before each part (the server start, scripts/content/load.ts). */
+    pause?: () => Promise<void>;
+  } = {},
 ): Promise<LanguageReport[]> {
   const out: LanguageReport[] = [];
   for (const language of options.languages ?? (["fr", "de"] as LanguageCode[])) {
