@@ -1,6 +1,7 @@
 import "dotenv/config";
 import { hostname } from "node:os";
 import { allVoices } from "@/lib/audio/voices";
+import { appBusyAgo } from "@/server/app-busy";
 import { MachineGenerator } from "@/server/content/audio/generate";
 import { releaseLease } from "@/server/content/audio/machine";
 import { db } from "@/server/db";
@@ -19,6 +20,13 @@ const IDLE_MS = 60_000;
 const REST = 1;
 /** A voice not used for this long is closed, to give its memory back. */
 const CLOSE_AFTER_MS = 2 * 60_000;
+/**
+ * While the app has worked in the last `BUSY_MS` (someone is learning or in the panel), each file waits for a quiet
+ * moment, at most `BUSY_WAIT_MS`: people get the server's one processor first, and the voice still goes on slowly
+ * when the app is busy all day (DECISIONS.md 5 Dec 2026).
+ */
+const BUSY_MS = 10_000;
+const BUSY_WAIT_MS = 20_000;
 
 const sleep = (ms: number, stop: () => boolean) =>
   new Promise<void>((resolve) => {
@@ -54,6 +62,10 @@ async function main() {
     silent,
     missing,
     // One entry per kind of failure (the item's id is left out of the code), with the item in the message.
+    pause: async () => {
+      const started = Date.now();
+      while (!stopping && appBusyAgo() < BUSY_MS && Date.now() - started < BUSY_WAIT_MS) await new Promise((resolve) => setTimeout(resolve, 1_000));
+    },
     onError: async (job, error) => {
       const failure = error instanceof Error ? error : new Error(String(error));
       const wrapped = new Error(`Machine voice failed for ${job.key}: ${failure.message}`);

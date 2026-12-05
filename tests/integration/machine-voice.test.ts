@@ -11,6 +11,7 @@ import { machineProgress, releaseLease, takeLease } from "@/server/content/audio
 import { allowMachineAudio, removeMachineAudio, storeAudio, storeMachineAudio } from "@/server/content/audio/store";
 import { itemAudio } from "@/server/content/audio/view";
 import { levelChecklist } from "@/server/content/publish/levels";
+import { loadContent, patchAudio } from "@/server/learn/content";
 import { readMedia } from "@/server/storage";
 import { resetDb, testDb } from "./db";
 
@@ -148,6 +149,44 @@ describe("the machine voice fills the panel's places (DECISIONS.md, 18 Nov 2026)
     expect(progress.made).toEqual({ words: 1, sentences: 2, texts: 1, phonics: 2 });
     expect(progress.waiting).toEqual({ words: 0, sentences: 0, texts: 0, phonics: 0 });
     expect(progress.lastMadeAt).not.toBeNull();
+  });
+
+  it("goes into the learner content kept in memory in place, and leaves the content version alone (DECISIONS.md 5 Dec 2026)", async () => {
+    const chat = await word("chat");
+    const first = await sentence("Bonjour, Marc.");
+    const second = await sentence("Salut, Anne !", { tts_text: "Salut Anne !" });
+    const text = await testDb.text.create({
+      data: { language: "fr", code: "fr-a1-t001", level: "A1", band: 1, kind: "dialogue", title: "Salut", status: "approved", sentence_ids: [first.id, second.id], speakers: ["Anne", "Marc"] },
+    });
+    const lesson = await testDb.phonicsLesson.create({
+      data: { language: "fr", kind: "contrast", sound_label: "u و ou", tip_fa: "نکته", status: "approved", minimal_pairs: [{ a: "rue", b: "roue" }] },
+    });
+    const content = await loadContent("fr", "tester");
+    expect(content.words.get(chat.id)?.speak.url).toBeNull();
+    expect(content.texts.find((item) => item.id === text.id)?.audio).toBeNull();
+    const version = async () => (await testDb.contentVersion.findUnique({ where: { id: 1 } }))?.n ?? 0n;
+    const before = await version();
+    const mark = (await testDb.audioAsset.aggregate({ _max: { id: true } }))._max.id ?? 0;
+
+    await runUntilDone(new MachineGenerator("test:1", voiceLog().speak));
+    // Files only: the language is not read again for them.
+    expect(await version()).toBe(before);
+    // One word, two sentences, one text, one phonics lesson.
+    expect(await patchAudio(content, mark)).toBe(5);
+    expect(content.words.get(chat.id)?.speak.url).toBe((await machineOf(chat.id))!.url);
+    expect(content.sentences.get(second.id)?.speak).toEqual({ text: "Salut Anne !", lang: "fr", url: expect.stringMatching(/^\/media\//) });
+    expect(content.texts.find((item) => item.id === text.id)?.audio).toEqual({ url: expect.stringMatching(/^\/media\//), offsetsMs: [0, expect.any(Number)], durationSec: expect.any(Number) });
+    const pair = content.phonics.find((item) => item.id === lesson.id)!.pairs[0];
+    expect([pair.a.speak.url, pair.b.speak.url]).toEqual([expect.stringMatching(/^\/media\//), expect.stringMatching(/^\/media\//)]);
+    // Nothing newer: nothing to put in.
+    expect(await patchAudio(content, (await testDb.audioAsset.aggregate({ _max: { id: true } }))._max.id ?? 0)).toBe(0);
+
+    // A change to what the word says is a new version, once for the whole transaction.
+    await testDb.$transaction([
+      testDb.word.update({ where: { id: chat.id }, data: { meaning_fa: "گربه" } }),
+      testDb.sentence.update({ where: { id: first.id }, data: { translation_fa: "سلام، مارک." } }),
+    ]);
+    expect(await version()).toBe(before + 1n);
   });
 
   it("keeps the teacher's file playing and makes the machine one again when the line changes", async () => {

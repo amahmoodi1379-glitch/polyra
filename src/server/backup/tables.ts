@@ -10,7 +10,9 @@ export const prismaQuerier = (tx: { $queryRawUnsafe<T = unknown>(sql: string, ..
 
 /**
  * The tables a full backup carries: every table of the app's schema except Prisma's own record of
- * migrations, parents before children (by foreign key), so a restore can insert them in this order.
+ * migrations and `content_version` (a counter the database raises itself, so a restore raises it again rather than
+ * putting an old number back, and every running app reads its content afresh), parents before children (by foreign
+ * key), so a restore can insert them in this order.
  */
 
 export type BackupColumn = { name: string; type: string; json: boolean };
@@ -46,7 +48,7 @@ export function parentsFirst(tables: string[], links: { child: string; parent: s
 /** The tables of the `public` schema in insert order, with their counter columns. */
 export async function backupTables(client: Querier): Promise<BackupTable[]> {
   const tables = await client.query<{ name: string }>(
-    "SELECT tablename AS name FROM pg_tables WHERE schemaname = 'public' AND tablename <> '_prisma_migrations'",
+    "SELECT tablename AS name FROM pg_tables WHERE schemaname = 'public' AND tablename NOT IN ('_prisma_migrations', 'content_version')",
   );
   const links = await client.query<{ child: string; parent: string }>(
     `SELECT child.relname AS child, parent.relname AS parent

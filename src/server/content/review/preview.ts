@@ -11,7 +11,7 @@ import type { Settings } from "@/engine/settings";
 import type { Lang } from "@/engine/text";
 import { attemptCost, stageRules, stagesOf, TEXT_RULE } from "@/engine/texts";
 import { db } from "@/server/db";
-import { loadContent } from "@/server/learn/content";
+import { learnerContent, loadContent } from "@/server/learn/content";
 import { writingTaskOf } from "@/server/learn/writing";
 import { engineSettings } from "@/server/settings/read";
 import type { LibrarySlug } from "../library/slugs";
@@ -127,14 +127,19 @@ function textScreens(content: Content, settings: Settings, text: TextC): Screen[
   return screens;
 }
 
-export async function previewItem(slug: LibrarySlug, language: string, id: number): Promise<Preview> {
+/**
+ * `source`: `review` reads the language with its drafts (seconds on the live server, and nothing kept); `kept` uses the
+ * content the server already keeps for testers (approved and published, every level), which is what a reported item
+ * almost always is in.
+ */
+export async function previewItem(slug: LibrarySlug, language: string, id: number, source: "review" | "kept" = "review"): Promise<Preview> {
   if (slug === "writing") {
     const row = await db.writingTask.findUnique({ where: { id } });
     if (!row || row.language !== language) return { state: "none", reason: "missing" };
     const task = writingTaskOf(row);
     return { state: "ready", language: language as Lang, screens: [{ kind: "writing", task, minToFinish: writingMinToFinish(task) }], words: {}, lessons: {} };
   }
-  const [content, settings] = await Promise.all([loadContent(language, "review"), engineSettings()]);
+  const [content, settings] = await Promise.all([source === "kept" ? learnerContent(language, "tester") : loadContent(language, "review"), engineSettings()]);
   const words: Record<number, WordCard> = {};
   const lessons: Record<number, LessonView> = {};
   const ready = (screens: Screen[]): Preview => ({ state: "ready", language: content.language, screens, words, lessons });

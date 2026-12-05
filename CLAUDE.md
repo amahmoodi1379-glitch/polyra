@@ -101,14 +101,15 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   speaker's voice, `loadPlanSlots`, the lease and the state row `audio_generator`, `machineProgress` for the page),
   `generate.ts` (`MachineGenerator.pass`, `makeMachineFile`), `store.ts` (`storeMachineAudio` keeps a file only if the slot still
   says `made_from`, `joinMachineText`, `removeMachineAudio`/`allowMachineAudio` with `audio_declined`). Piper itself:
-  `scripts/audio/piper.ts` (one process per voice), `scripts/audio/worker.ts` (the loop), `scripts/audio/voices` (the models,
+  `scripts/audio/piper.ts` (one process per voice), `scripts/audio/worker.ts` (the loop; it waits up to 20 s while the app is busy, from the file `src/server/app-busy.ts` touches), `scripts/audio/voices` (the models,
   in the repository), `scripts/audio/requirements.txt` (pinned for the Dockerfile). Panel: a line on «خانه» while it works,
   a row when it stopped; credits on «درباره». Tests use a tone in place of Piper.
 - Errors (PRD §15.9): `src/server/errors.ts` `logError()` stores a row and returns its short code (`src/lib/error-code.ts`;
   repeats share the code). The kind is the start of `where` (`KIND_PREFIX` in `src/server/error-report.ts`): `browser `, `sound `,
   `slow `, `job `, anything else is the server. `src/instrumentation.ts` sends uncaught server errors there through
   `src/server/request-error.ts` (render errors are coded from their digest) and, at start, `src/server/process-errors.ts`; slow queries
-  of the running app come from `src/server/db.ts`; `scripts/content/load.ts` and `scripts/audio/worker.ts` write `job` rows.
+  of the running app come from `src/server/db.ts` (pool settings; a burst of slow queries becomes one `slow server` row with its cause
+  from `src/server/slow-queries.ts`: an event loop that stood still, connections waited for, or the database); `scripts/content/load.ts` and `scripts/audio/worker.ts` write `job` rows.
   `src/instrumentation-client.ts`, `src/lib/report-error.ts` (`reportError`, `reportProblem`) and `src/lib/watch-browser.ts` (files that did
   not load, 500 answers, slow calls and pages, console errors) send browser problems to `/api/errors`; the player
   (`src/components/admin/audio/player.ts`, `src/components/learn/speak.ts`) reports sounds. Error screens:
@@ -211,8 +212,9 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `src/app/admin/reports` (list with «کپی همه تازه‌ها», `[id]` page, `copy-reports.tsx`); the panel decides nothing.
 - Learner sessions (PRD §10, §15.4): `src/engine/session` builds and plays a plan (`build.ts`, `play.ts`, `advance.ts`);
   the browser and the server run the same functions. `src/server/learn`: `content.ts` (what a learner or tester may
-  see: built once per process on `globalThis`, warmed at start by `src/instrumentation.ts`, rebuilt in the background when the
-  content tables change; `content-changes.ts` marks a teacher's edit), `learner.ts` (the snapshot the engine needs), `session.ts` (start, resume, close, preview),
+  see: built once per process on `globalThis`, warmed at start by `src/instrumentation.ts`, rebuilt in the background when
+  `content_version` goes up (database triggers raise it on every content write except the machine voice's audio ids; not in the
+  backup), while new sound files are put into the kept content in place every minute by `patchAudio`; `content-changes.ts` marks a teacher's edit), `learner.ts` (the snapshot the engine needs), `session.ts` (start, resume, close, preview),
   `answer.ts` (one answer: checked, graded again, written), `finish.ts` (end screen, with the one PRD §3.11 message picked by
   `src/engine/messages.ts`), `home.ts`, `enroll.ts`. Routes:
   `src/app/api/learn/*` (`tap` queues a touched word, PRD §5.9, via `tap.ts`). `lists.ts` feeds the reading pages.

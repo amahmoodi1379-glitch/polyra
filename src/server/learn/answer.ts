@@ -75,7 +75,8 @@ export type AnswerResponse =
 
 export async function submitAnswer(user: Learner, request: AnswerRequest, serverNow = new Date()): Promise<AnswerResponse> {
   if (await db.reviewLog.findUnique({ where: { id: request.answerId }, select: { id: true } })) return { kind: "duplicate" };
-  const first = await db.session.findUnique({ where: { id: request.sessionId } });
+  // Without its plan (about 150 KB): only who owns it and where it was built; the plan is read once, locked, below.
+  const first = await db.session.findUnique({ where: { id: request.sessionId }, select: { user_id: true, created_at: true, language: true, scope: true } });
   if (!first || first.user_id !== user.id) return { kind: "gone" };
   // The device's time, kept between the build and now.
   const claimed = Date.parse(request.at);
@@ -297,15 +298,15 @@ export async function submitAnswer(user: Learner, request: AnswerRequest, server
 
       const next = result.advanced.plan;
       const stored: StoredPlan = { ...next, start: plan.start };
-      await tx.session.update({
-        where: { id: row.id },
-        data: { plan: stored as unknown as Prisma.InputJsonValue, position: next.doneCount, next_seq: row.next_seq + 1, last_answer_at: at },
-      });
+      // As one JSON text: walking a plan of about 150 KB field by field took the server several times longer (DECISIONS.md 5 Dec 2026).
+      await tx.$executeRaw`UPDATE session SET plan = ${JSON.stringify(stored)}::jsonb, position = ${next.doneCount}, next_seq = ${row.next_seq + 1}, last_answer_at = ${at}
+        WHERE id = ${row.id}::uuid`;
       if (!result.advanced.finished) return { kind: "ok", seq: request.seq, finished: false, end: null };
       const end = await finishSession(tx, { ...row, plan: stored as unknown as Prisma.JsonValue, next_seq: row.next_seq + 1, last_answer_at: at }, stored, ctx, at, request.device ?? "none");
       return { kind: "ok", seq: request.seq, finished: true, end };
     },
-    { timeout: 20_000 },
+    // A busy server may take a while to give a connection; the answer waits rather than fails.
+    { maxWait: 10_000, timeout: 20_000 },
   );
   if (noted.mismatch) await logError("session.answer", new Error(noted.mismatch), { userId: user.id, requestId: request.answerId });
   // What comes after (DECISIONS.md 30 Nov 2026): the day done or not, and the week's writing as the last step.

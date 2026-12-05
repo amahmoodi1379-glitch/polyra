@@ -14,8 +14,11 @@ type ScenarioRow = { id: ScenarioId; days: number; sessions: number };
 type JobView = { scenario: ScenarioId; day: number; days: number; state: "running" | "done" | "failed"; code: string | null; sessions: number | null } | null;
 
 const LENGTHS = [10, 15, 20, 30];
-/** How often a running scenario's page asks again, in milliseconds. */
-const POLL_MS = 2000;
+/**
+ * How long after the last answer a running scenario's page asks again, in milliseconds. It asks once the last answer
+ * is in, never on a clock: a busy server that took longer than the interval got a pile of page builds at once.
+ */
+const POLL_MS = 2500;
 
 /** Step 1: the made-up learner, the session length and «بساز»; while it plays, the day it is on. */
 export function ScenarioPicker({ language, scenarios, minutes, job }: { language: string; scenarios: ScenarioRow[]; minutes: number; job: JobView }) {
@@ -24,13 +27,14 @@ export function ScenarioPicker({ language, scenarios, minutes, job }: { language
   const [length, setLength] = useState(LENGTHS.includes(minutes) ? minutes : 15);
   const [busy, setBusy] = useState(false);
   const [pending, startTransition] = useTransition();
+  const [refreshing, startRefresh] = useTransition();
   const running = job?.state === "running";
 
   useEffect(() => {
-    if (!running) return;
-    const timer = setInterval(() => router.refresh(), POLL_MS);
-    return () => clearInterval(timer);
-  }, [running, router]);
+    if (!running || refreshing) return;
+    const timer = setTimeout(() => startRefresh(() => router.refresh()), POLL_MS);
+    return () => clearTimeout(timer);
+  }, [running, refreshing, router, job?.day]);
 
   return (
     <section aria-labelledby="pick" className="flex flex-col gap-4">

@@ -31,33 +31,46 @@ import { lastLocalChange } from "./content-changes";
  * «حساب آزمایش‌کننده»).
  *
  * Reading a whole language takes seconds and hundreds of megabytes on a small server (A1 to B1 French is about 28,000
- * sentences with 230,000 mapped words), so it is kept in memory and shared by every request (DECISIONS.md 3 Dec 2026).
+ * sentences with 320,000 mapped words), so it is kept in memory and shared by every request (DECISIONS.md 3 Dec 2026).
  * A request never waits for it again once it is there: every `CHECK_MS` one request asks the database, with one small
- * query, whether any content table was written, and if so the content is read again in the background and swapped in.
- * A change made in the panel of this server is picked up within seconds; a change from the content loader or the
- * machine voice, which write thousands of rows over hours, at most every `RELOAD_MIN_MS`.
+ * query, for the content version (`content_version`, raised by database triggers on every committed content write) and
+ * the newest sound file. A new version reads the language again in the background and swaps it in, at most every
+ * `RELOAD_MIN_MS` (the content loader writes for a long time after a deploy). New machine-voice files are not a new
+ * version: they are put into the kept content in place, with a small query, at most every `AUDIO_EVERY_MS`
+ * (DECISIONS.md 5 Dec 2026). Before that, every file the voice made counted as a change, and on the live server the
+ * whole language was read again every three minutes for days.
  */
 
 /** `review` is «بازبینی» in the panel: drafts too, every level, never cached (src/server/content/review/preview.ts). */
 export type Audience = "public" | "tester" | "review";
 
-/** How often a request may look for a change (one query on the database's own write counters). */
+/** How often a request may look for a change (one small query). */
 const CHECK_MS = 15_000;
-/** A change from outside the panel (the content loader, the machine voice) is read in at most this often. */
+/** A change from outside this server's panel (the content loader) is read in at most this often. */
 const RELOAD_MIN_MS = 3 * 60_000;
+/** New sound files go into the kept content at most this often. */
+const AUDIO_EVERY_MS = 60_000;
+/**
+ * Files a little older than the newest one seen are looked at again: a file whose save committed after a newer one
+ * would otherwise be missed until the next read. Putting a file in twice changes nothing.
+ */
+const AUDIO_OVERLAP = 50;
 /** A panel change is read in once its transaction has had this long to commit. */
 const LOCAL_SETTLE_MS = 1_500;
-/** Without the write counters (a database that hides them), the content is read again this often. */
+/** Without the version (a database without the migration), the content is read again this often. */
 const FALLBACK_MS = 5 * 60_000;
 
 type Entry = {
   /** The first read; later reads are swapped into `ready` when done. */
   first: Promise<Content>;
   ready: Content | null;
-  /** The write counters when the content in `ready` started to be read; null when they could not be read. */
+  /** The content version when the content in `ready` started to be read; null when it could not be read. */
   stamp: string | null;
+  /** The newest sound file the content in `ready` has had a look at. */
+  audioMark: number;
   startedAt: number;
   checkedAt: number;
+  audioAt: number;
   busy: boolean;
 };
 /**
@@ -95,11 +108,20 @@ export function learnerContent(language: string, audience: Audience, modules: re
   }
   if (entry) return entry.first;
   const startedAt = Date.now();
-  const created: Entry = { first: Promise.resolve(null as unknown as Content), ready: null, stamp: null, startedAt, checkedAt: startedAt, busy: false };
+  const created: Entry = {
+    first: Promise.resolve(null as unknown as Content),
+    ready: null,
+    stamp: null,
+    audioMark: 0,
+    startedAt,
+    checkedAt: startedAt,
+    audioAt: startedAt,
+    busy: false,
+  };
   created.first = oneAtATime(async () => {
-    const stamp = await writeStamp();
+    const stamps = await readStamps();
     const content = await loadContent(language, audience, modules);
-    if (cache.get(key) === created) Object.assign(created, { ready: content, stamp });
+    if (cache.get(key) === created) Object.assign(created, { ready: content, stamp: stamps?.version ?? null, audioMark: stamps?.audio ?? 0 });
     return content;
   });
   created.first.catch(() => {
@@ -109,7 +131,10 @@ export function learnerContent(language: string, audience: Audience, modules: re
   return created.first;
 }
 
-/** Looks for a change now and then, and reads the content again in the background when there is one. */
+/**
+ * Looks for a change now and then: a new content version reads the content again in the background, new sound files
+ * are put into it in place.
+ */
 function refresh(key: string, entry: Entry, language: string, audience: Audience, modules: readonly string[]) {
   const now = Date.now();
   if (entry.busy) return;
@@ -120,12 +145,19 @@ function refresh(key: string, entry: Entry, language: string, audience: Audience
   entry.busy = true;
   void (async () => {
     try {
-      const stamp = await writeStamp();
-      const due = localDue || (stamp === null ? now - entry.startedAt >= FALLBACK_MS : stamp !== entry.stamp && now - entry.startedAt >= RELOAD_MIN_MS);
-      if (!due) return;
-      const startedAt = Date.now();
-      const content = await oneAtATime(() => loadContent(language, audience, modules));
-      if (cache.get(key) === entry) Object.assign(entry, { ready: content, stamp, startedAt });
+      const stamps = await readStamps();
+      const due = localDue || (stamps === null ? now - entry.startedAt >= FALLBACK_MS : stamps.version !== entry.stamp && now - entry.startedAt >= RELOAD_MIN_MS);
+      if (due) {
+        const startedAt = Date.now();
+        const content = await oneAtATime(() => loadContent(language, audience, modules));
+        if (cache.get(key) === entry) Object.assign(entry, { ready: content, stamp: stamps?.version ?? null, audioMark: stamps?.audio ?? 0, startedAt, audioAt: startedAt });
+        return;
+      }
+      if (stamps && entry.ready && stamps.audio > entry.audioMark && now - entry.audioAt >= AUDIO_EVERY_MS) {
+        const ready = entry.ready;
+        await oneAtATime(() => patchAudio(ready, entry.audioMark - AUDIO_OVERLAP));
+        if (cache.get(key) === entry && entry.ready === ready) Object.assign(entry, { audioMark: stamps.audio, audioAt: Date.now() });
+      }
     } catch {
       // The content in hand stays; the next look tries again.
     } finally {
@@ -147,43 +179,22 @@ export function forgetContent() {
 export async function warmContent() {
   for (const language of languageCodes) {
     for (const audience of ["tester", "public"] as const) {
-      try {
-        await learnerContent(language, audience);
-      } catch {
-        return;
-      }
+      // One language that cannot be read yet never keeps the other from being ready.
+      await learnerContent(language, audience).catch(() => undefined);
     }
   }
 }
 
-/** Tables whose rows make up the learner's content; a write to any of them changes the stamp. */
-const CONTENT_TABLES = [
-  "word",
-  "sentence",
-  "sentence_word",
-  "sentence_target",
-  "grammar_unit",
-  "transform_item",
-  "translate_item",
-  "conjugation_table",
-  "text",
-  "question",
-  "dialogue",
-  "phonics_lesson",
-  "errorfix_item",
-  "audio_asset",
-  "level_release",
-  "module",
-  "app_setting",
-];
-
-/** The database's own count of rows written to the content tables since it started (any process, any write); null when unreadable. */
-async function writeStamp(): Promise<string | null> {
+/**
+ * The content version (raised by the database on every committed content write, except new sound files; migration
+ * 20261205090000_content_version) and the newest sound file; null when unreadable.
+ */
+async function readStamps(): Promise<{ version: string; audio: number } | null> {
   try {
-    const rows = await db.$queryRaw<{ n: string | null }[]>`
-      SELECT sum(n_tup_ins + n_tup_upd + n_tup_del)::text AS n FROM pg_stat_user_tables
-      WHERE schemaname = current_schema() AND relname = ANY(${CONTENT_TABLES}::text[])`;
-    return rows[0]?.n ?? null;
+    const rows = await db.$queryRaw<{ version: string | null; audio: number }[]>`
+      SELECT (SELECT n::text FROM content_version WHERE id = 1) AS version, (SELECT coalesce(max(id), 0) FROM audio_asset)::int AS audio`;
+    const row = rows[0];
+    return row?.version ? { version: row.version, audio: Number(row.audio) } : null;
   } catch {
     return null;
   }
@@ -269,65 +280,56 @@ export async function loadContent(language: string, audience: Audience, modules:
   const levels = await appSetting<string[]>(`levels.${language}`);
   const released = audience !== "public" ? levels : (await db.levelRelease.findMany({ where: { language }, select: { level: true } })).map((row) => row.level);
 
-  // Only the columns the engine uses: the full rows of a language are several times larger.
-  const [wordRows, sentenceRows, targetRows, unitRows, transformRows, translateRows, conjRows, texts, dialogues, phonicsRows] = await Promise.all([
-    db.word.findMany({
-      where: { ...visible, meaning_fa: { not: null } },
-      select: {
-        id: true,
-        code: true,
-        language: true,
-        lemma: true,
-        pos: true,
-        gender: true,
-        number: true,
-        plural: true,
-        register: true,
-        concept_id: true,
-        meaning_fa: true,
-        level: true,
-        intro_order: true,
-        no_card: true,
-        mastery: true,
-        sense_of: true,
-        parts: true,
-        homophones: true,
-        image: true,
-        note_fa: true,
-        family: true,
-        collocations: true,
-        audio_id: true,
-        human_audio_id: true,
-      },
-    }),
-    db.sentence.findMany({ where: visible, select: { id: true, text: true, translation_fa: true, level: true, tts_text: true, audio_id: true, human_audio_id: true } }),
-    db.sentenceTarget.findMany({
-      where: visible,
-      select: { id: true, sentence_id: true, target_type: true, target_id: true, marked_text: true, blanks: true, accepted: true, distractors: true, hint: true, accepted_full: true },
-    }),
-    db.grammarUnit.findMany({ where: visible }),
-    db.transformItem.findMany({ where: visible, select: { id: true, grammar_unit_id: true, instruction_fa: true, source_sentence: true, accepted_outputs: true } }),
-    db.translateItem.findMany({ where: visible, select: { id: true, grammar_unit_id: true, prompt_fa: true, accepted_outputs: true } }),
-    db.conjugationTable.findMany({ where: visible, select: { id: true, word_id: true, tense: true, unit_code: true, forms: true, accepted_variants: true, review_card: true } }),
-    db.text.findMany({ where: { language, ...ofModules }, include: { questions: { where: { status: { in: statuses }, suspended: false }, orderBy: { order_no: "asc" } } } }),
-    db.dialogue.findMany({ where: { language, ...ofModules }, select: { id: true, code: true, level: true, title_fa: true, situation_fa: true, turns: true, status: true, suspended: true } }),
-    db.phonicsLesson.findMany({ where: visible }),
-  ]);
+  // Only the columns the engine uses: the full rows of a language are several times larger. One after the other, not
+  // all at once: a small database answers them no sooner together, and the requests of learners meanwhile still find a
+  // free connection.
+  const wordRows = await db.word.findMany({
+    where: { ...visible, meaning_fa: { not: null } },
+    select: {
+      id: true,
+      code: true,
+      language: true,
+      lemma: true,
+      pos: true,
+      gender: true,
+      number: true,
+      plural: true,
+      register: true,
+      concept_id: true,
+      meaning_fa: true,
+      level: true,
+      intro_order: true,
+      no_card: true,
+      mastery: true,
+      sense_of: true,
+      parts: true,
+      homophones: true,
+      image: true,
+      note_fa: true,
+      family: true,
+      collocations: true,
+      audio_id: true,
+      human_audio_id: true,
+    },
+  });
+  const sentenceRows = await db.sentence.findMany({ where: visible, select: { id: true, text: true, translation_fa: true, level: true, tts_text: true, audio_id: true, human_audio_id: true } });
+  const targetRows = await db.sentenceTarget.findMany({
+    where: visible,
+    select: { id: true, sentence_id: true, target_type: true, target_id: true, marked_text: true, blanks: true, accepted: true, distractors: true, hint: true, accepted_full: true },
+  });
+  const unitRows = await db.grammarUnit.findMany({ where: visible });
+  const transformRows = await db.transformItem.findMany({ where: visible, select: { id: true, grammar_unit_id: true, instruction_fa: true, source_sentence: true, accepted_outputs: true } });
+  const translateRows = await db.translateItem.findMany({ where: visible, select: { id: true, grammar_unit_id: true, prompt_fa: true, accepted_outputs: true } });
+  const conjRows = await db.conjugationTable.findMany({ where: visible, select: { id: true, word_id: true, tense: true, unit_code: true, forms: true, accepted_variants: true, review_card: true } });
+  const texts = await db.text.findMany({ where: { language, ...ofModules }, include: { questions: { where: { status: { in: statuses }, suspended: false }, orderBy: { order_no: "asc" } } } });
+  const dialogues = await db.dialogue.findMany({ where: { language, ...ofModules }, select: { id: true, code: true, level: true, title_fa: true, situation_fa: true, turns: true, status: true, suspended: true } });
+  const phonicsRows = await db.phonicsLesson.findMany({ where: visible });
   const errorfixRows = await db.errorfixItem.findMany({ where: visible });
   const tokensOf = await sentenceTokens(sentenceRows.map((row) => row.id));
 
-  const phonicsFiles = phonicsRows.flatMap((row) => [...entries(row.example_words), ...entries(row.liaison_sentences), ...entries(row.minimal_pairs).flatMap((pair) => [side(pair, "a"), side(pair, "b")])]);
-  const assetIds = [...new Set([...wordRows, ...sentenceRows, ...texts, ...phonicsFiles].flatMap((row) => [row.audio_id, row.human_audio_id]).filter((id): id is number => id !== null))];
-  const assetRows =
-    assetIds.length === 0
-      ? []
-      : await db.$queryRaw<{ id: number; url: string; duration_ms: number | null }[]>`
-          SELECT id, url, duration_ms FROM audio_asset WHERE NOT stale AND id = ANY(${assetIds}::int[])`;
-  const assets = new Map(assetRows.map((row) => [row.id, row.url]));
-  const durations = new Map(assetRows.map((row) => [row.id, row.duration_ms]));
-  /** The file learners hear: the teacher's recording first, never a stale one (PRD §13.8). */
-  const fileOf = (row: { audio_id: number | null; human_audio_id: number | null }) =>
-    (row.human_audio_id !== null && assets.get(row.human_audio_id)) || (row.audio_id !== null && assets.get(row.audio_id)) || null;
+  const phonicsFiles = phonicsRows.flatMap(phonicsFileEntries);
+  const { assets, durations } = await soundFiles([...wordRows, ...sentenceRows, ...texts, ...phonicsFiles]);
+  const fileOf = fileOfRow(assets);
   const lang = language as Lang;
   await breathe();
 
@@ -503,6 +505,95 @@ export async function loadContent(language: string, audience: Audience, modules:
   });
 }
 
+type FileIds = { audio_id: number | null; human_audio_id: number | null };
+type SoundFiles = { assets: Map<number, string>; durations: Map<number, number | null> };
+
+/** The sound files these rows point at, never a stale one (PRD §13.8): each file's address and length. */
+async function soundFiles(rows: FileIds[]): Promise<SoundFiles> {
+  const ids = [...new Set(rows.flatMap((row) => [row.audio_id, row.human_audio_id]).filter((id): id is number => id !== null))];
+  const found =
+    ids.length === 0
+      ? []
+      : await db.$queryRaw<{ id: number; url: string; duration_ms: number | null }[]>`
+          SELECT id, url, duration_ms FROM audio_asset WHERE NOT stale AND id = ANY(${ids}::int[])`;
+  return { assets: new Map(found.map((row) => [row.id, row.url])), durations: new Map(found.map((row) => [row.id, row.duration_ms])) };
+}
+
+/** The file learners hear: the teacher's recording first, never a stale one (PRD §13.8). */
+const fileOfRow =
+  (assets: Map<number, string>) =>
+  (row: FileIds): string | null =>
+    (row.human_audio_id !== null && assets.get(row.human_audio_id)) || (row.audio_id !== null && assets.get(row.audio_id)) || null;
+
+type TextAudioRow = FileIds & { sentence_ids: number[]; sentence_offsets_ms: number[]; human_sentence_offsets_ms: number[] };
+
+/**
+ * A text's sound (PRD §7.2): the teacher's recording first with its own sentence starts, never a stale file; null
+ * without one, and the device voice reads it (DECISIONS.md).
+ */
+function textAudio(row: TextAudioRow, assets: Map<number, string>, durations: Map<number, number | null>): TextC["audio"] {
+  const human = row.human_audio_id !== null && assets.has(row.human_audio_id) ? row.human_audio_id : null;
+  const file = human ?? (row.audio_id !== null && assets.has(row.audio_id) ? row.audio_id : null);
+  const offsets = human !== null ? row.human_sentence_offsets_ms : row.sentence_offsets_ms;
+  const durationMs = file !== null ? durations.get(file) : null;
+  return file !== null && durationMs
+    ? { url: assets.get(file)!, offsetsMs: offsets.length === row.sentence_ids.length ? offsets : [], durationSec: durationMs / 1000 }
+    : null;
+}
+
+/**
+ * Puts the sound files made since `since` into content already in memory, in place: words, sentences, texts and
+ * phonics items get their new file without the language being read again (DECISIONS.md 5 Dec 2026). The rows are found
+ * by their file ids, which only grow; a file put in twice changes nothing.
+ */
+export async function patchAudio(content: Content, since: number): Promise<number> {
+  const language = content.language;
+  const words = await db.$queryRaw<(FileIds & { id: number })[]>`
+    SELECT id, audio_id, human_audio_id FROM word WHERE language = ${language} AND (audio_id > ${since} OR human_audio_id > ${since})`;
+  const sentences = await db.$queryRaw<(FileIds & { id: number })[]>`
+    SELECT id, audio_id, human_audio_id FROM sentence WHERE language = ${language} AND (audio_id > ${since} OR human_audio_id > ${since})`;
+  const texts = await db.$queryRaw<(TextAudioRow & { id: number })[]>`
+    SELECT id, audio_id, human_audio_id, sentence_ids, sentence_offsets_ms, human_sentence_offsets_ms FROM "text"
+    WHERE language = ${language} AND (audio_id > ${since} OR human_audio_id > ${since})`;
+  const lessonIds = content.phonics.map((lesson) => lesson.id);
+  const lessons = (lessonIds.length === 0 ? [] : await db.phonicsLesson.findMany({ where: { id: { in: lessonIds } } })).filter((row) =>
+    phonicsFileEntries(row).some((entry) => (entry.audio_id ?? 0) > since || (entry.human_audio_id ?? 0) > since),
+  );
+  if (words.length + sentences.length + texts.length + lessons.length === 0) return 0;
+
+  const { assets, durations } = await soundFiles([...words, ...sentences, ...texts, ...lessons.flatMap(phonicsFileEntries)]);
+  const fileOf = fileOfRow(assets);
+  let changed = 0;
+  for (const row of words) {
+    const word = content.words.get(row.id);
+    if (!word) continue;
+    word.speak.url = fileOf(row);
+    changed++;
+  }
+  for (const row of sentences) {
+    const sentence = content.sentences.get(row.id);
+    if (!sentence) continue;
+    sentence.speak.url = fileOf(row);
+    changed++;
+  }
+  const textById = new Map(content.texts.map((text) => [text.id, text]));
+  for (const row of texts) {
+    const text = textById.get(row.id);
+    if (!text) continue;
+    text.audio = textAudio(row, assets, durations);
+    changed++;
+  }
+  const lessonById = new Map(content.phonics.map((lesson) => [lesson.id, lesson]));
+  for (const row of lessons) {
+    const lesson = lessonById.get(row.id);
+    if (!lesson) continue;
+    // The same object keeps its place in the content; only its sounds' files change.
+    Object.assign(lesson, phonicsOf(row, content.language, fileOf));
+    changed++;
+  }
+  return changed;
+}
+
 /** One stored item of a phonics lesson's lists: its fields and its two recordings (PRD §8.1, §13.8). */
 type PhonicsEntry = Record<string, unknown> & { audio_id: number | null; human_audio_id: number | null };
 const fileIds = (entry: Record<string, unknown>, prefix: string) => ({
@@ -513,6 +604,12 @@ const entries = (value: unknown): PhonicsEntry[] =>
   (Array.isArray(value) ? (value as Record<string, unknown>[]) : []).map((entry) => ({ ...entry, ...fileIds(entry, "") }));
 /** One side of a minimal pair as an entry of its own: `a` or `b` with its meaning and recordings. */
 const side = (pair: Record<string, unknown>, which: "a" | "b"): PhonicsEntry => ({ text: pair[which], meaning_fa: pair[`${which}_fa`], ...fileIds(pair, `${which}_`) });
+/** Every item of a phonics lesson that can have a sound file. */
+const phonicsFileEntries = (row: { example_words: unknown; liaison_sentences: unknown; minimal_pairs: unknown }): PhonicsEntry[] => [
+  ...entries(row.example_words),
+  ...entries(row.liaison_sentences),
+  ...entries(row.minimal_pairs).flatMap((pair) => [side(pair, "a"), side(pair, "b")]),
+];
 
 /** A phonics lesson in the engine's shape (PRD §8.1): every sound with the teacher's recording first, else the device voice. */
 function phonicsOf(
@@ -549,10 +646,6 @@ function textOf(
   row: TextRow,
   known: { sentences: Map<number, SentenceC>; words: Map<number, WordC>; assets: Map<number, string>; durations: Map<number, number | null> },
 ): TextC {
-  const human = row.human_audio_id !== null && known.assets.has(row.human_audio_id) ? row.human_audio_id : null;
-  const file = human ?? (row.audio_id !== null && known.assets.has(row.audio_id) ? row.audio_id : null);
-  const offsets = human !== null ? row.human_sentence_offsets_ms : row.sentence_offsets_ms;
-  const durationMs = file !== null ? known.durations.get(file) : null;
   const questions: TextC["questions"] = { listening: { A: [], B: [] }, reading: { A: [], B: [] } };
   for (const question of row.questions) {
     const parsed = questionOf(question);
@@ -568,10 +661,7 @@ function textOf(
     title: row.title,
     sentenceIds: row.sentence_ids,
     speakers: Array.isArray(row.speakers) ? (row.speakers as (string | null)[]) : null,
-    audio:
-      file !== null && durationMs
-        ? { url: known.assets.get(file)!, offsetsMs: offsets.length === row.sentence_ids.length ? offsets : [], durationSec: durationMs / 1000 }
-        : null,
+    audio: textAudio(row, known.assets, known.durations),
     wordCount: row.word_count ?? tokens.filter((token) => token.kind === "word").length,
     keyWordIds: row.key_word_ids.filter((id) => known.words.has(id)),
     placementOk: row.placement_ok,
