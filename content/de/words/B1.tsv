@@ -45,6 +45,15 @@ Hochzeitsfoto	noun	das	Hochzeitsfotos	عکس عروسی	عکس عروسی	leisur
 Gartenarbeit	noun	die		کار در باغچه	کار باغچه	home	no_card:1	checked:level	number:sg_only
 persisch	adj			فارسی، ایرانی (مربوط به ایران یا زبان فارسی)	فارسی، ایرانی	people	no_card:1	checked:level
 iranisch	adj			ایرانی	ایرانی	people	no_card:1	checked:level
+Rückenschmerzen	noun	die		کمردرد	کمردرد	health	no_card:1	checked:level	number:pl_only
+Zahnschmerzen	noun	die		دندان‌درد	دندان‌درد	health	no_card:1	checked:level	number:pl_only
+Hotelzimmer	noun	das	Hotelzimmer	اتاق هتل	اتاق هتل	travel	no_card:1	checked:level
+Sonnenbrille	noun	die	Sonnenbrillen	عینک آفتابی	عینک آفتابی	clothes	no_card:1	checked:level
+Kochbuch	noun	das	Kochbücher	کتاب آشپزی	کتاب آشپزی	food	no_card:1	checked:level
+Deutschunterricht	noun	der		کلاس آلمانی، درس آلمانی	درس آلمانی	education	no_card:1	checked:level	number:sg_only
+Kaffeemaschine	noun	die	Kaffeemaschinen	دستگاه قهوه‌ساز	قهوه‌ساز	home	no_card:1	checked:level
+Sonntagmorgen	noun	der	Sonntagmorgen	صبح یکشنبه	صبح یکشنبه	time	no_card:1	checked:level
+Monatsmiete	noun	die	Monatsmieten	اجاره ماهانه	اجاره ماهانه	home	no_card:1	checked:level
 
 # connectors and the words B1 sentences need first
 damit	conj			تا، برای اینکه	تا (هدف)	function	code:damit-conj	checked:level	note:damit هم «تا، برای اینکه» است و هم «با آن»؛ در جمله با فعل آخر یعنی هدف: Ich spare, damit ich reisen kann.

@@ -94,7 +94,9 @@ A gap never stands inside a phrase of the list (Recht haben, den Tisch decken): 
 
 ## Lessons from files 02–05 (5 Dec 2026)
 - New no-card words a sentence may use: Weihnachtsmarkt, Treppenhaus, Sportverein, Arbeitstag, Zugticket, Autofahrt,
-  Nachtbus, Samstagabend, Hochzeitsfoto, Gartenarbeit, persisch, iranisch. New names: Frankreich, Spanien, Italien, Europa.
+  Nachtbus, Samstagabend, Hochzeitsfoto, Gartenarbeit, persisch, iranisch, Rückenschmerzen, Zahnschmerzen, Hotelzimmer,
+  Sonnenbrille, Kochbuch, Deutschunterricht, Kaffeemaschine, Sonntagmorgen, Monatsmiete. New names: Frankreich, Spanien,
+  Italien, Europa, Afrika, Asien, Amerika, Bayern, Alpen, Ostsee, Nordsee.
 - No crime, weapon, war or death word as a wrong option (Waffe, Gewalt, Krieg, Gefängnis, tot, Tod): write `d:`.
   No nationality or «Ausländer» word as a wrong option either.
 - For a profession or a person word, other professions often fit the sentence: give non-person nouns of the same
@@ -104,3 +106,17 @@ A gap never stands inside a phrase of the list (Recht haben, den Tisch decken): 
 - The checker raises a few false grammar alarms («ohne Erfahrung einzustellen» as ohne … zu, «eins davon» as a da-word,
   «Erwachsen zu werden» as the passive): rewrite the sentence rather than argue.
 - «Na ja», «vor allem» (card 1320), nouns made from language names (das Persische) are not readable: avoid them.
+
+## Lessons from files 06–09 (5 Dec 2026)
+- No wrong option is a word from a later card (the builder sometimes offers one): replace it with `d:`.
+- «online» never goes into `d:`; the builder makes non-words from it.
+- A separable verb in a gap often gets options without its prefix, which gives the answer away: write `d:` with
+  other separable verbs in the same form. A zu-infinitive of a separable verb (abzuschicken) always needs `d:`.
+- Participles used as adjectives (bezahlter, gebrochenes, recyceltem), «gar» alone, «linken», «erschrak» and some
+  dative plurals (Granatäpfeln, Abgasen) are not readable: avoid them.
+- Reading marks that were needed: `Pass{aufpassen} auf{aufpassen}`, `Mach{zumachen} … zu{zumachen}`, `fest{festhalten}`,
+  `sicher{sicher-2}`, `Deutsch{Deutsch}` at a sentence start, `Junge{jung} Leute`, `Liebe{lieb} Zuschauer`.
+- A list phrase with its own noun (Polizei rufen, Schlange stehen, Fortschritte machen) is found only when it stands
+  whole; the single word's own block never uses that phrase.
+- The checker's card numbers run about 55 higher than `de-b1-cards.tsv` because it counts the no-card words; the
+  arrival numbers in this brief follow the card list.
