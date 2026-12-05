@@ -520,7 +520,7 @@
     "typographyMeta": {
       "logo": {
         "displayName": "Logo",
-        "purpose": "The round Polyra lettering from the owner's drawings, an SVG path with the octopus head inside the \"o\"; not a font."
+        "purpose": "The round Polyra lettering from the owner's vector lockup, one SVG path per letter; the \"o\" is a plain ring and the \"y\" keeps its whole tail; not a font."
       },
       "headword": {
         "displayName": "Headword",
@@ -701,7 +701,7 @@
     "keyCharacteristics": [
       "Six brand colors only; every other value is a tint, shade or wash of one of them.",
       "One living thing: the octopus jelly on home. The octopus appears elsewhere only at its set moments and never during an exercise.",
-      "The round Polyra logo (the octopus head inside the \"o\") everywhere the name appears.",
+      "The round Polyra logo (a plain round \"o\") everywhere the name appears.",
       "Persian in Vazirmatn, the target language in Fraunces with its SOFT axis turned up.",
       "Day and night designed separately: warm near-white by day, very dark aubergine by night.",
       "Soft, tinted shadows and generous radii (20 to 28px); no hard edges, no hard offset shadows.",

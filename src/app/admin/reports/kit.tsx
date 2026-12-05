@@ -1,28 +1,33 @@
 import { t } from "@/i18n";
+import { formatDateTimeFa } from "@/lib/format";
 import { cn } from "@/lib/utils";
-import type { ReportRow } from "@/server/reports/list";
+import type { PendingReport } from "@/server/reports/copy";
 
 /** Pieces shared by the «گزارش‌های اشکال» list and a report's own page. */
 
-export const reportStatusLook: Record<ReportRow["status"], string> = {
-  open: "bg-tint text-brand-text",
-  fixed: "bg-ok-soft text-ok",
-  rejected: "bg-line text-ink-2",
+type CopyState = "new" | "again" | "sent";
+
+export const reportCopyState = (report: Pick<PendingReport, "copiedAt" | "copiedBefore">): CopyState =>
+  report.copiedAt ? "sent" : report.copiedBefore ? "again" : "new";
+
+const STATE_CHIP: Record<CopyState, string> = {
+  new: "bg-brand text-on-brand",
+  again: "bg-bad-soft text-bad",
+  sent: "text-ink-3 border-line-2 border",
 };
 
-export function ReportBadges({ report }: { report: Pick<ReportRow, "status" | "priority"> }) {
+/** Whether the report went to Claude Code: «تازه», «دوباره گزارش شد» (its item was sent before) or «فرستاده شد». */
+export function ReportState({ report }: { report: Pick<PendingReport, "copiedAt" | "copiedBefore"> }) {
+  const state = reportCopyState(report);
+  const at = report.copiedAt ?? report.copiedBefore;
   return (
-    <>
-      {report.status === "open" ? (
-        report.priority === "high" ? (
-          <span className="bg-bad-soft text-bad rounded-[8px] px-2 py-0.5 text-[12.5px] font-bold" data-priority="high">
-            {t("admin.reports.high")}
-          </span>
-        ) : null
-      ) : (
-        <span className={cn("rounded-[8px] px-2 py-0.5 text-[12.5px] font-bold", reportStatusLook[report.status])}>{t(`admin.reports.status.${report.status}`)}</span>
-      )}
-    </>
+    <span
+      className={cn("flex h-6 items-center rounded-full px-2.5 text-[12px] font-bold whitespace-nowrap", STATE_CHIP[state])}
+      title={at ? t("admin.errors.copiedAt", { at: formatDateTimeFa(at) }) : undefined}
+      data-copy-state={state}
+    >
+      {t(`admin.reports.states.${state}`)}
+    </span>
   );
 }
 

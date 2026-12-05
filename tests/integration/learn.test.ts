@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it } from "vitest";
+import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { newItemState } from "@/engine/answer";
 import { hasCard } from "@/engine/content";
 import type { RawAnswer } from "@/engine/ex";
@@ -14,7 +14,8 @@ import { demoStatus, loadDemo, removeDemo } from "@/server/content/demo";
 import { saveOrder } from "@/server/content/order";
 import { previewItem } from "@/server/content/review/preview";
 import { submitAnswer, sessionEnd } from "@/server/learn/answer";
-import { forgetContent, loadContent } from "@/server/learn/content";
+import { forgetContent, learnerContent, loadContent } from "@/server/learn/content";
+import { contentChanged } from "@/server/learn/content-changes";
 import { resetProgress, startFromZero } from "@/server/learn/enroll";
 import { homeData } from "@/server/learn/home";
 import { loadLearner } from "@/server/learn/learner";
@@ -144,6 +145,28 @@ beforeEach(async () => {
 });
 
 afterAll(() => testDb.$disconnect());
+
+describe("the learner content kept in memory (DECISIONS.md 3 Dec 2026)", () => {
+  it("is read once, kept while a newer one is read in the background, and takes in a teacher's edit", async () => {
+    const first = await learnerContent("fr", "tester");
+    expect(await learnerContent("fr", "tester")).toBe(first);
+    const [word] = first.words.values();
+    const before = await testDb.word.findUniqueOrThrow({ where: { id: word.id }, select: { meaning_fa: true } });
+    await testDb.word.update({ where: { id: word.id }, data: { meaning_fa: "معنی تازه" } });
+    try {
+      contentChanged();
+      // Right after the edit the kept content is served: a teacher saving several fields reads it once.
+      expect(await learnerContent("fr", "tester")).toBe(first);
+      await new Promise((resolve) => setTimeout(resolve, 1_600));
+      // This request still gets the kept content and starts the new read; a later one gets the new content.
+      expect(await learnerContent("fr", "tester")).toBe(first);
+      await vi.waitFor(async () => expect((await learnerContent("fr", "tester")).words.get(word.id)?.meanings[0]).toBe("معنی تازه"), { timeout: 15_000, interval: 100 });
+    } finally {
+      await testDb.word.update({ where: { id: word.id }, data: before });
+      forgetContent();
+    }
+  });
+});
 
 describe("the French demo", () => {
   it("is imported through the panel's importers, approved, once", async () => {

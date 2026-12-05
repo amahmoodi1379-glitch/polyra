@@ -2,7 +2,7 @@
 
 import { useId, useState, useTransition } from "react";
 import { CalendarMinus, CalendarPlus, LoaderCircle } from "lucide-react";
-import { Segmented } from "@/app/admin/content/[type]/[id]/form-kit";
+import { Segmented } from "@/components/admin/form-kit";
 import { grantAction, shortenAction, type FormReply } from "@/app/admin/sales/actions";
 import { errorText, inputClass, Labeled, NumberInput, ReplyLine, replyErrors } from "@/app/admin/sales/kit";
 import { Button } from "@/components/ui/button";

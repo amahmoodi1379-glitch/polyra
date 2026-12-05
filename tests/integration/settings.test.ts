@@ -3,7 +3,7 @@ import { listLog } from "@/server/content/library/history";
 import { revertChange } from "@/server/content/library/revert";
 import { engineValues, saveEngineSettings } from "@/server/settings/engine";
 import { appSettingDefaults } from "@/server/settings/app-catalog";
-import { generalSettingsView, saveGeneralSettings } from "@/server/settings/general";
+import { generalSettingsView, panelSections, saveGeneralSettings } from "@/server/settings/general";
 import { resetDb, testDb } from "./db";
 
 /** A list field of «تنظیمات عمومی»: the topics texts rotate through. */
@@ -111,9 +111,13 @@ describe("«تنظیمات عمومی» (PRD §13.2)", () => {
     expect(await stored("pace_estimate_fa")).toEqual({ "15": "با ۱۵ دقیقه در روز، سطح A1 حدود ۴ ماه طول می‌کشد." });
     expect((await testDb.language.findUniqueOrThrow({ where: { code: "fr" } })).coming_soon_fa).toBe("سطح A2 حدود آذر اضافه می‌شود.");
 
+    // The page shows and saves the app's texts only: the rest belongs to the content packs (owner, 3 Dec 2026).
     const view = await generalSettingsView();
-    expect(view.find((field) => field.id === "prompt.sentence_length")?.value).toEqual({ A1: [4, 9], A2: [5, 12], B1: [6, 15], B2: [6, 18] });
+    expect(view.every((field) => field.section === "texts")).toBe(true);
     expect(view.find((field) => field.id === "coming_soon_fa.fr")?.language).toBe("fr");
+    expect(view.find((field) => field.id === "pace_estimate_fa")?.value).toMatchObject({ "15": "با ۱۵ دقیقه در روز، سطح A1 حدود ۴ ماه طول می‌کشد." });
+    expect(await saveGeneralSettings({ "prompt.text_topics": ["باغ"] }, ADMIN, panelSections)).toMatchObject({ state: "invalid", errors: [{ key: "prompt.text_topics" }] });
+    expect(await stored("prompt.text_topics")).toEqual(["خرید", "سفر", "ورزش"]);
   });
 
   it("saves nothing when one field is wrong, and nothing at all when nothing changed", async () => {

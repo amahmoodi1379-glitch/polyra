@@ -5,6 +5,7 @@ import { requireAdmin } from "@/server/auth/session";
 import { logError } from "@/server/errors";
 import { saveEngineSettings, type EngineSaveResult } from "@/server/settings/engine";
 import { saveGeneralSettings, type GeneralSaveResult } from "@/server/settings/general";
+import { panelSections } from "@/server/settings/general-fields";
 
 const isRecord = (value: unknown): value is Record<string, unknown> => value !== null && typeof value === "object" && !Array.isArray(value);
 
@@ -27,7 +28,8 @@ export async function saveGeneralAction(changes: Record<string, unknown>): Promi
   const admin = await requireAdmin();
   if (!isRecord(changes)) return { state: "failed" };
   try {
-    const result = await saveGeneralSettings(changes, admin.id);
+    // Only the app's texts: the rest belongs to the content packs (owner, 3 Dec 2026).
+    const result = await saveGeneralSettings(changes, admin.id, panelSections);
     if (result.state === "saved") revalidatePath("/admin", "layout");
     return result;
   } catch (error) {

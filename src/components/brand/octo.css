@@ -34,9 +34,8 @@
 .octo-face .hl.s {
   opacity: 0.9;
 }
-.octo-face .ck ellipse {
-  fill: #ff9ebf;
-  opacity: 0.8;
+.octo-face .blush stop {
+  stop-color: #ff7eab;
 }
 .octo-face :is(.mouth, .mouth-alt, .shut path, .wk) {
   fill: none;

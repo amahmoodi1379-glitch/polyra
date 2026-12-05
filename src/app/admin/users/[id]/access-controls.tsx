@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { Check, CircleAlert, LoaderCircle } from "lucide-react";
-import { Segmented, Toggle } from "@/app/admin/content/[type]/[id]/form-kit";
+import { Segmented, Toggle } from "@/components/admin/form-kit";
 import { AlertDialog, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
 import { t } from "@/i18n";

@@ -1,9 +1,12 @@
 import { createHash } from "node:crypto";
-import type { ImportBatch, Prisma } from "@/generated/prisma/client";
+import { Prisma, type ImportBatch, type SentenceTarget } from "@/generated/prisma/client";
 import { checkTokens, fold, type MappedRow, type TokenProblem } from "@/engine/tokens";
 import type { Token } from "@/schemas/common";
 import { levelRank } from "../languages";
+import { changes, logChange, plain, same } from "../library/log";
+import { afterSentenceChange, targetColumns, wordColumns } from "../sentence-change";
 import { topLevel } from "../sentence-level";
+import { refreshDifficulty } from "../text-difficulty";
 import { problem, type Problem } from "../problems";
 import type { Flag, RoundResult } from "../report";
 import type { LoadedVocabulary } from "../vocabulary";
@@ -121,10 +124,14 @@ export function lengthFlags(label: string, { sentences = [], options = [], optio
 /** The answers and wrong options of these targets: the options a learner chooses from. */
 export const targetOptions = (targets: TargetInput[]) => targets.flatMap((target) => [...target.accepted, ...target.distractors].flat());
 
+/** A content pack's sync (`ImportMode`) as the sentence store sees it, with who the change log names. */
+export type StoreMode = { sync?: boolean; by?: number | null };
+
 /**
  * Stores a sentence whose mapping passed, or finds the same sentence already stored (it is never made
  * twice, PRD §14.9). Candidates and suspects are counted in the round; words above the batch level
- * or outside the list give a warning.
+ * or outside the list give a warning. A content pack's sync writes the sentence it finds as the file
+ * has it now (`syncSentence`); within one answer the first one wins.
  */
 export async function storeSentence(
   tx: Tx,
@@ -132,15 +139,16 @@ export async function storeSentence(
   input: { sentence: SentenceInput; rows: MappedRow[]; vocabulary: LoadedVocabulary; level: string; label: string },
   round: RoundResult,
   seenInAnswer: Map<string, number>,
+  mode: StoreMode = {},
 ): Promise<{ id: number; isNew: boolean }> {
   const { sentence, rows, vocabulary, level, label } = input;
   const language = batch.language;
   const hash = sentenceHash(sentence.text);
-  const existingId =
-    seenInAnswer.get(hash) ??
-    (await tx.sentence.findUnique({ where: { language_text_hash: { language, text_hash: hash } }, select: { id: true } }))?.id;
+  const seen = seenInAnswer.get(hash);
+  const existingId = seen ?? (await tx.sentence.findUnique({ where: { language_text_hash: { language, text_hash: hash } }, select: { id: true } }))?.id;
   if (existingId) {
     seenInAnswer.set(hash, existingId);
+    if (mode.sync && seen === undefined) await syncSentence(tx, batch, existingId, input, round, mode.by ?? null);
     return { id: existingId, isNew: false };
   }
 
@@ -183,25 +191,138 @@ export async function storeSentence(
   return { id: created.id, isNew: true };
 }
 
-/** Adds the targets a sentence does not have yet; the same blank for the same target is kept once. */
+/**
+ * A content pack's sync of a sentence that is already stored: its text (a change of case or spaces), spoken form,
+ * translation and word mapping become the file's, with the editor's log and what follows a change (its audio, its
+ * texts, the difficulty). Names the loader settled stay settled. One set aside before comes back as a draft.
+ */
+async function syncSentence(
+  tx: Tx,
+  batch: ImportBatch,
+  id: number,
+  input: { sentence: SentenceInput; rows: MappedRow[]; vocabulary: LoadedVocabulary },
+  round: RoundResult,
+  by: number | null,
+) {
+  const { sentence, vocabulary } = input;
+  const row = await tx.sentence.findUniqueOrThrow({ where: { id }, include: { words: { orderBy: { position: "asc" } } } });
+  // A name that is also a word comes as a candidate each time; the loader settled it as a name once (settleNames).
+  const rows = input.rows.map((item): MappedRow => {
+    const old = row.words.find((word) => word.position === item.position);
+    const settled = item.candidate_reason === "name_matches_word" && old?.kind === "name" && old.surface === item.surface;
+    return settled ? { ...item, kind: "name", word_id: null, candidate_reason: null, suspect: false } : item;
+  });
+  const words = rows.filter((item) => item.kind === "word");
+  const data = {
+    text: sentence.text,
+    tts_text: sentence.tts_text,
+    translation_fa: sentence.translation_fa,
+    level: topLevel(words.map((item) => (item.word_id ? vocabulary.byId(item.word_id)?.level : null))) ?? row.level,
+    ...(row.status === "retired" ? { status: "draft" as const } : {}),
+  };
+  const oldWords = row.words.map(wordColumns);
+  const newWords = rows.map((item) => wordColumns(item));
+  const wordsChanged = !same(oldWords, newWords);
+  const diff = changes(row, data);
+  if (!diff && !wordsChanged) return;
+  await logChange(tx, by, {
+    action: "batch",
+    entity: "sentence",
+    entityId: id,
+    before: { ...diff?.before, ...(wordsChanged ? { sentence_word: plain(oldWords) } : {}) },
+    after: { ...diff?.after, ...(wordsChanged ? { sentence_word: plain(newWords) } : {}) },
+  });
+  await tx.sentence.update({ where: { id }, data: { ...data, ...trace(batch) } });
+  if (wordsChanged) {
+    await tx.sentenceWord.deleteMany({ where: { sentence_id: id } });
+    await tx.sentenceWord.createMany({ data: rows.map((item) => ({ sentence_id: id, ...wordColumns(item) }) as Prisma.SentenceWordCreateManyInput) });
+    round.candidates += rows.filter((item) => item.candidate_reason).length;
+    round.suspects += rows.filter((item) => item.suspect).length;
+  }
+  const textChanged = data.text !== row.text;
+  await afterSentenceChange(tx, by, row, { textChanged, ttsChanged: data.tts_text !== row.tts_text });
+  if (wordsChanged || textChanged) await refreshDifficulty(tx, { sentenceIds: [id] });
+  round.updated++;
+}
+
+/**
+ * A content pack's sync of a target that is already there (the same blank for the same word or unit): its answers,
+ * wrong options and hint become the file's; one set aside before comes back as a draft, which the loader approves.
+ */
+async function syncTarget(tx: Tx, batch: ImportBatch, old: SentenceTarget, target: TargetInput, by: number | null) {
+  const next = {
+    marked_text: target.marked_text,
+    accepted: target.accepted,
+    distractors: target.distractors,
+    hint: target.hint,
+    accepted_full: target.accepted_full ?? null,
+    status: old.status === "retired" ? ("draft" as const) : old.status,
+  };
+  const before = targetColumns(old);
+  if (same(before, { ...before, ...next })) return;
+  await logChange(tx, by, {
+    action: "batch",
+    entity: "sentence",
+    entityId: old.sentence_id,
+    before: { sentence_target: [before] },
+    after: { sentence_target: [{ ...before, ...next }] },
+  });
+  await tx.sentenceTarget.update({
+    where: { id: old.id },
+    data: {
+      ...next,
+      accepted: next.accepted as Prisma.InputJsonValue,
+      distractors: next.distractors as Prisma.InputJsonValue,
+      accepted_full: (next.accepted_full ?? Prisma.DbNull) as Prisma.InputJsonValue,
+      ...trace(batch),
+    },
+  });
+}
+
+/**
+ * Sets these targets aside (a content pack's sync: the file no longer has them), one log row per sentence. A target
+ * comes back when its file has it again (`syncTarget`).
+ */
+export async function setAsideTargets(tx: Tx, by: number | null, ids: number[]) {
+  if (ids.length === 0) return;
+  const rows = await tx.sentenceTarget.findMany({ where: { id: { in: ids }, status: { not: "retired" } }, orderBy: { id: "asc" } });
+  for (const sentenceId of new Set(rows.map((row) => row.sentence_id))) {
+    const mine = rows.filter((row) => row.sentence_id === sentenceId).map(targetColumns);
+    await logChange(tx, by, {
+      action: "batch",
+      entity: "sentence",
+      entityId: sentenceId,
+      before: { sentence_target: mine },
+      after: { sentence_target: mine.map((row) => ({ ...row, status: "retired" })) },
+    });
+  }
+  await tx.sentenceTarget.updateMany({ where: { id: { in: rows.map((row) => row.id) } }, data: { status: "retired" } });
+}
+
+/**
+ * Adds the targets a sentence does not have yet; the same blank for the same target is kept once. A content pack's
+ * sync also writes the targets it finds (`syncTarget`); `kept` gets the id of every target the answer names.
+ */
 export async function addTargets(
   tx: Tx,
   batch: ImportBatch,
   sentenceId: number,
   targets: { type: "word" | "grammar"; id: number; target: TargetInput }[],
+  mode: StoreMode & { kept?: number[] } = {},
 ) {
-  const present = await tx.sentenceTarget.findMany({
-    where: { sentence_id: sentenceId },
-    select: { target_type: true, target_id: true, marked_text: true },
-  });
-  const has = new Set(present.map((row) => `${row.target_type}|${row.target_id}|${tidy(row.marked_text)}`));
+  const present = await tx.sentenceTarget.findMany({ where: { sentence_id: sentenceId } });
+  const has = new Map(present.map((row) => [`${row.target_type}|${row.target_id}|${tidy(row.marked_text)}`, row]));
   let added = 0;
   for (const { type, id, target } of targets) {
     const key = `${type}|${id}|${tidy(target.marked_text)}`;
-    if (has.has(key)) continue;
-    has.add(key);
+    const old = has.get(key);
+    if (old) {
+      if (mode.sync) await syncTarget(tx, batch, old, target, mode.by ?? null);
+      mode.kept?.push(old.id);
+      continue;
+    }
     added++;
-    await tx.sentenceTarget.create({
+    const created = await tx.sentenceTarget.create({
       data: {
         language: batch.language,
         sentence_id: sentenceId,
@@ -216,6 +337,8 @@ export async function addTargets(
         ...trace(batch),
       },
     });
+    has.set(key, created);
+    mode.kept?.push(created.id);
   }
   return added;
 }

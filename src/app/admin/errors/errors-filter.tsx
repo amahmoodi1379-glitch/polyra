@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 import { errorKinds, type ErrorKind } from "@/server/error-report";
 import { errorsHref, type ErrorsState } from "./links";
 
-/** Search and «همه / سرور / مرورگر» above the list. Every change is a new address. */
+/** Search and the kinds («همه»، «سرور»، «مرورگر»، «صدا»، «کندی»، «پس‌زمینه») above the list. Every change is a new address. */
 export function ErrorsFilter({ state, counts }: { state: ErrorsState; counts: Record<ErrorKind | "all", number> }) {
   const router = useRouter();
   const [pending, startTransition] = useTransition();
@@ -56,8 +56,9 @@ export function ErrorsFilter({ state, counts }: { state: ErrorsState; counts: Re
         ) : null}
       </label>
 
-      <nav aria-label={t("admin.errors.kindsLabel")} className="bg-tint flex gap-1 rounded-[14px] p-1">
-        {[null, ...errorKinds].map((kind) => {
+      <nav aria-label={t("admin.errors.kindsLabel")} className="bg-tint flex max-w-full gap-1 overflow-x-auto rounded-[14px] p-1">
+        {/* Only the kinds that hold something, so the bar stays short on a phone. */}
+        {[null, ...errorKinds.filter((kind) => counts[kind] > 0 || state.kind === kind)].map((kind) => {
           const current = state.kind === kind;
           return (
             <Link

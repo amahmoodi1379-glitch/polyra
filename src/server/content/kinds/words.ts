@@ -113,7 +113,7 @@ export const words: ContentKind = {
     };
   },
 
-  async importRecords(tx, batch, records, _parts, by) {
+  async importRecords(tx, batch, records, _parts, by, mode) {
     const round = emptyRound();
     const language = batch.language as LanguageCode;
     const { word_ids } = params<WordsParams>(batch);
@@ -226,7 +226,7 @@ export const words: ContentKind = {
         continue;
       }
       if (!draft && holder) {
-        if (!editable.has(holder.status)) {
+        if (!mode?.sync && !editable.has(holder.status)) {
           round.rejected.push({ label, record, problems: [problem("locked", { code: word.code })] });
           continue;
         }
@@ -265,8 +265,16 @@ export const words: ContentKind = {
       if (target) {
         // A draft the admin changed by hand keeps those changes (DECISIONS.md); the rest is filled in.
         const current = await tx.word.findUniqueOrThrow({ where: { id: target.id } });
-        const edited = (await handEdits(tx, "word", [target.id])).get(target.id);
-        const onto = { by, round, label: word.lemma, ref: { type: "word" as const, id: target.id }, edited, names: { concept_id: "concept_fa" } };
+        const edited = mode?.sync ? undefined : (await handEdits(tx, "word", [target.id])).get(target.id);
+        const onto = {
+          by,
+          round,
+          label: word.lemma,
+          ref: { type: "word" as const, id: target.id },
+          edited,
+          names: { concept_id: "concept_fa" },
+          sync: mode?.sync,
+        };
         const { data: write, changed } = await importOnto(tx, onto, current, data);
         const level = write.level ?? current.level;
         const intro_order = current.level === level ? current.intro_order : await orderAtEnd(level);

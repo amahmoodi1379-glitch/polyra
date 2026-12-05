@@ -2,10 +2,10 @@ import { expect, test, type Page } from "@playwright/test";
 import { E2E_REPORT_ADMINS, E2E_REPORTERS } from "./database";
 
 /**
- * «گزارش اشکال» and «حق با تو بود» (PRD §13.10, §16.4), one run per browser size: a learner answers an
- * exercise with «نمی‌دانم» and reports it from the feedback sheet; a teacher finds the report in the panel,
- * sees the exercise, ticks «حق با زبان‌آموز بود» and closes it; the learner's home shows «حق با تو بود»
- * once, and a tap closes it.
+ * «گزارش اشکال» (PRD §13.10, §16.4), one run per browser size: a learner answers an exercise with «نمی‌دانم»
+ * and reports it from the feedback sheet; «خانه» of the panel says a report waits, the teacher finds it, sees
+ * the exercise the way the learner got it, and copies it for Claude Code, who fixes the content in the code
+ * (owner, 3 Dec 2026: the panel only watches); the report then shows as sent.
  */
 
 // Its own address: the learner server allows 10 code requests an hour from one (PRD §15.5).
@@ -23,7 +23,7 @@ async function signIn(page: Page, phone: string, next: string, landing: RegExp) 
   await expect(page).toHaveURL(landing);
 }
 
-test("a learner reports an exercise, a teacher agrees, and the learner hears they were right", async ({ page, browser }, testInfo) => {
+test("a learner reports an exercise, and a teacher sees it and copies it for Claude Code", async ({ page, browser }, testInfo) => {
   test.setTimeout(180_000);
   const project = testInfo.project.name as Project;
   const note = `گزارش آزمایشی ${tag(project)}`;
@@ -65,38 +65,30 @@ test("a learner reports an exercise, a teacher agrees, and the learner hears the
 
   // The teacher, on another device.
   const teacher = await browser.newContext({ extraHTTPHeaders: { "x-forwarded-for": "10.0.1.72" } });
+  await teacher.grantPermissions(["clipboard-read", "clipboard-write"]);
   const panel = await teacher.newPage();
   await signIn(panel, E2E_REPORT_ADMINS[project], "/admin", /\/admin$/);
-  // The workbench says there is something to answer.
-  await expect(panel.getByText(/گزارش اشکال باز/)).toBeVisible();
+  // «خانه» says there is something to send.
+  await expect(panel.locator('[data-home-row="fr-reports"]')).toContainText("گزارش تازه");
   await panel.goto("/admin/reports");
   const row = panel.locator("[data-report-row]").filter({ hasText: note });
-  await expect(row).toContainText("«جوابی که اپ درست می‌داند غلط است»");
+  await expect(row).toContainText("جوابی که اپ درست می‌داند غلط است");
   await expect(row).toContainText("«نمی‌دانم» زد");
+  // Not sent yet: «تازه», or «دوباره گزارش شد» when the other browser size's learner reported the same exercise and it was copied.
+  await expect(row.locator("[data-copy-state]")).toHaveText(/^(تازه|دوباره گزارش شد)$/);
   await row.locator("a").click();
   await expect(panel).toHaveURL(/\/admin\/reports\/\d+$/);
   await expect(panel.getByText(note)).toBeVisible();
-  // The exercise, the way the learner got it.
+  // The exercise, the way the learner got it, and nothing to change it with.
   await expect(panel.locator(".lx").first()).toBeVisible();
-  const actions = panel.locator("[data-report-actions]");
-  // A choice exercise has no accepted answers to add to.
-  await expect(actions.locator('[data-act="accept"]')).toBeDisabled();
-  await actions.getByLabel("حق با زبان‌آموز بود").check();
+  await expect(panel.locator("[data-report-actions]")).toHaveCount(0);
   await panel.screenshot({ path: testInfo.outputPath("report-panel.png"), fullPage: true });
-  await actions.locator('[data-act="fixed"]').click();
-  await expect(panel.getByText("این گزارش بسته شده است.")).toBeVisible();
-  await panel.goto("/admin/reports?view=done");
-  await expect(panel.locator("[data-report-row]").filter({ hasText: note })).toContainText("اصلاح شد");
+  await panel.getByRole("button", { name: "کپی برای Claude Code" }).click();
+  const copied = await panel.evaluate(() => navigator.clipboard.readText());
+  expect(copied).toContain("A learner reported this problem with Polyra's content.");
+  expect(copied).toContain(`Learner's note: «${note}»`);
+  await expect(panel.locator("[data-copy-state]")).toHaveText("فرستاده شد");
+  await panel.goto("/admin/reports");
+  await expect(panel.locator("[data-report-row]").filter({ hasText: note }).locator("[data-copy-state]")).toHaveText("فرستاده شد");
   await teacher.close();
-
-  // Back on the learner's home: «حق با تو بود», once.
-  await page.goto("/learn/fr");
-  const bar = page.locator('[data-notice="report_fixed"]');
-  await expect(bar).toHaveText("حق با تو بود؛ جوابت درست بود و اصلاح شد.");
-  await page.screenshot({ path: testInfo.outputPath("report-home.png") });
-  await bar.click();
-  await expect(bar).toBeHidden();
-  await page.reload();
-  await expect(page.getByRole("button", { name: "شروع جلسه" })).toBeVisible();
-  await expect(bar).toHaveCount(0);
 });

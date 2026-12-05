@@ -1,9 +1,10 @@
 # Content packs
 
 Everything a learner studies, written by Claude for every level of both languages (owner, 18 Nov 2026:
-DECISIONS.md). The files here are the source; the server loads what is new at start, through the
-panel's own importers and checks, and publishes it. After loading, the database is the truth: a
-teacher may edit or delete anything, and a later load never brings back or overwrites what they changed.
+DECISIONS.md). The files here are the source; the server loads them at start, through the panel's own
+importers and checks, and publishes them. Since 3 Dec 2026 the panel makes and edits no content (owner):
+everything about content, including which levels are open, is set here, and problems come back to Claude
+from «خطاها», «گزارش‌های اشکال» and «سلامت محتوا» as text to fix in these files.
 
 ```
 content/
@@ -18,7 +19,58 @@ content/
     errorfix/B1/01-….txt …  find-the-mistake items, B1 and B2 (PRD §8b.5)
     writing/B1/01-….txt …   guided writing tasks, B1 and B2 (PRD §8b.6)
     phonics/01-….txt …    phonics lessons of the teacher's list (PRD §8), not tied to a level
+    release.json          which levels learners can reach, and whether the language shows in the app
+  reports.json            the learners' reports Claude settled, closed at the next start
 ```
+
+## What a start does with a change (owner, 3 Dec 2026)
+
+The server remembers what each item was loaded as (`content_pack_item`), so at every start:
+
+- **A new item** comes in and is published when it is ready.
+- **A changed item** is written onto what is already there: a word's meaning, a sentence's translation or wrong
+  options, a unit's lesson or targets, a text's sentences or questions, a dialogue's turns. It keeps its row, so
+  learners keep their progress, and the change log names it (`batch`). A changed sentence makes its audio again.
+- **An item taken out of the files** is retired: a word with its targets, a unit with its targets, transforms and
+  short translations, a table, a text, a dialogue, a find-the-mistake item, a writing task, a phonics lesson. A
+  sentence of the sentence files loses its targets, and is retired too when no text, dialogue or unit uses it. A
+  target, transform or short translation taken out of a unit's file is retired with the unit's next load. Put it
+  back and the next start brings it back, with its row.
+- Nothing is retired while the pack has an error (an item with an error is only left out of the pack), nor when more
+  than a quarter of a language's items are missing at once (likely a broken file: «خطاها» says so).
+
+An item is known by its key, so a change to the key is a new item and the old one is retired, and learners
+start it again: a word's **code**, a unit's **code**, a text's or dialogue's **code**, a sentence's **text**, a
+find-the-mistake item's **corrected sentence**, a writing task's **Persian prompt**, a phonics lesson's **label**.
+Fix a word's spelling in its lemma and keep its code; give a renamed item a new key only when it is a new item.
+The same sentence written in two levels is one sentence with the targets of both, loaded with the later level.
+
+## Learners' reports: `content/reports.json`
+
+«کپی همه تازه‌ها» on «گزارش‌های اشکال» gives each report with its `Report` number and `Reported` time. Once a
+report is settled, list it here in the same change as the fix:
+
+```json
+{ "reports": [{ "id": 12, "reported": "2026-12-03T10:15:02.123Z", "outcome": "right", "note": "accepted «grande»" }] }
+```
+
+`outcome` is `right` (the learner was right: the fix also takes the answer they gave, and the app tells them
+«حق با تو بود», takes the mistake out of their notebook and gives the step back), `fixed` (the content was
+wrong, but the learner's answer was not right) or `rejected` (nothing to fix). The next start closes each open
+report listed, after the content load; `reported` keeps another database's report with the same number from
+being closed. Keep the entries: a report already closed is left as it is. `npm run content:check` checks the file.
+
+## Open levels: `content/<language>/release.json`
+
+```json
+{ "open": ["A1", "A2", "B1"], "live": true }
+```
+
+`open` runs from the first level without a gap; `live` shows the language in the app (it needs the first level
+open). The loader applies it at every server start (`src/server/content/packs/release.ts`): a level opens only when
+its release checklist (PRD §13.5) has nothing blocking, and a level left out is closed. What stops a level goes to
+«خطاها» under «پس‌زمینه» (`job content-release`), as do loaded items that could not be published
+(`job content-publish`). Add a level here only in the PR that finishes it.
 
 Conjugation tables are not written: the loader builds them from the open data (Lefff for French,
 Morphy for German) for every verb and every tense of `conjugation.tenses.<language>`.
@@ -58,7 +110,7 @@ Then any of these optional `key:value` cells, in any order:
 | `family` | A closed set, one target-language word shared by all members: `couleur`, `jour`, `mois`, `Farbe`, `Zahl` … |
 | `parts` | Phrases: the codes of the content words that build it, space-separated (`parts:avoir faim`). Each must be in the lists at this level or lower. |
 | `homophones` | Common words of this level or lower pronounced exactly the same, comma-separated (`homophones:vert,verre,vers`). |
-| `note` | Persian note, only for a false friend, a mistake Persian speakers typically make, or a real link with Persian (a loanword Persian uses, a word that came from Persian, a well-known cognate: owner, 27 Nov 2026), never a guessed one. A note added to a word a server has already loaded reaches it once, if the word has no note and no teacher has edited it. |
+| `note` | Persian note, only for a false friend, a mistake Persian speakers typically make, or a real link with Persian (a loanword Persian uses, a word that came from Persian, a well-known cognate: owner, 27 Nov 2026), never a guessed one. |
 | `coll` | Up to three common collocations: `coll:en voiture → با ماشین ; prendre la voiture → ماشین برداشتن`. Every word in them must be of this level or lower. |
 | `checked` | A checker warning you looked at and the word is right anyway: `checked:gender`, `checked:plural`, `checked:level` (comma-separated). |
 
@@ -197,9 +249,8 @@ translations:
   each with **every** right answer a learner may type, since a typed answer must match one: nous and on, both
   genders where the Persian does not say, the question forms, the other right German word orders. Every « ; »
   starts another answer, so a sentence with a « ; » inside is written with a comma, and no answer is written twice.
-- Every item of a unit loads once, with the unit. The exception: short translations added to the file of a unit a
-  server has already loaded come in on their own at its next start (P-TR); a translation the unit's first load
-  brought and a teacher deleted or changed is never brought back.
+- A unit loads whole: a change anywhere in its file (a new short translation, a fixed answer) loads the unit again at
+  the next start, and what its file no longer has is retired.
 - Every word of the unit must be of its level or lower and in the word lists.
 - `tables: <tense>` makes this unit the home of that tense's conjugation tables (the tense as written in
   `conjugation.tenses.<language>`). `tables: <tense> | <class>` claims one class of verbs: a verb's lemma

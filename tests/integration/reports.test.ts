@@ -1,4 +1,7 @@
 import { randomUUID } from "node:crypto";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { newItemState } from "@/engine/answer";
 import type { Ex, RawAnswer } from "@/engine/ex";
@@ -15,7 +18,9 @@ import { startFromZero } from "@/server/learn/enroll";
 import { startSession, type Bundle } from "@/server/learn/session";
 import { saveItemState } from "@/server/learn/writes";
 import { acceptAnswer, acceptPlace, markFixed, rejectReport, setReportPriority, suspendReported } from "@/server/reports/admin";
+import { closeReportsFromFile, readReportFile } from "@/server/reports/close-file";
 import { fileReport, REPORTS_PER_DAY, takeReportNotices } from "@/server/reports/file";
+import { markReportsCopied, pendingReportCount, pendingReports, reportsText } from "@/server/reports/copy";
 import { openReportCount, reportQueue, reportRow } from "@/server/reports/list";
 import { reportPreview } from "@/server/reports/preview";
 import { engineSettings } from "@/server/settings/read";
@@ -51,7 +56,19 @@ async function learned(userId: number, type: "word" | "grammar_unit", id: number
 }
 
 /** One answer row as `answer.ts` writes it. */
-async function answerRow(userId: number, data: { item_type: string; item_id: number; code: string; result: "correct" | "near" | "wrong" | "idk"; raw?: string; sentence_id?: number | null; target_id?: number | null; step_before?: number }) {
+async function answerRow(
+  userId: number,
+  data: {
+    item_type: string;
+    item_id: number;
+    code: string;
+    result: "correct" | "near" | "wrong" | "idk";
+    raw?: string;
+    sentence_id?: number | null;
+    target_id?: number | null;
+    step_before?: number;
+  },
+) {
   const id = randomUUID();
   await testDb.reviewLog.create({
     data: {
@@ -155,7 +172,7 @@ describe("filing a report (PRD §13.10)", () => {
     expect(await fileReport(user, { answerId: extra, reason: "other" }, new Date("2026-10-14T21:00:00Z"))).toEqual({ ok: true });
   });
 
-  it("three different learners on one item make it urgent (report.auto_high), and an urgent report counts first", async () => {
+  it("three different learners on one item make it urgent (report.auto_high); the list is newest first", async () => {
     const word = await testDb.word.findFirstOrThrow({ where: { language: "fr" }, orderBy: { id: "asc" } });
     const people = [await person(), await person(), await person()];
     // The same learner twice is still one person.
@@ -173,8 +190,8 @@ describe("filing a report (PRD §13.10)", () => {
     // Back to normal by hand; another word's report stays apart.
     const reports = await testDb.contentReport.findMany({ orderBy: { id: "asc" } });
     await setReportPriority(reports[0].id, "normal");
-    expect((await reportQueue("open", "fr")).rows.map((row) => row.id)).toEqual([reports[1].id, reports[2].id, reports[3].id, reports[0].id]);
-    expect((await reportQueue("open", "de")).rows).toHaveLength(0);
+    expect((await reportQueue("fr")).rows.map((row) => row.id)).toEqual([reports[3].id, reports[2].id, reports[1].id, reports[0].id]);
+    expect((await reportQueue("de")).rows).toHaveLength(0);
   });
 
   it("names a transform or a translation by its text inside the unit, and a notebook sentence by its unit", async () => {
@@ -191,6 +208,59 @@ describe("filing a report (PRD §13.10)", () => {
       ["grammar_unit", target.target_id],
     ]);
     expect(acceptPlace(reports[0], null)).toEqual({ kind: "transform", itemId: transform.id });
+  });
+});
+
+describe("«کپی همه تازه‌ها»: reports go to Claude Code (owner, 3 Dec 2026)", () => {
+  it("copies what was not copied yet, newest first, without the learner's phone, and says when an item is reported again", async () => {
+    const [first, second] = await testDb.word.findMany({ where: { language: "fr" }, orderBy: { id: "asc" }, take: 2 });
+    const user = await person();
+    const file = async (wordId: number, note?: string) => {
+      const answerId = await answerRow(user.id, { item_type: "word", item_id: wordId, code: "W5", result: "wrong", raw: "zzz" });
+      expect(await fileReport(user, { answerId, reason: "my_answer_ok", note }, NOW)).toEqual({ ok: true });
+      return (await testDb.contentReport.findFirstOrThrow({ orderBy: { id: "desc" } })).id;
+    };
+    const a = await file(first.id, "fine too");
+    const b = await file(second.id);
+    expect(await pendingReportCount("fr")).toBe(2);
+    expect(await pendingReportCount("de")).toBe(0);
+
+    const pending = await pendingReports("fr");
+    expect(pending.items.map((row) => [row.id, row.copiedBefore])).toEqual([
+      [b, null],
+      [a, null],
+    ]);
+    const text = reportsText(pending.items, pending.more);
+    expect(text).toContain("Learners reported these 2 problems with Polyra's content");
+    expect(text).toContain(`=== 2/2 · report ${a} ===`);
+    expect(text).toContain(`Item: word ${first.id} «${first.lemma}»`);
+    expect(text).toContain("Learner answered: «zzz», counted wrong");
+    expect(text).toContain("Learner's note: «fine too»");
+    expect(text).not.toContain(user.phone);
+
+    expect(await markReportsCopied(pending.items.map((row) => row.id))).toBe(2);
+    expect(await markReportsCopied([a])).toBe(0);
+    expect(await pendingReportCount(null)).toBe(0);
+    expect((await reportQueue("fr")).rows.every((row) => row.copiedAt instanceof Date)).toBe(true);
+
+    // Not fixed: the same word is reported again, and the new report says so.
+    const c = await file(first.id);
+    const again = await pendingReports(null);
+    expect(again.items.map((row) => row.id)).toEqual([c]);
+    expect(again.items[0].copiedBefore).toBeInstanceOf(Date);
+    expect(reportsText(again.items)).toMatch(/^A learner reported this problem[\s\S]*Reported again: a report on this item was copied for you on /);
+  });
+
+  it("takes at most a page of reports in one copy and says how many wait", async () => {
+    const word = await testDb.word.findFirstOrThrow({ where: { language: "fr" }, orderBy: { id: "asc" } });
+    const user = await person();
+    for (let index = 0; index < 3; index++) {
+      const answerId = await answerRow(user.id, { item_type: "word", item_id: word.id, code: "W1", result: "wrong" });
+      await fileReport(user, { answerId, reason: "other" }, NOW);
+    }
+    const pending = await pendingReports("fr", 2);
+    expect([pending.items.length, pending.more]).toEqual([2, 1]);
+    expect(reportsText(pending.items, pending.more)).toContain("1 more are waiting; they come with the next copy.");
   });
 });
 
@@ -216,7 +286,7 @@ describe("T72: «جواب کاربر هم درست است» after a typed answer
     expect(report).toMatchObject({ item_type: "word", item_id: wordId, sentence_id: log.sentence_id, raw_answer: "zzzz" });
 
     const row = await reportRow(report.id);
-    expect(row).toMatchObject({ canAccept: true, result: "wrong", targetId: ex.targetId, item: { slug: "words", id: wordId }, sentence: { id: log.sentence_id } });
+    expect(row).toMatchObject({ result: "wrong", targetId: ex.targetId, item: { slug: "words", id: wordId }, sentence: { id: log.sentence_id } });
     // The panel shows that exercise again, built by the engine.
     const { preview, exact } = await reportPreview(row!);
     expect(exact).toBe(true);
@@ -246,6 +316,82 @@ describe("T72: «جواب کاربر هم درست است» after a typed answer
     // A closed report takes no second answer.
     expect(await acceptAnswer(admin, report.id, NOW)).toEqual({ ok: false, reason: "closed" });
     expect(await rejectReport(admin, report.id)).toEqual({ ok: false, reason: "closed" });
+  });
+});
+
+describe("closing reports from content/reports.json (owner, 3 Dec 2026: the panel decides nothing)", () => {
+  const withFile = (data: unknown) => {
+    const root = mkdtempSync(join(tmpdir(), "polyra-reports-"));
+    mkdirSync(join(root, "content"));
+    writeFileSync(join(root, "content", "reports.json"), typeof data === "string" ? data : JSON.stringify(data));
+    return root;
+  };
+
+  it("closes the open reports the file lists as it says, tells a learner who was right, and leaves another database's alone", async () => {
+    const user = await person();
+    const word = await testDb.word.findFirstOrThrow({ where: { language: "fr" }, orderBy: { id: "asc" } });
+    await learned(user.id, "word", word.id, 2);
+    const answers = [];
+    for (let k = 0; k < 3; k++) answers.push(await answerRow(user.id, { item_type: "word", item_id: word.id, code: "W2a", result: "wrong", step_before: 3 }));
+    for (const answerId of answers) await fileReport(user, { answerId, reason: "answer_wrong" }, NOW);
+    const [a, b, c] = await testDb.contentReport.findMany({ orderBy: { id: "asc" } });
+    const root = withFile({
+      reports: [
+        { id: a.id, reported: a.created_at.toISOString(), outcome: "right", note: "the learner was right" },
+        { id: b.id, reported: b.created_at.toISOString(), outcome: "rejected" },
+        // Another database's report with the same number: its time does not match, so it is left alone.
+        { id: c.id, reported: "2026-01-01T00:00:00.000Z", outcome: "fixed" },
+        { id: 999_999, reported: NOW.toISOString(), outcome: "fixed" },
+      ],
+    });
+    try {
+      expect(await closeReportsFromFile(root, NOW)).toEqual({
+        closed: [
+          { id: a.id, outcome: "right", right: true },
+          { id: b.id, outcome: "rejected", right: false },
+        ],
+        unknown: [c.id, 999_999],
+        errors: [],
+      });
+      const rows = await testDb.contentReport.findMany({ orderBy: { id: "asc" }, select: { status: true, resolved_by: true } });
+      expect(rows).toEqual([
+        { status: "fixed", resolved_by: null },
+        { status: "rejected", resolved_by: null },
+        { status: "open", resolved_by: null },
+      ]);
+      expect(await testDb.userNotice.findMany({ where: { user_id: user.id }, select: { kind: true } })).toEqual([{ kind: "report_fixed" }]);
+      // The next start finds them closed and changes nothing.
+      expect(await closeReportsFromFile(root, NOW)).toMatchObject({ closed: [] });
+      expect(await testDb.userNotice.count({ where: { user_id: user.id } })).toBe(1);
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  });
+
+  it("reads the file without a database and says what is wrong in it", () => {
+    expect(readReportFile(mkdtempSync(join(tmpdir(), "polyra-none-")))).toEqual({ reports: [], errors: [] });
+    expect(readReportFile(withFile("{ reports: ")).errors[0]).toMatch(/not valid JSON/);
+    expect(readReportFile(withFile({ closed: [] })).errors).toEqual(['content/reports.json: needs { "reports": [ … ] }']);
+    const bad = readReportFile(
+      withFile({
+        reports: [
+          { id: 1, reported: "2026-12-03T10:00:00.000Z", outcome: "right" },
+          { id: "2", reported: "2026-12-03T10:00:00.000Z", outcome: "fixed" },
+          { id: 3, reported: "yesterday", outcome: "fixed" },
+          { id: 4, reported: "2026-12-03T10:00:00.000Z", outcome: "done" },
+          { id: 1, reported: "2026-12-03T10:00:00.000Z", outcome: "fixed" },
+        ],
+      }),
+    );
+    expect(bad.reports).toEqual([{ id: 1, reported: "2026-12-03T10:00:00.000Z", outcome: "right" }]);
+    expect(bad.errors).toEqual([
+      'content/reports.json: report 2: "id" must be the report\'s number',
+      'content/reports.json: report 3 (3): "reported" must be the report\'s time, as the copied text gives it',
+      'content/reports.json: report 4 (4): "outcome" must be one of right, fixed, rejected',
+      "content/reports.json: report 5 (1): listed twice",
+    ]);
+    // The repository's own file is valid.
+    expect(readReportFile().errors).toEqual([]);
   });
 });
 
@@ -304,9 +450,8 @@ describe("the other answers to a report", () => {
     expect(await testDb.userNotice.count()).toBe(0);
     expect(await rejectReport(admin, 999_999)).toEqual({ ok: false, reason: "gone" });
 
-    const done = await reportQueue("done", "fr");
-    expect(done.rows.map((row) => row.id)).toEqual([onWord.id]);
-    expect((await reportQueue("open", null)).rows.map((row) => row.id)).toEqual([onSentence.id]);
+    // The panel lists the open ones only.
+    expect((await reportQueue(null)).rows.map((row) => row.id)).toEqual([onSentence.id]);
     await testDb.sentence.update({ where: { id: target.sentence_id }, data: { suspended: false } });
     await testDb.word.update({ where: { id: word.id }, data: { suspended: false } });
   });

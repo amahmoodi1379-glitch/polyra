@@ -2,7 +2,7 @@
 
 import { useId, useState, useTransition } from "react";
 import { LoaderCircle, Pencil, Plus } from "lucide-react";
-import { Toggle } from "@/app/admin/content/[type]/[id]/form-kit";
+import { Toggle } from "@/components/admin/form-kit";
 import { Button } from "@/components/ui/button";
 import { formatNumber, t } from "@/i18n";
 import { cn } from "@/lib/utils";

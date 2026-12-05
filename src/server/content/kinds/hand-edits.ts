@@ -57,6 +57,8 @@ export type Onto = {
   names?: Record<string, string>;
   /** Parts the caller kept itself (a text's sentences) because they differ from the answer. */
   kept?: string[];
+  /** A content pack's sync (`ImportMode`): the answer wins, nothing changed by hand holds a column. */
+  sync?: boolean;
 };
 
 /**
@@ -66,7 +68,7 @@ export type Onto = {
  * and then the trace columns are not rewritten either.
  */
 export async function importOnto<T extends Record<string, unknown>>(tx: Tx, onto: Onto, current: Record<string, unknown>, data: T) {
-  const held = new Set(onto.edited ?? []);
+  const held = new Set(onto.sync ? [] : (onto.edited ?? []));
   for (const group of onto.groups ?? []) if (group.some((key) => held.has(key))) for (const key of group) held.add(key);
 
   const write: Record<string, unknown> = {};
@@ -100,7 +102,7 @@ export async function updateImported<R extends { id: number }, T extends Record<
   data: T,
   update: (data: Partial<T>) => Promise<R>,
 ): Promise<R> {
-  const edited = (await handEdits(tx, onto.ref.type, [existing.id])).get(existing.id);
+  const edited = onto.sync ? undefined : (await handEdits(tx, onto.ref.type, [existing.id])).get(existing.id);
   const result = await importOnto(tx, { ...onto, edited }, existing as Record<string, unknown>, data);
   if (result.changed) onto.round.updated++;
   else onto.round.skipped++;

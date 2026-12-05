@@ -9,7 +9,7 @@ import { problem, zodProblems, type Problem } from "../problems";
 import { emptyRound, type ImportReport } from "../report";
 import { allowedTypes, checkQuestionSets, questionRange, tracks } from "../text-check";
 import { overrideForNewText, refreshDifficulty } from "../text-difficulty";
-import { same } from "../library/log";
+import { logChange, same } from "../library/log";
 import { staleAudio } from "../library/edit/shared";
 import { dropUnusedSentences } from "../library/status";
 import { loadVocabulary } from "../vocabulary";
@@ -19,6 +19,7 @@ import { lengthFlags, mapSentence, storeSentence } from "./sentence-store";
 import { anyHandEdited, handEdits, importOnto } from "./hand-edits";
 import { example, labelOf, languageValues, lines, params, trace } from "./shared";
 import type { ContentKind, Tx } from "./types";
+import type { ImportBatch } from "@/generated/prisma/client";
 
 type Range = [number, number];
 type TextKindEntry = { kind: string; name_fa: string; speakers: boolean };
@@ -216,8 +217,9 @@ export const texts: ContentKind = {
     };
   },
 
-  async importRecords(tx, batch, records, _parts, by) {
+  async importRecords(tx, batch, records, _parts, by, mode) {
     const round = emptyRound();
+    const sync = Boolean(mode?.sync);
     const { texts: specs, length } = params<TextParams>(batch);
     const kinds = await appSetting<Record<string, TextKindEntry[]>>("prompt.text_kinds");
     const vocabulary = await loadVocabulary(tx, batch.language);
@@ -271,7 +273,7 @@ export const texts: ContentKind = {
       problems.push(...checked.problems);
 
       const existing = await tx.text.findUnique({ where: { language_code: { language: batch.language, code: spec.code } } });
-      if (existing && !editable.has(existing.status)) problems.push(problem("locked", { code: spec.code }));
+      if (existing && !sync && !editable.has(existing.status)) problems.push(problem("locked", { code: spec.code }));
       if (problems.length > 0) {
         reject(problems);
         continue;
@@ -287,8 +289,8 @@ export const texts: ContentKind = {
 
       // A draft text the admin changed by hand (its questions, key words or any of its sentences)
       // keeps that content (DECISIONS.md); the report says when the new answer differs.
-      const edited = existing ? (await handEdits(tx, "text", [existing.id])).get(existing.id) : undefined;
-      if (existing) {
+      const edited = existing && !sync ? (await handEdits(tx, "text", [existing.id])).get(existing.id) : undefined;
+      if (existing && !sync) {
         const held = TEXT_CONTENT.some((key) => edited?.has(key)) || (await anyHandEdited(tx, "sentence", existing.sentence_ids));
         if (held) {
           const differs = await contentDiffers(tx, existing, sentences.map((sentence) => sentence.text), questions);
@@ -307,7 +309,10 @@ export const texts: ContentKind = {
 
       const sentenceIds: number[] = [];
       for (const [k, sentence] of sentences.entries()) {
-        const stored = await storeSentence(tx, batch, { sentence, rows: mapped[k].rows!, vocabulary, level: spec.level, label: spec.code }, round, seen);
+        const stored = await storeSentence(tx, batch, { sentence, rows: mapped[k].rows!, vocabulary, level: spec.level, label: spec.code }, round, seen, {
+          sync,
+          by,
+        });
         sentenceIds.push(stored.id);
       }
 
@@ -334,11 +339,17 @@ export const texts: ContentKind = {
       let saved;
       if (existing) {
         const ref = { type: "text" as const, id: existing.id };
-        const { data: write } = await importOnto(tx, { by, round, label: name, ref, edited }, existing, data);
+        const { data: write } = await importOnto(tx, { by, round, label: name, ref, edited, sync }, existing, data);
         saved = await tx.text.update({ where: { id: existing.id }, data: write });
-        // A draft text that comes again gets its new questions and sentences in place of the old ones.
-        await tx.question.deleteMany({ where: { text_id: saved.id } });
-        await dropUnusedSentences(tx, batch.language, existing.sentence_ids.filter((id) => !sentenceIds.includes(id)));
+        // A draft text that comes again gets its new questions and sentences in place of the old ones; a pack's sync
+        // keeps each question's row by its place, and retires the sentences it no longer uses.
+        if (!sync) await tx.question.deleteMany({ where: { text_id: saved.id } });
+        await dropUnusedSentences(
+          tx,
+          batch.language,
+          existing.sentence_ids.filter((id) => !sentenceIds.includes(id)),
+          sync ? { by } : undefined,
+        );
         if (!same(existing.sentence_ids, sentenceIds)) await staleAudio(tx, [existing.audio_id, existing.human_audio_id]);
         round.updated++;
       } else {
@@ -346,19 +357,19 @@ export const texts: ContentKind = {
         round.added++;
       }
       await refreshDifficulty(tx, { textIds: [saved.id] });
-      await tx.question.createMany({
-        data: checked.questions.map(({ track, set, order_no, question }, k) => ({
-          language: batch.language,
-          text_id: saved.id,
-          track,
-          set,
-          order_no,
-          type: question.type,
-          payload: questions[k].payload as Prisma.InputJsonValue,
-          explanation_fa: question.explanation_fa,
-          ...trace(batch),
-        })),
-      });
+      const questionRows = checked.questions.map(({ track, set, order_no, question }, k) => ({
+        language: batch.language,
+        text_id: saved.id,
+        track,
+        set,
+        order_no,
+        type: question.type,
+        payload: questions[k].payload as Prisma.InputJsonValue,
+        explanation_fa: question.explanation_fa ?? null,
+        ...trace(batch),
+      }));
+      if (existing && sync) await syncQuestions(tx, batch, by, saved.id, questionRows);
+      else await tx.question.createMany({ data: questionRows });
       done.add(spec.code);
       round.accepted.push({ label: name, entity: { type: "text", id: saved.id }, record });
     }
@@ -376,3 +387,55 @@ export const texts: ContentKind = {
     return round;
   },
 };
+
+type QuestionRow = Prisma.QuestionCreateManyInput & { track: string; set: string; order_no: number; explanation_fa: string | null };
+
+/**
+ * A content pack's sync of a text's questions: each question keeps its row by its place (track, set and order), so a
+ * learner half-way through a stage keeps it; one the file no longer has is retired. One log row for the text.
+ */
+async function syncQuestions(tx: Tx, batch: ImportBatch, by: number | null, textId: number, rows: QuestionRow[]) {
+  const stored = await tx.question.findMany({ where: { text_id: textId }, orderBy: { id: "asc" } });
+  const place = (row: { track: string; set: string; order_no: number }) => `${row.track}|${row.set}|${row.order_no}`;
+  const byPlace = new Map(stored.map((row) => [place(row), row]));
+  const before: Record<string, unknown>[] = [];
+  const after: Record<string, unknown>[] = [];
+  const kept = new Set<number>();
+  for (const row of rows) {
+    const old = byPlace.get(place(row));
+    if (!old) {
+      const created = await tx.question.create({ data: row });
+      after.push({
+        id: created.id,
+        track: row.track,
+        set: row.set,
+        order_no: row.order_no,
+        type: row.type,
+        payload: row.payload,
+        explanation_fa: row.explanation_fa,
+        status: created.status,
+      });
+      continue;
+    }
+    kept.add(old.id);
+    const was = { type: old.type, payload: old.payload, explanation_fa: old.explanation_fa, status: old.status };
+    const next = {
+      type: row.type,
+      payload: row.payload,
+      explanation_fa: row.explanation_fa,
+      status: old.status === "retired" ? ("draft" as const) : old.status,
+    };
+    if (same(was, next)) continue;
+    before.push({ id: old.id, ...was });
+    after.push({ id: old.id, ...next });
+    await tx.question.update({ where: { id: old.id }, data: { ...next, payload: next.payload as Prisma.InputJsonValue, ...trace(batch) } });
+  }
+  const gone = stored.filter((row) => !kept.has(row.id) && row.status !== "retired");
+  if (gone.length > 0) await tx.question.updateMany({ where: { id: { in: gone.map((row) => row.id) } }, data: { status: "retired" } });
+  for (const row of gone) {
+    before.push({ id: row.id, status: row.status });
+    after.push({ id: row.id, status: "retired" });
+  }
+  if (before.length + after.length > 0)
+    await logChange(tx, by, { action: "batch", entity: "text", entityId: textId, before: { question: before }, after: { question: after } });
+}

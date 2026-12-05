@@ -20,6 +20,9 @@
 import { isCardRegister } from "../../src/engine/content";
 import { levelRank, type LanguageCode } from "../../src/server/content/languages";
 import { buildPack, packSummary, type Note, type Pack } from "../../src/server/content/packs/build";
+import { readRelease } from "../../src/server/content/packs/release-file";
+import { readReportFile } from "../../src/server/reports/report-file";
+import { PACK_LEVELS } from "../../src/server/content/packs/words";
 import { engineCatalog } from "../../src/server/settings/engine-catalog";
 
 const args = process.argv.slice(2);
@@ -105,6 +108,10 @@ for (const language of languages.length ? languages : (["fr", "de"] as LanguageC
     const production = row.errorfix + row.writing > 0 ? `, ${row.errorfix} find-the-mistake, ${row.writing} writing tasks` : "";
     console.log(`${row.level}: ${row.words} words, ${row.units} units (${row.grammarTargets} targets), ${row.sentences} sentences (${row.targets} word targets), ${row.tables} tables, ${row.texts} texts, ${row.dialogues} dialogues${production}${row.phonics ? `, ${row.phonics} phonics lessons` : ""}`);
   }
+  // release.json: which levels open (the loader applies it at every start).
+  const release = readRelease(language, [...PACK_LEVELS]);
+  for (const error of release.errors) pack.errors.push({ file: `content/${language}/release.json`, line: 1, text: error });
+  if (release.release) console.log(`open: ${release.release.open.join(", ") || "none"}${release.release.live ? ", shown in the app" : ", not shown in the app"}`);
   show("Errors", pack.errors);
   if (args.includes("--warnings")) show("Warnings", pack.warnings);
   else if (pack.warnings.length) console.log(`\n${pack.warnings.length} warnings (--warnings to list them)`);
@@ -125,4 +132,10 @@ for (const language of languages.length ? languages : (["fr", "de"] as LanguageC
   }
   if (pack.errors.length > 0) failed = true;
 }
+// content/reports.json: the learners' reports Claude Code settled (read by src/server/reports/report-file.ts, closed at every start by close-file.ts).
+const settled = readReportFile();
+if (settled.errors.length > 0) {
+  console.log(`\n=== content/reports.json\n${settled.errors.join("\n")}`);
+  failed = true;
+} else if (settled.reports.length > 0) console.log(`\ncontent/reports.json: ${settled.reports.length} settled reports`);
 if (failed) process.exitCode = 1;

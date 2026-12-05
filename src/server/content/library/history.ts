@@ -18,18 +18,21 @@ import { orderEntity, type OrderList } from "../order";
 import type { Voice } from "./list";
 import { isSettingRow, latestRows, revertible, settingEntities } from "./revert";
 import { BATCH_ENTITY } from "./log";
-import { entityOf, isLibrarySlug, librarySlugs, type LibrarySlug } from "./slugs";
+import { entityOf, librarySlugs, type LibrarySlug } from "./slugs";
 
 /**
  * «لاگ تغییرها» (PRD §13.2): `admin_log`, newest first, each row in plain Persian: what item, what
  * kind of change, who and when, and each changed field before and after. Publishing, opening a level
- * and showing a language (`/admin/publish`) are logged too, but cannot be put back from here.
+ * and showing a language (from `content/<language>/release.json`) are logged too, but cannot be put back from here.
  */
 
 export const LOG_PAGE_SIZE = 30;
 export const logKinds = [...librarySlugs, "order", "publish", "batches", "settings", "users", "sales"] as const;
 export type LogKind = (typeof logKinds)[number];
 export const isLogKind = (value: unknown): value is LogKind => logKinds.includes(value as LogKind);
+/** What «تاریخچه تغییرها» shows since the panel changes no content (owner, 3 Dec 2026): settings, accounts and sales. */
+export const panelLogKinds = ["settings", "users", "sales"] as const satisfies readonly LogKind[];
+export const isPanelLogKind = (value: unknown): value is (typeof panelLogKinds)[number] => panelLogKinds.includes(value as (typeof panelLogKinds)[number]);
 
 export type Shown = { text: string; voice: Voice } | null;
 export type ChangeLine = { key: string; label: string; before?: Shown; after?: Shown; note?: string; diff?: { parts: DiffPart[]; voice: Voice } };
@@ -51,7 +54,7 @@ export type LogPage = { items: LogItem[]; total: number; page: number; pages: nu
 
 const slugOfEntity = Object.fromEntries(Object.entries(entityOf).map(([slug, entity]) => [entity, slug])) as Record<string, LibrarySlug>;
 const orderListOf = Object.fromEntries(Object.entries(orderEntity).map(([list, entity]) => [entity, list])) as Record<string, OrderList>;
-/** The rows `/admin/publish` writes: one per publish run, level opened or closed, language shown or hidden. */
+/** The rows publishing writes: one per publish run, level opened or closed, language shown or hidden. */
 const publishEntities = ["publish", "level_release", "language"];
 const isPublishRow = (row: Pick<AdminLog, "entity">) => publishEntities.includes(row.entity);
 /** The rows «کاربران» writes: access turned on or off, an account added (and the first admin, from the command line). */
@@ -486,8 +489,9 @@ async function salesNames(rows: AdminLog[]) {
   };
 }
 
-export async function listLog(kind: LogKind | null, page: number): Promise<LogPage> {
-  const where = await whereOf(kind);
+/** One page of the log: one kind, or with `within` every row of those kinds, or everything. */
+export async function listLog(kind: LogKind | null, page: number, within?: readonly LogKind[]): Promise<LogPage> {
+  const where = kind || !within ? await whereOf(kind) : { OR: await Promise.all(within.map((item) => whereOf(item))) };
   const total = await db.adminLog.count({ where });
   const pages = Math.max(1, Math.ceil(total / LOG_PAGE_SIZE));
   const current = Math.min(Math.max(1, page), pages);
@@ -527,7 +531,7 @@ export async function listLog(kind: LogKind | null, page: number): Promise<LogPa
           actionLabel: t(`admin.log.actions.${row.action}` as MessageKey),
           kindLabel: language === "fr" || language === "de" ? t(`common.languages.${language}`) : language,
           title: shown(isolateLatin(publishTitle(row)), "fa"),
-          href: `/admin/publish?${new URLSearchParams({ lang: language })}`,
+          href: null,
           language,
           who: phone ? t("admin.log.by", { who: formatMobileFa(phone) }) : t("admin.log.byUnknown"),
           lines: row.entity === "publish" ? publishLines(row, items) : [],
@@ -580,7 +584,7 @@ export async function listLog(kind: LogKind | null, page: number): Promise<LogPa
           actionLabel: t(`admin.log.actions.${row.action}` as MessageKey),
           kindLabel: t("admin.log.entities.import_batch"),
           title: shown(t("admin.log.batchTitle", { kind: t(`admin.batch.kind.${info.kind}` as MessageKey), id: Number(row.entity_id) }), "fa"),
-          href: row.action === "cancel" ? null : `/admin/batches/${row.entity_id}`,
+          href: null,
           language: info.language ?? null,
           who: phone ? t("admin.log.by", { who: formatMobileFa(phone) }) : t("admin.log.byUnknown"),
           lines: batchLines(row, info),
@@ -624,11 +628,8 @@ export async function listLog(kind: LogKind | null, page: number): Promise<LogPa
           : snapshot
             ? withMore(titleOf(row.entity, snapshot), row.action === "delete" ? removedCount - 1 : 0)
             : shown(t("admin.log.unknownItem", { id: formatNumber(Number(row.entity_id)) }), "fa"),
-        href: order
-          ? `/admin/order?${new URLSearchParams({ lang: orderLanguage, list, ...(orderLevel ? { level: orderLevel } : {}) })}`
-          : item && isLibrarySlug(slug)
-            ? `/admin/content/${slug}/${row.entity_id}`
-            : null,
+        // Content has no page in the panel since 3 Dec 2026 (owner): it lives in the code.
+        href: null,
         language: order ? orderLanguage : ((snapshot?.language as string | undefined) ?? null),
         who: phone ? t("admin.log.by", { who: formatMobileFa(phone) }) : t("admin.log.byUnknown"),
         lines:

@@ -9,6 +9,12 @@ import type { SettingError } from "./engine-rules";
 
 export type GeneralSection = "texts" | "targets" | "making" | "lists";
 export const generalSections: GeneralSection[] = ["texts", "targets", "making", "lists"];
+/**
+ * What «تنظیمات عمومی» shows and saves: the app's texts. Level targets, content making and the content lists
+ * (tenses, phonics lessons) are part of the content packs' world, set in code (owner, 3 Dec 2026: the panel makes
+ * and edits no content, so nothing there can disagree with the code).
+ */
+export const panelSections: GeneralSection[] = ["texts"];
 
 type LanguageColumn = "coming_soon_fa" | "support_contact_fa";
 type Common = { id: string; section: GeneralSection; label: MessageKey; help?: MessageKey };

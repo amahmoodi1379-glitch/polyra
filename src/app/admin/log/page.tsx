@@ -8,7 +8,7 @@ import { t } from "@/i18n";
 import { formatDateTimeFa } from "@/lib/format";
 import { cn } from "@/lib/utils";
 import { requireAdmin } from "@/server/auth/session";
-import { isLogKind, listLog, logKinds, type ChangeLine, type LogItem, type LogKind, type Shown } from "@/server/content/library/history";
+import { isPanelLogKind, listLog, panelLogKinds, type ChangeLine, type LogItem, type LogKind, type Shown } from "@/server/content/library/history";
 import { RevertButton } from "./revert-button";
 
 export const metadata: Metadata = { title: t("admin.log.title") };
@@ -27,8 +27,9 @@ function logHref(kind: LogKind | null, page = 1) {
 export default async function LogPage({ searchParams }: PageProps<"/admin/log">) {
   await requireAdmin();
   const query = await searchParams;
-  const kind = isLogKind(one(query.kind)) ? (one(query.kind) as LogKind) : null;
-  const data = await listLog(kind, Number(one(query.page)) || 1);
+  const asked = one(query.kind);
+  const kind = isPanelLogKind(asked) ? asked : null;
+  const data = await listLog(kind, Number(one(query.page)) || 1, panelLogKinds);
 
   return (
     <>
@@ -37,7 +38,7 @@ export default async function LogPage({ searchParams }: PageProps<"/admin/log">)
       <div className="flex flex-col gap-4">
         <nav aria-label={t("admin.log.kindsLabel")} className="-mx-5 overflow-x-auto px-5 pb-1 lg:mx-0 lg:overflow-visible lg:px-0">
           <ul className="flex w-max gap-1.5 lg:w-auto lg:flex-wrap">
-            {[null, ...logKinds].map((item) => (
+            {[null, ...panelLogKinds].map((item) => (
               <li key={item ?? "all"}>
                 <Link
                   href={logHref(item)}

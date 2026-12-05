@@ -2,7 +2,7 @@
 
 import { useMemo, useState, useTransition } from "react";
 import { CircleAlert, RotateCcw, Search, X } from "lucide-react";
-import { Segmented, Toggle } from "@/app/admin/content/[type]/[id]/form-kit";
+import { Segmented, Toggle } from "@/components/admin/form-kit";
 import { Button } from "@/components/ui/button";
 import { formatNumber, t } from "@/i18n";
 import { plainDigits, typedNumber } from "@/lib/digits";

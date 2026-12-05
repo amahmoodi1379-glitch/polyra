@@ -1,12 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useTransition } from "react";
+import { useState, useTransition, type KeyboardEvent } from "react";
 import { OctoArt } from "@/components/brand/octo";
 import { Icon } from "@/components/learn/icons";
 import { squish } from "@/components/learn/motion";
 import { buzz, sfx } from "@/components/learn/sfx";
-import { t } from "@/i18n";
+import { formatNumber, t } from "@/i18n";
 import { beginFromZero, beginPlacementTest } from "../../actions";
 
 type Props = {
@@ -24,6 +24,29 @@ export function StartFlow({ language, languageName, askLength, lengths, initialL
   const [minutes, setMinutes] = useState(lengths.includes(initialLength) ? initialLength : 15);
   const [pending, startTransition] = useTransition();
   const estimate = estimates[String(minutes)]?.trim();
+
+  function pick(value: number) {
+    if (value !== minutes) sfx("toggle", 0.4);
+    setMinutes(value);
+  }
+
+  // A radio group moves with the arrow keys (WAI-ARIA): down and the reading direction's "forward" arrow
+  // go to the next length, up and the other arrow to the previous one.
+  function moveChoice(event: KeyboardEvent<HTMLDivElement>) {
+    const rtl = getComputedStyle(event.currentTarget).direction === "rtl";
+    const delta =
+      event.key === "ArrowDown" || event.key === (rtl ? "ArrowLeft" : "ArrowRight")
+        ? 1
+        : event.key === "ArrowUp" || event.key === (rtl ? "ArrowRight" : "ArrowLeft")
+          ? -1
+          : 0;
+    if (!delta) return;
+    event.preventDefault();
+    const at = Math.max(0, lengths.indexOf(minutes));
+    const next = (at + delta + lengths.length) % lengths.length;
+    pick(lengths[next]);
+    event.currentTarget.querySelectorAll<HTMLButtonElement>("[role=radio]")[next]?.focus();
+  }
 
   const back =
     step === "begin" && askLength ? (
@@ -46,25 +69,33 @@ export function StartFlow({ language, languageName, askLength, lengths, initialL
               <h1 id="length-title">{t("learn.start.lengthTitle")}</h1>
               <p className="promise">{t("learn.start.lengthHint")}</p>
             </header>
-            <div className="choices" role="radiogroup" aria-labelledby="length-title">
-              {lengths.map((value) => (
-                <button
-                  key={value}
-                  type="button"
-                  role="radio"
-                  aria-checked={value === minutes}
-                  className="choice"
-                  onClick={() => {
-                    setMinutes(value);
-                    sfx("toggle", 0.4);
-                  }}
-                >
-                  <span className="num">{t("learn.start.minutes", { n: value })}</span>
-                  <span className="dot" aria-hidden="true" />
-                </button>
-              ))}
+            <div className="minutes" role="radiogroup" aria-labelledby="length-title" onKeyDown={moveChoice}>
+              {lengths.map((value, index) => {
+                const on = value === minutes;
+                return (
+                  <button
+                    key={value}
+                    type="button"
+                    role="radio"
+                    aria-checked={on}
+                    aria-label={t("learn.start.minutes", { n: value })}
+                    tabIndex={on || (!lengths.includes(minutes) && index === 0) ? 0 : -1}
+                    className="minute jelly-press"
+                    onPointerDown={(event) => squish(event.currentTarget)}
+                    onClick={() => pick(value)}
+                  >
+                    <span className="n">{formatNumber(value)}</span>
+                    <span className="u">{t("learn.start.minuteUnit")}</span>
+                    <span className="tick">
+                      <Icon name="l-check" className="i s" />
+                    </span>
+                  </button>
+                );
+              })}
             </div>
-            {estimate ? <p className="promise num">{estimate}</p> : null}
+            <p className="promise num minutes-note" aria-live="polite">
+              {estimate}
+            </p>
             <div className="cta">
               <button
                 type="button"

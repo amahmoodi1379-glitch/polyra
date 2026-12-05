@@ -1,7 +1,7 @@
 import { afterAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { errorCode, errorSeed } from "@/lib/error-code";
 import { logError } from "@/server/errors";
-import { errorCounts, listErrors } from "@/server/errors-list";
+import { errorCounts, listErrors, markErrorsCopied, pendingErrorCount, pendingErrors } from "@/server/errors-list";
 import { resetDb, testDb } from "./db";
 
 // The route reads who is asking from the request; here nobody is signed in and the address is fixed.
@@ -46,12 +46,63 @@ describe("error_log (PRD §15.9)", () => {
       [browser, "browser", 1, 1],
     ]);
     expect(all.items[0]).toMatchObject({ message: "Word 3 not found", where: "action /admin/create", phone: "+989120000004" });
-    expect(await errorCounts()).toEqual({ all: 2, server: 1, browser: 1 });
+    expect(await errorCounts()).toEqual({ all: 2, server: 1, browser: 1, sound: 0, slow: 0, job: 0 });
 
     expect((await listErrors({ kind: "browser" })).items.map((item) => item.code)).toEqual([browser]);
     expect((await listErrors({ q: browser.toLowerCase() })).items.map((item) => item.code)).toEqual([browser]);
     expect((await listErrors({ q: "not found" })).items.map((item) => item.code)).toEqual([repeated]);
     expect((await listErrors({ q: "100%" })).items).toEqual([]);
+  });
+
+  it("tells the kinds apart: sound, slowness and background jobs have their own tab", async () => {
+    const sound = await logError("sound /learn/fr/session", new Error("A sound file did not play (network)"));
+    const slow = await logError("slow database", new Error("A database query took 2.4 s: SELECT 1"));
+    const job = await logError("job machine-voice", new Error("Machine voice failed for word:12: piper exited"));
+    const server = await logError("session.answer", new Error("boom"));
+    expect(await errorCounts()).toEqual({ all: 4, server: 1, browser: 0, sound: 1, slow: 1, job: 1 });
+    expect((await listErrors({ kind: "sound" })).items.map((item) => item.code)).toEqual([sound]);
+    expect((await listErrors({ kind: "slow" })).items.map((item) => item.code)).toEqual([slow]);
+    expect((await listErrors({ kind: "job" })).items.map((item) => [item.code, item.kind])).toEqual([[job, "job"]]);
+    expect((await listErrors({ kind: "server" })).items.map((item) => item.code)).toEqual([server]);
+    // The same failure on another item is the same problem.
+    expect(await logError("job machine-voice", new Error("Machine voice failed for word:873: piper exited"))).toBe(job);
+  });
+
+  it("copies only what was not copied yet, and an error seen again after a copy comes back", async () => {
+    const old = await logError("session.answer", new Error("old"));
+    const later = await logError("browser /learn/fr", new Error("later"));
+    expect(await pendingErrorCount()).toBe(2);
+    let pending = await pendingErrors();
+    expect(pending.items.map((item) => [item.code, item.fresh, item.copiedAt])).toEqual([
+      [later, 1, null],
+      [old, 1, null],
+    ]);
+    expect(pending.more).toBe(0);
+
+    expect(await markErrorsCopied(pending.items.map((item) => item.code), pending.until!)).toBe(2);
+    expect(await pendingErrorCount()).toBe(0);
+    expect((await pendingErrors()).items).toEqual([]);
+    expect((await listErrors({})).items.every((item) => item.fresh === 0 && item.copiedAt !== null)).toBe(true);
+
+    // Not fixed: it happens again and waits for the next copy, with the time it was last copied.
+    await new Promise((resolve) => setTimeout(resolve, 5));
+    await logError("session.answer", new Error("old"));
+    pending = await pendingErrors();
+    expect(pending.items.map((item) => [item.code, item.count, item.fresh])).toEqual([[old, 2, 1]]);
+    expect(pending.items[0].copiedAt).toBeInstanceOf(Date);
+
+    // A repeat after the copied page was drawn is not marked by that copy.
+    const until = pending.until!;
+    await new Promise((resolve) => setTimeout(resolve, 5));
+    await logError("session.answer", new Error("old"));
+    expect(await markErrorsCopied([old], until)).toBe(1);
+    expect((await pendingErrors()).items.map((item) => [item.code, item.fresh])).toEqual([[old, 1]]);
+  });
+
+  it("takes at most a page of errors in one copy and says how many wait", async () => {
+    for (let index = 0; index < 5; index++) await logError(`route /api/y${String.fromCharCode(97 + index)}`, new Error("failed"));
+    const pending = await pendingErrors(3);
+    expect([pending.items.length, pending.more]).toEqual([3, 2]);
   });
 
   it("pages through many different errors", async () => {
@@ -78,14 +129,23 @@ describe("POST /api/errors: errors in the browser", () => {
     expect((await rows())[0]).toMatchObject({ id: code, where: "browser /admin/audio", user_id: null });
   });
 
+  it("stores a sound or slowness problem under its own kind, and any other kind as a browser error", async () => {
+    await post(JSON.stringify({ kind: "sound", message: "The phone's voice failed (synthesis-failed)", where: "/learn/fr/session" }));
+    await post(JSON.stringify({ kind: "slow", message: "The page took 8.2 s to open", stack: "server answered after 6.1 s", where: "/learn/fr" }));
+    await post(JSON.stringify({ kind: "toString", message: "odd", where: "/x" }));
+    const stored = await rows();
+    expect(stored.map((row) => row.where)).toEqual(["sound /learn/fr/session", "slow /learn/fr", "browser /x"]);
+    expect(stored[1].stack).toBe("server answered after 6.1 s");
+  });
+
   it("refuses an empty or broken report, and too many from one address", async () => {
     expect((await post("not json")).status).toBe(400);
     expect((await post(JSON.stringify({ message: " " }))).status).toBe(400);
     expect((await post("x".repeat(30_000))).status).toBe(413);
     const statuses: number[] = [];
-    for (let index = 0; index < 21; index++) statuses.push((await post(JSON.stringify({ message: `loop ${index}`, where: "/" }))).status);
-    // One report came from the test above: the 20th of this address in ten minutes is the last let in.
-    expect(statuses.filter((status) => status === 429)).toHaveLength(2);
-    expect(await testDb.errorLog.count()).toBe(19);
+    for (let index = 0; index < 41; index++) statuses.push((await post(JSON.stringify({ message: `loop ${index}`, where: "/" }))).status);
+    // Four reports came from the tests above: the 40th of this address in ten minutes is the last let in.
+    expect(statuses.filter((status) => status === 429)).toHaveLength(5);
+    expect(await testDb.errorLog.count()).toBe(36);
   });
 });

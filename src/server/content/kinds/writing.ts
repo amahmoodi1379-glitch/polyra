@@ -75,7 +75,7 @@ export const writing: ContentKind = {
     };
   },
 
-  async importRecords(tx, batch, records, _parts, by) {
+  async importRecords(tx, batch, records, _parts, by, mode) {
     const round = emptyRound();
     const language = batch.language;
     const { level } = params<WritingParams>(batch);
@@ -96,7 +96,7 @@ export const writing: ContentKind = {
       if (task.level !== level) problems.push(problem("levelMismatch", { value: task.level, level }));
       problems.push(...checkWriting(task, range));
       const existing = await tx.writingTask.findFirst({ where: { language, level, prompt_fa: task.prompt_fa } });
-      if (existing && !editable.has(existing.status)) problems.push(problem("locked", { code: task.prompt_fa }));
+      if (existing && !mode?.sync && !editable.has(existing.status)) problems.push(problem("locked", { code: task.prompt_fa }));
       if (problems.length > 0) {
         round.rejected.push({ label, record, problems });
         continue;
@@ -113,7 +113,13 @@ export const writing: ContentKind = {
         ...trace(batch),
       };
       const saved = existing
-        ? await updateImported(tx, { by, round, label: task.prompt_fa, ref: { type: "writing_task", id: existing.id } }, existing, data, (write) => tx.writingTask.update({ where: { id: existing.id }, data: write }))
+        ? await updateImported(
+            tx,
+            { by, round, label: task.prompt_fa, ref: { type: "writing_task", id: existing.id }, sync: mode?.sync },
+            existing,
+            data,
+            (write) => tx.writingTask.update({ where: { id: existing.id }, data: write }),
+          )
         : await tx.writingTask.create({ data: { language, level, prompt_fa: task.prompt_fa, ...data } });
       if (!existing) round.added++;
       round.accepted.push({ label: task.prompt_fa, entity: { type: "writing_task", id: saved.id }, record });

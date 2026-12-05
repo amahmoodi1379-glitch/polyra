@@ -5,7 +5,6 @@ import { formatNumber, t } from "@/i18n";
 import { isolateLatin } from "@/lib/bidi";
 import type { HomeData } from "@/server/learn/home";
 import type { NextLine, ProductionOverview, TextLine, TrackOverview } from "@/server/learn/rehearse";
-import { itemHref } from "../content/links";
 
 /** Step 2: the account today, as its home screen counts it, and the way into the app. */
 export function NowCard({ language, home }: { language: string; home: HomeData | null }) {
@@ -216,18 +215,18 @@ export function ProductionCard({ language, overview }: { language: string; overv
             (dialogue.next ? (
               <Line>
                 {t("admin.rehearse.prod.next", { n: formatNumber(dialogue.next.attempt) })}{" "}
-                <Link className={linkClass} href={`${itemHref("dialogues", dialogue.next.id)}#learner`}>
+                <span className="text-ink font-bold">
                   {dialogue.next.title}
-                </Link>
+                </span>
               </Line>
             ) : (
               <Line>{t("admin.rehearse.prod.dialogueNone", { n: formatNumber(dialogue.available) })}</Line>
             ))}
           {dialogue.tried.map((item) => (
             <Line key={item.id} dim>
-              <Link className={linkClass} href={`${itemHref("dialogues", item.id)}#learner`}>
+              <span className="text-ink font-bold">
                 {item.title}
-              </Link>
+              </span>
               <Tried attemptsDone={item.attemptsDone} results={item.scores.map(share)} nextAt={item.nextAt} />
             </Line>
           ))}
@@ -238,18 +237,18 @@ export function ProductionCard({ language, overview }: { language: string; overv
           ) : errorfix.next ? (
             <Line>
               {t("admin.rehearse.prod.next", { n: formatNumber(errorfix.next.attempt) })}{" "}
-              <Link className={linkClass} href={`${itemHref("errorfix", errorfix.next.id)}#learner`}>
+              <span className="text-ink font-bold">
                 {latin(errorfix.next.name)}
-              </Link>
+              </span>
             </Line>
           ) : (
             <Line>{t("admin.rehearse.prod.errorfixNone", { n: formatNumber(errorfix.available) })}</Line>
           )}
           {errorfix.tried.map((item) => (
             <Line key={item.id} dim>
-              <Link className={linkClass} href={`${itemHref("errorfix", item.id)}#learner`}>
+              <span className="text-ink font-bold">
                 {latin(item.name)}
-              </Link>
+              </span>
               <Tried attemptsDone={item.attemptsDone} results={item.ok.map((ok) => t(ok ? "admin.rehearse.prod.right" : "admin.rehearse.prod.wrong"))} nextAt={item.nextAt} />
             </Line>
           ))}

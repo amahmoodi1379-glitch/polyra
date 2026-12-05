@@ -123,7 +123,7 @@ export const conjugation: ContentKind = {
     };
   },
 
-  async importRecords(tx, batch, records, _parts, by) {
+  async importRecords(tx, batch, records, _parts, by, mode) {
     const round = emptyRound();
     const language = batch.language as LanguageCode;
     const keys: readonly string[] = pronounKeys[language];
@@ -171,7 +171,7 @@ export const conjugation: ContentKind = {
       seen.add(pairKey(word.id, tense));
 
       const existing = await tx.conjugationTable.findUnique({ where: { word_id_tense: { word_id: word.id, tense } } });
-      if (existing && !editable.has(existing.status)) {
+      if (existing && !mode?.sync && !editable.has(existing.status)) {
         reject([problem("locked", { code: `${table.verb} (${tense})` })]);
         continue;
       }
@@ -192,7 +192,14 @@ export const conjugation: ContentKind = {
       const name = `${table.verb} (${tense})`;
       let saved;
       if (existing) {
-        const onto = { by, round, label: name, ref: { type: "conjugation_table" as const, id: existing.id }, groups: [["forms", "accepted_variants"]] };
+        const onto = {
+          by,
+          round,
+          label: name,
+          ref: { type: "conjugation_table" as const, id: existing.id },
+          groups: [["forms", "accepted_variants"]],
+          sync: mode?.sync,
+        };
         saved = await updateImported(tx, onto, existing, data, (write) => tx.conjugationTable.update({ where: { id: existing.id }, data: write }));
       } else {
         saved = await tx.conjugationTable.create({ data: { language, word_id: word.id, tense, ...data } });

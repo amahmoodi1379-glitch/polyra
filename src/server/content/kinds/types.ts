@@ -26,6 +26,13 @@ export type PlanOptions = {
   words?: string[];
 };
 
+/**
+ * How an import treats what is already there. `sync`: the content packs (owner, 3 Dec 2026: content lives in the code and
+ * the panel changes none). The answer is what the item is now: it is written onto the item whatever its status, nothing
+ * changed by hand holds it, and what the item no longer has (a target, a transform, a sentence of a text) is set aside.
+ */
+export type ImportMode = { sync?: boolean };
+
 /** One part of an answer that is a single object with several lists, like a grammar unit (P-G). */
 export type AnswerPart = { key: string; single?: boolean };
 
@@ -54,5 +61,5 @@ export type ContentKind = {
    * Imports the records of one pasted answer; `parts[i]` is the part record i came from, `by` the
    * admin who pasted it (for the change log).
    */
-  importRecords(tx: Tx, batch: ImportBatch, records: unknown[], parts: string[], by: number | null): Promise<RoundResult>;
+  importRecords(tx: Tx, batch: ImportBatch, records: unknown[], parts: string[], by: number | null, mode?: ImportMode): Promise<RoundResult>;
 };

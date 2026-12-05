@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, useTransition, type CSSProperties } from "react";
 import { Wordmark } from "@/components/brand/wordmark";
+import { Flag } from "@/components/learn/flag";
 import { Icon, type IconName } from "@/components/learn/icons";
 import { Jelly } from "@/components/learn/jelly";
 import { Mixed } from "@/components/learn/mixed";
@@ -37,7 +38,6 @@ type Open = null | "level" | "streak" | "settings" | "lang" | SkillName;
 const skillIcon: Record<SkillName, IconName> = { vocab: "i-vocab", grammar: "i-gram", listening: "i-listen", reading: "i-read" };
 const playable = (tile: SkillTile) => !tile.lock;
 const percent = (value: number) => ({ "--p": `${Math.round(Math.max(0, Math.min(1, value)) * 100)}%` }) as CSSProperties;
-const monogram = (code: string) => code.charAt(0).toUpperCase() + code.slice(1);
 const lat = (text: string) => <span className="lat">{text}</span>;
 
 /** «۵ روز مانده · تمدید» from this many days left (PRD §3.8). */
@@ -143,25 +143,32 @@ export function Home({ data, languageName, languages, account, lengths, freeze, 
   return (
     <main className="app home">
       <section className="screen" aria-label={languageName}>
+        {/*
+          Three places (DECISIONS.md 1 Dec 2026): at the start settings and the flag of what I learn, the logo in the
+          middle on the octopus's axis, at the end my streak. The language's name and level are on «پیشرفت من».
+        */}
         <header className="tb">
+          <div className="tb-s">
+            <button type="button" className="tb-btn" aria-label={t("learn.home.settings")} onClick={() => show("settings")}>
+              <Icon name="l-gear" />
+            </button>
+            <button type="button" className="tb-flag" aria-label={`${languageName}، ${t("learn.home.level", { level: data.overall })}`} onClick={() => show("level")}>
+              <Flag code={lang} />
+            </button>
+          </div>
           <Wordmark className="tb-logo" />
           <div className="tb-e">
             <button
               type="button"
-              className={cn("chip str num", !data.streak.today && "faint")}
+              className={cn("tb-chip str num", !data.streak.today && "faint")}
               aria-label={data.streak.today ? t("learn.home.streak", { n: data.streak.count }) : t("learn.home.streakNotToday", { n: data.streak.count })}
               onClick={() => show("streak")}
             >
               <Icon name="l-chain" />
-              {formatNumber(data.streak.count)}
-            </button>
-            <button type="button" className="chip lvl" aria-label={t("learn.home.level", { level: data.overall })} onClick={() => show("level")}>
-              {languageName}
-              <span className="sep" aria-hidden="true" />
-              <b className="lat">{data.overall}</b>
-            </button>
-            <button type="button" className="tb-btn" aria-label={t("learn.home.settings")} onClick={() => show("settings")}>
-              <Icon name="l-gear" />
+              <span>
+                {formatNumber(data.streak.count)}
+                <span className="unit"> {t("learn.home.streakUnit")}</span>
+              </span>
             </button>
           </div>
         </header>
@@ -364,7 +371,7 @@ export function Home({ data, languageName, languages, account, lengths, freeze, 
               aria-current={item.code === lang ? "page" : undefined}
               onClick={() => (item.code === lang ? close() : sfx("page", 0.4))}
             >
-              <span className="monogram lat">{monogram(item.code)}</span>
+              <Flag code={item.code} />
               <span>
                 {item.name}
                 <small>{item.enrolled ? t("learn.home.learning") : t("learn.home.otherLanguage")}</small>

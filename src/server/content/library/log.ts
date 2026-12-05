@@ -1,4 +1,5 @@
 import type { Prisma } from "@/generated/prisma/client";
+import { contentChanged } from "@/server/learn/content-changes";
 import type { Tx } from "../kinds/types";
 
 /**
@@ -78,6 +79,8 @@ export function changes(before: Record<string, unknown>, after: Record<string, u
 }
 
 export async function logChange(tx: Tx, adminId: number | null, entry: LogEntry) {
+  // The learner content this server keeps in memory reads itself again soon (src/server/learn/content.ts).
+  contentChanged();
   await tx.adminLog.create({
     data: {
       admin_id: adminId,

@@ -3,7 +3,7 @@
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { CircleAlert, LoaderCircle, UserPlus } from "lucide-react";
-import { Segmented } from "@/app/admin/content/[type]/[id]/form-kit";
+import { Segmented } from "@/components/admin/form-kit";
 import { Button } from "@/components/ui/button";
 import { t } from "@/i18n";
 import type { AdminLanguage } from "@/server/accounts";

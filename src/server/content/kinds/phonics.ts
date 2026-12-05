@@ -89,7 +89,7 @@ export const phonics: ContentKind = {
     };
   },
 
-  async importRecords(tx, batch, records, parts, by) {
+  async importRecords(tx, batch, records, parts, by, mode) {
     const round = emptyRound();
     const { label, kind, order_no } = params<PhonicsParams>(batch);
     for (const [index, record] of records.entries()) {
@@ -107,7 +107,7 @@ export const phonics: ContentKind = {
         continue;
       }
       const existing = (await tx.phonicsLesson.findMany({ where: { language: batch.language } })).find((row) => same(row.sound_label, label));
-      if (existing && !editable.has(existing.status)) {
+      if (existing && !mode?.sync && !editable.has(existing.status)) {
         reject([problem("locked", { code: label })]);
         continue;
       }
@@ -123,7 +123,9 @@ export const phonics: ContentKind = {
         ...trace(batch),
       };
       const saved = existing
-        ? await updateImported(tx, { by, round, label, ref: { type: "phonics_lesson", id: existing.id } }, existing, data, (write) => tx.phonicsLesson.update({ where: { id: existing.id }, data: write }))
+        ? await updateImported(tx, { by, round, label, ref: { type: "phonics_lesson", id: existing.id }, sync: mode?.sync }, existing, data, (write) =>
+            tx.phonicsLesson.update({ where: { id: existing.id }, data: write }),
+          )
         : await tx.phonicsLesson.create({ data: { language: batch.language, ...data } });
       if (!existing) round.added++;
       round.accepted.push({ label, entity: { type: "phonics_lesson", id: saved.id }, record, part });

@@ -200,7 +200,7 @@ describe("publishing (PRD §13.5)", () => {
     const cafe = await text(lines.map((line) => line.id));
 
     const result = await publishReady("fr", ADMIN);
-    expect(result).toEqual({ published: 12, bySlug: { words: 1, sentences: 10, texts: 1 }, blocked: 1 });
+    expect(result).toEqual({ published: 12, bySlug: { words: 1, sentences: 10, texts: 1 }, blocked: 1, held: [expect.stringMatching(/^words \d+ «eau».*: /)] });
     expect((await testDb.word.findUniqueOrThrow({ where: { id: eau.id } })).status).toBe("approved");
     expect(await testDb.sentence.count({ where: { id: { in: lines.map((line) => line.id) }, status: "published" } })).toBe(2);
     expect(await testDb.question.count({ where: { text_id: cafe.id, status: "published" } })).toBe(8);
@@ -216,13 +216,13 @@ describe("publishing (PRD §13.5)", () => {
     });
 
     // Nothing new to publish: no second log row.
-    expect(await publishReady("fr", ADMIN)).toEqual({ published: 0, bySlug: {}, blocked: 1 });
+    expect(await publishReady("fr", ADMIN)).toMatchObject({ published: 0, bySlug: {}, blocked: 1 });
     expect((await lastLog()).id).toBe(row.id);
 
     const log = await listLog("publish", 1);
     expect(log.items).toHaveLength(1);
     expect(log.items[0]).toEqual(
-      expect.objectContaining({ action: "publish", title: { text: t("admin.log.publish.title", { count: 12 }), voice: "fa" }, revert: "no", href: "/admin/publish?lang=fr" }),
+      expect.objectContaining({ action: "publish", title: { text: t("admin.log.publish.title", { count: 12 }), voice: "fa" }, revert: "no", href: null }),
     );
     expect(log.items[0].lines.map((line) => line.key)).toEqual(["words", "sentences", "texts", "children"]);
     expect(log.items[0].lines[0].note).toBe(t("admin.log.publish.items", { count: 1, list: isolateLatin("pain") }));

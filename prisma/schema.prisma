@@ -1433,6 +1433,8 @@ model ContentReport {
   status        ReportStatus   @default(open)
   resolved_by   Int?
   created_at    DateTime       @default(now()) @db.Timestamptz(3)
+  /// When «کپی همه تازه‌ها» on «گزارش‌های اشکال» took it for Claude Code (DECISIONS.md, 3 Dec 2026).
+  copied_at     DateTime?      @db.Timestamptz(3)
 
   user User? @relation(fields: [user_id], references: [id], onDelete: SetNull)
 
@@ -1620,6 +1622,8 @@ model ErrorLog {
   stack      String?
   user_id    Int?
   request_id String?
+  /// When the owner copied this row for Claude Code («کپی»، «کپی همه تازه‌ها»); null = not sent yet (DECISIONS.md, 3 Dec 2026).
+  copied_at  DateTime? @db.Timestamptz(3)
 
   @@index([ts])
   @@map("error_log")

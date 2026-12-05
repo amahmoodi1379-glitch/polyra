@@ -14,7 +14,10 @@ import { checkItems, type CheckedItem } from "./checks";
  */
 
 export type PublishPreview = { ready: CheckedItem[]; blocked: CheckedItem[] };
-export type PublishResult = { published: number; bySlug: Partial<Record<LibrarySlug, number>>; blocked: number };
+/** `held`: the first items that stayed unpublished, each with what it lacks (for the loader's report to «خطاها»). */
+export type PublishResult = { published: number; bySlug: Partial<Record<LibrarySlug, number>>; blocked: number; held: string[] };
+
+const HELD_SHOWN = 50;
 
 const publishedOnly = { status: "published" as ContentStatus };
 const notYet = { notIn: ["published", "retired"] as ContentStatus[] };
@@ -100,7 +103,11 @@ export async function publishReady(language: string, adminId: number | null, onl
       if (published > 0 || children.targets > 0 || children.questions > 0 || children.sentences > 0) {
         await logChange(tx, adminId, { action: "publish", entity: "publish", entityId: language, before: null, after: { items: ids, children } });
       }
-      return { published, bySlug, blocked: checked.length - ready.length };
+      const held = checked
+        .filter((item) => item.reasons.length > 0)
+        .slice(0, HELD_SHOWN)
+        .map((item) => `${item.slug} ${item.id} «${item.title}»${item.level ? ` (${item.level})` : ""}: ${item.reasons.join("; ")}`);
+      return { published, bySlug, blocked: checked.length - ready.length, held };
     },
     { timeout: 120_000 },
   );
