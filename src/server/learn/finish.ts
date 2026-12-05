@@ -62,7 +62,19 @@ export async function finishSession(tx: Tx, row: Session, plan: StoredPlan, ctx:
   }
 
   // «حالا می‌توانی…»: the last unit of this session that reached step 2 and has a can-do line.
-  const canDo = logs.map((log) => content.units.find((unit) => unit.id === log.item_id)?.canDoFa).find((line) => !!line) ?? null;
+  let canDo = logs.map((log) => content.units.find((unit) => unit.id === log.item_id)?.canDoFa).find((line) => !!line) ?? null;
+  // An A1 path session (PRD §8ج.6): the last lesson finished says it, or its unit at the unit's end.
+  let lessons: EndSummary["lessons"] = null;
+  const pathViews = Object.values(plan.path ?? {});
+  if (pathViews.length > 0) {
+    const finished = await tx.pathState.findMany({ where: { user_id: row.user_id, lesson_id: { in: pathViews.map((view) => view.id) }, done_at: { gte: row.created_at } }, select: { lesson_id: true } });
+    const done = new Set(finished.map((item) => item.lesson_id));
+    const last = pathViews.filter((view) => done.has(view.id)).sort((a, b) => a.unit.no - b.unit.no || a.no - b.no).at(-1);
+    if (last) {
+      canDo = last.unitEnd ? last.unit.canDo : last.canDo;
+      lessons = { done: done.size, unitEnd: pathViews.some((view) => done.has(view.id) && view.unitEnd) };
+    }
+  }
 
   const below = vocab.knownBelow ? levelIndex(content, vocab.knownBelow) : -1;
   const introduced = new Set(items.filter((item) => item.itemType === "word").map((item) => item.itemId));
@@ -97,6 +109,7 @@ export async function finishSession(tx: Tx, row: Session, plan: StoredPlan, ctx:
     newUnitsToday: counts.newUnits,
     knownWords,
     canDo,
+    ...(lessons ? { lessons } : {}),
     station,
     streak,
     tomorrow: dueTomorrow,

@@ -39,7 +39,8 @@ export type PathRecord = {
   people: Record<string, string>;
 };
 export type PathSource = { file: string; order: number; code: string; record: PathRecord; codes: string[] };
-export type PathRelease = { testers: boolean; live: boolean };
+/** Who sees the path; `complete`: it holds the whole of A1, so a learner who finished it goes on with the usual engine (PRD §8ج.2). */
+export type PathRelease = { testers: boolean; live: boolean; complete?: boolean };
 export type BuiltPath = { lessons: PathSource[]; release: PathRelease; errors: Note[]; notes: Note[] };
 
 type Character = { label: string; gender: "f" | "m"; fa: string; look: string; say: string | null };
@@ -85,7 +86,8 @@ function readRelease(file: string, path: string, errors: Note[]): PathRelease {
   try {
     const value = JSON.parse(readFileSync(path, "utf8")) as Partial<PathRelease>;
     if (typeof value.testers !== "boolean" || typeof value.live !== "boolean") throw new Error("needs «testers» and «live», true or false");
-    return { testers: value.testers, live: value.live };
+    if (value.complete !== undefined && typeof value.complete !== "boolean") throw new Error("«complete» is true or false");
+    return { testers: value.testers, live: value.live, ...(value.complete ? { complete: true } : {}) };
   } catch (error) {
     errors.push({ file, line: 1, text: error instanceof Error ? error.message : String(error) });
     return { testers: false, live: false };
@@ -97,7 +99,8 @@ export function chunkForms(word: { lemma: string; pos: Pos | string; gender: Gen
   const forms = [formKey(word.lemma)];
   if (word.pos !== "noun" || !word.gender) return { forms, needs: [] };
   if (word.number === "pl_only") return { forms, needs: [language === "fr" ? "les" : "die"] };
-  const article = language === "fr" ? (word.gender === "m" ? "un" : word.gender === "f" ? "une" : "un") : word.gender;
+  // The article the card shows (`displayFor` in the engine): French «un»/«une», German der/die/das.
+  const article = language === "fr" ? (word.gender === "f" ? "une" : "un") : word.gender === "f" ? "die" : word.gender === "n" ? "das" : "der";
   return { forms, needs: [article] };
 }
 

@@ -84,6 +84,8 @@ export type Question = {
   sounds?: HeardWord[];
   /** P1: the word heard, named on the feedback screen. P4: the word shown, whose sound is asked. */
   heard?: HeardWord;
+  /** M3: who says the sentence, in Persian (PRD §8ج.5). */
+  speaker?: string;
 };
 
 export type AnswerSpec =
@@ -112,9 +114,13 @@ export type AnswerSpec =
        * words one letter from the answer, which stay wrong.
        */
       typo?: string[] | null;
+      /** A learner early in the A1 path types with these letters instead of a keyboard (PRD §8ج.5); `" "` is the space. */
+      bank?: string[];
+      /** The bank holds the words of a phrase (`tu`, `t'`, `appelles`), put one after the other with a space between. */
+      bankWords?: boolean;
     }
-  /** W4b: the hidden letters, in order. */
-  | { kind: "letters"; word: string; hidden: number[] }
+  /** W4b: the hidden letters, in order; `bank` as in a typed answer. */
+  | { kind: "letters"; word: string; hidden: number[]; bank?: string[] }
   | { kind: "tiles"; tiles: string[]; orders: string[][] }
   /** W3d: five words and five meanings; only the target pair is scored. */
   | { kind: "pairs"; left: Choice[]; right: Choice[]; pairs: Record<string, string>; target: string }

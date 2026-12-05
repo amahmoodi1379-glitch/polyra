@@ -43,6 +43,8 @@ export type EndSummary = {
   tomorrow: number;
   /** At most one message (PRD §3.11). «shorter» without `to` reminds a 10-minute learner of «امروز وقت کم دارم». */
   message: EndMessage | null;
+  /** A1 path lessons finished in this session (PRD §8ج.6); `canDo` is then the last one's, or its unit's at the unit's end. */
+  lessons?: { done: number; unitEnd: boolean } | null;
   /** «مسیر عمومی را تا B2 تمام کردی» (PRD §3.13): once, in place of the end screen, with what was learned. */
   pathDone?: { level: string; words: number; units: number; texts: number; days: number } | null;
   /** Nothing of today's plan is left (DECISIONS.md 30 Nov 2026): «برنامه امروز تمام شد» and «تا فردا» first. Absent in older ends. */

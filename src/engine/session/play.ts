@@ -116,6 +116,8 @@ export type PlayResult =
       sample?: SampleAnswer | null;
       /** «این را بلدم» pressed, or a «پیش‌آزمون» answered (PRD §11.5): for today's counts and the pretest mode. */
       known?: { kind: "iknow" | "pretest"; ok: boolean } | null;
+      /** An A1 path lesson finished at its end card (PRD §8ج.3 step 6): its `path_state` row to write. */
+      path?: { lessonId: number } | null;
       advanced: Advanced;
     };
 
@@ -149,6 +151,9 @@ export function wantsAlt(plan: SessionPlan, card: Card, why: { muted: boolean; n
  */
 export function needsSound(plan: SessionPlan, card: Card): boolean {
   if (card.t === "drill" || card.t === "phonics" || card.t === "phonicsq" || card.t === "speak") return true;
+  // A path lesson's «بگو و مقایسه کن» and its exercises heard first (M1, M5) leave alone, never the lesson (PRD §8ج.3).
+  if (card.t === "path") return card.path?.part === "say";
+  if (card.t === "pathq") return !!card.ex?.audio;
   if (card.t === "text") return card.text?.track === "listening";
   if (card.t === "textwords") return plan.queue.some((other) => other.block === card.block && other.t === "text" && other.text?.track === "listening");
   return false;
@@ -180,6 +185,40 @@ export function playCard(plan: SessionPlan, cardId: string, answer: RawAnswer, t
     firstTyping: false,
     rating: null,
   };
+
+  // A card of an A1 path lesson (PRD §8ج.3): its parts are seen, its exercises, «بگو و مقایسه کن» and role play are practice
+  // only (`review_log.kind = practice`, no card, no step), and its end card finishes the lesson.
+  if ((card.t === "path" || card.t === "pathq") && card.path) {
+    const info = card.path;
+    const none = { single: null, round: null, state: null, roundState: null, notebook: [], pair: null, drill: null, text: null, keyWords: [], phonics: null, phonicsLater: false };
+    const lesson: PlayLog = { ...base, itemType: "path_lesson", itemId: info.lessonId, code: null };
+    const dropped = "skip" in answer && answer.skip === "drop" && needsSound(plan, card);
+    if (dropped) {
+      const advanced = advance(plan, { cardId, result: "seen", skip: "drop", elapsedSec: timing.elapsedSec }, ctx.settings);
+      return { done: true, card, ex: null, graded: null, log: { ...lesson, code: ex?.code ?? (info.part === "say" ? "M8" : null), result: "idk", raw: "drop" }, ...none, advanced };
+    }
+    if (card.t === "pathq") {
+      if (!ex) throw new Error(`Card ${cardId} has no exercise`);
+      const outcome = grade(ex, answer, { language: env.language, wordsWithLemma: env.wordsWithLemma });
+      if (outcome.result === "synonym" || outcome.result === "persian") return { done: false, outcome };
+      const advanced = advance(plan, { cardId, result: outcome.result, elapsedSec: timing.elapsedSec }, ctx.settings);
+      const log: PlayLog = { ...lesson, kind: "practice", code: ex.code, result: outcome.result, reason: outcome.reason, raw: outcome.raw };
+      return { done: true, card, ex, graded: outcome, log, ...none, advanced };
+    }
+    const advanced = advance(plan, { cardId, result: "seen", elapsedSec: timing.elapsedSec }, ctx.settings);
+    if (info.part === "role" && info.role) {
+      const firsts = "turns" in answer && Array.isArray(answer.turns) ? answer.turns : [];
+      const right = gradeDialogue(info.role, firsts);
+      const log: PlayLog = { ...lesson, kind: "practice", code: "R1", result: right.every(Boolean) ? "correct" : "wrong", raw: JSON.stringify(firsts) };
+      return { done: true, card, ex: null, graded: null, log, ...none, advanced };
+    }
+    if (info.part === "say") {
+      const rating: SpeakRating = "self" in answer && (answer.self === "ok" || answer.self === "near") ? answer.self : "no";
+      const log: PlayLog = { ...lesson, kind: "self", code: "M8", sentenceId: info.say?.sentence.id ?? null, result: SPEAK_RESULT[rating] };
+      return { done: true, card, ex: null, graded: null, log, ...none, advanced };
+    }
+    return { done: true, card, ex: null, graded: null, log: lesson, ...none, path: info.part === "end" ? { lessonId: info.lessonId } : null, advanced };
+  }
 
   // A sentence heard alone or a listening text left out without sound (PRD §10.12, T62): unscored, no
   // counter moves and nothing is written, so it stays due; a text's other stages and its key words go with it.

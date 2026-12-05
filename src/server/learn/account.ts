@@ -109,6 +109,7 @@ export async function deleteAccount(userId: number, now = new Date()): Promise<D
       await tx.dialogueState.deleteMany(mine);
       await tx.errorfixState.deleteMany(mine);
       await tx.writingEntry.deleteMany(mine);
+      await tx.pathState.deleteMany(mine);
       await tx.notebookEntry.deleteMany(mine);
       await tx.newWordQueue.deleteMany(mine);
       await tx.dailyCounter.deleteMany(mine);

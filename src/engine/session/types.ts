@@ -49,7 +49,48 @@ export type CardKind =
   /** A whole situational dialogue on one screen, turn by turn (S3, PRD §8b.4); its item is `d:<dialogue id>`. */
   | "dialogue"
   /** A find-the-mistake text (S4, PRD §8b.5); its item is `e:<item id>`. */
-  | "errorfix";
+  | "errorfix"
+  /** A part of an A1 path lesson that is not an exercise (PRD §8ج.3): `path.part` says which; its item is `a:<lesson id>`. */
+  | "path"
+  /** One exercise of an A1 path lesson (M1–M9, PRD §8ج.5), never scored; its item is `a:<lesson id>`. */
+  | "pathq";
+
+/** The parts of an A1 path lesson in the order they come (PRD §8ج.3); a chunk is a word's intro card and first exercise. */
+export type PathPart = "known" | "scene" | "teaches" | "pattern" | "practice" | "say" | "role" | "end";
+
+export type PathCard = {
+  lessonId: number;
+  part: PathPart;
+  /** «بگو و مقایسه کن» (M8): the sentence to say. */
+  say?: SpeakView;
+  /** The role play: the scene's lines of the other side, the learner's to choose (PRD §8ج.3 step 5). */
+  role?: DialogueView;
+  /** A lesson exercise answered wrong, once more at the end of the lesson. */
+  retry?: boolean;
+};
+
+/** A line of a path scene as its card shows it. */
+export type PathLineView = { speaker: string; speakerFa: string; line: SentenceView };
+
+/** An A1 path lesson as its cards show it (PRD §8ج.3). */
+export type PathLessonView = {
+  id: number;
+  code: string;
+  unit: { no: number; title: string; canDo: string; lessons: number };
+  no: number;
+  title: string;
+  canDo: string;
+  /** The unit's last lesson: its end card says the unit's «حالا می‌توانی…» too. */
+  unitEnd: boolean;
+  known: SentenceView[];
+  scene: { fa: string; image: string | null; lines: PathLineView[] } | null;
+  /** The chunks' words, in order (their cards are in `SessionPlan.words`). */
+  chunks: number[];
+  teaches: SentenceView[];
+  pattern: { title: string; ask: string | null; see: SentenceView[]; notes: string[]; rows: { cells: string[]; sentence: SentenceView }[] } | null;
+  /** French or German words in the lesson's Persian notes, to touch (PRD §5.9). */
+  glossary?: Glossary;
+};
 
 /** What a speaking card carries, with the row before it so both sides write the same state after it (PRD §8b). */
 export type ProdCard =
@@ -137,6 +178,8 @@ export type Card = {
    * of the probation card it makes (PRD §9.7: 5, a recognize word 3, a colloquial one 2).
    */
   probationStep?: number;
+  /** A card of an A1 path lesson (PRD §8ج.3). */
+  path?: PathCard;
 };
 
 /** Exercises made in advance for one single-exercise item (PRD §10.7). */
@@ -169,6 +212,8 @@ export type WordCard = {
   tables: TableView[];
   /** French or German words of the note and the collocations, to touch for their meaning (PRD §5.9). */
   glossary?: Glossary;
+  /** A chunk of the A1 path: its reading tip, compared with the nearest Persian sound (PRD §8ج.1). */
+  tipFa?: string | null;
 };
 
 /** `glossary`: the meaning of the verb's forms and the pronouns, to touch (PRD §5.9); absent in plans saved before it. */
@@ -228,6 +273,8 @@ export type SessionPlan = {
   textStates: Record<string, TextStateE | null>;
   /** The phonics round, if the session has one (absent in plans saved before it existed). */
   phonics?: PhonicsPlan | null;
+  /** The A1 path lessons of the session, by id (PRD §8ج.3). */
+  path?: Record<number, PathLessonView>;
   /** The learner's confusion pairs with the plan's words, kept up to date during the session (PRD §9.9). */
   pairs: ConfusionE[];
   /** Pairs that existed when the session was built, as "a:b": only these can show their card (PRD §10.7). */
@@ -238,5 +285,5 @@ export type SessionPlan = {
   rounds: Record<string, { item: string; step: number; last: number; answers: RoundAnswer[] }>;
   counters: Counters;
   /** What the end screen and the start button show (PRD §3.2, §3.9); sentence drills count as reviews (DECISIONS.md). */
-  summary: { reviews: number; newItems: number; newWords: number; newUnits: number; newConj: number; newTexts: number; resumeText: boolean };
+  summary: { reviews: number; newItems: number; newWords: number; newUnits: number; newConj: number; newTexts: number; resumeText: boolean; newLessons?: number };
 };

@@ -1,4 +1,4 @@
-import { hasCard, levelIndex } from "@/engine/content";
+import { hasCard, levelIndex, type Content } from "@/engine/content";
 import { drillCounts, drillGate } from "@/engine/drill";
 import { grammarLevel, grammarProgress, indexItems, overallLevel, vocabProgress } from "@/engine/levels";
 import { openEntries } from "@/engine/notebook";
@@ -9,7 +9,8 @@ import { introducedCardWords } from "@/engine/session/newmaterial";
 import type { PlanHighlights } from "@/engine/session/highlights";
 import { makeEnv } from "@/engine/session/views";
 import { num } from "@/engine/settings";
-import type { SkillName } from "@/engine/state";
+import { pathInfo } from "@/engine/session/lesson-path";
+import type { LearnerSnapshot, SkillName } from "@/engine/state";
 import type { Track } from "@/engine/content";
 import { dueTexts, indexTextStates, nextAttempt, stageDone, textLevelUp, textProgress, textWaiting, trackStarted, type TextEnv } from "@/engine/texts";
 import { catchUp, doneToday, streakAliveUntil } from "@/engine/streak";
@@ -74,6 +75,11 @@ export type HomeData = {
   /** «تمرین نوشتن این هفته» (PRD §8b.6): the card while this week's task waits. */
   writing: { min: number; max: number } | null;
   /**
+   * The A1 path's strip under the jelly (PRD §8ج.6), for a learner who follows it: the unit of the next lesson, the lessons done
+   * in it and the next one's number; `soon` once every lesson is done and more are still to come.
+   */
+  path: { unitNo: number; unitTitle: string; lessons: number; done: number; next: number | null; soon: boolean } | null;
+  /**
    * The lock page's summary (PRD §3.8), while the language is locked: words and units learned, reviews
    * waiting, and the last day the streak lives (today: «تا پایان امشب»). A zero hides its line.
    */
@@ -94,6 +100,23 @@ async function planLine(user: Learner, enrollment: { language: string; trial_sta
   if (!enrollment.trial_started_at) return { kind: "trialNotStarted" };
   if (enrollment.trial_ends_at && now < enrollment.trial_ends_at) return { kind: "trial", hours: Math.ceil((enrollment.trial_ends_at.getTime() - now.getTime()) / 3_600_000) };
   return { kind: "none" };
+}
+
+/** The A1 path's strip (PRD §8ج.6), or null for a learner who does not follow it. */
+function pathStrip(content: Content, learner: LearnerSnapshot): HomeData["path"] {
+  const info = pathInfo(content, learner);
+  if (!info) return null;
+  const next = info.left[0] ?? null;
+  const unitNo = next?.unit.no ?? info.lessons.at(-1)!.unit.no;
+  const inUnit = info.lessons.filter((lesson) => lesson.unit.no === unitNo);
+  return {
+    unitNo,
+    unitTitle: inUnit[0].unit.titleFa,
+    lessons: inUnit.length,
+    done: inUnit.filter((lesson) => info.done.has(lesson.id)).length,
+    next: next?.no ?? null,
+    soon: !next,
+  };
 }
 
 /** `given`: the preview already built for this page (null: none), so it is not built again. */
@@ -265,6 +288,7 @@ export async function homeData(user: Learner, language: LanguageCode, now = new 
     comingSoon: languageRow?.coming_soon_fa?.trim() || null,
     pathDone: !!enrollment.path_done_at,
     writing: writing.state === "open" ? { min: writing.task.minWords, max: writing.task.maxWords } : null,
+    path: pathStrip(content, learner),
     lockSummary,
   };
 }

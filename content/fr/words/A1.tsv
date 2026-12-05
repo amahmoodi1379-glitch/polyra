@@ -99,7 +99,7 @@ tu t'appelles comment	phrase			اسمت چیه؟	اسمت چیست	people	parts:
 et toi	interj			تو چی؟	تو چطور	people	path:1
 et vous	interj			شما چی؟	شما چطور	people	path:1
 aller	verb			رفتن	رفتن	actions
-bien	adv			خوب (قید)، به‌خوبی	bien: خوب	qualities	note:قید است و با فعل می‌آید: Je vais bien. «خوب» با اسم bon است: un bon livre.	coll:très bien → خیلی خوب
+bien	adv			خوب (برای حال و کار)، به‌خوبی	bien: خوب	qualities	note:«خوب» برای حال و کار bien است: Ça va bien. «خوب» برای چیزها bon است: un bon livre.	coll:très bien → خیلی خوب
 très	adv			خیلی	خیلی	qualities
 bon	adj			خوب	bon: خوب	qualities	note:صفت است و با اسم می‌آید: un bon livre. «خوب» با فعل bien است: Il parle bien. «بُن» در فارسی یعنی کوپن خرید، ولی bon یعنی «خوب».
 grand	adj			بزرگ، قدبلند	بزرگ	qualities
@@ -125,7 +125,7 @@ excusez-moi	interj			ببخشید، معذرت می‌خواهم	ببخشید	pe
 d'accord	adv			باشه، موافقم	باشه	abstract
 être d'accord	phrase			موافق بودن	موافق بودن	abstract	parts:être d'accord
 faire	verb			انجام دادن، کردن، درست کردن	انجام دادن	actions
-mal	adv			بد (قید)، به‌بدی	mal: بد	qualities
+mal	adv			بد (برای حال و کار)، به‌بدی	mal: بد	qualities
 aller bien	phrase			حال کسی خوب بودن	حال خوب داشتن	people	parts:aller bien
 
 # first things and everyday verbs

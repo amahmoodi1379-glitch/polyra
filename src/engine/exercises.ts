@@ -4,7 +4,7 @@
  * whether it needs sound, and which `time.*` estimate it costs (§10.1).
  */
 
-export type ExerciseFamily = "word" | "colloquial" | "grammar" | "conjugation" | "drill" | "phonics";
+export type ExerciseFamily = "word" | "colloquial" | "grammar" | "conjugation" | "drill" | "phonics" | "path";
 export type TimeKey = "time.choice" | "time.type_word" | "time.type_sentence" | "time.arrange" | "time.l1" | "time.l2" | "time.l3";
 
 export type ExerciseDef = {
@@ -85,6 +85,15 @@ export const exerciseDefs: ExerciseDef[] = [
   def("P3", "phonics", 1, false, "time.choice", { audio: true }),
   def("P4", "phonics", 1, false, "time.choice", { audio: true }),
   def("P5", "phonics", 1, false, "time.choice"),
+  // The A1 path's lesson exercises (PRD §8ج.5): no ladder and no score, made from the lesson's own fields.
+  def("M1", "path", 1, false, "time.choice", { audio: true }),
+  def("M2", "path", 1, true, "time.arrange", { multiPair: true }),
+  def("M3", "path", 1, true, "time.choice"),
+  def("M4", "path", 1, true, "time.arrange"),
+  def("M5", "path", 1, false, "time.choice", { audio: true }),
+  def("M6", "path", 1, false, "time.arrange"),
+  def("M7", "path", 1, false, "time.arrange", { multiPair: true }),
+  def("M9", "path", 1, true, "time.choice"),
 ];
 
 const byCode = new Map(exerciseDefs.map((item) => [item.code, item]));
@@ -162,4 +171,11 @@ export const SHAPE = {
   phonicsQuestions: 6,
   phonicsLiaisonQuestions: 4,
   phonicsSamples: 2,
+  /** The A1 path (PRD §8ج.5): a lesson exercise type comes at most twice; M1 first with two options, then three; M4 one extra tile; M6 two extra letters; M2 and M7 up to four pairs; M3, M5 and M9 three options. */
+  pathTypeMax: 2,
+  pathM1First: 2,
+  pathOptions: 3,
+  pathExtraTiles: 1,
+  pathExtraLetters: 2,
+  pathPairs: 4,
 } as const;

@@ -328,7 +328,7 @@ export async function loadContent(language: string, audience: Audience, modules:
   const dialogues = await db.dialogue.findMany({ where: { language, ...ofModules }, select: { id: true, code: true, level: true, title_fa: true, situation_fa: true, turns: true, status: true, suspended: true } });
   const phonicsRows = await db.phonicsLesson.findMany({ where: visible });
   // The A1 path (PRD §8ج): for everyone when its release.json says live, for testers and the panel when it says testers.
-  const pathRelease = await appSetting<{ testers: boolean; live: boolean }>(`path.release.${language}`);
+  const pathRelease = await appSetting<{ testers: boolean; live: boolean; complete?: boolean }>(`path.release.${language}`);
   const pathOpen = pathRelease.live || (audience !== "public" && pathRelease.testers);
   const pathRows = pathOpen ? await db.pathLesson.findMany({ where: { language, status: { in: ["approved", "published"] }, suspended: false }, orderBy: { order_no: "asc" } }) : [];
   const pathImages = pathRows.length
@@ -488,6 +488,7 @@ export async function loadContent(language: string, audience: Audience, modules:
       .map((row) => textOf(row, { sentences, words, assets, durations })),
     phonics: phonicsRows.map((row) => phonicsOf(row, lang, fileOf)),
     path,
+    pathComplete: pathRelease.complete === true,
     dialogues: dialogues
       .filter((row) => statuses.includes(row.status) && !row.suspended && openLevels.includes(row.level))
       .flatMap((row): DialogueC[] => {

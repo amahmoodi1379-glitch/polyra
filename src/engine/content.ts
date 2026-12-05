@@ -252,6 +252,8 @@ export type Content = {
   errorfixes: ErrorfixC[];
   /** The A1 path (PRD §8ج) when the learner may see it, in order; empty otherwise. */
   path?: PathLessonC[];
+  /** The path holds the whole of A1 (`complete` in its release.json): a learner who finished it goes on with the usual engine (§8ج.2). */
+  pathComplete?: boolean;
   // Indexes the loader fills once.
   wordByCode: Map<string, WordC>;
   /** Word targets of each word, grammar targets of each unit. */

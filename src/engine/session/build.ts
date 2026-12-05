@@ -1,7 +1,7 @@
 import { newItemState, PROBATION_STEP, strongestPartner } from "../answer";
-import { buildG0, buildGrammarEx, buildWordEx, type BuildEnv } from "../build";
+import { buildG0, buildGrammarEx, buildWordEx, sentenceViewOf, type BuildEnv } from "../build";
 import { grammarSampleDue, typoForms, wordProbationStep } from "../placement";
-import { genderButtons, levelIndex, TRACKS, type ConjC, type Content, type Track, type UnitC, type WordC } from "../content";
+import { genderButtons, levelIndex, TRACKS, type ConjC, type Content, type PathLessonC, type Track, type UnitC, type WordC } from "../content";
 import { buildDrillEx, drillGate, drillKey, drillOrder } from "../drill";
 import type { Ex } from "../ex";
 import { exerciseDef, SHAPE, type TimeKey } from "../exercises";
@@ -47,7 +47,8 @@ import {
 } from "../texts";
 import { addDays, tehranDate, tehranDayStart } from "../time";
 import { conjCandidates, introducedCardWords, nextNewWords, nextUnit } from "./newmaterial";
-import { orderEntries, type Entry } from "./order";
+import { orderEntries, type Entry, type PathChunk } from "./order";
+import { pathEnv, pathInfo, pathKey, pathLessonView, pathPractice, pathRole, pathSay, type PathInfo } from "./lesson-path";
 import type { Card, PhonicsPlan, PlanItem, Scope, SessionPlan } from "./types";
 import { lessonView, makeEnv, tableView, textView, wordCard } from "./views";
 
@@ -108,6 +109,8 @@ type Ctx = {
   audio: boolean;
   items: ItemIndex;
   states: Map<string, ItemStateE>;
+  /** The A1 path, for a learner who follows it (PRD §8ج.2). */
+  path: PathInfo | null;
 };
 
 const time = (settings: Settings, ex: Ex | null | undefined) => (ex ? num(settings, exerciseDef(ex.code).time) : 0);
@@ -361,16 +364,19 @@ export function buildSession(content: Content, snapshot: LearnerSnapshot, settin
   let budget = fullBudget;
   /** The shortest exercise: below it nothing more fits. */
   const minCost = Math.min(...TIME_KEYS.map((key) => num(settings, key)));
-  const env = makeEnv(content, snapshot, settings, seeded(opts.seed, "build"));
+  // A learner of the A1 path (PRD §8ج.4): lessons instead of the usual new material, and only sentences they can read.
+  const path = pathInfo(content, snapshot);
+  const baseEnv = makeEnv(content, snapshot, settings, seeded(opts.seed, "build"));
+  const env = path ? pathEnv(baseEnv, path.finished, (path.left[0] ?? path.lessons.at(-1)!).unit.no, settings) : baseEnv;
   // The words a text is waiting for join the queue now, so this session may already bring them.
-  const queueWords = GAP_SCOPES.has(scope) ? textGap(content, snapshot, settings, now, env.known) : [];
+  const queueWords = GAP_SCOPES.has(scope) && !path ? textGap(content, snapshot, settings, now, env.known) : [];
   const learner: LearnerSnapshot = queueWords.length
     ? { ...snapshot, queue: [...snapshot.queue, ...queueWords.map((wordId, i) => ({ wordId, source: "key_word" as const, addedAt: new Date(now.getTime() + i).toISOString() }))] }
     : snapshot;
   const items = indexItems(learner.items);
   const states = new Map(learner.items.map((item) => [itemKey(item.itemType, item.itemId), item]));
   const active = activeCards(content);
-  const ctx: Ctx = { content, learner, settings, now, today, env, audio: !opts.noAudio, items, states };
+  const ctx: Ctx = { content, learner, settings, now, today, env, audio: !opts.noAudio, items, states, path };
 
   // Step 1: pace, backlog and the word cap (PRD §10.2).
   const pace = updatePace(
@@ -423,6 +429,10 @@ export function buildSession(content: Content, snapshot: LearnerSnapshot, settin
     entries.push(entry);
     inPlan.add(entry.key);
     if (entry.planItem) planItems[entry.planItem.key] = entry.planItem;
+    if (entry.t === "path") {
+      for (const item of entry.planItems) planItems[item.key] = item;
+      for (const chunk of entry.chunks) inPlan.add(itemKey("word", chunk.word.id));
+    }
     used += entry.cost;
   };
 
@@ -431,7 +441,8 @@ export function buildSession(content: Content, snapshot: LearnerSnapshot, settin
   const wantGrammar = scope !== "vocab" && !textScope;
 
   // ── Texts (PRD §7.4, §7.5): none without sound in listening; only mixed and the two text sessions have them ──
-  const textTracks: Track[] = (scope === "mixed" ? (["listening", "reading"] as Track[]) : textScope ? [scope] : []).filter(
+  // A learner of the A1 path reads what its lessons bring, not texts (PRD §8ج.4).
+  const textTracks: Track[] = (path ? [] : scope === "mixed" ? (["listening", "reading"] as Track[]) : textScope ? [scope] : []).filter(
     (track) => ctx.audio || track === "reading",
   );
   const tenv: TextEnv = {
@@ -513,7 +524,7 @@ export function buildSession(content: Content, snapshot: LearnerSnapshot, settin
 
   // Step 3: one phonics round, kept apart from the plan, its time taken from the session once (PRD §8.4, §10.9);
   // in mixed and vocabulary sessions of the auto mode, or alone in «الفبا و تلفظ». Never without sound.
-  const wantsPhonics = scope === "phonics" || ((scope === "mixed" || scope === "vocab") && learner.enrollment.phonicsAuto && budget > 0);
+  const wantsPhonics = scope === "phonics" || ((scope === "mixed" || scope === "vocab") && learner.enrollment.phonicsAuto && budget > 0 && !path);
   const phonicsPick = ctx.audio && wantsPhonics ? nextPhonicsRound(content, learner.phonics, now, settings) : null;
   let phonics: Entry | null = null;
   if (phonicsPick) {
@@ -535,7 +546,7 @@ export function buildSession(content: Content, snapshot: LearnerSnapshot, settin
     return !vocab?.knownBelow || levelIndex(content, vocab.knownBelow) <= 0;
   })();
   const drillAt =
-    ctx.audio && (scope === "mixed" || scope === "listening") && !drillGate(fromStart, introducedCardWords(content, learner.items), settings)
+    ctx.audio && !path && (scope === "mixed" || scope === "listening") && !drillGate(fromStart, introducedCardWords(content, learner.items), settings)
       ? lazyList(drillOrder(env, new Map(learner.drills.map((drill) => [drill.sentenceId, drill])), now))
       : () => undefined;
   const drillsOpen = drillAt(0) !== undefined;
@@ -610,7 +621,9 @@ export function buildSession(content: Content, snapshot: LearnerSnapshot, settin
     const lesson = isNewCard(state.fsrs) || (state.roundsCount >= num(settings, "grammar.unlock_after_rounds") && state.step < 2);
     return { t: "round", key, step: round.step, questions: round.questions, alts: round.alts, lesson, cost: exCost(settings, round.questions) + (lesson ? num(settings, "time.grammar_lesson") : 0) };
   };
-  const reviewBudget = share("review") * budget;
+  // A path session warms up with reviews before its lessons (PRD §8ج.4); in backlog mode the reviews keep their share (§10.6).
+  const pathLessons = !!path && path.left.length > 0 && (scope === "mixed" || scope === "quick" || scope === "vocab");
+  const reviewBudget = pathLessons && !backlog ? Math.min(budget, num(settings, "path.warmup_sec")) : share("review") * budget;
   let spent = 0;
   const leftover: string[] = [];
   // The placement sample's due cards come first (PRD §10.2 step 4.1, §11.4).
@@ -641,7 +654,7 @@ export function buildSession(content: Content, snapshot: LearnerSnapshot, settin
   if (scope !== "notebook" && scope !== "extra" && !textScope) {
     let misses = 0;
     for (const key of dueKeys) {
-      const room = (scope === "quick" ? budget : reviewBudget) - spent;
+      const room = (scope === "quick" && !pathLessons ? budget : reviewBudget) - spent;
       // Once not even the shortest exercise fits, or many in a row have not, the rest wait without being built (a long backlog).
       if (room < minCost || misses >= MISSES) {
         leftover.push(key);
@@ -737,7 +750,7 @@ export function buildSession(content: Content, snapshot: LearnerSnapshot, settin
 
   // ── Speaking (step 6, PRD §8b.1): mixed sessions only; a dialogue, a find-the-mistake text, then «بگو، بعد بشنو» ──
   const introducedWords = introducedCardWords(content, learner.items);
-  const speakAt = scope === "mixed" && ctx.audio && !speakGate(introducedWords, settings) ? lazyList(speakOrder(env, learner.speaks, learner.items, now)) : () => undefined;
+  const speakAt = scope === "mixed" && ctx.audio && !path && !speakGate(introducedWords, settings) ? lazyList(speakOrder(env, learner.speaks, learner.items, now)) : () => undefined;
   const speakTaken = new Set<number>();
   /** «بگو، بعد بشنو» that fits `room`, skipping sentences the plan already uses. */
   const nextSpeaks = (room: number): Entry[] => {
@@ -761,7 +774,7 @@ export function buildSession(content: Content, snapshot: LearnerSnapshot, settin
       if (entry.t === "prod" && entry.prod.kind === "speak") speakTaken.add(entry.prod.view.sentence.id);
     }
   };
-  if (scope === "mixed") {
+  if (scope === "mixed" && !path) {
     // Due reviews that did not fit their share come before speaking: the share is left to the rest of the session (DECISIONS.md).
     const room = leftover.length > 0 ? 0 : share("production") * budget;
     // A dialogue or a find-the-mistake text may run the share a little over, like a pack of new material (DECISIONS.md, `session.overrun`).
@@ -814,9 +827,30 @@ export function buildSession(content: Content, snapshot: LearnerSnapshot, settin
     }
   }
 
-  // ── New material (step 7) ──
-  const summary = { newWords: 0, newUnits: 0, newConj: 0 };
-  if (scope === "mixed" || scope === "vocab" || scope === "grammar") {
+  // ── The A1 path's lessons (PRD §8ج.4): the next lesson, then the next while time and today's new words allow ──
+  const summary = { newWords: 0, newUnits: 0, newConj: 0, newLessons: 0 };
+  const warmCount = entries.length;
+  if (pathLessons && path && !wordsBlocked) {
+    let wordRoom = Math.max(0, Math.min(caps.words, wordsCapToday - learner.today.newWords));
+    const before = [...path.finished];
+    for (const lesson of path.left) {
+      const entry = pathLessonEntry(ctx, lesson, before);
+      const fresh = entry.chunks.filter((chunk) => chunk.isNew).length;
+      // The first lesson comes even when it does not fit, as long as nothing else does (PRD §8ج.4).
+      const first = summary.newLessons === 0;
+      const fits = used + entry.cost <= budget && (first || fresh <= wordRoom);
+      if (!fits && !(first && entries.length === 0)) break;
+      add(entry);
+      summary.newLessons++;
+      summary.newWords += fresh;
+      wordRoom -= fresh;
+      before.push(lesson);
+    }
+  }
+  const lessonCount = entries.length - warmCount;
+
+  // ── New material (step 7); none for a learner of the A1 path, whose lessons bring it (PRD §8ج.4) ──
+  if ((scope === "mixed" || scope === "vocab" || scope === "grammar") && !path) {
     const vocab = learner.skills.find((skill) => skill.skill === "vocab") ?? { skill: "vocab" as const, level: content.levels[0], knownBelow: content.levels[0] };
     const grammarBelow = learner.skills.find((skill) => skill.skill === "grammar")?.knownBelow ?? null;
     const grammarOpen = !fromStart || introducedCardWords(content, learner.items) >= num(settings, "gate.grammar_words");
@@ -1021,13 +1055,23 @@ export function buildSession(content: Content, snapshot: LearnerSnapshot, settin
   if (scope === "mixed") addSpeaks(nextSpeaks(budget - used));
 
   if (entries.length === 0 && !phonics) return { kind: "nothing_left", effects };
-  const plan = assemble(ctx, opts, fullBudget, entries, planItems, summary, phonics);
+  // A path session: the warm-up reviews, the lessons in the path's order, then the rest (PRD §8ج.4).
+  const ordered =
+    lessonCount > 0
+      ? [
+          ...orderEntries(entries.slice(0, warmCount), seeded(opts.seed, "order")),
+          ...entries.slice(warmCount, warmCount + lessonCount),
+          ...orderEntries(entries.slice(warmCount + lessonCount), seeded(opts.seed, "order-after")),
+        ]
+      : null;
+  const plan = assemble(ctx, opts, fullBudget, entries, planItems, summary, phonics, ordered);
   return { kind: "plan", plan, effects };
 }
 
 /** The exercises an entry already holds, to keep a drill off a sentence the plan uses. */
 function entryExercises(entry: Entry): Ex[] {
   if (entry.t === "text" || entry.t === "phonics" || entry.t === "prod") return [];
+  if (entry.t === "path") return [...entry.chunks.flatMap((chunk) => (chunk.ex ? [chunk.ex] : [])), ...entry.practice];
   if (entry.t === "single" || entry.t === "newword" || entry.t === "newconj" || entry.t === "drill") return [entry.ex];
   if (entry.t === "newunit") return [...entry.g0, ...entry.questions];
   if (entry.t === "sample") return entry.questions;
@@ -1090,6 +1134,43 @@ function newUnitEntry(ctx: Ctx, unit: UnitC): Entry | null {
   return { t: "newunit", key: itemKey("grammar_unit", unit.id), unit, g0, questions: round.questions, alts: round.alts, step: round.step, cost };
 }
 
+/**
+ * An A1 path lesson as one entry (PRD §8ج.3): its chunks (a new word's first exercise made like any new word's, from what the
+ * learner can read once this lesson is done), its exercises, «بگو و مقایسه کن» and the role play. `before`: the lessons the
+ * learner finished, and those of this session that come before it.
+ */
+function pathLessonEntry(ctx: Ctx, lesson: PathLessonC, before: PathLessonC[]): Extract<Entry, { t: "path" }> {
+  const { content, settings } = ctx;
+  const env = pathEnv(ctx.env, [...before, lesson], lesson.unit.no, settings);
+  const local: Ctx = { ...ctx, env };
+  const chunks: (PathChunk & { item: PlanItem | null })[] = [];
+  for (const chunk of lesson.chunks) {
+    const word = content.words.get(chunk.wordId);
+    if (!word) continue;
+    const base = { word, sayId: chunk.sayId, tipFa: chunk.tipFa };
+    // A chunk the learner has a card for already: its card only (PRD §8ج.3 step 2).
+    if (ctx.states.has(itemKey("word", word.id))) {
+      chunks.push({ ...base, ex: null, alt: null, isNew: false, item: null });
+      continue;
+    }
+    const built = wordItem(local, word, 1, true);
+    const alt = built.primary ? altOf(ctx, built.primary, () => pickWordEx(env, word, 1, "review", { audio: false })) : null;
+    chunks.push({ ...base, ex: built.primary, alt, isNew: true, item: built.primary ? built.item : null });
+  }
+  const practice = pathPractice(env, lesson, before, { audio: ctx.audio, count: num(settings, "path.practice_count") });
+  return {
+    t: "path",
+    key: pathKey(lesson.id),
+    lesson,
+    chunks: chunks.map((chunk) => ({ word: chunk.word, sayId: chunk.sayId, tipFa: chunk.tipFa, ex: chunk.ex, alt: chunk.alt, isNew: chunk.isNew })),
+    practice,
+    say: ctx.audio ? pathSay(content, lesson) : null,
+    role: pathRole(env, lesson),
+    planItems: chunks.flatMap((chunk) => (chunk.item ? [chunk.item] : [])),
+    cost: num(settings, "path.lesson_sec"),
+  };
+}
+
 /** Turns the chosen entries into the saved plan with its cards in order (PRD §10.7). */
 function assemble(
   ctx: Ctx,
@@ -1097,11 +1178,15 @@ function assemble(
   budget: number,
   entries: Entry[],
   items: Record<string, PlanItem>,
-  summary: { newWords: number; newUnits: number; newConj: number },
+  summary: { newWords: number; newUnits: number; newConj: number; newLessons?: number },
   phonicsEntry: Entry | null,
+  /** The order chosen by the build (a path session, PRD §8ج.4); otherwise the usual first order. */
+  ordered: Entry[] | null = null,
 ): SessionPlan {
   const { content, env, learner, settings } = ctx;
-  const groups = orderEntries(entries, seeded(opts.seed, "order"), phonicsEntry ? { entry: phonicsEntry, position: num(settings, "phonics.position") } : null);
+  const groups = ordered ?? orderEntries(entries, seeded(opts.seed, "order"), phonicsEntry ? { entry: phonicsEntry, position: num(settings, "phonics.position") } : null);
+  const pathViews: NonNullable<SessionPlan["path"]> = {};
+  const chunkCards: { wordId: number; sayId: number; tipFa: string | null; env: BuildEnv }[] = [];
   let phonics: PhonicsPlan | null = null;
   let n = 0;
   const id = () => `k${++n}`;
@@ -1154,6 +1239,28 @@ function assemble(
       if (entry.pretest) queue.push({ id: id(), t: "pretest", item: entry.key, ex: entry.pretest, alt: null, block, fresh: true, probationStep });
       queue.push({ id: id(), t: "intro", item: entry.key, block, fresh: true, ...(entry.pretest ? {} : { probationStep }) });
       queue.push({ id: id(), t: "ex", item: entry.key, kind: "review", ex: entry.ex, alt: entry.alt ?? null, block, fresh: true });
+    } else if (entry.t === "path") {
+      // An A1 path lesson (PRD §8ج.3): known words, scene, chunks, small words, pattern, exercises, say, role play, end.
+      const { lesson } = entry;
+      const view = pathLessonView(content, lesson);
+      pathViews[lesson.id] = view;
+      const part = (part: NonNullable<Card["path"]>["part"], extra: Partial<NonNullable<Card["path"]>> = {}) =>
+        queue.push({ id: id(), t: "path", item: entry.key, block, fresh: true, path: { lessonId: lesson.id, part, ...extra } });
+      if (view.known.length > 0) part("known");
+      if (view.scene && view.scene.lines.length > 0) part("scene");
+      const lessonEnv = pathEnv(env, ctx.path ? [...ctx.path.finished, lesson] : [lesson], lesson.unit.no, settings);
+      for (const chunk of entry.chunks) {
+        const key = itemKey("word", chunk.word.id);
+        chunkCards.push({ wordId: chunk.word.id, sayId: chunk.sayId, tipFa: chunk.tipFa, env: lessonEnv });
+        queue.push({ id: id(), t: "intro", item: key, block, fresh: true, ...(chunk.isNew ? {} : { reason: "again" as const }) });
+        if (chunk.ex) queue.push({ id: id(), t: "ex", item: key, kind: "review", ex: chunk.ex, alt: chunk.alt ?? null, block, fresh: true });
+      }
+      if (view.teaches.length > 0) part("teaches");
+      if (view.pattern) part("pattern");
+      for (const ex of entry.practice) queue.push({ id: id(), t: "pathq", item: entry.key, ex, alt: null, block, fresh: true, path: { lessonId: lesson.id, part: "practice" } });
+      if (entry.say) part("say", { say: entry.say });
+      if (entry.role) part("role", { role: entry.role });
+      part("end");
     } else if (entry.t === "newconj") {
       queue.push({ id: id(), t: "table", item: entry.key, block, fresh: true });
       queue.push({ id: id(), t: "ex", item: entry.key, kind: "review", ex: entry.ex, alt: null, block, fresh: true });
@@ -1229,6 +1336,13 @@ function assemble(
       if (table) tables[table.id] = tableView(content, table);
     }
   }
+  // A chunk's card plays its own sentence and shows its reading tip (PRD §8ج.3 step 2).
+  for (const chunk of chunkCards) {
+    const word = content.words.get(chunk.wordId);
+    const say = content.sentences.get(chunk.sayId);
+    if (!word) continue;
+    words[chunk.wordId] = { ...wordCard(chunk.env, word), ...(say ? { example: sentenceViewOf(say, content, { translation: true }) } : {}), tipFa: chunk.tipFa };
+  }
   const reviews = entries.filter((entry) => entry.t === "single" || entry.t === "round" || entry.t === "sample" || entry.t === "drill" || (entry.t === "text" && entry.pick.attempt > 1)).length;
   const newTexts = entries.filter((entry) => entry.t === "text" && entry.pick.attempt === 1 && !entry.pick.resume).length;
   const resumeText = entries.some((entry) => entry.t === "text" && !!entry.pick.resume);
@@ -1250,6 +1364,7 @@ function assemble(
     texts,
     textStates,
     phonics,
+    ...(Object.keys(pathViews).length > 0 ? { path: pathViews } : {}),
     pairs: [...pairs.values()],
     pairsAtStart: [...pairs.keys()],
     latency: learner.latency,

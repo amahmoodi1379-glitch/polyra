@@ -38,6 +38,7 @@ const contentTables = [
   { table: "dialogue_state", key: "dialogue_id", content: "dialogue" },
   { table: "errorfix_state", key: "errorfix_item_id", content: "errorfix_item" },
   { table: "writing_entry", key: "writing_task_id", content: "writing_task" },
+  { table: "path_state", key: "lesson_id", content: "path_lesson" },
 ] as const;
 
 const DAY_MS = 86_400_000;

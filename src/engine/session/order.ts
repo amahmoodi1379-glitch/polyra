@@ -1,5 +1,6 @@
-import type { ConjC, UnitC, WordC } from "../content";
+import type { ConjC, PathLessonC, UnitC, WordC } from "../content";
 import type { Ex } from "../ex";
+import type { DialogueView, SpeakView } from "../production";
 import { SHAPE } from "../exercises";
 import type { PhonicsRound, PhonicsView } from "../phonics";
 import { shuffle, type Rng } from "../random";
@@ -32,7 +33,12 @@ export type Entry =
   /** Speaking (PRD §8b, §10.7): «بگو، بعد بشنو» is placed like a single exercise, never among the first three; a dialogue and a find-the-mistake text like blocks. */
   | (Base & { t: "prod"; prod: ProdCard })
   /** A round of the grammar sample after placement (PRD §11.4): typed sentences with no card, one block. */
-  | (Base & { t: "sample"; questions: Ex[]; targetIds: number[] });
+  | (Base & { t: "sample"; questions: Ex[]; targetIds: number[] })
+  /** An A1 path lesson (PRD §8ج.3), one block, placed by the build after the warm-up reviews (§8ج.4); `planItems` are its new chunks'. */
+  | (Base & { t: "path"; lesson: PathLessonC; chunks: PathChunk[]; practice: Ex[]; say: SpeakView | null; role: DialogueView | null; planItems: PlanItem[] });
+
+/** A chunk of a path lesson: its word's intro card and, for a word new to the learner, its first exercise (PRD §8ج.3 step 2). */
+export type PathChunk = { word: WordC; sayId: number; tipFa: string | null; ex: Ex | null; alt: Ex | null; isNew: boolean };
 
 /** «بگو، بعد بشنو» comes after the session's first three items (PRD §10.7). */
 const SPEAK_AFTER = 3;

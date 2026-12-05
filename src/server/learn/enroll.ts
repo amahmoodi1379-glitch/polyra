@@ -64,6 +64,7 @@ export async function resetProgress(user: Learner, language: LanguageCode) {
     db.$executeRaw`DELETE FROM dialogue_state s USING dialogue c WHERE c.id = s.dialogue_id AND s.user_id = ${id} AND c.language = ${language}`,
     db.$executeRaw`DELETE FROM errorfix_state s USING errorfix_item c WHERE c.id = s.errorfix_item_id AND s.user_id = ${id} AND c.language = ${language}`,
     db.$executeRaw`DELETE FROM writing_entry s USING writing_task c WHERE c.id = s.writing_task_id AND s.user_id = ${id} AND c.language = ${language}`,
+    db.$executeRaw`DELETE FROM path_state s USING path_lesson c WHERE c.id = s.lesson_id AND s.user_id = ${id} AND c.language = ${language}`,
     db.placementRun.deleteMany({ where }),
     db.levelExam.deleteMany({ where }),
     db.userNotice.deleteMany({ where }),

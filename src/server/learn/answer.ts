@@ -112,6 +112,12 @@ export async function submitAnswer(user: Learner, request: AnswerRequest, server
         const schemas: Record<string, z.ZodType> = { speak: speakAnswer, dialogue: dialogueAnswer, errorfix: errorfixAnswer };
         if (!schemas[shownCard.prod.kind].safeParse(request.answer).success) return { kind: "invalid" };
       }
+      // A path lesson's part (PRD §8ج.3): the role play's choices, «بگو و مقایسه کن»'s rating, or seen.
+      if (shownCard.t === "path" && !dropped) {
+        const part = shownCard.path?.part;
+        const schema = part === "role" ? dialogueAnswer : part === "say" ? speakAnswer : z.object({ seen: z.literal(true) });
+        if (!schema.safeParse(request.answer).success) return { kind: "invalid" };
+      }
       const today = tehranDate(at);
       // «این را بلدم» (PRD §11.5): only on a card that offers it, while today's presses in every session are under `iknow.daily`.
       if ("iknow" in request.answer) {
@@ -263,6 +269,11 @@ export async function submitAnswer(user: Learner, request: AnswerRequest, server
           next_attempt_at: prod.state.nextAttemptAt ? new Date(prod.state.nextAttemptAt) : null,
         };
         await tx.errorfixState.upsert({ where: { user_id_errorfix_item_id: { user_id: user.id, errorfix_item_id: prod.itemId } }, create: { user_id: user.id, errorfix_item_id: prod.itemId, ...data }, update: data });
+      }
+      // An A1 path lesson finished (PRD §8ج.3 step 6): kept once, the first time.
+      if (result.path) {
+        const lesson = await tx.pathLesson.findFirst({ where: { id: result.path.lessonId, language: row.language }, select: { id: true } });
+        if (lesson) await tx.pathState.upsert({ where: { user_id_lesson_id: { user_id: user.id, lesson_id: lesson.id } }, create: { user_id: user.id, lesson_id: lesson.id, done_at: at }, update: {} });
       }
       // The placement sample (PRD §11.4): its count, and what a failure changes.
       if (result.sample) await recordSample(tx, user.id, row.language, result.sample, ctx);

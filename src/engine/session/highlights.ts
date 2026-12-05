@@ -17,6 +17,9 @@ export type PlanHighlights = {
   phonics: boolean;
   /** A speaking card: «بگو، بعد بشنو», a dialogue or find the mistake (PRD §8b). */
   speaking: boolean;
+  /** A1 path lessons (PRD §8ج.4): how many, and the first one's title. Absent in older previews. */
+  pathLessons?: number;
+  pathLesson?: string | null;
 };
 
 export function planHighlights(plan: SessionPlan): PlanHighlights {
@@ -32,5 +35,7 @@ export function planHighlights(plan: SessionPlan): PlanHighlights {
     lesson: plan.lessons[unitId]?.title ?? null,
     phonics: !!plan.phonics,
     speaking: plan.queue.some((card) => card.t === "speak" || card.t === "dialogue" || card.t === "errorfix"),
+    pathLessons: plan.summary.newLessons ?? 0,
+    pathLesson: Object.values(plan.path ?? {}).sort((a, b) => a.unit.no - b.unit.no || a.no - b.no)[0]?.title ?? null,
   };
 }

@@ -160,8 +160,18 @@ export function advance(plan: SessionPlan, event: AdvanceEvent, settings: Settin
     queue = queue.filter((other) => other.item !== card.item && !(card.block && other.block === card.block));
     if (event.known === "iknow") counters.iknowLeft = Math.max(0, (counters.iknowLeft ?? 0) - 1);
   }
-  // «بعداً», or no sound now: the rest of the block goes, nothing else changes.
-  if (event.skip && card.block) queue = queue.filter((other) => other.block !== card.block);
+  // «بعداً», or no sound now: the rest of the block goes, nothing else changes; a path lesson's card leaves alone (PRD §8ج.3).
+  if (event.skip && card.block && card.t !== "path" && card.t !== "pathq") queue = queue.filter((other) => other.block !== card.block);
+  // A path lesson's exercise answered wrong comes once more at the end of the lesson's exercises (PRD §8ج.3 step 4).
+  if (card.t === "pathq" && card.path && !card.path.retry && (event.result === "wrong" || event.result === "idk") && card.block) {
+    const end = queue.findIndex((other) => other.block === card.block && other.t === "path" && (other.path?.part === "say" || other.path?.part === "role" || other.path?.part === "end"));
+    if (end >= 0) {
+      queue = [...queue];
+      const fields: Omit<Card, "id"> & { id?: string } = { ...card, path: { ...card.path, retry: true } };
+      delete fields.id;
+      queue.splice(end, 0, make(fields));
+    }
+  }
 
   // What the answer asks for next (PRD §10.7).
   const front: Card[] = [];

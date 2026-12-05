@@ -44,7 +44,23 @@ export type BuildEnv = {
   confusionPartner: (wordId: number) => number | null;
   rng: Rng;
   nextId: () => string;
+  /**
+   * A learner of the A1 path (PRD §8ج.5): only sentences every form of which a finished lesson taught, a noun shown the
+   * way the lessons show it («un café»), no W3a or W4a, and typing with a bank of letters early in the path.
+   */
+  path?: PathEnv;
 };
+
+export type PathEnv = {
+  readable: (sentence: SentenceC) => boolean;
+  /** A word or phrase as written (a wrong option): every form of it taught. */
+  knows: (text: string) => boolean;
+  display: (word: WordC) => string;
+  letterBank: boolean;
+};
+
+/** Codes a learner of the A1 path never gets (PRD §8ج.5). */
+const PATH_EXCLUDED = new Set(["W3a", "W4a"]);
 
 const BLANK = /\{\{([^}]*)\}\}/g;
 
@@ -67,6 +83,31 @@ export function wordView(word: WordC, content: Content): WordView {
     register: word.register,
     speak: word.speak,
   };
+}
+
+/**
+ * How a word is shown. A learner of the A1 path sees a French noun with «un» or «une», the article its lessons teach first
+ * (PRD §8ج.5); everyone else sees the dictionary form (`displayWord`).
+ */
+export function displayFor(lang: Lang, path: boolean): (word: WordC) => string {
+  if (!path || lang !== "fr") return (word) => displayWord(word, lang);
+  return (word) => {
+    if (word.pos !== "noun" || !word.gender) return word.lemma;
+    if (word.number === "pl_only") return `les ${word.lemma}`;
+    return `${word.gender === "f" ? "une" : "un"} ${word.lemma}`;
+  };
+}
+
+/**
+ * A word as a learner sees it: a learner of the A1 path sees a noun as its lessons show it, and a note only when every French or
+ * German word in it was taught (PRD §8ج.5).
+ */
+export function wordViewFor(env: Pick<BuildEnv, "content" | "path">, word: WordC): WordView {
+  const view = wordView(word, env.content);
+  const path = env.path;
+  if (!path) return view;
+  const latin = view.noteFa ? [...view.noteFa.matchAll(/\p{Script=Latin}[\p{Script=Latin}'’ -]*/gu)].map((match) => match[0].replace(/[\s-]+$/u, "")) : [];
+  return { ...view, display: path.display(word), noteFa: latin.every((text) => path.knows(text)) ? view.noteFa : null };
 }
 
 /** The touchable words of a sentence, each with its meaning in this sentence (`tokenMeaning`, owner 5 Dec 2026). */
@@ -142,7 +183,10 @@ function allowedSentences(env: BuildEnv, word: WordC, ids: number[]): SentenceC[
   const recent = new Set(env.history(itemKey("word", word.id)).recentSentences.slice(0, SHAPE.recentSentences));
   const list = ids
     .map((id) => env.content.sentences.get(id))
-    .filter((sentence): sentence is SentenceC => !!sentence && !recent.has(sentence.id) && knownShare(sentence, env.known, word.id) >= threshold);
+    .filter(
+      (sentence): sentence is SentenceC =>
+        !!sentence && !recent.has(sentence.id) && (env.path ? env.path.readable(sentence) : knownShare(sentence, env.known, word.id) >= threshold),
+    );
   return leastSeenFirst(env, list);
 }
 
@@ -248,6 +292,8 @@ function wrongWords(env: BuildEnv, word: WordC, field: "meaning" | "lemma"): Wor
     !meaningsOverlap(word, other) &&
     other.meanings.length > 0 &&
     levelIndex(env.content, other.level) <= Math.max(ceiling, levelIndex(env.content, word.level)) &&
+    // A path learner's wrong words are words a lesson taught (PRD §8ج.5).
+    (field !== "lemma" || !env.path || env.path.knows(other.lemma)) &&
     shown(other) !== shown(word) &&
     !taken.some((item) => shown(item) === shown(other));
   const chosen: WordC[] = [];
@@ -436,11 +482,36 @@ function wordCodeAllowed(env: BuildEnv, word: WordC, code: string): boolean {
   if (!exerciseOn(env.settings, code)) return false;
   if (word.pos === "phrase" && PHRASE_EXCLUDED.has(code)) return false;
   if (word.mastery === "recognize" && RECOGNIZE_EXCLUDED.has(code)) return false;
+  if (env.path && PATH_EXCLUDED.has(code)) return false;
   return true;
+}
+
+/** Letters a learner may meet in each language, for the extra letters of a bank. */
+const BANK_EXTRAS: Record<Lang, string> = { fr: "aeiouéèrstnlcmpdv", de: "aeiouäöürstnlhcmgdb" };
+
+/**
+ * The letters of `answer` shuffled with two more (PRD §8ج.5, like M6), in their own case: a space as `" "`, an apostrophe as its own
+ * letter. Only the answer's own letters count: the extras are letters the answer does not have.
+ */
+export function letterBank(env: Pick<BuildEnv, "content" | "rng">, answer: string): string[] {
+  // A phrase is built from its words, not spelled letter by letter.
+  if (/\s/.test(answer.trim())) return shuffle(env.rng, tileWords(answer));
+  const letters = [...answer.replace(/[’]/g, "'")].filter((char) => char === " " || char === "'" || char === "-" || /\p{L}/u.test(char));
+  const have = new Set(letters);
+  const extras = shuffle(env.rng, [...BANK_EXTRAS[env.content.language]].filter((char) => !have.has(char))).slice(0, SHAPE.pathExtraLetters);
+  return shuffle(env.rng, [...letters, ...extras]);
 }
 
 export function baseEx(env: BuildEnv, code: string, key: string, q: Question, a: AnswerSpec, extra: Partial<Ex> = {}): Ex {
   const info = exerciseDef(code);
+  // Early in the A1 path a typed answer comes with its letters (PRD §8ج.5).
+  if (env.path?.letterBank) {
+    if (a.kind === "type") a = { ...a, bank: letterBank(env, a.accepted[0] ?? ""), ...(/\s/.test((a.accepted[0] ?? "").trim()) ? { bankWords: true } : {}) };
+    else if (a.kind === "letters") {
+      const chars = [...a.word];
+      a = { ...a, bank: letterBank(env, a.hidden.map((i) => chars[i]).join("")) };
+    }
+  }
   return {
     id: env.nextId(),
     code,
@@ -497,7 +568,7 @@ export function buildWordEx(env: BuildEnv, word: WordC, code: string): Ex | null
   const { content } = env;
   const lang = content.language;
   const key = itemKey("word", word.id);
-  const view = wordView(word, content);
+  const view = wordViewFor(env, word);
   const after = word.speak;
 
   switch (code) {
@@ -558,7 +629,9 @@ export function buildWordEx(env: BuildEnv, word: WordC, code: string): Ex | null
     case "W3b":
     case "W6a":
     case "W6b": {
-      const targets = singleTargets(content.wordTargets.get(word.id)).filter((target) => code !== "W3b" || distractorsOf(target).length >= SHAPE.wrongOptions);
+      // A path learner's wrong options are words a lesson taught too (PRD §8ج.5).
+      const wrongOf = (target: TargetC) => (env.path ? distractorsOf(target).filter(env.path.knows) : distractorsOf(target));
+      const targets = singleTargets(content.wordTargets.get(word.id)).filter((target) => code !== "W3b" || wrongOf(target).length >= SHAPE.wrongOptions);
       const byId = new Map(targets.map((target) => [target.sentenceId, target]));
       const sentence = allowedSentences(env, word, [...byId.keys()])[0];
       if (!sentence) return null;
@@ -566,7 +639,7 @@ export function buildWordEx(env: BuildEnv, word: WordC, code: string): Ex | null
       const accepted = acceptedOf(target);
       const extra: Partial<Ex> = { sentenceId: sentence.id, targetId: target.id, after };
       if (code === "W3b") {
-        const wrong = shuffle(env.rng, distractorsOf(target)).slice(0, SHAPE.wrongOptions);
+        const wrong = shuffle(env.rng, wrongOf(target)).slice(0, SHAPE.wrongOptions);
         const { options, correct } = choiceSet(
           env,
           { id: "right", text: accepted[0], lang: "target" },
@@ -588,7 +661,9 @@ export function buildWordEx(env: BuildEnv, word: WordC, code: string): Ex | null
     case "W3c": {
       const sentence = allowedSentences(env, word, content.wordSentences.get(word.id) ?? [])[0];
       if (!sentence) return null;
-      const set = translationChoices(env, sentence, (other) => !other.tokens.some((token) => token.wordId === word.id));
+      const without = (other: SentenceC) => !other.tokens.some((token) => token.wordId === word.id);
+      // A path learner's wrong translations are of sentences they can read too, when there are enough (PRD §8ج.5).
+      const set = (env.path ? translationChoices(env, sentence, (other) => without(other) && env.path!.readable(other)) : null) ?? translationChoices(env, sentence, without);
       if (!set) return null;
       const q = { sentence: sentenceView(sentence, content, { translation: false }) };
       return baseEx(env, code, key, q, { kind: "choice", ...set }, { sentenceId: sentence.id, after });

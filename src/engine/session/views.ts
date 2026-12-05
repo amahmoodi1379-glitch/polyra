@@ -1,4 +1,4 @@
-import { glossesOf, knownShare, sentenceViewOf, wordView, type BuildEnv } from "../build";
+import { glossesOf, knownShare, sentenceViewOf, wordViewFor, type BuildEnv } from "../build";
 import { entryOf, glossaryOf, type Glossary } from "../gloss";
 import { fold } from "../tokens";
 import { PRONOUNS, type ConjC, type Content, type TextC, type Track, type UnitC, type WordC } from "../content";
@@ -42,7 +42,8 @@ function exampleOf(env: BuildEnv, word: WordC) {
   let best: { id: number; share: number } | null = null;
   for (const id of ids) {
     const sentence = env.content.sentences.get(id);
-    if (!sentence) continue;
+    // A learner of the A1 path sees only a sentence they can read (PRD §8ج.5).
+    if (!sentence || (env.path && !env.path.readable(sentence))) continue;
     const share = knownShare(sentence, env.known, word.id);
     if (!best || share > best.share || (share === best.share && id < best.id)) best = { id, share };
   }
@@ -62,13 +63,16 @@ export function tableView(content: Content, table: ConjC): TableView {
 
 export function wordCard(env: BuildEnv, word: WordC): WordCard {
   const base = word.senseOf ? env.content.wordByCode.get(word.senseOf) : undefined;
+  // A learner of the A1 path sees the word as its lesson showed it, without collocations or tables of forms not taught yet (PRD §8ج.5).
+  const path = env.path;
+  const collocations = path ? [] : word.collocations;
   return {
-    word: wordView(word, env.content),
+    word: wordViewFor(env, word),
     example: exampleOf(env, word),
     knownMeaning: base?.meanings[0] ?? null,
-    collocations: word.collocations,
-    tables: word.pos === "verb" ? env.content.conjugations.filter((table) => table.wordId === word.id).map((table) => tableView(env.content, table)) : [],
-    glossary: glossaryOf(env.content, [word.noteFa, ...word.collocations.map((item) => item.text)]),
+    collocations,
+    tables: word.pos === "verb" && !path ? env.content.conjugations.filter((table) => table.wordId === word.id).map((table) => tableView(env.content, table)) : [],
+    glossary: glossaryOf(env.content, [word.noteFa, ...collocations.map((item) => item.text)]),
   };
 }
 

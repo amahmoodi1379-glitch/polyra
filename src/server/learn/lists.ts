@@ -11,7 +11,8 @@ import { db } from "@/server/db";
 import { engineSettings } from "@/server/settings/read";
 import { unlockedModules } from "@/server/billing/subscriptions";
 import { learnerContent } from "./content";
-import { loadPhonicsStates, loadTextStates, notebookOf, textStateOf } from "./learner";
+import { loadPathDone, loadPhonicsStates, loadTextStates, notebookOf, skillsOf, textStateOf } from "./learner";
+import { pathInfo } from "@/engine/session/lesson-path";
 import type { Learner } from "./session";
 
 /**
@@ -192,4 +193,29 @@ export async function notebookLines(user: Learner, language: LanguageCode, now =
     }
   }
   return lines;
+}
+
+export type PathMapLesson = { id: number; no: number; title: string; canDo: string; done: boolean; next: boolean };
+export type PathMapUnit = { no: number; title: string; canDo: string; lessons: PathMapLesson[] };
+
+/**
+ * The A1 path's map (PRD §8ج.6): every unit and lesson, the finished ones with their star and the next one marked. It only
+ * shows: no lesson starts from it. Null for a learner who does not follow the path.
+ */
+export async function myPath(user: Learner, language: LanguageCode): Promise<{ units: PathMapUnit[]; soon: boolean } | null> {
+  const [content, done, skills] = await Promise.all([
+    contentFor(user, language),
+    loadPathDone(db, user.id, language),
+    db.skillLevel.findMany({ where: { user_id: user.id, language }, select: { skill: true, level: true, known_below: true } }),
+  ]);
+  const info = pathInfo(content, { skills: skillsOf(skills, content.levels[0]), pathDone: done });
+  if (!info) return null;
+  const next = info.left[0]?.id ?? null;
+  const units: PathMapUnit[] = [];
+  for (const lesson of info.lessons) {
+    let unit = units.find((item) => item.no === lesson.unit.no);
+    if (!unit) units.push((unit = { no: lesson.unit.no, title: lesson.unit.titleFa, canDo: lesson.unit.canDoFa, lessons: [] }));
+    unit.lessons.push({ id: lesson.id, no: lesson.no, title: lesson.titleFa, canDo: lesson.canDoFa, done: info.done.has(lesson.id), next: lesson.id === next });
+  }
+  return { units, soon: next === null };
 }
