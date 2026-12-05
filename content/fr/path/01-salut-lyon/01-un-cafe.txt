@@ -1,0 +1,42 @@
+code: fr-u01-l01
+title: یک قهوه، لطفاً!
+can_do: سلام کنی، تشکر کنی و یک قهوه سفارش بدهی.
+
+known:
+taxi | تاکسی
+hôtel | هتل
+chocolat | شکلات
+photo | عکس
+
+scene: اولین صبح سارا در لیون. سارا دیروز از تهران رسیده و حالا به یک کافهٔ کوچک می‌رود.
+image: Morning inside a tiny cosy café in old Lyon. Sara stands at the wooden counter, smiling a little nervously; the Serveur behind the counter greets her warmly and is about to hand her a small cup of espresso. Croissants under a glass dome, morning light through the window.
+Serveur: Bonjour ! | سلام!
+Sara: Bonjour ! Un café, s'il vous plaît. | سلام! یک قهوه، لطفاً.
+- Bonjour ! Un taxi, s'il vous plaît. | سلام! یک تاکسی، لطفاً.
+- Merci ! Un hôtel, s'il vous plaît. | ممنون! یک هتل، لطفاً.
+why: سارا در کافه است و قهوه می‌خواهد، نه تاکسی یا هتل!
+Serveur: Voilà ! | بفرمایید!
+Sara: Merci ! | ممنون!
+- Bonjour ! | سلام!
+- Un chocolat ! | یک شکلات!
+why: گارسون قهوه را داده؛ حالا وقت تشکر است.
+role: Sara
+
+new:
+bonjour | Bonjour ! | سلام! | tip: n آخرِ bon تقریباً شنیده نمی‌شود؛ صدا کمی از بینی بیرون می‌آید. r آخر از ته گلوست، نزدیک «غ» خیلی نرم.
+merci | Merci ! | ممنون! | tip: r اینجا هم از ته گلوست، مثل یک «غ» نرم و کوتاه.
+café | Un café ! | یک قهوه! | tip: café در فرانسوی یعنی خودِ «قهوه» (و جایی که قهوه می‌خوری). é صدای «ـِ» روشن و کمی کشیده دارد.
+s'il vous plaît | Un café, s'il vous plaît. | یک قهوه، لطفاً. | tip: سه کلمه، ولی مثل یک کلمه گفته می‌شود. s آخرِ vous و t آخرِ plaît خوانده نمی‌شوند.
+
+teaches:
+un | یک
+voilà | بفرما، این هم
+
+practice:
+Bonjour ! Un café, s'il vous plaît. | سلام! یک قهوه، لطفاً.
+Un chocolat, s'il vous plaît. | یک شکلات، لطفاً.
+Un taxi, s'il vous plaît ! | یک تاکسی، لطفاً!
+Voilà un café ! | این هم یک قهوه!
+Un café ? Merci ! | یک قهوه؟ ممنون!
+Un hôtel, s'il vous plaît. | یک هتل، لطفاً.
+Voilà ! Merci ! | بفرمایید! ممنون!

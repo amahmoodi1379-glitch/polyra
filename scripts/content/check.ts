@@ -88,7 +88,7 @@ function unitReach(pack: Pack) {
 const onlyArg = args.find((arg) => arg.startsWith("--only="));
 const only = onlyArg ? onlyArg.slice("--only=".length).split(",").map((part) => part.trim()).filter(Boolean) : undefined;
 /** With --only, the notes of other content files are left out (word lists and units always show). */
-const mine = (notes: Note[]) => (only ? notes.filter((note) => !/\/(sentences|texts|dialogues|errorfix|writing|phonics)\//u.test(note.file) || only.some((part) => note.file.includes(part))) : notes);
+const mine = (notes: Note[]) => (only ? notes.filter((note) => !/\/(sentences|texts|dialogues|errorfix|writing|phonics|path)\//u.test(note.file) || only.some((part) => note.file.includes(part))) : notes);
 
 let failed = false;
 for (const language of languages.length ? languages : (["fr", "de"] as LanguageCode[])) {
@@ -106,7 +106,7 @@ for (const language of languages.length ? languages : (["fr", "de"] as LanguageC
   for (const row of packSummary(pack)) {
     if (row.words + row.units + row.sentences + row.tables + row.phonics === 0) continue;
     const production = row.errorfix + row.writing > 0 ? `, ${row.errorfix} find-the-mistake, ${row.writing} writing tasks` : "";
-    console.log(`${row.level}: ${row.words} words, ${row.units} units (${row.grammarTargets} targets), ${row.sentences} sentences (${row.targets} word targets), ${row.tables} tables, ${row.texts} texts, ${row.dialogues} dialogues${production}${row.phonics ? `, ${row.phonics} phonics lessons` : ""}`);
+    console.log(`${row.level}: ${row.words} words, ${row.units} units (${row.grammarTargets} targets), ${row.sentences} sentences (${row.targets} word targets), ${row.tables} tables, ${row.texts} texts, ${row.dialogues} dialogues${production}${row.phonics ? `, ${row.phonics} phonics lessons` : ""}${row.path ? `, ${row.path} path lessons` : ""}`);
   }
   // release.json: which levels open (the loader applies it at every start).
   const release = readRelease(language, [...PACK_LEVELS]);

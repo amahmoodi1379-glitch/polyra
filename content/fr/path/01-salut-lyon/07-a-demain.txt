@@ -1,0 +1,42 @@
+code: fr-u01-l07
+title: تا فردا!
+can_do: موقع رفتن، در هر ساعتی از روز درست خداحافظی کنی.
+
+scene: یک روز کامل سارا: صبح با خانم رو، عصر بعد از کلاس با هوگو، شب با لئو.
+image: Three small panels in one picture, left to right: morning, Sara waves to Madame Roux at the building door; afternoon, Sara and Hugo say goodbye outside the university with backpacks; night, Sara in pyjamas says good night to Léo in the corridor, a moon in the window.
+Madame Roux: Au revoir, Sara ! Bonne journée ! | خداحافظ، سارا! روز خوبی داشته باشی!
+Sara: Merci, madame ! Bonne journée ! | ممنون، خانم! روز خوبی داشته باشید!
+- Bonne nuit, madame ! | شب بخیر، خانم!
+- Salut, madame ! | خداحافظ، خانم!
+why: صبح است، پس bonne nuit نه. salut هم با خانم رو زیادی خودمانی است.
+Hugo: Salut, Sara ! À demain ! | خداحافظ، سارا! تا فردا!
+Sara: Salut, Hugo ! À demain ! | خداحافظ، هوگو! تا فردا!
+- Bonjour, Hugo ! | سلام، هوگو!
+- Pardon, madame ! | ببخشید، خانم!
+why: bonjour برای رسیدن است، نه رفتن.
+Léo: Bonne nuit, Sara ! | شب بخیر، سارا!
+Sara: Bonne nuit, Léo ! | شب بخیر، لئو!
+- Bonne journée, Léo ! | روز خوبی داشته باشی، لئو!
+- Je m'appelle Sara. | اسم من سارا است.
+why: شب است و وقت خواب؛ پس bonne nuit.
+role: Sara
+
+new:
+à demain | À demain ! | تا فردا! | tip: n آخرِ demain خوانده نمی‌شود؛ صدا از بینی است.
+bonne journée | Bonne journée ! | روز خوبی داشته باشی! | tip: j فرانسوی مثل «ژ» است: journée.
+bonne nuit | Bonne nuit ! | شب بخیر! | tip: ui در nuit تند و با هم گفته می‌شود، چیزی شبیه «وی». t آخر خوانده نمی‌شود.
+
+pattern: salut برای رفتن هم هست
+ask: هوگو و خانم رو موقع رفتن چه گفتند؟ بشنو.
+see: Hugo: Salut, Sara ! À demain ! | خداحافظ، سارا! تا فردا!
+see: Madame Roux: Au revoir, Sara ! Bonne journée ! | خداحافظ، سارا! روز خوبی داشته باشی!
+note: salut هم «سلام» خودمانی است و هم «خداحافظ» خودمانی.
+note: au revoir برای همه است، خودمانی یا مؤدبانه.
+
+practice:
+À demain, Léo ! | تا فردا، لئو!
+Bonne nuit, Sara ! | شب بخیر، سارا!
+Merci, madame. Bonne journée ! | ممنون، خانم. روز خوبی داشته باشید!
+Salut ! À demain ! | خداحافظ! تا فردا!
+Au revoir, monsieur. Bonne journée ! | خداحافظ، آقا. روز خوبی داشته باشید!
+Bonne nuit ! À demain ! | شب بخیر! تا فردا!

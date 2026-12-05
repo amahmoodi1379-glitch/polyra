@@ -4,6 +4,7 @@ import { buildErrorfix, type ErrorfixSource } from "./errorfix";
 import { buildWriting, type WritingSource } from "./writing";
 import type { Range } from "../production-rules";
 import { buildPhonics, type PhonicsSource } from "./phonics";
+import { buildPath, type PathRelease, type PathSource } from "./path";
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -44,6 +45,8 @@ export type PackLevel = {
   writing: WritingSource[];
   /** The language's phonics lessons, with its first level (PRD §8: they belong to the start, not a level). */
   phonics: PhonicsSource[];
+  /** The A1 path's lessons (PRD §8ج), with A1. */
+  path: PathSource[];
 };
 export type Pack = {
   language: LanguageCode;
@@ -55,6 +58,8 @@ export type Pack = {
   warnings: Note[];
   notes: Note[];
   timing: TimingNote[];
+  /** Who sees the A1 path (`content/<language>/path/release.json`). */
+  pathRelease: PathRelease;
 };
 
 /** A short, stable fingerprint of an item as loaded. */
@@ -116,6 +121,7 @@ export function buildPack(language: LanguageCode, options: BuildOptions = {}): P
     warnings: wordPack.warnings.map(({ file, line, lemma, text }) => ({ file, line, text: `${lemma}: ${text}` })),
     notes: [],
     timing: [],
+    pathRelease: { testers: false, live: false },
   };
   if (words.length === 0) return pack;
 
@@ -141,6 +147,14 @@ export function buildPack(language: LanguageCode, options: BuildOptions = {}): P
   const phonics = buildPhonics(pick(folder(contentRoot, join("content", language, "phonics"))), language);
   pack.errors.push(...phonics.errors);
   pack.notes.push(...phonics.notes);
+
+  // The A1 path (PRD §8ج) belongs to A1; a writer's quick check (`only`) builds it when it names a path file.
+  const path = levels.includes("A1") && (!only || only.some((part) => part.includes("path"))) ? buildPath(analyzer, contentRoot, language) : null;
+  if (path) {
+    pack.errors.push(...path.errors);
+    pack.notes.push(...path.notes);
+    pack.pathRelease = path.release;
+  }
 
   // Find the mistake and guided writing: their units are those of their level and below.
   const writingWords = appSettingDefaults["prompt.writing_words"] as Record<string, Range>;
@@ -208,6 +222,7 @@ export function buildPack(language: LanguageCode, options: BuildOptions = {}): P
       errorfix: production[index].errorfix.items,
       writing: production[index].writing.tasks,
       phonics: index === 0 ? phonics.lessons : [],
+      path: level === "A1" ? (path?.lessons ?? []) : [],
     });
   }
   return pack;
@@ -228,5 +243,6 @@ export function packSummary(pack: Pack) {
     errorfix: level.errorfix.length,
     writing: level.writing.length,
     phonics: level.phonics.length,
+    path: level.path.length,
   }));
 }

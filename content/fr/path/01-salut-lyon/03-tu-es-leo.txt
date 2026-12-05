@@ -1,0 +1,43 @@
+code: fr-u01-l03
+title: تو لئو هستی؟
+can_do: بپرسی «تو ... هستی؟» و با بله و نه جواب بدهی.
+
+scene: کسی در اتاق سارا را می‌زند. سارا فکر می‌کند لئو است...
+image: A narrow corridor of the student residence. Sara opens her door with a puzzled face; Hugo stands outside smiling and waving, holding a small potted plant as a welcome gift. Warm afternoon light.
+Hugo: Bonjour ! Tu es Sara ? | سلام! تو سارا هستی؟
+Sara: Oui. Tu es Léo ? | آره. تو لئو هستی؟
+- Non, merci. | نه، ممنون.
+- Au revoir, Léo ! | خداحافظ، لئو!
+why: هوگو پرسید «تو سارا هستی؟». سارا جواب می‌دهد «آره» و بعد می‌پرسد او کیست.
+Hugo: Non, non ! Je suis Hugo. | نه، نه! من هوگو هستم.
+Sara: Ah, bonjour, Hugo ! | آها، سلام هوگو!
+- Oui, je suis Hugo. | آره، من هوگو هستم.
+- Merci, Léo ! | ممنون، لئو!
+why: سارا نیست که هوگوست! و اسم او لئو نیست.
+role: Sara
+
+new:
+tu es | Tu es Sara ? | تو سارا هستی؟ | tip: s آخرِ es خوانده نمی‌شود. tu es یعنی «تو هستی».
+oui | Oui ! | آره! | tip: کوتاه و تند، با صدای «وی». هم «آره» است هم «بله».
+non | Non ! | نه! | tip: n آخر خوانده نمی‌شود؛ صدا از بینی بیرون می‌آید.
+
+teaches:
+ah | آها
+
+pattern: من هستم، تو هستی
+ask: این دو را بشنو. کدام «من» است و کدام «تو»؟
+see: Je suis Sara. | من سارا هستم.
+see: Tu es Sara ? | تو سارا هستی؟
+note: در فارسی می‌گوییم «من هستم» و «تو هستی». فرانسوی هم همین‌طور است: je suis و tu es.
+note: سؤال می‌تواند درست مثل فارسی باشد: همان جمله، فقط صدا آخرش بالا می‌رود.
+row: je | suis | من ... هستم
+row: tu | es | تو ... هستی
+
+practice:
+Tu es Hugo ? | تو هوگو هستی؟
+Hugo: Oui, je suis Hugo. | آره، من هوگو هستم.
+Léo: Non, je suis Léo. | نه، من لئو هستم.
+Bonjour ! Tu es Léo ? | سلام! تو لئو هستی؟
+Tu es Sara ? Oui ! | تو سارا هستی؟ آره!
+Non, merci. | نه، ممنون.
+Oui, merci ! | آره، ممنون!

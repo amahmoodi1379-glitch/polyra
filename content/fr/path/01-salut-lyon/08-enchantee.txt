@@ -1,0 +1,43 @@
+code: fr-u01-l08
+title: یک دوست تازه
+can_do: با کسی آشنا شوی: سلام، اسم، «خوشوقتم» و حال‌واحوال.
+
+scene: سارا دوباره به همان کافه رفته. دختری با بارانی زرد سر میز کناری نشسته و به او نگاه می‌کند.
+image: The same tiny Lyon café from the first morning, now in the afternoon rain. Sara sits at a small round table by the window; Chloé, at the next table with a sketchbook, leans over with a friendly smile. Two cups of coffee, raindrops on the glass.
+Chloé: Bonjour ! Pardon, tu es Sara ? | سلام! ببخشید، تو سارا هستی؟
+Sara: Oui ! Tu t'appelles comment ? | آره! اسمت چیه؟
+- Non, merci ! | نه، ممنون!
+- Bonne nuit ! | شب بخیر!
+why: کلوئه اسم سارا را درست گفته. سارا جواب مثبت می‌دهد و اسم او را می‌پرسد.
+Chloé: Je m'appelle Chloé. Enchantée{enchanté} ! | اسم من کلوئه است. خوشوقتم!
+Sara: Enchantée{enchanté}, Chloé ! Ça va ? | خوشوقتم، کلوئه! خوبی؟
+- Au revoir, Chloé ! | خداحافظ، کلوئه!
+- Vous êtes madame Roux ? | شما خانم رو هستید؟
+why: تازه آشنا شده‌اند؛ وقت خداحافظی نیست. و کلوئه خانم رو نیست!
+Chloé: Ça va très bien ! Un café ? | خیلی خوبم! قهوه؟
+Sara: Oui, merci ! | آره، ممنون!
+- Je suis un café. | من یک قهوه هستم.
+- Bonjour, monsieur ! | سلام، آقا!
+why: کلوئه قهوه تعارف می‌کند؛ سارا قبول می‌کند و تشکر می‌کند.
+role: Sara
+
+new:
+enchanté | Nathan: Enchanté ! | خوشوقتم! | tip: en و an هر دو یک صدای بینی‌اند، نزدیک «آن» بدون ن.
+
+teaches:
+enchantée{enchanté} | خوشوقتم (وقتی یک خانم می‌نویسد)
+
+pattern: enchanté یا enchantée؟
+ask: ناتان و کلوئه هر دو می‌گویند «خوشوقتم». بشنو: فرقی می‌شنوی؟
+see: Nathan: Enchanté ! | خوشوقتم!
+see: Chloé: Enchantée{enchanté} ! | خوشوقتم!
+note: نه، صدا یکی است. فقط وقتی یک خانم آن را می‌نویسد، یک e به آخرش اضافه می‌شود: enchantée.
+
+practice:
+Nathan: Enchanté, madame ! | خوشوقتم، خانم!
+Je m'appelle Chloé. Enchantée{enchanté} ! | اسم من کلوئه است. خوشوقتم!
+Pardon, tu es Chloé ? | ببخشید، تو کلوئه هستی؟
+Bonjour, monsieur ! Un café, s'il vous plaît. | سلام، آقا! یک قهوه، لطفاً.
+Salut, Léo ! Ça va ? | سلام، لئو! خوبی؟
+Vous êtes Nathan ? Enchantée{enchanté} ! | شما ناتان هستید؟ خوشوقتم!
+Merci ! Bonne journée ! | ممنون! روز خوبی داشته باشید!

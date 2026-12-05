@@ -97,7 +97,7 @@ export function buildSentences(analyzer: Analyzer, files: { file: string; text: 
         out.errors.push({ ...at, text: "needs « | » and the Persian translation" });
         continue;
       }
-      const analysis = analyzer.analyze(source, { level, target, firstWords });
+      const analysis = analyzer.analyze(source, { level, target, firstWords, ...(target.path ? { path: true } : {}) });
       for (const problem of analysis.errors) out.errors.push({ ...at, text: problem });
       for (const note of analysis.notes) out.notes.push({ ...at, text: note });
       if (analysis.errors.length > 0) continue;

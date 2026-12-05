@@ -1,0 +1,37 @@
+code: fr-u01-l04
+title: اسمت چیه؟
+can_do: اسم کسی را بپرسی و اسم خودت را بگویی.
+
+scene: آشپزخانهٔ خوابگاه. اینس دارد چای درست می‌کند. بعد پسری هم وارد می‌شود.
+image: The shared kitchen of the student residence, a bit messy and cheerful. Inès pours tea from a kettle and greets Sara; Nathan comes in through the door shyly, raising a hand. A window with the Lyon rooftops behind.
+Inès: Bonjour ! Je m'appelle Inès. | سلام! اسم من اینس است.
+Sara: Bonjour, Inès ! Je m'appelle Sara. | سلام، اینس! اسم من سارا است.
+- Au revoir, Inès ! | خداحافظ، اینس!
+- Non, merci ! | نه، ممنون!
+why: اینس تازه سلام کرده و اسمش را گفته؛ سارا هم سلام می‌کند و اسمش را می‌گوید.
+Nathan: Bonjour ! | سلام!
+Sara: Bonjour ! Tu t'appelles comment ? | سلام! اسمت چیه؟
+- Tu es Inès ? | تو اینس هستی؟
+- Merci ! Au revoir ! | ممنون! خداحافظ!
+why: اینس آن دختر است، نه این پسر. سارا اسم او را نمی‌داند، پس می‌پرسد.
+Nathan: Je m'appelle Nathan. Et toi ? | اسم من ناتان است. تو چی؟
+role: Sara
+
+new:
+je m'appelle | Je m'appelle Sara. | اسم من سارا است. | tip: کلمه‌به‌کلمه یعنی «خودم را ... صدا می‌زنم». e آخرِ appelle خوانده نمی‌شود.
+tu t'appelles comment | Tu t'appelles comment ? | اسمت چیه؟ | tip: es آخرِ appelles هم خوانده نمی‌شود. t آخرِ comment هم همین‌طور. خودمانی است، برای هم‌سن‌ها.
+et toi | Et toi ? | تو چی؟ | tip: t در et خوانده نمی‌شود: et فقط یک «اِ» کوتاه است.
+
+pattern: دو راه برای گفتن اسم
+ask: این دو جمله را بشنو. معنی‌شان خیلی فرق دارد؟
+see: Je suis Sara. | من سارا هستم.
+see: Je m'appelle Sara. | اسم من سارا است.
+note: نه! هر دو برای معرفی خوب‌اند. je m'appelle دقیقاً یعنی «اسمم ... است».
+
+practice:
+Je m'appelle Inès. | اسم من اینس است.
+Tu t'appelles comment ? | اسمت چیه؟
+Nathan: Je m'appelle Nathan. Et toi ? | اسم من ناتان است. تو چی؟
+Hugo: Bonjour ! Je m'appelle Hugo. | سلام! اسم من هوگو است.
+Je suis Sara. Et toi ? | من سارا هستم. تو چی؟
+Bonjour ! Tu t'appelles comment ? | سلام! اسمت چیه؟

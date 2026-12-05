@@ -1,0 +1,53 @@
+// French A1 path, unit 1 (content/fr/path/01-salut-lyon): the sentences of its chunks (`path:1` in words/A1.tsv).
+// They use only what the path teaches up to that chunk's lesson, or a little later (names are free).
+
+# je suis
+[Je suis] Sara. | من سارا هستم.
+Bonjour ! [Je suis] Léo. | سلام! من لئو هستم.
+[Je suis] Hugo. Et toi ? | من هوگو هستم. تو چی؟
+Oui, [je suis] Inès. | آره، من اینس هستم.
+Non, [je suis] Nathan. | نه، من ناتان هستم.
+Pardon, [je suis] Chloé. | ببخشید، من کلوئه هستم.
+
+# tu es
+[Tu es] Sara ? | تو سارا هستی؟
+Bonjour ! [Tu es] Léo ? | سلام! تو لئو هستی؟
+Pardon, [tu es] Hugo ? | ببخشید، تو هوگو هستی؟
+Salut ! [Tu es] Inès ? | سلام! تو اینس هستی؟
+Non, [tu es] Nathan ! | نه، تو ناتان هستی!
+
+# vous êtes
+[Vous êtes] madame Roux ? | شما خانم رو هستید؟
+Pardon, [vous êtes] Hugo ? | ببخشید، شما هوگو هستید؟
+Bonjour, monsieur ! [Vous êtes] Léo ? | سلام، آقا! شما لئو هستید؟
+[Vous êtes] Nathan ? Enchantée{enchanté} ! | شما ناتان هستید؟ خوشوقتم!
+Bonjour, madame ! [Vous êtes] madame Roux ? | سلام، خانم! شما خانم رو هستید؟
+
+# je m'appelle
+[Je m'appelle] Sara. | اسم من سارا است.
+[Je m'appelle] Inès. | اسم من اینس است.
+Bonjour ! [Je m'appelle] Hugo. | سلام! اسم من هوگو است.
+Salut ! [Je m'appelle] Chloé. | سلام! اسم من کلوئه است.
+[Je m'appelle] Nathan. Et toi ? | اسم من ناتان است. تو چی؟
+Bonjour, madame. [Je m'appelle] Sara. | سلام، خانم. اسم من سارا است.
+
+# tu t'appelles comment
+[Tu t'appelles comment] ? | اسمت چیه؟
+Bonjour ! [Tu t'appelles comment] ? | سلام! اسمت چیه؟
+Je suis Sara. [Tu t'appelles comment] ? | من سارا هستم. اسمت چیه؟
+Pardon, [tu t'appelles comment] ? | ببخشید، اسمت چیه؟
+Oui ! [Tu t'appelles comment] ? | آره! اسمت چیه؟
+
+# et toi
+Ça va bien. [Et toi] ? | خوبم. تو چی؟
+Je suis Sara. [Et toi] ? | من سارا هستم. تو چی؟
+Très bien, merci. [Et toi] ? | خیلی خوب، ممنون. تو چی؟
+Bien, merci. [Et toi] ? | خوبم، ممنون. تو چی؟
+Je m'appelle Inès. [Et toi] ? | اسم من اینس است. تو چی؟
+
+# et vous
+Je m'appelle Sara. [Et vous] ? | اسم من سارا است. شما چی؟
+Je suis Sara. [Et vous] ? | من سارا هستم. شما چی؟
+Très bien, merci. [Et vous] ? | خیلی خوب، ممنون. شما چی؟
+Bien, merci. [Et vous] ? | خوبم، ممنون. شما چی؟
+Ça va bien. [Et vous] ? | خوبم. شما چی؟

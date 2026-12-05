@@ -62,13 +62,17 @@ export type Topic = (typeof TOPICS)[number];
 /** Columns every line has, in this order; empty cells are allowed where the field is optional. */
 export const FIXED_COLUMNS = ["lemma", "pos", "gender", "plural", "meaning_fa", "concept_fa", "topic"] as const;
 /** Optional `key:value` cells after the fixed ones. */
-export const OPTIONAL_KEYS = ["code", "number", "sense_of", "register", "mastery", "no_card", "family", "parts", "homophones", "note", "coll", "checked"] as const;
+export const OPTIONAL_KEYS = ["code", "number", "sense_of", "register", "mastery", "no_card", "family", "parts", "homophones", "note", "coll", "checked", "path"] as const;
 /** Warnings a line may mark as checked by hand (`checked:gender,level`), with the reason in a commit or note. */
 const CHECKABLE: Record<string, string> = { lexiconGender: "gender", lexiconPlural: "plural", levelRare: "level", levelCommon: "level" };
 
 export type PackFile = { level: string; file: string; text: string };
 export type PackNote = { file: string; line: number; lemma: string; text: string };
-export type PackWord = { file: string; line: number; level: string; order: number; topic: Topic; checked: string[]; rank: number | null; word: WordRecord };
+/**
+ * `path`: a chunk of the A1 path (PRD §8ج, `path:1`), such as «je suis»: the analyzer joins it only in the path's lessons
+ * and in its own sentences, so the other sentences keep their words as they were.
+ */
+export type PackWord = { file: string; line: number; level: string; order: number; topic: Topic; checked: string[]; rank: number | null; path?: boolean; word: WordRecord };
 export type WordPack = { words: PackWord[]; errors: PackNote[]; warnings: PackNote[] };
 
 const optionalKeys = new Set<string>(OPTIONAL_KEYS);
@@ -124,7 +128,7 @@ export function readWordFiles(language: string, root = process.cwd()): PackFile[
 const split = (value: string | undefined, by: RegExp) => (value ? value.split(by).map((item) => item.trim()).filter(Boolean) : []);
 
 /** One line's cells as a P-W record (`wordRecord`'s input), plus its topic and checked flags. */
-function lineRecord(cells: string[], level: string): { record: Record<string, unknown>; topic: string; checked: string[]; problems: string[] } {
+function lineRecord(cells: string[], level: string): { record: Record<string, unknown>; topic: string; checked: string[]; path: boolean; problems: string[] } {
   const problems: string[] = [];
   const [lemma, pos, gender, plural, meaning, concept, topic] = FIXED_COLUMNS.map((_, index) => (cells[index] ?? "").trim());
   const more = new Map<string, string>();
@@ -142,6 +146,8 @@ function lineRecord(cells: string[], level: string): { record: Record<string, un
   });
   const noCard = more.get("no_card");
   if (noCard !== undefined && noCard !== "1") problems.push("no_card is written no_card:1");
+  const path = more.get("path");
+  if (path !== undefined && path !== "1") problems.push("path is written path:1");
   const record = {
     code: more.get("code") || lemma,
     lemma,
@@ -162,7 +168,7 @@ function lineRecord(cells: string[], level: string): { record: Record<string, un
     family: more.get("family") || null,
     collocations,
   };
-  return { record, topic, checked: split(more.get("checked"), /,/), problems };
+  return { record, topic, checked: split(more.get("checked"), /,/), path: path === "1", problems };
 }
 
 /**
@@ -188,7 +194,7 @@ export function checkWordPack(language: LanguageCode, files: PackFile[], ranks: 
         say(errors, at, lemma, `needs ${FIXED_COLUMNS.length} tab-separated columns (${FIXED_COLUMNS.join(", ")}), has ${cells.length}`);
         continue;
       }
-      const { record, topic, checked, problems } = lineRecord(cells, level);
+      const { record, topic, checked, path, problems } = lineRecord(cells, level);
       for (const text of problems) say(errors, at, lemma, text);
       if (!topics.has(topic)) say(errors, at, lemma, `unknown topic «${topic}»`);
       const parsed = wordRecord.safeParse(record, { reportInput: true });
@@ -200,7 +206,7 @@ export function checkWordPack(language: LanguageCode, files: PackFile[], ranks: 
       for (const text of describe(checkWord(word, language))) say(errors, at, lemma, text);
       if (word.collocations.some((item) => !item.text || !item.translation_fa)) say(errors, at, lemma, "a collocation is written «text → ترجمه»");
       const rank = word.pos === "phrase" || /\s/.test(word.lemma) ? null : rankOf(ranks, word.lemma);
-      words.push({ file, line: at.line, level, order: ++order, topic: topic as Topic, checked, rank, word });
+      words.push({ file, line: at.line, level, order: ++order, topic: topic as Topic, checked, rank, ...(path ? { path: true } : {}), word });
     }
   }
 

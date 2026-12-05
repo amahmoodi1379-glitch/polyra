@@ -1,0 +1,48 @@
+code: fr-u01-l06
+title: تو یا شما؟
+can_do: با آدم بزرگ‌تر یا غریبه مؤدبانه حرف بزنی.
+
+scene: سارا در راه‌پله تند می‌دود و نزدیک است به همسایهٔ طبقه‌اش بخورد.
+image: A spiral stone staircase in an old Lyon building. Sara, in a hurry, almost bumps into Madame Roux who is coming up with her small dog; Sara raises her hands apologetically, Madame Roux looks surprised but kind.
+Sara: Pardon, madame ! | ببخشید، خانم!
+- Salut ! Ça va ? | سلام! خوبی؟
+- Au revoir, madame ! | خداحافظ، خانم!
+why: سارا نزدیک بود به او بخورد؛ اول عذرخواهی می‌کند. salut هم برای یک خانم مسنِ غریبه زیادی خودمانی است.
+Madame Roux: Bonjour ! Vous êtes... ? | سلام! شما...؟
+Sara: Je m'appelle Sara. Et vous ? | اسم من سارا است. شما چی؟
+- Je m'appelle Sara. Et toi ? | اسم من سارا است. تو چی؟
+- Tu t'appelles comment ? | اسمت چیه؟
+why: با کسی که «شما» صدایش می‌کنی، toi و tu نمی‌گویی؛ vous می‌گویی.
+Madame Roux: Madame Roux. Bonjour, Sara ! | خانم رو. سلام، سارا!
+Sara: Au revoir, madame ! | خداحافظ، خانم!
+- Salut ! | خداحافظ!
+- Merci, Léo ! | ممنون، لئو!
+why: salut خودمانی است؛ با خانم رو، au revoir بهتر است.
+role: Sara
+
+new:
+pardon | Pardon, madame ! | ببخشید، خانم! | tip: n آخر خوانده نمی‌شود؛ صدا از بینی است.
+vous êtes | Vous êtes madame Roux ? | شما خانم رو هستید؟ | tip: s آخرِ vous معمولاً خوانده نمی‌شود، ولی اینجا به êtes می‌چسبد و صدای «ز» می‌دهد.
+et vous | Et vous ? | شما چی؟ | tip: مثل et toi، ولی مؤدبانه.
+
+teaches:
+madame | خانم
+monsieur | آقا
+
+pattern: تو و شما
+ask: سارا به لئو و به خانم رو چه گفت؟ بشنو و فرق را پیدا کن.
+see: Tu es Léo ? | تو لئو هستی؟
+see: Vous êtes madame Roux ? | شما خانم رو هستید؟
+note: درست مثل فارسی: به دوست می‌گوییم «تو» و به آدم بزرگ‌تر یا غریبه «شما».
+note: با tu می‌گوییم es و با vous می‌گوییم êtes.
+row: tu | es | تو ... هستی
+row: vous | êtes | شما ... هستید
+
+practice:
+Pardon, madame ! | ببخشید، خانم!
+Vous êtes madame Roux ? | شما خانم رو هستید؟
+Merci, monsieur ! Au revoir ! | ممنون، آقا! خداحافظ!
+Je suis Sara. Et vous ? | من سارا هستم. شما چی؟
+Pardon, vous êtes Hugo ? | ببخشید، شما هوگو هستید؟
+Oui, je suis madame Roux. | بله، من خانم رو هستم.
+Bonjour, madame. Je m'appelle Sara. | سلام، خانم. اسم من سارا است.

@@ -1,0 +1,41 @@
+code: fr-u01-l05
+title: حالت چطوره؟
+can_do: حال دوستت را بپرسی و بگویی حالت خوب است.
+
+scene: صبح، سارا با موهای ژولیده از اتاقش بیرون می‌آید. لئو در راهرو است.
+image: Early morning in the residence corridor. Sara, still sleepy with messy hair and holding a toothbrush, meets Léo who is already dressed and cheerful, holding two cups of coffee. Soft morning light.
+Léo: Salut, Sara ! Ça va ? | سلام، سارا! خوبی؟
+Sara: Salut, Léo ! Ça va bien. Et toi ? | سلام، لئو! خوبم. تو چی؟
+- Je m'appelle Sara. | اسم من سارا است.
+- Un café, s'il vous plaît. | یک قهوه، لطفاً.
+why: لئو حالش را پرسید؛ سارا جواب می‌دهد و حال او را هم می‌پرسد.
+Léo: Très bien, merci ! Un café ? | خیلی خوب، ممنون! قهوه؟
+Sara: Oui, merci ! | آره، ممنون!
+- Non, je suis Sara. | نه، من سارا هستم.
+- Tu t'appelles comment ? | اسمت چیه؟
+why: لئو به او قهوه تعارف می‌کند. سارا اسم لئو را هم می‌داند!
+role: Sara
+
+new:
+ça va | Ça va ? | خوبی؟ | tip: همین دو کلمه هم سؤال است هم جواب: با صدای بالارونده یعنی «خوبی؟» و با صدای پایین‌رونده یعنی «خوبم».
+bien | Ça va bien. | خوبم. | tip: n آخر خوانده نمی‌شود و صدا از بینی است.
+très | Très bien ! | خیلی خوب! | tip: s آخرِ très خوانده نمی‌شود.
+
+teaches:
+salut | سلام (خودمانی)
+
+pattern: دو جور «سلام»
+ask: سارا به گارسون چه گفت و به لئو چه گفت؟
+see: Bonjour ! | سلام!
+see: Salut, Léo ! | سلام، لئو!
+note: bonjour برای همه است: گارسون، فروشنده، استاد، همسایه.
+note: salut خودمانی است، فقط برای دوست‌ها و هم‌سن‌ها.
+
+practice:
+Ça va ? | خوبی؟
+Ça va bien, merci. | خوبم، ممنون.
+Salut, Hugo ! Ça va ? | سلام، هوگو! خوبی؟
+Très bien. Et toi ? | خیلی خوب. تو چی؟
+Oui, ça va très bien ! | آره، خیلی خوبم!
+Salut ! Je m'appelle Inès. | سلام! اسم من اینس است.
+Bien, merci. Et toi ? | خوبم، ممنون. تو چی؟

@@ -84,6 +84,8 @@ export type Scope = {
   target?: PackWord;
   /** Words that count as known among themselves (the first words of a language, PRD §14.9). */
   firstWords?: Set<PackWord>;
+  /** A sentence of the A1 path or of a path chunk: only here are the path's chunks (`PackWord.path`) joined (PRD §8ج). */
+  path?: boolean;
 };
 
 /** A word of the text; a phrase of the lists that the analyzer joined carries its word (`phrase`). */
@@ -426,6 +428,7 @@ export class Analyzer {
       let hit: { phrase: Phrase; at: number[]; split: boolean } | null = null;
       for (const phrase of this.phrases) {
         if (!this.allowed(phrase.word, scope)) continue;
+        if (phrase.word.path && !scope.path) continue;
         const found = this.phraseAt(phrase, list, i, text);
         if (!found || found.at.some((index) => taken.has(index))) continue;
         if (this.phraseBlocked(phrase, found.at, list)) continue;
@@ -442,7 +445,7 @@ export class Analyzer {
         // Am Anfang{Anfang}); a mark naming the phrase's own verb keeps it (c'est{être} un peu en retard).
         const own = [phrase.word.word.code, phrase.verb?.word.word.code];
         if (run.some((unit) => marks.some((mark) => mark.code && mark.start < unit.end && mark.end > unit.start && !own.includes(mark.code)))) continue;
-        if (hyphenated || wholeGap || this.knownBefore(phrase.word, scope)) {
+        if (hyphenated || wholeGap || this.knownBefore(phrase.word, scope) || (scope.path && phrase.word.path)) {
           hit = { phrase, ...found };
           break;
         }
@@ -545,7 +548,8 @@ export class Analyzer {
       if (problem && !token.word) errors.push(problem);
     }
 
-    if (scope.target) {
+    // A path chunk's sentence waits for the lessons that teach its forms (PRD §8ج.5), not for the list's order.
+    if (scope.target && !scope.path) {
       for (const token of tokens) {
         if (token.word && token.inGap === null && !this.knownBefore(token.word, scope)) {
           errors.push(`«${token.surface}» (${token.word.word.code}, ${token.word.level} #${token.word.order}) is taught after ${scope.target.word.code} (#${scope.target.order}): use words taught before it`);

@@ -91,6 +91,13 @@ fille	noun	f		دختر	دختر	people
 ami	noun	m		دوست	دوست	people
 nom	noun	m		اسم، نام	اسم	people	homophones:non	note:هم‌ریشه با «نام» در فارسی.
 s'appeler	verb			اسم داشتن، نامیده شدن	اسم داشتن	people
+je suis	phrase			من ... هستم	من هستم	people	parts:être	path:1
+tu es	phrase			تو ... هستی	تو هستی	people	parts:être	path:1
+vous êtes	phrase			شما ... هستید	شما هستید	people	parts:être	path:1
+je m'appelle	phrase			اسم من ... است	اسم من است	people	parts:s'appeler	path:1
+tu t'appelles comment	phrase			اسمت چیه؟	اسمت چیست	people	parts:s'appeler comment	path:1
+et toi	interj			تو چی؟	تو چطور	people	path:1
+et vous	interj			شما چی؟	شما چطور	people	path:1
 aller	verb			رفتن	رفتن	actions
 bien	adv			خوب (قید)، به‌خوبی	bien: خوب	qualities	note:قید است و با فعل می‌آید: Je vais bien. «خوب» با اسم bon است: un bon livre.	coll:très bien → خیلی خوب
 très	adv			خیلی	خیلی	qualities

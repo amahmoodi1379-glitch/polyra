@@ -1,0 +1,30 @@
+code: fr-u01-l02
+title: من سارا هستم
+can_do: خودت را با اسمت معرفی کنی و خداحافظی کنی.
+
+scene: سارا به خوابگاه دانشجویی‌اش می‌رسد. پسری در را باز می‌کند و کلید اتاق را به او می‌دهد.
+image: The entrance of an old stone student residence in Lyon. Léo holds the door open and hands Sara a key on a red key ring; Sara has a big suitcase and her backpack, looking relieved and happy. Late morning, ivy on the wall.
+Léo: Bonjour ! | سلام!
+Sara: Bonjour ! Je suis Sara. | سلام! من سارا هستم.
+- Bonjour ! Un café, s'il vous plaît. | سلام! یک قهوه، لطفاً.
+- Voilà ! Merci ! | بفرمایید! ممنون!
+why: اینجا کافه نیست؛ سارا باید خودش را معرفی کند.
+Léo: Je suis Léo. Voilà ! | من لئو هستم. بفرما!
+Sara: Merci, Léo ! Au revoir ! | ممنون، لئو! خداحافظ!
+- Je suis un café ! | من یک قهوه هستم!
+- Bonjour, Léo ! Un taxi ! | سلام لئو! یک تاکسی!
+why: لئو کلید را داده؛ سارا تشکر و خداحافظی می‌کند. (و سارا قهوه نیست!)
+Léo: Au revoir, Sara ! | خداحافظ، سارا!
+role: Sara
+
+new:
+je suis | Je suis Sara. | من سارا هستم. | tip: je suis را تند و با هم بگو، مثل یک کلمه. s آخرِ suis خوانده نمی‌شود.
+au revoir | Au revoir ! | خداحافظ! | tip: au یک صدای کوتاه «اُ» است، نه «آئو». r آخر از ته گلوست.
+
+practice:
+Je suis Sara. | من سارا هستم.
+Léo: Bonjour ! Je suis Léo. | سلام! من لئو هستم.
+Merci ! Au revoir ! | ممنون! خداحافظ!
+Au revoir, Léo ! | خداحافظ، لئو!
+Hugo: Bonjour, je suis Hugo. | سلام، من هوگو هستم.
+Voilà un café. Au revoir ! | این هم یک قهوه. خداحافظ!
