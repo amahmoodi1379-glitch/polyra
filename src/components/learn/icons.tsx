@@ -50,7 +50,9 @@ export type IconName =
   | "l-pause"
   | "l-clock"
   | "l-share"
-  | "l-add";
+  | "l-add"
+  | "l-star"
+  | "l-map";
 
 export function Icon({ name, className, ...rest }: { name: IconName } & SVGProps<SVGSVGElement>) {
   const duotone = name.startsWith("i-");
@@ -196,6 +198,17 @@ export function IconSprite() {
         <symbol id="l-cal" viewBox="0 0 24 24">
           <rect {...B} x="3.5" y="5" width="17" height="15" rx="3.2" />
           <path d="M3.5 10h17M8 3v4M16 3v4" />
+        </symbol>
+        <symbol id="l-star" viewBox="0 0 24 24">
+          <path
+            {...B}
+            d="M12 3.6c.4 0 .8.2 1 .6l2.1 4.3 4.7.7c.9.1 1.3 1.2.6 1.9l-3.4 3.3.8 4.7c.2.9-.8 1.6-1.6 1.2L12 18.1l-4.2 2.2c-.8.4-1.8-.3-1.6-1.2l.8-4.7-3.4-3.3c-.7-.7-.3-1.8.6-1.9l4.7-.7 2.1-4.3c.2-.4.6-.6 1-.6z"
+          />
+        </symbol>
+        <symbol id="l-map" viewBox="0 0 24 24">
+          <circle {...B} cx="6.5" cy="17.5" r="2.5" />
+          <circle {...B} cx="17.5" cy="6.5" r="2.5" />
+          <path d="M9 17.5h6.5a2.75 2.75 0 0 0 0-5.5h-7a2.75 2.75 0 0 1 0-5.5H15" />
         </symbol>
         <symbol id="l-check" viewBox="0 0 24 24">
           <path d="M5.5 12.5l4.2 4.2L18.5 7.8" />

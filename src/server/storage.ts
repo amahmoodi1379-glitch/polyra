@@ -3,7 +3,7 @@ import { mkdir, open, readFile, rm, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 /**
- * Uploaded files (PRD §13.8: audio) live on the server's disk under STORAGE_DIR; on the host that
+ * Uploaded files (PRD §13.8: audio; §8ج.7: the path's scene pictures) live on the server's disk under STORAGE_DIR; on the host that
  * folder is a mounted disk (docs/deploy-runflare.md). Every file gets a new name and is never
  * written over, so the app can tell browsers to keep it for good. `/media/...` serves them.
  */
@@ -16,13 +16,14 @@ const root = storageRoot;
  * The folders `/media/...` serves and a full backup carries. Anything else under STORAGE_DIR (backups,
  * a restore being uploaded) is never served.
  */
-export const mediaFolders = ["audio"] as const;
+export const mediaFolders = ["audio", "images"] as const;
+export type MediaFolder = (typeof mediaFolders)[number];
 
-const types: Record<string, string> = { mp3: "audio/mpeg" };
+const types: Record<string, string> = { mp3: "audio/mpeg", webp: "image/webp" };
 export const mediaType = (file: string) => types[path.extname(file).slice(1).toLowerCase()] ?? "application/octet-stream";
 
 /** Stores bytes under a fresh name in a folder of the month and returns the address the app plays it from. */
-export async function saveMedia(folder: "audio", bytes: Uint8Array, extension: "mp3"): Promise<string> {
+export async function saveMedia(folder: MediaFolder, bytes: Uint8Array, extension: "mp3" | "webp"): Promise<string> {
   const now = new Date();
   const month = `${now.getUTCFullYear()}-${String(now.getUTCMonth() + 1).padStart(2, "0")}`;
   const name = `${randomBytes(12).toString("base64url")}.${extension}`;

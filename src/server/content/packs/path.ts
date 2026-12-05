@@ -156,6 +156,8 @@ export function buildPath(analyzer: Analyzer, contentRoot: string, language: str
       const lesson = readLesson(file, readFileSync(join(unitDir, name), "utf8"));
       if (!lesson) continue;
       const { record, sentences, used } = lesson;
+      record.unit = unit;
+      record.no = lessonIndex + 1;
       const code = record.code;
       const expected = new RegExp(`^${language}-u${String(unit.no).padStart(2, "0")}-l${String(lessonIndex + 1).padStart(2, "0")}$`);
       if (!expected.test(code)) say(file, 1, `code «${code}» should be ${language}-u${String(unit.no).padStart(2, "0")}-l${String(lessonIndex + 1).padStart(2, "0")}`);

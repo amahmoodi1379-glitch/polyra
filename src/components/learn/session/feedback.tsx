@@ -71,7 +71,7 @@ export function Feedback({
 }: {
   verdict: Graded;
   ex: Ex;
-  card: Pick<Card, "id">;
+  card: Pick<Card, "id"> & Partial<Pick<Card, "path">>;
   /** Where the exercise's word or lesson is looked up: the session plan, or «بازبینی» in the panel. */
   plan: Pick<SessionPlan, "words" | "lessons">;
   language: string;
@@ -189,6 +189,7 @@ export function Feedback({
           </p>
         ) : null}
         {sentence?.translation && verdict.result !== "correct" && sentence.translation !== answer?.text ? <p className="fb-tr">{sentence.translation}</p> : null}
+        {missed && ex.item.startsWith("a:") && !card.path?.retry ? <p className="fb-why">{t("learn.path.again")}</p> : null}
         <button ref={next} type="button" className="primary jelly-press" onPointerDown={(event) => squish(event.currentTarget)} onClick={onContinue}>
           {t("learn.session.continue")}
         </button>

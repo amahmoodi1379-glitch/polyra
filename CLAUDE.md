@@ -210,6 +210,14 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   and «دوباره گزارش شد», like errors), `preview.ts` (the exercise rebuilt for the panel), `slugs.ts`. Browser:
   `src/components/learn/session/report.tsx` (the sheet), route `api/learn/report`, home notice bar in `home.tsx`. Panel:
   `src/app/admin/reports` (list with «کپی همه تازه‌ها», `[id]` page, `copy-reports.tsx`); the panel decides nothing.
+- The A1 path (PRD §8ج, owner 5 Dec 2026): lessons in `content/<lang>/path/` (format in `content/README.md`), checked and
+  built by `src/server/content/packs/path.ts` (the 100% rule with `src/engine/pathforms.ts`), stored in `path_lesson`,
+  progress in `path_state`, opened by `content/<lang>/path/release.json` (app_setting `path.release.<lang>`). Engine:
+  `src/engine/session/lesson-path.ts` (`pathInfo` who follows it, `pathReader` what they can read, `pathPractice` M1–M9,
+  `pathRole`, `pathSay`, `pathLessonView`), wired into `build.ts` (warm-up reviews then lessons) and `play.ts` (the end card
+  returns `path`). Browser: `src/components/learn/session/path.tsx` (known, scene, small words, pattern, M8, role play,
+  end), tap banks in `exercise.tsx`, the strip on home and the view-only map `learn/[lang]/path` (`myPath` in `lists.ts`).
+  Panel «تصویرها» (`src/app/admin/images`, `src/server/content/images.ts`): the only place the panel takes content in.
 - Learner sessions (PRD §10, §15.4): `src/engine/session` builds and plays a plan (`build.ts`, `play.ts`, `advance.ts`);
   the browser and the server run the same functions. `src/server/learn`: `content.ts` (what a learner or tester may
   see: built once per process on `globalThis`, warmed at start by `src/instrumentation.ts`, rebuilt in the background when

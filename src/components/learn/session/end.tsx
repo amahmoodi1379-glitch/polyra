@@ -69,6 +69,7 @@ export function EndScreen({
   const wrong = summary?.wrong ?? local.wrong;
   const today = summary
     ? [
+        summary.lessons?.done ? t("learn.end.lessons", { n: summary.lessons.done }) : null,
         summary.newWordsToday > 0 ? t("learn.end.todayWords", { n: summary.newWordsToday }) : null,
         summary.newUnitsToday > 0 ? t("learn.end.todayUnits", { n: summary.newUnitsToday }) : null,
       ].filter(Boolean)

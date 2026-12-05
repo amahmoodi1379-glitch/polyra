@@ -47,7 +47,7 @@ export type ExerciseProps = {
  */
 const isDrill = (ex: Ex) => findExerciseDef(ex.code)?.family === "drill";
 
-const iconOf = (ex: Ex): IconName => (isDrill(ex) ? "i-listen" : ex.item.startsWith("w:") ? "i-vocab" : "i-gram");
+const iconOf = (ex: Ex): IconName => (isDrill(ex) || (ex.audio && ex.item.startsWith("a:")) ? "i-listen" : ex.item.startsWith("w:") || ex.item.startsWith("a:") ? "i-vocab" : "i-gram");
 const lat = (text: string, language: string) => (
   <span className="lat" lang={language} dir="ltr">
     {text}
@@ -126,6 +126,7 @@ function Prompt({
         </p>
       ) : null}
       {q.promptFa ? <p className="prompt-fa md">{q.promptFa}</p> : null}
+      {q.speaker && q.sentence && !hidden ? <p className="said-by">{t("learn.session.saidBy", { name: q.speaker })}</p> : null}
       {q.sentence && !hidden ? <SentenceLine view={q.sentence} fills={fills} language={language} small={q.sentence.text.length > 48} onTap={onTap} onBlank={onBlank} /> : null}
       {translation ? <p className="tr">{translation}</p> : null}
       {q.hint ? <p className="prompt-sub">{t("learn.session.hint", { hint: q.hint })}</p> : null}
@@ -383,17 +384,83 @@ const Note = ({ text }: { text: string | null }) =>
     </p>
   ) : null;
 
+/**
+ * Early in the A1 path a typed answer comes with its pieces to tap (PRD §8ج.5): the words of a phrase, or the letters of a
+ * word and two more. Each piece is used once; «پاک کن» gives back the last one.
+ */
+function useBank(bank: string[] | undefined) {
+  const [used, setUsed] = useState<number[]>([]);
+  return {
+    on: !!bank && bank.length > 0,
+    used,
+    pick: (index: number) => setUsed((before) => (before.includes(index) ? before : [...before, index])),
+    erase: () => setUsed((before) => before.slice(0, -1)),
+    clear: () => setUsed([]),
+    parts: used.map((index) => bank?.[index] ?? ""),
+  };
+}
+
+/** Words of a phrase joined with a space, except after an apostrophe (s' + il). */
+const joinBank = (parts: string[], words: boolean) => (words ? parts.reduce((text, part) => (!text || /['’\s]$/.test(text) ? text + part : `${text} ${part}`), "") : parts.join(""));
+
+function BankKeys({ bank, used, language, onPick, onErase }: { bank: string[]; used: number[]; language: string; onPick: (index: number) => void; onErase: () => void }) {
+  return (
+    <div className="bank-keys">
+      <div className="bank lat" lang={language}>
+        {bank.map((tile, index) =>
+          used.includes(index) ? (
+            <span key={index} className="tile ghost-tile" aria-hidden="true">
+              {tile}
+            </span>
+          ) : (
+            <button
+              key={index}
+              type="button"
+              className="tile"
+              onPointerDown={(event) => squish(event.currentTarget)}
+              onClick={() => {
+                sfx("press", 0.35);
+                buzz(4);
+                onPick(index);
+              }}
+            >
+              {tile}
+            </button>
+          ),
+        )}
+      </div>
+      <button
+        type="button"
+        className="act bank-erase"
+        disabled={used.length === 0}
+        aria-label={t("learn.session.erase")}
+        onClick={() => {
+          sfx("tick", 0.3);
+          onErase();
+        }}
+      >
+        <Icon name="l-erase" className="i s" />
+        {t("learn.session.erase")}
+      </button>
+    </div>
+  );
+}
+
 function TypeEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "type" }> }) {
   const { ex, spec, verdict, submit, language } = props;
   const typing = useTyping(language, !!verdict);
-  const { value, setValue, field, touch } = typing;
+  const bank = useBank(spec.bank);
+  const { field } = typing;
+  const touch = typing.touch && !bank.on;
+  const value = bank.on ? joinBank(bank.parts, !!spec.bankWords) : typing.value;
+  const setValue = bank.on ? (next: string) => void (next === "" && bank.clear()) : typing.setValue;
   const [gender, setGender] = useState<string | null>(null);
   const [retry, setRetry] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
   const blank = ex.q.sentence?.segments.some((segment) => segment.t === "blank");
   useEffect(() => {
-    if (!touch) field.current?.focus({ preventScroll: true });
-  }, [touch, field]);
+    if (!touch && !bank.on) field.current?.focus({ preventScroll: true });
+  }, [touch, field, bank.on]);
   useEffect(() => {
     if (verdict && !good(verdict)) shake(field.current);
   }, [verdict, field]);
@@ -427,8 +494,8 @@ function TypeEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "type
           dir="ltr"
           rows={spec.sentence ? 2 : undefined}
           value={value}
-          readOnly={!!verdict}
-          inputMode={touch ? "none" : "text"}
+          readOnly={!!verdict || bank.on}
+          inputMode={touch || bank.on ? "none" : "text"}
           autoComplete="off"
           autoCorrect="off"
           autoCapitalize="off"
@@ -478,7 +545,20 @@ function TypeEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "type
             <Check disabled={!ready} onClick={check} />
           </div>
         )}
-        {verdict ? null : typing.keyboard}
+        {verdict ? null : bank.on ? (
+          <BankKeys
+            bank={spec.bank ?? []}
+            used={bank.used}
+            language={language}
+            onPick={(index) => {
+              bank.pick(index);
+              setMessage(null);
+            }}
+            onErase={bank.erase}
+          />
+        ) : (
+          typing.keyboard
+        )}
       </div>
     </>
   );
@@ -489,7 +569,9 @@ function TypeEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "type
 function LettersEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "letters" }> }) {
   const { ex, spec, verdict, submit, language } = props;
   const touch = useTouchKeyboard();
-  const [letters, setLetters] = useState<string[]>([]);
+  const bank = useBank(spec.bank);
+  const [typed, setLetters] = useState<string[]>([]);
+  const letters = bank.on ? bank.parts : typed;
   const persian = usePersianNote();
   const full = letters.length === spec.hidden.length;
   const put = (text: string) => {
@@ -502,7 +584,7 @@ function LettersEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "l
   };
   const check = () => full && !verdict && persian.heard(submit({ letters }));
   useEffect(() => {
-    if (touch || verdict) return;
+    if (touch || verdict || bank.on) return;
     const onKey = (event: KeyboardEvent) => {
       if (event.ctrlKey || event.metaKey || event.altKey) return;
       if (event.key === "Backspace") erase();
@@ -533,7 +615,7 @@ function LettersEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "l
         })}
       </p>
       <div className="ex-grow" />
-      <div className={cn("cta", touch && "with-kb")}>
+      <div className={cn("cta", touch && !bank.on && "with-kb")}>
         <Note text={persian.note} />
         {verdict ? null : (
           <div className="row">
@@ -545,7 +627,22 @@ function LettersEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "l
             <Check disabled={!full} onClick={check} />
           </div>
         )}
-        {verdict ? null : touch ? <Keyboard language={language} onKey={put} onErase={erase} /> : <SpecialRow language={language} onKey={put} />}
+        {verdict ? null : bank.on ? (
+          <BankKeys
+            bank={spec.bank ?? []}
+            used={bank.used}
+            language={language}
+            onPick={(index) => {
+              persian.clear();
+              if (bank.used.length < spec.hidden.length) bank.pick(index);
+            }}
+            onErase={bank.erase}
+          />
+        ) : touch ? (
+          <Keyboard language={language} onKey={put} onErase={erase} />
+        ) : (
+          <SpecialRow language={language} onKey={put} />
+        )}
       </div>
     </>
   );
@@ -556,7 +653,7 @@ function LettersEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "l
 function TilesEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "tiles" }> }) {
   const { ex, spec, verdict, submit, language } = props;
   const [line, setLine] = useState<number[]>([]);
-  const letters = ex.code === "W4a";
+  const letters = ex.code === "W4a" || ex.code === "M6";
   const built = line.map((index) => spec.tiles[index]);
   return (
     <>
@@ -655,9 +752,9 @@ function PairsEx(props: ExerciseProps & { spec: Extract<AnswerSpec, { kind: "pai
           if (el) els.current.set(choice.id, el);
         }}
         type="button"
-        className={cn("pair", side === "left" && "lat", selected && "sel", finished && "done", miss.includes(choice.id) && "miss")}
-        lang={side === "left" ? language : undefined}
-        dir={side === "left" ? "ltr" : undefined}
+        className={cn("pair", choice.lang === "target" && "lat", selected && "sel", finished && "done", miss.includes(choice.id) && "miss")}
+        lang={choice.lang === "target" ? language : undefined}
+        dir={choice.lang === "target" ? "ltr" : undefined}
         disabled={finished || !!verdict}
         aria-pressed={selected}
         onClick={() => {
@@ -1290,7 +1387,7 @@ export function rightAnswer(ex: Ex): { text: string; fa: boolean } | null {
     case "letters":
       return target(spec.word);
     case "tiles":
-      return target(spec.orders[0].join(ex.code === "W4a" ? "" : " "));
+      return target(ex.code === "W4a" || ex.code === "M6" ? spec.orders[0].join("") : joinBank(spec.orders[0], true));
     case "pairs": {
       const left = spec.left.find((choice) => choice.id === spec.target);
       const right = spec.right.find((choice) => choice.id === spec.pairs[spec.target]);

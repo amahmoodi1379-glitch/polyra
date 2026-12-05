@@ -150,6 +150,8 @@ export function record<L extends SimLearner>(learner: L, result: Extract<PlayRes
     const after = phonicsSkipsAfter(next.enrollment.phonicsSkips, result.phonics ? "round" : "later", settings);
     next.enrollment = { ...next.enrollment, phonicsSkips: after.skips, phonicsAuto: next.enrollment.phonicsAuto && !after.off };
   }
+  // A finished A1 path lesson (PRD §8ج.3 step 6), kept once as `answer.ts` does.
+  if (result.path && !(next.pathDone ?? []).includes(result.path.lessonId)) next.pathDone = [...(next.pathDone ?? []), result.path.lessonId];
   // Speaking (PRD §8b): only its own row.
   const prod = result.production;
   if (prod?.kind === "speak") next.speaks = [...next.speaks.filter((item) => item.sentenceId !== prod.sentenceId), prod.state];

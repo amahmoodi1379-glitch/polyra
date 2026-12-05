@@ -79,6 +79,59 @@ Morphy for German) for every verb and every tense of `conjugation.tenses.<langua
 line; a content PR needs it clean. `npm run content:load` loads it into a local database through the
 panel's importers (what the server does at start; CONTENT_PACKS=off on the server turns that off).
 
+## The A1 path: `content/<language>/path/` (PRD §8ج)
+
+A learner from zero learns A1 as a path of short lessons. Folders and files give the order and the numbers:
+`NN-unit/` is unit NN, `MM-lesson.txt` inside it is lesson MM, and a lesson's `code` must be
+`<language>-uNN-lMM`. Beside the units:
+
+- `release.json`: `{"testers": true, "live": false}` opens the path to testers and admins only, `live` to everyone;
+  `"complete": true` once the path holds the whole of A1 (a learner who finished it then moves to the usual engine).
+- `characters.txt`: `style: …` (the start of every picture prompt, so the scenes look like one book), then one person a
+  line: `label | f or m | Persian name | how they look (English, for the prompt) | how the voice says the name`
+  (the last cell only when the machine voice would misread it, e.g. German `Vanda`).
+- `NN-unit/unit.txt`: `title:` and `can_do:` (Persian; «حالا می‌توانی …» is put before `can_do`).
+
+A lesson file (`//` starts a comment):
+
+```text
+code: fr-u01-l01
+title: یک قهوه، لطفاً!
+can_do: سلام کنی، تشکر کنی و یک قهوه سفارش بدهی.
+
+known:                                   // optional: words Persian has too, each «form | Persian»
+taxi | تاکسی
+
+scene: اولین صبح سارا در لیون. …          // where we are, in Persian
+image: Morning inside a tiny cosy café …  // the picture's scene, in English
+Serveur: Bonjour ! | سلام!                // «Label: line | Persian», 2 to 6 lines
+Sara: Bonjour ! Un café, s'il vous plaît. | سلام! یک قهوه، لطفاً.
+- Bonjour ! Un taxi, s'il vous plaît. | سلام! یک تاکسی، لطفاً.   // two wrong choices for the role play
+- Merci ! Un hôtel, s'il vous plaît. | ممنون! یک هتل، لطفاً.
+why: سارا در کافه است و قهوه می‌خواهد.    // why, after the wrong choices
+role: Sara                               // the speaker the learner plays
+
+new:                                     // 1 to 6 chunks: «word code | its sentence | Persian | tip: …»
+bonjour | Bonjour ! | سلام! | tip: n آخرِ bon تقریباً شنیده نمی‌شود …
+
+teaches:                                 // optional: small words shown without a card, «form | Persian»
+un | یک
+
+pattern: من هستم، تو هستی                 // optional: one small pattern, found by looking first
+ask: این دو را بشنو. کدام «من» است و کدام «تو»؟
+see: Je suis Sara. | من سارا هستم.
+note: در فارسی می‌گوییم «من هستم» و «تو هستی». …   // at most three plain Persian lines
+row: je | suis | من ... هستم              // forms | Persian; the last form is the one coloured
+
+practice:                                // 3 to 10 sentences the lesson's exercises are made from
+Bonjour ! Un café, s'il vous plaît. | سلام! یک قهوه، لطفاً.
+```
+
+The 100% rule: every form a lesson writes was taught in it or before it (its chunks with their display, `known`,
+`teaches`, the pattern's rows); names from `names.txt` and digits aside. A chunk is a word of the A1 list with a review
+card. `npm run content:check` refuses a lesson that breaks a rule and names the form. The scene's picture is uploaded on
+the panel's «تصویرها» with the prompt built from `style:`, `image:` and the people in the scene.
+
 ## Word lists: `content/<language>/words/<LEVEL>.tsv`
 
 One word per line, **in teaching order** (the first line is taught first). UTF-8, cells separated by a

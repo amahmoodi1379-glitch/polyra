@@ -26,6 +26,7 @@ import { ReportSheet } from "./report";
 import { installState, keepSessionSound } from "@/components/learn/install";
 import { flush, listenOutbox, send, useOffline, waiting } from "./outbox";
 import { DialogueStage, ErrorfixStage, SpeakStage } from "./speaking";
+import { PathStage } from "./path";
 import { TextReview, TextStage, TextWordsFace, type TextProgressNote } from "./text";
 import { WritingStep } from "./writing-step";
 import type { Answers } from "./text-questions";
@@ -392,7 +393,8 @@ export function Player({ language, languageName, scope: firstScope }: { language
   const soundless = (target: Card): boolean => {
     if (voice !== false || !plan) return false;
     if (target.t === "phonics" || target.t === "phonicsq") return roundNeedsVoice(plan, target);
-    if (target.t === "drill") return needsVoice(target.ex?.listen);
+    if (target.t === "drill" || target.t === "pathq") return needsVoice(target.ex?.listen);
+    if (target.t === "path") return !!target.path?.say && needsVoice(target.path.say.sentence.speak);
     if (target.prod?.kind === "speak") return needsVoice(target.prod.view.sentence.speak);
     const textId = target.text?.textId ?? (target.t === "textwords" ? Number(target.item.slice(2)) : null);
     const view = textId === null ? null : plan.texts[textId];
@@ -737,6 +739,24 @@ export function Player({ language, languageName, scope: firstScope }: { language
             onProgress={textProgress}
           />
         )}
+      </Frame>
+    );
+  }
+
+  // A part of an A1 path lesson (PRD §8ج.3) draws its own screen and hands its answer over on «ادامه».
+  if (card.t === "path" && card.path && plan.path?.[card.path.lessonId]) {
+    return (
+      <Frame>
+        {bar(progress)}
+        <PathStage
+          key={card.id}
+          card={card}
+          lesson={plan.path[card.path.lessonId]}
+          languageName={languageName}
+          muted={muted}
+          sound={!muted && !plan.noAudio && voice !== false}
+          onFinish={(raw) => void submit(raw)}
+        />
       </Frame>
     );
   }

@@ -10,6 +10,7 @@ import {
   Flag,
   FlaskConical,
   History,
+  Image as ImageIcon,
   House,
   LogOut,
   MessageSquareText,
@@ -47,6 +48,7 @@ function navGroups(showTestCodes: boolean): NavGroup[] {
         { href: "/admin/learning", label: "admin.nav.learning", icon: TrendingUp },
         { href: "/admin/health", label: "admin.nav.health", icon: Activity },
         { href: "/admin/try", label: "admin.nav.rehearse", icon: FlaskConical },
+        { href: "/admin/images", label: "admin.nav.images", icon: ImageIcon },
       ],
     },
     {

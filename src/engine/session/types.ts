@@ -84,6 +84,9 @@ export type PathLessonView = {
   unitEnd: boolean;
   known: SentenceView[];
   scene: { fa: string; image: string | null; lines: PathLineView[] } | null;
+  /** The learner's speaker in the scene and the role play (as in the lines), and their Persian name. */
+  role: string | null;
+  roleFa: string | null;
   /** The chunks' words, in order (their cards are in `SessionPlan.words`). */
   chunks: number[];
   teaches: SentenceView[];

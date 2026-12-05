@@ -34,6 +34,13 @@ function languageRows(state: Attention): Row[] {
       action: { href: `/admin/reports?lang=${language}`, label: t("admin.home.actions.copy") },
     });
   }
+  if (state.images > 0) {
+    row("images", {
+      text: t("admin.home.rows.images", { count: state.images }),
+      detail: t("admin.home.rows.imagesDetail"),
+      action: { href: `/admin/images?lang=${language}`, label: t("admin.home.actions.images") },
+    });
+  }
   if (state.published === 0) {
     row("empty", {
       text: t("admin.home.rows.empty", { language: t(`common.languages.${language}`) }),

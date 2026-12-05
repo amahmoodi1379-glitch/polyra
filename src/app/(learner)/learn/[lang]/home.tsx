@@ -66,8 +66,10 @@ function planText(plan: PlanLine): string | null {
 function planParts(h: PlanHighlights, writing: boolean): string[] {
   const fresh = [
     h.resumeText ? t("learn.home.todayResumeText") : null,
+    h.pathLesson ? ((h.pathLessons ?? 0) > 1 ? t("learn.home.todayPathLessons", { n: h.pathLessons ?? 0 }) : t("learn.home.todayPathLesson", { title: h.pathLesson })) : null,
     h.lesson ? t("learn.home.todayLesson", { title: h.lesson }) : h.newUnits > 0 ? t("learn.home.todayUnits", { n: h.newUnits }) : null,
-    h.newWords > 0 ? t("learn.home.todayWords", { n: h.newWords }) : null,
+    // A path lesson's chunks are its own new words: the lesson names them.
+    h.newWords > 0 && !h.pathLesson ? t("learn.home.todayWords", { n: h.newWords }) : null,
     h.newTexts > 0 ? (h.newTexts === 1 ? t("learn.home.todayText") : t("learn.home.todayTexts", { n: h.newTexts })) : null,
     h.newConj > 0 ? t("learn.home.todayConj", { n: h.newConj }) : null,
     h.phonics ? t("learn.home.todayPhonics") : null,
@@ -243,6 +245,20 @@ export function Home({ data, languageName, languages, account, lengths, freeze, 
         ) : null}
 
         <div className="home-lower">
+          {data.path ? (
+            <Link className="card path-strip" href={`/learn/${lang}/path`} onClick={() => sfx("press", 0.4)} data-path-strip>
+              <span className="txt">
+                <b>{t("learn.home.pathUnit", { unit: data.path.unitNo, title: data.path.unitTitle })}</b>
+                <span className="num">{data.path.next ? t("learn.home.pathLesson", { no: data.path.next, total: data.path.lessons }) : t("learn.home.pathSoon")}</span>
+              </span>
+              <span className="path-dots" aria-hidden="true">
+                {Array.from({ length: data.path.lessons }, (_, index) => (
+                  <i key={index} className={cn(index < data.path!.done && "on", data.path!.next === index + 1 && "next")} />
+                ))}
+              </span>
+              <Icon name="l-back" className="i s fwd chev" />
+            </Link>
+          ) : null}
           <section className="card prog" aria-labelledby="prog-title">
             <div className="prog-head">
               <h2 id="prog-title">{t("learn.home.progress")}</h2>

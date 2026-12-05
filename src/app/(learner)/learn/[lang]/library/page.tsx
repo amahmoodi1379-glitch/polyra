@@ -29,6 +29,16 @@ export default async function LibraryPage({ params }: PageProps<"/learn/[lang]/l
   const sub = (n: number, text: string) => (n > 0 ? text : t("learn.library.empty"));
 
   const rows: Row[] = [
+    ...(data.path
+      ? [
+          {
+            href: `${base}/path`,
+            icon: "l-map" as const,
+            title: t("learn.pathMap.title"),
+            sub: data.path.next ? t("learn.home.pathLesson", { no: data.path.next, total: data.path.lessons }) : t("learn.home.pathSoon"),
+          },
+        ]
+      : []),
     ...(data.writing && !data.locked
       ? [{ href: `${base}/writing`, icon: "l-type" as const, title: t("learn.library.writingNow"), sub: t("learn.library.writingNowSub", { min: data.writing.min, max: data.writing.max }), lead: true }]
       : []),

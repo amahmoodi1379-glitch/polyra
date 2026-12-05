@@ -27,7 +27,7 @@ type Finish = (raw: RawAnswer) => void;
 /** Up to ten seconds of the learner's voice, kept in this page only and never sent (PRD §8b.1, §5.2). */
 const MAX_RECORD_SEC = 10;
 
-function useRecorder() {
+export function useRecorder() {
   const toast = useToast();
   const [state, setState] = useState<"idle" | "recording">("idle");
   const [url, setUrl] = useState<string | null>(null);
@@ -74,7 +74,7 @@ function useRecorder() {
   return { available, state, url, start, stop, play };
 }
 
-function RecordButtons({ recorder }: { recorder: ReturnType<typeof useRecorder> }) {
+export function RecordButtons({ recorder }: { recorder: ReturnType<typeof useRecorder> }) {
   if (!recorder.available) return null;
   return (
     <div className="actions">
@@ -99,7 +99,7 @@ function RecordButtons({ recorder }: { recorder: ReturnType<typeof useRecorder> 
   );
 }
 
-function Primary({ label, onClick, disabled }: { label: string; onClick: () => void; disabled?: boolean }) {
+export function Primary({ label, onClick, disabled }: { label: string; onClick: () => void; disabled?: boolean }) {
   return (
     <div className="cta">
       <button
@@ -125,7 +125,7 @@ const Latin = ({ text, lang, className }: { text: string; lang: string; classNam
 );
 
 /** A sentence shown to read, every word touchable for its meaning in it (PRD §5.9). */
-function GlossedLine({ sentence, className }: { sentence: SentenceView; className?: string }) {
+export function GlossedLine({ sentence, className }: { sentence: SentenceView; className?: string }) {
   const bubble = useGlossBubble();
   return (
     <span className={cn("lat", className)} lang={sentence.speak.lang} dir="ltr">
@@ -193,6 +193,7 @@ export function DialogueStage({
   view,
   attempt,
   sound,
+  path,
   onFinish,
 }: {
   id: string;
@@ -200,6 +201,8 @@ export function DialogueStage({
   attempt: number;
   /** False in a session without sound or after «الان نمی‌توانم گوش بدهم»: the reading mode. */
   sound: boolean;
+  /** The role play of an A1 path lesson (PRD §8ج.3): the learner speaks for `roleFa`; names are Persian. */
+  path?: { roleFa: string | null };
   onFinish: Finish;
 }) {
   const [turn, setTurn] = useState(0);
@@ -233,9 +236,18 @@ export function DialogueStage({
     return (
       <>
         <div className="screen-body dialogue" data-card={id}>
-          <p className="prod-kicker">{view.title}</p>
-          <h2 className="prod-score num">{t("learn.dialogue.score", { right, total })}</h2>
-          <p className="muted">{attempt === 1 ? t("learn.dialogue.again") : t("learn.dialogue.over")}</p>
+          <p className="prod-kicker">{path ? t("learn.path.roleTitle") : view.title}</p>
+          {path ? (
+            <>
+              <h2 className="prod-score num">{right === total ? t("learn.path.roleAll") : t("learn.path.roleSome", { right, total })}</h2>
+              <p className="muted">{t("learn.path.roleNext")}</p>
+            </>
+          ) : (
+            <>
+              <h2 className="prod-score num">{t("learn.dialogue.score", { right, total })}</h2>
+              <p className="muted">{attempt === 1 ? t("learn.dialogue.again") : t("learn.dialogue.over")}</p>
+            </>
+          )}
         </div>
         <Primary label={t("learn.session.continue")} onClick={() => onFinish({ turns: firsts })} />
       </>
@@ -246,13 +258,15 @@ export function DialogueStage({
     <>
       <div className="screen-body dialogue" data-card={id}>
         <p className="prod-kicker num">
-          {view.title} · {t("learn.dialogue.turn", { n: turn + 1, total })}
+          {path ? t("learn.path.roleTitle") : view.title} · {t("learn.dialogue.turn", { n: turn + 1, total })}
         </p>
-        {turn === 0 ? <p className="situation">{view.situation}</p> : null}
+        {turn === 0 ? (
+          <p className="situation">{path?.roleFa ? t("learn.path.roleLead", { name: path.roleFa }) : view.situation}</p>
+        ) : null}
         <div className="prod-line other">
           {sound ? <MiniPlay id={`${id}:l${turn}`} speak={current.line.speak} /> : null}
           <div>
-            {current.speaker ? <span className="speaker lat">{current.speaker}</span> : null}
+            {current.speaker ? <span className={cn("speaker", !path && "lat")}>{current.speaker}</span> : null}
             <GlossedLine sentence={current.line} className="tl" />
             {attempt === 1 ? (
               showFa || answered ? (

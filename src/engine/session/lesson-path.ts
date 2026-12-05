@@ -114,6 +114,8 @@ export function pathLessonView(content: Content, lesson: PathLessonC): PathLesso
           })),
         }
       : null,
+    role: lesson.role,
+    roleFa: lesson.scene?.lines.find((line) => line.speaker === lesson.role)?.speakerFa ?? null,
     chunks: lesson.chunks.map((chunk) => chunk.wordId),
     teaches: present(lesson.teaches.map(view)),
     pattern: pattern
