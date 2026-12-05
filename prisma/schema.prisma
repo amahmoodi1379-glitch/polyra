@@ -578,6 +578,17 @@ model SentenceWord {
   @@map("sentence_word")
 }
 
+/// Not in §4 (DECISIONS.md, 5 Dec 2026): one row whose `n` goes up with every committed write to the learner's
+/// content, except the machine voice filling in its files. Database triggers raise it (migration
+/// 20261205090000_content_version), so the app reads a language again only when its content really changed.
+model ContentVersion {
+  id         Int      @id @default(1)
+  n          BigInt   @default(0)
+  changed_at DateTime @default(now()) @db.Timestamptz(3)
+
+  @@map("content_version")
+}
+
 /// Not in §4 (DECISIONS.md, 19 Nov 2026): every item the content packs (`content/<language>/`) loaded, so
 /// an item is loaded once only and an item the teacher deleted is not loaded again at the next start.
 model ContentPackItem {

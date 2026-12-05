@@ -45,6 +45,8 @@ export type GeneratorOptions = {
   /** What could not be found, shown on the «صدا» page. */
   missing?: string[];
   onError?: (job: Job, error: unknown) => Promise<void>;
+  /** Waits before each file while the server is busy with people (scripts/audio/worker.ts). */
+  pause?: () => Promise<void>;
 };
 
 export type PassResult = { held: boolean; made: number; failed: number; left: number };
@@ -108,6 +110,8 @@ export class MachineGenerator {
         if (!(await takeLease(this.owner, leaseMs))) break;
         renewed = Date.now();
       }
+      await this.options.pause?.();
+      if (shouldStop()) break;
       const jobStarted = Date.now();
       try {
         const result = await makeMachineFile(job, this.speak);

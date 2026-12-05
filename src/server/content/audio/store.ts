@@ -170,6 +170,12 @@ async function madeFromNow(tx: Tx, state: SlotState): Promise<string | null> {
   return ids.length > 0 && parts.every((part) => part !== null) ? joinSignature(parts as number[]) : null;
 }
 
+/**
+ * The generator works in the background and can wait: on a busy server a connection took more than Prisma's two
+ * seconds to come, and the file was thrown away ("Unable to start a transaction in the given time", 3 Dec 2026).
+ */
+const MACHINE_TRANSACTION = { maxWait: 30_000, timeout: 60_000 };
+
 export type MachineResult = { state: "saved"; assetId: number } | { state: "changed" } | { state: "missing" } | { state: "invalid"; reason: string };
 
 /**
@@ -197,7 +203,7 @@ export async function storeMachineAudio(input: { slot: Slot; bytes: Uint8Array; 
       await writeSlot(tx, slot, "machine", asset.id, offsets);
       await tx.audioDeclined.deleteMany({ where: { slot: slotKey(slot) } });
       return { state: "saved", assetId: asset.id };
-    });
+    }, MACHINE_TRANSACTION);
   } catch (error) {
     await removeMedia(url);
     throw error;

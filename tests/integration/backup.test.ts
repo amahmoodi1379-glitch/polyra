@@ -91,9 +91,13 @@ describe("full backup (moving to another server)", () => {
     await resetDb();
     rmSync(join(storage, "audio"), { recursive: true, force: true });
     await testDb.word.create({ data: { language: "de", code: "Haus", lemma: "Haus", pos: "noun", gender: "das", level: "A1", meaning_fa: "خانه" } });
+    const version = async () => (await testDb.$queryRaw<{ n: bigint }[]>`SELECT n FROM content_version WHERE id = 1`)[0]?.n ?? 0n;
+    const versionBefore = await version();
     const result = await restoreBackup(file, { keep: { phone: admin.phone!, refreshTokenHash: "hash-of-this-device", userAgent: "test" } });
     expect(result.files).toBe(1);
     expect(result.keptSession).toBe(true);
+    // The content counter is not in the backup: the restore raises it, so a running app reads its content again.
+    expect(await version()).toBeGreaterThan(versionBefore);
 
     const after = await snapshot();
     const device = after.auth_device;

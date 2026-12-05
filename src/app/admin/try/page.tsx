@@ -8,6 +8,7 @@ import { requireAdmin } from "@/server/auth/session";
 import { pickLanguage } from "@/server/content/languages";
 import { homeData } from "@/server/learn/home";
 import { nextSession, placementOverview, productionOverview, textsOverview } from "@/server/learn/rehearse";
+import { previewSession } from "@/server/learn/session";
 import { rehearseJob } from "@/server/learn/rehearse-jobs";
 import { NextList, NowCard, ProductionCard, TextsCard } from "./now";
 import { PlacementCard } from "./placement";
@@ -25,9 +26,18 @@ export default async function TryPage({ searchParams }: PageProps<"/admin/try">)
   const language = pickLanguage(query.lang, admin.admin_language);
   const job = rehearseJob(admin.id, language);
   const running = job?.state === "running";
+  // The account as the engine sees it now, built once for every card below (it was built five times).
+  const now = new Date();
+  const preview = running ? null : await previewSession(admin, language, now);
   const [home, next, texts, production, placement] = running
     ? [null, null, null, null, null]
-    : await Promise.all([homeData(admin, language), nextSession(admin, language), textsOverview(admin, language), productionOverview(admin, language), placementOverview(admin, language)]);
+    : await Promise.all([
+        homeData(admin, language, now, preview),
+        nextSession(admin, language, now, preview),
+        textsOverview(admin, language, now, preview),
+        productionOverview(admin, language, now, preview),
+        placementOverview(admin, language, now, preview),
+      ]);
 
   const scenarios = SCENARIOS.map((scenario) => ({ id: scenario.id, days: scenario.days, sessions: scenarioSessions(scenario) }));
   return (

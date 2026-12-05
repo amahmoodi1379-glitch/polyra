@@ -24,7 +24,7 @@ import { db } from "@/server/db";
 import { submitAnswer } from "./answer";
 import { beginPlacement, lastPlacement, placementInput, placementRunning, placementScreen, type StoredRun } from "./placement";
 import { resetProgress, startFromZero } from "./enroll";
-import { learnContext, previewSession, startSession, type Bundle, type Learner } from "./session";
+import { learnContext, previewSession, startSession, type Bundle, type Learner, type Preview } from "./session";
 import { writingCard, writingTasks, type WritingCard } from "./writing";
 
 /**
@@ -143,8 +143,8 @@ export type NextKind = "newWord" | "word" | "newUnit" | "unit" | "conj" | "noteb
  * What the next «شروع» would bring today, item by item in the order it comes (built the same way the
  * start line is, nothing written). Null when the account has not started the language.
  */
-export async function nextSession(user: Learner, language: LanguageCode, now = new Date()): Promise<{ minutes: number; empty: boolean; lines: NextLine[] } | null> {
-  const preview = await previewSession(user, language, now);
+export async function nextSession(user: Learner, language: LanguageCode, now = new Date(), given?: Preview): Promise<{ minutes: number; empty: boolean; lines: NextLine[] } | null> {
+  const preview = given !== undefined ? given : await previewSession(user, language, now);
   if (!preview) return null;
   const { ctx, learner } = preview;
   const options = { scope: "mixed" as const, lengthMin: learner.sessionLength, noAudio: false, cap: "none" as const, text: "confirmed" as const, seed: "preview" };
@@ -243,8 +243,13 @@ export type TextLine = {
  * score, what comes next, and every text with its attempts. Nothing is written. Null before the
  * language is started.
  */
-export async function textsOverview(user: Learner, language: LanguageCode, now = new Date()): Promise<{ tracks: TrackOverview[]; texts: TextLine[]; available: number } | null> {
-  const preview = await previewSession(user, language, now);
+export async function textsOverview(
+  user: Learner,
+  language: LanguageCode,
+  now = new Date(),
+  given?: Preview,
+): Promise<{ tracks: TrackOverview[]; texts: TextLine[]; available: number } | null> {
+  const preview = given !== undefined ? given : await previewSession(user, language, now);
   if (!preview) return null;
   const { learner, ctx } = preview;
   const { content, settings } = ctx;
@@ -317,8 +322,8 @@ export type ProductionOverview = {
 /** How many S1 sentences are counted as ready, at most. */
 const SPEAK_COUNT_CAP = 999;
 
-export async function productionOverview(user: Learner, language: LanguageCode, now = new Date()): Promise<ProductionOverview | null> {
-  const preview = await previewSession(user, language, now);
+export async function productionOverview(user: Learner, language: LanguageCode, now = new Date(), given?: Preview): Promise<ProductionOverview | null> {
+  const preview = given !== undefined ? given : await previewSession(user, language, now);
   if (!preview) return null;
   const { learner, ctx } = preview;
   const { content, settings } = ctx;
@@ -383,8 +388,8 @@ export type PlacementOverview = {
   marks: { vocab: { need: number; failAt: number } | null; grammar: { need: number; failAt: number } | null };
 };
 
-export async function placementOverview(user: Learner, language: LanguageCode, now = new Date()): Promise<PlacementOverview> {
-  const ctx = await learnContext(user, language, now);
+export async function placementOverview(user: Learner, language: LanguageCode, now = new Date(), given?: Preview): Promise<PlacementOverview> {
+  const ctx = given ? given.ctx : await learnContext(user, language, now);
   const [running, last] = await Promise.all([placementRunning(user.id, language), lastPlacement(user.id, language)]);
   const titles: Record<number, string> = {};
   for (const text of last?.texts ?? []) titles[text.textId] = ctx.content.texts.find((item) => item.id === text.textId)?.title ?? `#${text.textId}`;

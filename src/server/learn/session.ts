@@ -290,6 +290,9 @@ export async function previewSession(user: Learner, language: string, now = new 
   };
 }
 
+/** What `previewSession` gives; a page that shows several parts of it builds it once and hands it to each. */
+export type Preview = Awaited<ReturnType<typeof previewSession>>;
+
 /**
  * Closes a session (PRD §10.8). A round with three answers or more is scored as it stands (PRD §6.5,
  * rule 8), and any round's answers count in the notebook; the rest of the queue has no effect. Skill levels move either way. The first close of a language starts its free period.

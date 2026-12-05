@@ -18,7 +18,7 @@ import type { LanguageCode } from "@/server/content/languages";
 import { db } from "@/server/db";
 import { canPractice } from "./access";
 import { asDate, dateOnly } from "./learner";
-import { openSession, previewSession, type Learner } from "./session";
+import { openSession, previewSession, type Learner, type Preview } from "./session";
 import { examTiles } from "./exam";
 import { myWritings, writingCard } from "./writing";
 import { formatDateFa, formatDayFa } from "@/lib/format";
@@ -96,10 +96,11 @@ async function planLine(user: Learner, enrollment: { language: string; trial_sta
   return { kind: "none" };
 }
 
-export async function homeData(user: Learner, language: LanguageCode, now = new Date()): Promise<HomeData | null> {
+/** `given`: the preview already built for this page (null: none), so it is not built again. */
+export async function homeData(user: Learner, language: LanguageCode, now = new Date(), given?: Preview): Promise<HomeData | null> {
   const enrollment = await db.enrollment.findUnique({ where: { user_id_language: { user_id: user.id, language } } });
   if (!enrollment) return null;
-  const preview = await previewSession(user, language, now);
+  const preview = given !== undefined ? given : await previewSession(user, language, now);
   if (!preview) return null;
   const { learner, ctx } = preview;
   const { content, settings, today } = ctx;
