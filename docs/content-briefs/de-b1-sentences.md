@@ -120,3 +120,10 @@ A gap never stands inside a phrase of the list (Recht haben, den Tisch decken): 
   whole; the single word's own block never uses that phrase.
 - The checker's card numbers run about 55 higher than `de-b1-cards.tsv` because it counts the no-card words; the
   arrival numbers in this brief follow the card list.
+
+## Lessons from files 10–13 (5 Dec 2026)
+- Wrong options never: a malformed form («den Gedanke», «zuberitten»), a singular in a plural slot, an adjective used as
+  a noun (Erwachsene, Fremde), «gesandt» for «gesendet», or a war, crime, punishment or flight word (Kampf, Strafe,
+  Flucht, fliehen, stehlen, betrügen, bestrafen, jagen).
+- `Vertrauen{Vertrauen}` at a sentence start (else the verb). «spazieren zu gehen» and «Autofahren» are not readable.
+- Comparatives and superlatives before a noun («der schwerste Test») only from 1580; use «am schwersten» before that.
