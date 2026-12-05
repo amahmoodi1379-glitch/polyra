@@ -1,7 +1,7 @@
 # Handoff: German B1 content (1 Dec 2026)
 
-Read this first if you continue German B1. The briefs it names are in `docs/content-briefs/` (and `/mnt/project-files/polyra/briefs/`). Repository `amahmoodi1379-glitch/polyra`, branch
-`claude/project-thread-hja2d7` (all work is pushed there; `main` does not have it yet). Owner: psydia (non-technical,
+Read this first if you continue German B1. The briefs it names are in `docs/content-briefs/`. Repository `amahmoodi1379-glitch/polyra`, branch
+`claude/project-thread-is3x2r` since 5 Dec 2026 (it holds `claude/project-thread-hja2d7` with `main` merged in; `main` does not have it yet). Owner: psydia (non-technical,
 Persian; answer in simple Persian). The owner asked for few helpers at a time (two at most) because of usage limits,
 and for every finished part to be committed and pushed at once.
 

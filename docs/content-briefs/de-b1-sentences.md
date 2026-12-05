@@ -1,6 +1,6 @@
 # Brief: German B1 word sentences (1 Dec 2026)
 
-Repository `/home/user/polyra`, branch `claude/project-thread-hja2d7` (already checked out; never switch branch,
+Repository `/home/claude/polyra`, branch `claude/project-thread-is3x2r` (already checked out; never switch branch,
 never touch `main`). Owner: psydia (non-technical, Persian). You are one of two writers working at the same time
 in the same folder; write only the files of your ranges.
 
@@ -13,7 +13,7 @@ in the same folder; write only the files of your ranges.
 - The quality bar: the German A2 sentences in `content/de/sentences/A2/` (German style, how `d:`, `ok:` and
   `{code}` are used) and the French B1 sentences after their review, `content/fr/sentences/B1/05-385-480.txt` and
   `15-1345-1440.txt` (B1 depth: real situations, longer sentences, Persian that reads like Persian).
-- The cards: `/mnt/project-files/polyra/briefs/de-b1-cards.tsv`, one line per German B1 card word in teaching order:
+- The cards: `docs/content-briefs/de-b1-cards.tsv`, one line per German B1 card word in teaching order:
   number, code (the `# code` of its block), part of speech, gender, Persian meaning, mastery, topic.
 
 ## Your files
@@ -87,7 +87,7 @@ A gap never stands inside a phrase of the list (Recht haben, den Tisch decken): 
   never commit anyone else's file; end the message with the two lines below).
   ```
   Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-  Claude-Session: https://claude.ai/code/session_01FD54yQBNoSxMx1kLxwizKa
+  Claude-Session: https://claude.ai/code/session_011jynhSvvBnH65aoCm7crG5
   ```
 - Final report (short, English): the files written, the words you missed, anything the checker could not read,
   any rule you decided.
