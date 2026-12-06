@@ -17,8 +17,12 @@ import { missingParts, modelPath, piperBin, VoicePool } from "./piper";
  */
 
 const IDLE_MS = 60_000;
-/** After each file, rest as long as it took: the generator uses at most about half of one processor. */
-const REST = 1;
+/**
+ * After each file, rest a tenth of the time it took. Until 6 Dec 2026 it rested as long as it took, to leave the app half
+ * the processor; now the app comes first anyway (the same processor at the lowest priority, Piper held while the app
+ * works, onnxruntime on one thread), so the rest only slowed the voice down (DECISIONS.md 6 Dec 2026).
+ */
+const REST = 0.1;
 /** A voice not used for this long is closed, to give its memory back. */
 const CLOSE_AFTER_MS = 2 * 60_000;
 /**
