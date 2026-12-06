@@ -58,9 +58,10 @@ COPY --from=build --chown=node:node /app/fixtures ./fixtures
 COPY --from=build --chown=node:node /app/content ./content
 COPY --from=build --chown=node:node --chmod=755 /app/docker-entrypoint.sh ./docker-entrypoint.sh
 
-# Uploaded audio lives here; on the host this folder is a mounted disk.
-RUN mkdir -p /app/storage && chown node:node /app/storage
-USER node
+# Uploaded audio lives here; on the host this folder is a mounted disk, which the host hands over as root's. The image
+# therefore starts as root: docker-entrypoint.sh makes the folder the app's and then runs everything as `node`
+# (DECISIONS.md 6 Dec 2026). setpriv (util-linux) does the switch.
+RUN mkdir -p /app/storage && chown node:node /app/storage && setpriv --version
 
 EXPOSE 3000
 CMD ["./docker-entrypoint.sh"]

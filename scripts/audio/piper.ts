@@ -51,7 +51,9 @@ export class PiperVoiceProcess {
   ) {
     const args = ["-m", modelPath(voice), "--output-dir", dir];
     if (voice.speaker !== null) args.push("-s", String(voice.speaker));
-    this.child = spawn(piperBin(), args, { stdio: ["pipe", "ignore", "pipe"], env: { ...process.env, PYTHONUNBUFFERED: "1" } });
+    // scripts/audio/python/sitecustomize.py keeps onnxruntime on one thread, on the processor the generator was given.
+    const pythonPath = [path.join(process.cwd(), "scripts/audio/python"), process.env.PYTHONPATH].filter(Boolean).join(path.delimiter);
+    this.child = spawn(piperBin(), args, { stdio: ["pipe", "ignore", "pipe"], env: { ...process.env, PYTHONUNBUFFERED: "1", PYTHONPATH: pythonPath } });
     createInterface({ input: this.child.stderr! }).on("line", (line) => this.heard(line));
     this.child.on("error", (error) => this.stopped(error));
     this.child.on("exit", (code, signal) => this.stopped(new Error(`Piper stopped (${signal ?? code})`)));

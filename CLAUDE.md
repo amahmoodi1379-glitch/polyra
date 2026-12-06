@@ -64,7 +64,8 @@ Local setup: PostgreSQL running, `cp .env.example .env`, `npm install` (also gen
 
 Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). `docker-entrypoint.sh` puts the app, the content load and the machine
 voice on one processor when the service's share is below two (`scripts/server/processors.ts`, `src/server/processor-plan.ts`;
-`PIN_PROCESSORS=off` leaves them free). Work on the session branch and move `main` forward
+`PIN_PROCESSORS=off` leaves them free). The image starts as root only to give the mounted storage disk to `node`, then runs
+everything as `node` (`setpriv`). Work on the session branch and move `main` forward
 (fast-forward) only when unit, database and browser tests are all green.
 
 ## Code map
@@ -103,7 +104,7 @@ voice on one processor when the service's share is below two (`scripts/server/pr
   speaker's voice, `loadPlanSlots`, the lease and the state row `audio_generator`, `machineProgress` for the page),
   `generate.ts` (`MachineGenerator.pass`, `makeMachineFile`), `store.ts` (`storeMachineAudio` keeps a file only if the slot still
   says `made_from`, `joinMachineText`, `removeMachineAudio`/`allowMachineAudio` with `audio_declined`). Piper itself:
-  `scripts/audio/piper.ts` (one process per voice), `scripts/audio/worker.ts` (the loop; `waitForQuiet` in `src/server/app-busy.ts` holds each
+  `scripts/audio/piper.ts` (one process per voice; `scripts/audio/python/sitecustomize.py` keeps its onnxruntime on one thread), `scripts/audio/worker.ts` (the loop; `waitForQuiet` in `src/server/app-busy.ts` holds each
   file and each look at the list up to 20 s while the app is busy, and `nextHold` there stops Piper itself (SIGSTOP) while the app works,
   letting it run 5 s after 10 s held; the list is kept between looks until `content_version` moves or 15 min pass, `listFreshMs`; at start
   `checkSoundFiles` in `src/server/content/audio/disk-check.ts` marks stale the sounds whose file the disk lacks), `scripts/audio/voices` (the models,

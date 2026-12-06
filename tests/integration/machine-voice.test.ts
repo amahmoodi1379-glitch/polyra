@@ -260,6 +260,8 @@ describe("the machine voice fills the panel's places (DECISIONS.md, 18 Nov 2026)
     expect(diskCheckText({ ...check, mount: null })).toBe(
       `Machine voice: 2 of 5 sound files the database lists were not on the server's disk (sounds ${files[1].id}, ${files[3].id}). They are marked stale, so learners hear the phone's voice until the machine voice makes them again. The storage folder ${storage} is inside the container, not on a disk of its own, so its files are lost at every deploy: give it a lasting disk (docs/deploy-runflare.md).`,
     );
+    expect(diskCheckText({ ...check, mount: "/app/storage" })).toContain("is on its own disk (/app/storage), so the files went missing some other way");
+    expect(diskCheckText({ ...check, checked: 2, mount: "/app/storage" })).toContain("holds none of them: the disk is new or was emptied, so they are made again once.");
     // The next look makes both again, and a second check finds nothing.
     expect(await runUntilDone(new MachineGenerator("test:1", voiceLog().speak))).toBe(2);
     const again = await checkSoundFiles();
