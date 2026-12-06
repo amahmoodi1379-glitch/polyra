@@ -1,4 +1,4 @@
-import { mkdtempSync, readdirSync, rmSync } from "node:fs";
+import { mkdtempSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
@@ -6,6 +6,7 @@ import { encodeMp3, readMp3 } from "@/lib/audio/mp3";
 import { AUDIO_RATE } from "@/lib/audio/standard";
 import { spokenWord } from "@/lib/spoken";
 import { checkReportedFile } from "@/server/content/audio/check-file";
+import { checkSoundFiles, diskCheckText } from "@/server/content/audio/disk-check";
 import { MachineGenerator, type Speak } from "@/server/content/audio/generate";
 import { audioList } from "@/server/content/audio/lists";
 import { machineProgress, releaseLease, takeLease } from "@/server/content/audio/machine";
@@ -238,6 +239,32 @@ describe("the machine voice fills the panel's places (DECISIONS.md, 18 Nov 2026)
     // The next look makes it again.
     expect(await runUntilDone(new MachineGenerator("test:1", voiceLog().speak))).toBe(1);
     expect((await machineOf(chien.id))!.id).not.toBe(lost.id);
+  });
+
+  it("finds at start the files the database lists but the disk lacks, and has them made again (6 Dec 2026)", async () => {
+    const names = ["chat", "chien", "maison", "pain", "lait"];
+    const words = [];
+    for (const name of names) words.push(await word(name));
+    await runUntilDone(new MachineGenerator("test:1", voiceLog().speak));
+    const files = await Promise.all(words.map(async (one) => (await machineOf(one.id))!));
+    rmSync(join(storage, files[1].url.replace(/^\/media\//, "")));
+    writeFileSync(join(storage, files[3].url.replace(/^\/media\//, "")), "");
+
+    let pauses = 0;
+    const check = await checkSoundFiles({ batch: 2, pause: async () => void pauses++ });
+    expect(check.checked).toBe(5);
+    expect(check.missing).toEqual([files[1].id, files[3].id]);
+    expect(pauses).toBe(4); // before each batch of two, and once more to find nothing left
+    const stale = await testDb.audioAsset.findMany({ where: { stale: true }, select: { id: true } });
+    expect(stale.map((row) => row.id).sort()).toEqual([files[1].id, files[3].id].sort());
+    expect(diskCheckText({ ...check, mount: null })).toBe(
+      `Machine voice: 2 of 5 sound files the database lists were not on the server's disk (sounds ${files[1].id}, ${files[3].id}). They are marked stale, so learners hear the phone's voice until the machine voice makes them again. The storage folder ${storage} is inside the container, not on a disk of its own, so its files are lost at every deploy: give it a lasting disk (docs/deploy-runflare.md).`,
+    );
+    // The next look makes both again, and a second check finds nothing.
+    expect(await runUntilDone(new MachineGenerator("test:1", voiceLog().speak))).toBe(2);
+    const again = await checkSoundFiles();
+    expect(again.missing).toEqual([]);
+    expect(diskCheckText(again)).toBeNull();
   });
 
   it("keeps the teacher's file playing and makes the machine one again when the line changes", async () => {

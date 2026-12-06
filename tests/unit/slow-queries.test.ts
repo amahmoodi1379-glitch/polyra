@@ -51,7 +51,7 @@ describe("the processor watch", () => {
 });
 
 describe("what a slow moment says about the server (DECISIONS.md 5 Dec 2026, second look)", () => {
-  const processor = { limit: 1, visible: 4, spanMs: 6000, appMs: 400, serviceMs: 5600, throttledMs: 1200, others: [{ name: "machine voice", ms: 300 }, { name: "Piper", ms: 4900 }] };
+  const processor = { limit: 1, visible: 4, spanMs: 6000, appMs: 400, serviceMs: 5600, periods: { all: 60, held: 42, periodMs: 100 }, others: [{ name: "machine voice", ms: 300 }, { name: "Piper", ms: 4900 }] };
 
   it("names who used the processor, the content the app was reading and what the database ran", () => {
     const lines = factLines({
@@ -63,7 +63,7 @@ describe("what a slow moment says about the server (DECISIONS.md 5 Dec 2026, sec
       activity: [{ app: "polyra-voice", state: "active", wait: null, runningMs: 4100, query: "SELECT t.id, t.language FROM word t" }],
     });
     expect(lines[0]).toBe(
-      "Processor in these 6.0 s: the service may use 1 of 4 visible processors; used app 0.4 s, machine voice 0.3 s, Piper 4.9 s (the whole service 5.6 s); the host held the service back for 1.2 s.",
+      "Processor in these 6.0 s: the service may use 1 of 4 visible processors; used app 0.4 s, machine voice 0.3 s, Piper 4.9 s (the whole service 5.6 s); the service used up its share in 42 of 60 periods of 0.1 s (70%) and waited for the next.",
     );
     expect(lines).toContain("Service memory in use (files kept in memory included): 1400 of 2048 MB.");
     expect(lines).toContain("The app was reading the fr:public: content (content changed, version 85 to 86): 6.2 s.");

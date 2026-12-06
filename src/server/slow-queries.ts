@@ -56,7 +56,14 @@ export function factLines(context: SlowContext): string[] {
     const parts = [`app ${seconds(cpu.appMs)}`, ...cpu.others.filter((other) => other.ms >= 50).map((other) => `${other.name} ${seconds(other.ms)}`)];
     let line = `Processor in these ${seconds(cpu.spanMs)}: the service ${limit}; used ${parts.join(", ")}`;
     if (cpu.serviceMs !== null) line += ` (the whole service ${seconds(cpu.serviceMs)})`;
-    if (cpu.throttledMs !== null) line += cpu.throttledMs > 0 ? `; the host held the service back for ${seconds(cpu.throttledMs)}` : "; the host never held it back";
+    if (cpu.periods) {
+      const { all, held, periodMs } = cpu.periods;
+      const each = periodMs ? ` of ${seconds(periodMs)}` : "";
+      line +=
+        held > 0
+          ? `; the service used up its share in ${held} of ${all} periods${each} (${Math.round((100 * held) / all)}%) and waited for the next`
+          : `; it never used up its share (${all} periods${each})`;
+    }
     lines.push(`${line}.`);
   }
   if (context.memory)

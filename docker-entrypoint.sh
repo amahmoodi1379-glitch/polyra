@@ -11,6 +11,19 @@ if [ "${DEMO_CONTENT:-}" = "fr" ]; then
 elif [ "${DEMO_CONTENT:-}" = "remove" ]; then
   node node_modules/tsx/dist/cli.mjs scripts/demo.ts remove || echo "The demo was not removed."
 fi
+# Where the app and the work beside it run (scripts/server/processors.ts, DECISIONS.md 6 Dec 2026). The host gives the
+# whole service one share of the processor, and the lowest priority only counts between processes on the same processor:
+# with a share below two processors the app, the content load and the machine voice all run on one, so the app gets
+# nearly every moment it wants and the voice only what is left. PIN_PROCESSORS=off leaves every process free.
+app_pin=""
+voice_pin=""
+if [ "${PIN_PROCESSORS:-on}" != "off" ]; then
+  plan=$(node node_modules/tsx/dist/cli.mjs scripts/server/processors.ts || true)
+  app_cpus=$(echo "$plan" | sed -n 's/^app=\([0-9,]*\)$/\1/p')
+  voice_cpu=$(echo "$plan" | sed -n 's/^voice=\([0-9]*\)$/\1/p')
+  if [ -n "$app_cpus" ] && taskset -c "$app_cpus" true 2>/dev/null; then app_pin="taskset -c $app_cpus"; fi
+  if [ -n "$voice_cpu" ] && taskset -c "$voice_cpu" true 2>/dev/null; then voice_pin="taskset -c $voice_cpu"; fi
+fi
 # In the background, one after the other so their memory never adds up (DECISIONS.md 2 Dec 2026):
 #
 # 1. The content packs (content/<language>/, written by Claude), at the lowest CPU priority and waiting before each
@@ -19,18 +32,17 @@ fi
 #    (--skip-unchanged). The heap is held small: the first load into an empty database otherwise grows to about
 #    1.5 GB. CONTENT_PACKS=off skips it.
 # 2. The machine-voice generator (scripts/audio/worker.ts), so learners never wait for it: on one processor
-#    (Piper then speaks with one thread), at the lowest CPU priority, using the disk only when nothing else
-#    does, and resting between files. If it stops it starts again a minute later and carries on where it left
-#    off. AUDIO_GENERATOR=off keeps it from starting.
+#    (Piper then speaks with one thread; the app's own when the share is small), at the lowest CPU priority, using
+#    the disk only when nothing else does, and resting between files. At each start it looks for sound files the
+#    database lists but the disk lacks and has them made again. If it stops it starts again a minute later and
+#    carries on where it left off. AUDIO_GENERATOR=off keeps it from starting.
 (
   if [ "${CONTENT_PACKS:-on}" != "off" ]; then
-    NODE_OPTIONS="--max-old-space-size=448" nice -n 19 node node_modules/tsx/dist/cli.mjs scripts/content/load.ts --skip-unchanged \
+    NODE_OPTIONS="--max-old-space-size=448" $app_pin nice -n 19 node node_modules/tsx/dist/cli.mjs scripts/content/load.ts --skip-unchanged \
       || echo "Some content packs were not loaded (see «خطاها»); the next start goes on from where they stopped."
   fi
   if [ "${AUDIO_GENERATOR:-on}" != "off" ]; then
-    low="nice -n 19"
-    cpu=$(taskset -pc $$ 2>/dev/null | sed -n 's/.*: *\([0-9][0-9]*\).*/\1/p')
-    if [ -n "$cpu" ] && taskset -c "$cpu" true 2>/dev/null; then low="taskset -c $cpu $low"; fi
+    low="$voice_pin nice -n 19"
     if ionice -c 3 true 2>/dev/null; then low="$low ionice -c 3"; fi
     while true; do
       $low node --import tsx scripts/audio/worker.ts || echo "The machine-voice generator stopped; it starts again in a minute."
@@ -42,4 +54,4 @@ fi
 # (APP_HEAP_MB changes it) so the app, the content loader and the voice generator fit the service's memory together;
 # with the learner content kept once per process the app needs about 300 MB (DECISIONS.md 3 Dec 2026).
 export NODE_OPTIONS="${NODE_OPTIONS:-} --max-old-space-size=${APP_HEAP_MB:-768}"
-exec node node_modules/next/dist/bin/next start --port "${PORT:-3000}"
+exec $app_pin node node_modules/next/dist/bin/next start --port "${PORT:-3000}"

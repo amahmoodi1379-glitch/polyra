@@ -50,3 +50,24 @@ export async function waitForQuiet(maxMs: number, stop: () => boolean = () => fa
   const started = Date.now();
   while (!stop() && appBusyAgo() < BUSY_MS && Date.now() - started < maxMs) await new Promise((resolve) => setTimeout(resolve, 1_000));
 }
+
+/**
+ * Holding the machine voice's Piper (SIGSTOP) while people use the app (DECISIONS.md 6 Dec 2026): on a small share of the
+ * processor even the lowest priority still lets Piper use up the share at the start of each tenth of a second, so a page
+ * waited for the next one. Held, Piper uses nothing; it is let go as soon as the app is quiet, and after `holdMaxMs` held
+ * it runs `runMs` anyway, so the voice still goes on when the app is busy all day.
+ */
+export const HOLD_LIMITS = { busyMs: 3_000, holdMaxMs: 10_000, runMs: 5_000 };
+export type Hold = { held: boolean; since: number; forced: boolean };
+
+/** The hold after one look: `busyAgo` is how long ago the app last worked (appBusyAgo). */
+export function nextHold(state: Hold, now: number, busyAgo: number, limits = HOLD_LIMITS): Hold {
+  const busy = busyAgo < limits.busyMs;
+  if (state.held) {
+    if (!busy) return { held: false, since: now, forced: false };
+    return now - state.since >= limits.holdMaxMs ? { held: false, since: now, forced: true } : state;
+  }
+  if (!busy) return state.forced ? { held: false, since: state.since, forced: false } : state;
+  if (state.forced && now - state.since < limits.runMs) return state;
+  return { held: true, since: now, forced: false };
+}

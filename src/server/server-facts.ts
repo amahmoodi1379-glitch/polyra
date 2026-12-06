@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { availableParallelism } from "node:os";
+import { parseProcessorList } from "./processor-plan";
 
 /**
  * What the server's processor and memory were doing, read from Linux itself (the container's cgroup and /proc), so a
@@ -16,16 +17,42 @@ const read = (path: string): string | null => {
   }
 };
 
-/** How many processors the service may use (its cgroup quota), or null when it has no limit or none can be read. */
-export function processorLimit(): number | null {
-  const v2 = read("/sys/fs/cgroup/cpu.max");
+/**
+ * A file of the service's own cgroup: cgroup v2 (one tree) when `controller` is null, else v1's folder of that
+ * controller. The service's own folder from /proc/self/cgroup is tried first (only "/" inside a container that has its
+ * own view), then the top folder.
+ */
+function cgroupFile(controller: string | null, name: string): string | null {
+  const own = read("/proc/self/cgroup")
+    ?.split("\n")
+    .map((line) => line.split(":"))
+    .find(([, controllers, path]) => path !== undefined && (controller === null ? controllers === "" : controllers.split(",").includes(controller)))?.[2];
+  const base = controller === null ? "/sys/fs/cgroup" : `/sys/fs/cgroup/${controller}`;
+  return (own && own !== "/" ? read(`${base}${own}/${name}`) : null) ?? read(`${base}/${name}`);
+}
+
+/** The service's processor share: quota and period in microseconds, or null when it has no limit or none can be read. */
+function processorShare(): { quota: number; period: number } | null {
+  const v2 = cgroupFile(null, "cpu.max");
   if (v2) {
     const [quota, period] = v2.trim().split(/\s+/);
-    return quota === "max" || !Number(period) ? null : Number(quota) / Number(period);
+    return quota === "max" || !(Number(period) > 0) ? null : { quota: Number(quota), period: Number(period) };
   }
-  const quota = Number(read("/sys/fs/cgroup/cpu/cpu.cfs_quota_us"));
-  const period = Number(read("/sys/fs/cgroup/cpu/cpu.cfs_period_us"));
-  return quota > 0 && period > 0 ? quota / period : null;
+  const quota = Number(cgroupFile("cpu", "cpu.cfs_quota_us"));
+  const period = Number(cgroupFile("cpu", "cpu.cfs_period_us"));
+  return quota > 0 && period > 0 ? { quota, period } : null;
+}
+
+/** How many processors the service may use (its cgroup quota), or null when it has no limit or none can be read. */
+export function processorLimit(): number | null {
+  const share = processorShare();
+  return share ? share.quota / share.period : null;
+}
+
+/** The processors this process may run on (Cpus_allowed_list), or null where it cannot be read. */
+export function allowedProcessors(): number[] | null {
+  const list = read("/proc/self/status")?.match(/^Cpus_allowed_list:\s*(\S+)/m)?.[1];
+  return list ? parseProcessorList(list) : null;
 }
 
 /** The service's memory in use and its limit, in MB; null where they cannot be read. */
@@ -38,12 +65,25 @@ export function serviceMemory(): { usedMb: number; limitMb: number | null } | nu
   return { usedMb: Math.round(used / 1e6), limitMb: Number.isFinite(limit) && limit < 1e15 ? Math.round(limit / 1e6) : null };
 }
 
-/** The service's processor time and the time the host held it back, in microseconds (cgroup v2 cpu.stat). */
-function cgroupCpu(): { usageUs: number; throttledUs: number } | null {
-  const stat = read("/sys/fs/cgroup/cpu.stat");
+/**
+ * The service's processor time in microseconds, and how many of the host's periods (a tenth of a second each, usually)
+ * there were and in how many the service used up its share and was held back until the next (cpu.stat). The held-back
+ * time in the same file is added up over every processor of the machine, so it is not used.
+ */
+function cgroupCpu(): { usageUs: number; periods: number; held: number } | null {
+  const v2 = cgroupFile(null, "cpu.stat");
+  const stat = v2 ?? cgroupFile("cpu", "cpu.stat");
   if (!stat) return null;
   const value = (name: string) => Number(stat.match(new RegExp(`^${name} (\\d+)`, "m"))?.[1] ?? 0);
-  return { usageUs: value("usage_usec"), throttledUs: value("throttled_usec") };
+  // cgroup v1 keeps the processor time apart, in nanoseconds.
+  const usageUs = v2 ? value("usage_usec") : Math.round(Number(cgroupFile("cpuacct", "cpuacct.usage") ?? 0) / 1000);
+  return { usageUs, periods: value("nr_periods"), held: value("nr_throttled") };
+}
+
+/** The length of the host's period for the share, in ms. */
+function periodMs(): number | null {
+  const share = processorShare();
+  return share ? share.period / 1000 : null;
 }
 
 /** What a process of the service is, from its command line. */
@@ -98,7 +138,8 @@ export type ProcessorReport = {
   appMs: number;
   /** The whole service, when the cgroup says. */
   serviceMs: number | null;
-  throttledMs: number | null;
+  /** The host's periods in the stretch, and in how many the service used up its share and waited for the next. */
+  periods: { all: number; held: number; periodMs: number | null } | null;
   /** Other parts of the service by name, most first. */
   others: { name: string; ms: number }[];
 };
@@ -143,7 +184,10 @@ export class ProcessorWatch {
       spanMs: now.at - before.at,
       appMs: Math.round((now.appUs - before.appUs) / 1000),
       serviceMs: before.cgroup && now.cgroup ? Math.round((now.cgroup.usageUs - before.cgroup.usageUs) / 1000) : null,
-      throttledMs: before.cgroup && now.cgroup ? Math.round((now.cgroup.throttledUs - before.cgroup.throttledUs) / 1000) : null,
+      periods:
+        before.cgroup && now.cgroup && now.cgroup.periods > before.cgroup.periods
+          ? { all: now.cgroup.periods - before.cgroup.periods, held: now.cgroup.held - before.cgroup.held, periodMs: periodMs() }
+          : null,
       others: [...others].map(([name, ms]) => ({ name, ms: Math.round(ms) })).sort((a, b) => b.ms - a.ms),
     };
   }

@@ -1,7 +1,8 @@
 import "dotenv/config";
 import { hostname } from "node:os";
 import { allVoices } from "@/lib/audio/voices";
-import { waitForQuiet } from "@/server/app-busy";
+import { appBusyAgo, nextHold, waitForQuiet, type Hold } from "@/server/app-busy";
+import { checkSoundFiles, diskCheckText } from "@/server/content/audio/disk-check";
 import { MachineGenerator } from "@/server/content/audio/generate";
 import { releaseLease } from "@/server/content/audio/machine";
 import { db } from "@/server/db";
@@ -26,6 +27,8 @@ const CLOSE_AFTER_MS = 2 * 60_000;
  * slowly when the app is busy all day (DECISIONS.md 5 Dec 2026).
  */
 const BUSY_WAIT_MS = 20_000;
+/** How often the generator looks whether the app is busy, to hold Piper or let it go (`nextHold`). */
+const HOLD_LOOK_MS = 250;
 /** The whole to-do list is read again after this long even when the content did not change (a file taken out by hand). */
 const LIST_FRESH_MS = 15 * 60_000;
 /** The machine voice's connections carry this name in the database, so a slow moment of the app can name it. */
@@ -59,6 +62,17 @@ async function main() {
     await logError("job machine-voice", new Error(`Machine voice: parts not found, so ${noProgram ? "no voice" : "some voices"} can speak: ${missing.join(", ")}`));
   }
 
+  // Sound files the database lists but the disk lacks are marked stale first, so they are made again (DECISIONS.md 6 Dec 2026).
+  const disk = await checkSoundFiles({ pause: () => waitForQuiet(BUSY_WAIT_MS, stop), stop }).catch(async (error) => {
+    await logError("job machine-voice", error);
+    return null;
+  });
+  if (disk) {
+    console.log(`Machine voice: ${disk.checked} sound files looked at, ${disk.missing.length} missing on the disk.`);
+    const text = diskCheckText(disk);
+    if (text) await logError("job machine-voice", new Error(text));
+  }
+
   const pool = new VoicePool();
   const generator = new MachineGenerator(owner, async (voice, line) => (await pool.get(voice)).say(line), {
     rest: REST,
@@ -75,6 +89,16 @@ async function main() {
     },
   });
 
+  // Piper is held while people use the app (and let go at least every few seconds), looked at four times a second.
+  let hold: Hold = { held: false, since: Date.now(), forced: false };
+  const holdWatch = setInterval(() => {
+    const next = nextHold(hold, Date.now(), appBusyAgo());
+    if (next.held !== hold.held) pool.hold(next.held);
+    hold = next;
+  }, HOLD_LOOK_MS);
+  // A held Piper left behind would wait for good: it is let go whatever way the generator stops.
+  process.on("exit", () => pool.hold(false));
+
   let idleSince = Date.now();
   while (!stopping) {
     const result = await generator.pass(stop).catch(async (error) => {
@@ -90,6 +114,7 @@ async function main() {
     if (once && result?.held) break;
     await sleep(IDLE_MS, stop);
   }
+  clearInterval(holdWatch);
   pool.close();
   await releaseLease(owner).catch(() => undefined);
   await db.$disconnect();
