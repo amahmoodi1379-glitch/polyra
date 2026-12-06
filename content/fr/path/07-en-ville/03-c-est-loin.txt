@@ -1,0 +1,55 @@
+code: fr-u07-l03
+title: دور است؟
+can_do: بپرسی جایی دور است یا نزدیک، و بگویی نزدیکِ کجاست.
+
+scene: سارا سرما خورده و دنبال داروخانه است. جلوی در ساختمان، خانم رو را می‌بیند که سگش را بیرون می‌برد.
+image: The front door of the old stone building in the morning. Sara, with a red nose and a tissue in her hand, asks the way; Madame Roux, holding her small dog on its leash, points down the street with a gloved hand. A park with trees is visible at the end of the street.
+Sara: Pardon, madame ! La pharmacie, c'est loin ? | ببخشید خانم! داروخانه دور است؟
+- Salut ! La pharmacie, c'est loin ? | سلام! داروخانه دور است؟
+- Pardon, madame ! Je suis la pharmacie ? | ببخشید خانم! من داروخانه هستم؟
+why: salut برای خانم رو زیادی خودمانی است؛ اول با pardon توجهش را جلب کن. سارا دنبال داروخانه است و می‌پرسد دور است یا نه.
+Madame Roux: Non, c'est près, là-bas ! Près du parc. | نه، نزدیک است، آنجا! نزدیکِ پارک.
+Sara: Ah ! Je vais à pied ? | آها! پیاده بروم؟
+- Ah ! Je vais à la pied ? | آها! پیاده بروم؟
+- Ah ! C'est loin ? | آها! دور است؟
+why: «پیاده» در فرانسوی à pied است، بدون la. و خانم رو گفت نزدیک است، نه دور.
+Madame Roux: Oui, vous allez à pied. C'est très près ! | بله، پیاده بروید. خیلی نزدیک است!
+Sara: Merci beaucoup, madame ! | خیلی ممنون، خانم!
+- De rien, madame ! | خواهش می‌کنم، خانم!
+- Bonjour, madame ! | سلام خانم!
+why: خانم رو کمک کرده؛ سارا تشکر می‌کند. de rien جواب تشکر است، و bonjour برای رسیدن است، نه رفتن.
+role: Sara
+
+new:
+loin | La poste, c'est loin ? | پست دور است؟ | use: loin یعنی «دور». C'est loin ? یعنی «دور است؟»؛ پیش از اینکه راه بیفتی، همین را می‌پرسی. | tip: oin صدایی است مثل «و» و بعد یک «اَ» که از بینی بیرون می‌آید. n آخر خوانده نمی‌شود.
+près | C'est près ! | نزدیک است! | use: près یعنی «نزدیک». جواب خوبی است وقتی کسی می‌پرسد c'est loin ? | tip: è یک «اِ» باز است و s آخر خوانده نمی‌شود. r بعد از p را از ته گلو و کوتاه بگو.
+là-bas | Le musée ? Il est là-bas. | موزه؟ آنجاست. | use: là-bas یعنی «آنجا»، جایی که کمی دور است و با دست نشانش می‌دهی. là یعنی «آنجا، همین‌جا»؛ là-bas دورتر است. | tip: هر دو a روشن‌اند و s آخر خوانده نمی‌شود. دو تکه را با هم بگو.
+pied | À pied ? Oui, c'est près ! | پیاده؟ آره، نزدیک است! | use: pied یعنی «پا» (کف پا)، و à pied یعنی «پیاده». pied و «پا»ی فارسی از یک ریشه‌اند. | tip: ie مثل «یِ» کوتاه است و d آخر خوانده نمی‌شود.
+aller à pied | Vous allez à pied ? | پیاده می‌روید؟ | use: aller à pied یعنی «پیاده رفتن». فرانسوی‌ها در شهر زیاد پیاده می‌روند، چون همه چیز نزدیک است. | tip: allez و à را با هم و نرم بگو. d آخرِ pied خوانده نمی‌شود.
+
+teaches:
+du{du-contr} | (نزدیکِ، دورِ) de + le | La pharmacie est près du parc. | داروخانه نزدیکِ پارک است. | note: du همان de و le است که با هم یکی شده‌اند، درست مثل au. پس به‌جای près de le parc می‌گویی près du parc. این du با du در du pain (کمی نان) فرق دارد؛ فقط شکلش یکی است.
+
+pattern: نزدیکِ و دورِ: près de و loin de
+ask: خانم رو گفت près du parc. بشنو: بعد از près و loin چه کلمه‌ای می‌آید؟
+see: La pharmacie est près du parc. | داروخانه نزدیکِ پارک است.
+see: La banque est près de la poste. | بانک نزدیکِ پست است.
+see: Le marché est loin de l'université. | بازار از دانشگاه دور است.
+note: در فارسی می‌گوییم «نزدیکِ پارک»؛ آن «ـِ» کوچک دو کلمه را به هم وصل می‌کند.
+note: فرانسوی به‌جای آن de می‌گذارد: près de، loin de.
+note: با la و l' چیزی عوض نمی‌شود: près de la poste، près de l'école.
+note: ولی de و le کنار هم نمی‌آیند و می‌شوند du: près du parc، loin du marché.
+row: près | de | *la* | banque | نزدیکِ بانک
+row: près | de | *l'{le}* | école | نزدیکِ مدرسه
+row: près | *du{du-contr}* | parc | نزدیکِ پارک
+row: loin | *du{du-contr}* | marché | دور از بازار
+
+practice:
+La pharmacie, c'est loin ? | داروخانه دور است؟
+Non, c'est près, là-bas. | نه، نزدیک است، آنجا.
+Je vais à pied. | پیاده می‌روم.
+La poste est près du parc. | پست نزدیکِ پارک است.
+Le musée est loin de l'université. | موزه از دانشگاه دور است.
+Vous allez à pied, madame ? | پیاده می‌روید، خانم؟
+La banque est près de la poste. | بانک نزدیکِ پست است.
+C'est loin, le cinéma ? | سینما دور است؟

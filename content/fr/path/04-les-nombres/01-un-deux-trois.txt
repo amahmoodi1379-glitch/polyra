@@ -1,0 +1,39 @@
+code: fr-u04-l01
+title: یک، دو، سه
+can_do: از صفر تا پنج بشمری و در آسانسور بگویی به کدام طبقه می‌روی.
+
+scene: سارا سوار آسانسور قدیمی ساختمان می‌شود تا به طبقهٔ سوم، پیش هوگو، برود. خانم رو هم با سگش در آسانسور است.
+image: Inside a tiny old-fashioned lift with a folding iron grille door in an old Lyon building. Madame Roux, with her small dog on a leash, stands by the round brass buttons and is about to press one; Sara stands beside her and holds up three fingers with a smile.
+Madame Roux: Bonjour, Sara ! | سلام، سارا!
+Sara: Bonjour, madame ! | سلام خانم!
+- Salut ! Ça va ? | سلام! خوبی؟
+- Bonne nuit, madame ! | شب بخیر، خانم!
+why: salut برای خانم رو زیادی خودمانی است، و bonne nuit برای سلام کردن نیست.
+Madame Roux: Quatre ? | چهار؟
+Sara: Non, trois, s'il vous plaît. | نه، سه، لطفاً.
+- Non, un café, s'il vous plaît. | نه، یک قهوه، لطفاً.
+- Oui, cinq ! | آره، پنج!
+why: خانم رو می‌پرسد سارا به طبقهٔ چند می‌رود. سارا به طبقهٔ سه می‌رود، نه چهار و نه پنج.
+Madame Roux: Voilà ! Trois ! | بفرمایید! سه!
+Sara: Merci, madame ! Bonne journée ! | ممنون، خانم! روز خوبی داشته باشید!
+- Salut ! À demain ! | خداحافظ! تا فردا!
+- Quatre, s'il vous plaît ! | چهار، لطفاً!
+why: سارا رسیده و دارد می‌رود؛ از خانم رو مؤدبانه تشکر و خداحافظی می‌کند.
+role: Sara
+
+new:
+zéro | Zéro ! | صفر! | use: zéro یعنی «صفر». در شمارهٔ تلفن زیاد می‌شنوی‌اش، و در آسانسورهای فرانسه طبقهٔ همکف معمولاً دکمهٔ 0 است. | tip: z مثل «ز» است و é یک «اِ» روشن. r از ته گلوست، مثل یک «غ» نرم.
+un-num | Un{un-num}, deux, trois ! | یک، دو، سه! | use: همان un درس قهوه است، این بار برای شمردن: un، deux، trois یعنی «یک، دو، سه». | tip: n آخر خوانده نمی‌شود؛ صدا کوتاه است و کمی از بینی بیرون می‌آید.
+deux | Deux, s'il vous plaît. | دو، لطفاً. | use: deux یعنی «دو». با «دو»ی فارسی هم‌ریشه است! | tip: x آخر خوانده نمی‌شود. eu در فارسی نیست: لب‌ها را برای «او» گرد کن و همان‌طور «اِ» بگو.
+trois | Non, trois, s'il vous plaît. | نه، سه، لطفاً. | use: trois یعنی «سه». سارا در آسانسور با آن می‌گوید به طبقهٔ سه می‌رود. | tip: oi در فرانسوی صدای «وا» می‌دهد. s آخر خوانده نمی‌شود و r از ته گلوست.
+quatre | Quatre ? | چهار؟ | use: quatre یعنی «چهار». | tip: qu مثل «ک» است. tre آخر خیلی کوتاه و آرام گفته می‌شود و e آخر خوانده نمی‌شود.
+cinq | Quatre ? Non, cinq ! | چهار؟ نه، پنج! | use: cinq یعنی «پنج». | tip: in صدای بینی است. q آخر وقتی cinq تنها می‌آید، مثل «ک» خوانده می‌شود.
+
+practice:
+Un{un-num}, deux, trois, quatre, cinq ! | یک، دو، سه، چهار، پنج!
+Quatre ? Non, cinq. | چهار؟ نه، پنج.
+Trois, s'il vous plaît. | سه، لطفاً.
+Zéro ? Non, deux ! | صفر؟ نه، دو!
+Un café ? Non, deux ! | یک قهوه؟ نه، دوتا!
+Cinq, quatre, trois, deux, un{un-num}, zéro ! | پنج، چهار، سه، دو، یک، صفر!
+Trois ? Oui, merci. | سه؟ بله، ممنون.

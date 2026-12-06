@@ -1,0 +1,54 @@
+code: fr-u06-l07
+title: چه کار می‌کنی؟
+can_do: بپرسی کسی چه کار می‌کند و بگویی خودت چه کار می‌کنی: خرید، آشپزی.
+
+scene: صبح شنبه. سارا با یک کیسهٔ خالی از اتاقش بیرون می‌آید. اینس در راهروست و پیش‌بندِ آشپزی بسته.
+image: Saturday morning in the residence corridor. Sara, in her light denim jacket, holds an empty cloth shopping bag and waves; Inès, wearing a cooking apron over her red cardigan, holds a wooden spoon. Through the open kitchen door behind them, Hugo and Léo chop vegetables at the table.
+Inès: Salut, Sara ! Qu'est-ce que tu fais ? | سلام، سارا! چه کار می‌کنی؟
+Sara: Je fais les courses. Et toi ? | می‌روم خرید. تو چی؟
+- Tu fais les courses. Et toi ? | تو خرید می‌کنی. تو چی؟
+- Oui, merci ! Et toi ? | آره، ممنون! تو چی؟
+why: اینس دربارهٔ خودِ سارا پرسید، پس je fais، نه tu fais. و «چه کار می‌کنی؟» جوابِ «آره، ممنون» ندارد؛ باید بگویی چه کار می‌کنی.
+Inès: Moi, je fais la cuisine ! Léo et Hugo font la cuisine aussi. | من آشپزی می‌کنم! لئو و هوگو هم آشپزی می‌کنند.
+Sara: Ah ! Vous faites la cuisine ensemble ? | آها! با هم آشپزی می‌کنید؟
+- Ah ! Vous fais la cuisine ensemble ? | آها! با هم آشپزی می‌کنید؟
+- Au revoir, Inès ! Bonne nuit ! | خداحافظ، اینس! شب بخیر!
+why: با vous شکلِ faire می‌شود faites. صبح است و حرفشان هم تمام نشده؛ وقت شب بخیر نیست.
+Inès: Oui ! Hugo fait très bien la cuisine ! | آره! هوگو خیلی خوب آشپزی می‌کند!
+role: Sara
+
+new:
+faire | Qu'est-ce que tu fais ? | چه کار می‌کنی؟ | use: faire یعنی «کردن» یا «درست کردن». یکی از پرکاربردترین فعل‌های فرانسوی است و در خیلی از تکه‌ها می‌آید. | tip: ai مثل «اِ» باز است و r آخر از ته گلو. در fais، s آخر خوانده نمی‌شود.
+cuisine | La cuisine est petite. | آشپزخانه کوچک است. | use: cuisine یعنی «آشپزخانه». همان آشپزخانهٔ خوابگاه که دوست‌ها در آن جمع می‌شوند. مؤنث است: la cuisine. | tip: ui تند و با هم گفته می‌شود و s مثل «ز». ine آخر مثل «این» است، با n که شنیده می‌شود.
+faire la cuisine | Moi, je fais la cuisine ! | من آشپزی می‌کنم! | use: یعنی «آشپزی کردن». کلمه‌به‌کلمه «آشپزخانه را کردن»! فرانسوی‌ها برای آشپزی همین را می‌گویند. | tip: fais و la را به هم بچسبان؛ s آخرِ fais خوانده نمی‌شود.
+courses | Les courses ? Elles sont dans le sac. | خریدها؟ توی کیسه‌اند. | use: courses یعنی «خرید»: نان، شیر و چیزهایی که هر روز لازم داری. همیشه جمع است و با les می‌آید: les courses. | tip: ou مثل «او» است. s وسط مثل «س» و es آخر خوانده نمی‌شود.
+faire les courses | Je fais les courses. | خرید می‌کنم. | use: یعنی «خرید کردن»، خریدِ خوراکی و چیزهای روزانه. سارا شنبه‌ها les courses می‌کند. | tip: s در les خوانده نمی‌شود، چون courses با c شروع می‌شود.
+
+teaches:
+qu'est-ce que | چه، چه چیزی | Qu'est-ce que tu fais ? | چه کار می‌کنی؟ | note: qu'est-ce que یعنی «چه» یا «چه چیزی». همان est-ce que است با یک qu' در اول. اول جمله می‌آید: Qu'est-ce que tu fais ? یعنی «چه کار می‌کنی؟».
+
+pattern: faire: می‌کنم، می‌کنی...
+ask: بشنو: je fais و nous faisons و ils font. faire هم مثل parler عوض می‌شود؟
+see: Qu'est-ce que tu fais ? | چه کار می‌کنی؟
+see: Vous faites la cuisine ? | آشپزی می‌کنید؟
+see: Léo et Hugo font la cuisine. | لئو و هوگو آشپزی می‌کنند.
+note: نه! faire قاعدهٔ خودش را دارد، مثل «کردن» در فارسی که «کن» می‌شود: می‌کنم.
+note: je fais و tu fais یک‌جور نوشته و خوانده می‌شوند. il fait هم همین صدا را دارد؛ t آخرش خوانده نمی‌شود.
+note: سه شکلِ دیگر را جدا یاد بگیر: nous faisons، vous faites و ils font.
+note: یک نکتهٔ دوستانه: خیلی‌ها می‌گویند vous faisez، ولی درستش vous faites است.
+row: je | fais | من می‌کنم
+row: tu | fais | تو می‌کنی
+row: il | fait | او می‌کند
+row: nous | faisons | ما می‌کنیم
+row: vous | faites | شما می‌کنید
+row: ils | font | آن‌ها می‌کنند
+
+practice:
+Qu'est-ce que tu fais ? | چه کار می‌کنی؟
+Je fais les courses. | خرید می‌کنم.
+Hugo et moi, nous faisons la cuisine. | من و هوگو آشپزی می‌کنیم.
+Ils font les courses ensemble. | آن‌ها با هم خرید می‌کنند.
+Léo et Hugo font la cuisine. | لئو و هوگو آشپزی می‌کنند.
+La cuisine est grande. | آشپزخانه بزرگ است.
+Qu'est-ce que vous faites ? | شما چه کار می‌کنید؟
+Les courses sont dans la cuisine. | خریدها در آشپزخانه است.

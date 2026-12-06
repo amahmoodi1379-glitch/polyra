@@ -1,0 +1,52 @@
+code: fr-u07-l04
+title: به چپ، به راست
+can_do: راه را از کسی بپرسی و بفهمی کجا مستقیم بروی، کجا بپیچی و کجا رد شوی.
+
+scene: سارا می‌خواهد به بازار برود ولی راه را بلد نیست. در حیاط ساختمان از خانم رو می‌پرسد.
+image: The small stone courtyard of the old Lyon building with potted geraniums. Madame Roux explains the way with clear hand gestures, one arm pointing straight ahead, while her small dog sits at her feet; Sara listens carefully, holding an empty shopping bag. Morning sun.
+Sara: Bonjour, madame ! Où est le marché, s'il vous plaît ? | سلام خانم! بازار کجاست، لطفاً؟
+- Bonjour, madame ! Où est la marché, s'il vous plaît ? | سلام خانم! بازار کجاست، لطفاً؟
+- Salut ! Où est le marché ? | سلام! بازار کجاست؟
+why: marché با un می‌آید، پس le marché، نه la. و با خانم رو salut نمی‌گوییم.
+Madame Roux: C'est près ! Allez tout droit et tournez à gauche. | نزدیک است! مستقیم بروید و به چپ بپیچید.
+Sara: Tout droit et à gauche. Et là ? | مستقیم و به چپ. بعد آنجا؟
+- Tout droit et à droite. Et là ? | مستقیم و به راست. بعد آنجا؟
+- Tournez à gauche, madame ! | به چپ بپیچید، خانم!
+why: خانم رو گفت à gauche، یعنی چپ. سارا راه را تکرار می‌کند؛ او به خانم رو دستور نمی‌دهد!
+Madame Roux: Là, traversez la rue... et le marché est à droite ! | آنجا از خیابان رد شوید... و بازار سمت راست است!
+Sara: À droite. Merci beaucoup, madame ! | سمت راست. خیلی ممنون، خانم!
+- À gauche. Merci beaucoup, madame ! | سمت چپ. خیلی ممنون، خانم!
+- À droite. De rien, madame ! | سمت راست. خواهش می‌کنم، خانم!
+why: بازار سمت راست است. و سارا باید تشکر کند؛ de rien را کسی می‌گوید که کمک کرده.
+role: Sara
+
+new:
+gauche | Tournez à gauche. | به چپ بپیچید. | use: gauche یعنی «چپ». à gauche یعنی «سمت چپ» یا «به چپ». | tip: au مثل «اُ» است و ch مثل «ش». e آخر خوانده نمی‌شود.
+droite | Le marché est à droite. | بازار سمت راست است. | use: droite یعنی «راست» (سمت راست). à droite یعنی «سمت راست» یا «به راست». | tip: oi مثل «وا» است. t آخر خوانده می‌شود، چون بعدش e آمده.
+tout droit | Allez tout droit ! | مستقیم بروید! | use: tout droit یعنی «مستقیم». وقتی راه را می‌پرسی، زیاد این را می‌شنوی. | tip: t آخرِ tout و t آخرِ droit هیچ‌کدام خوانده نمی‌شوند. ou مثل «او» است و oi مثل «وا».
+tourner | Tournez à droite, s'il vous plaît. | لطفاً به راست بپیچید. | use: tourner یعنی «پیچیدن» (به چپ یا راست). | tip: ou مثل «او» است و r بعدش از ته گلو. er آخر مثل é است.
+traverser | Traversez la rue ici. | از خیابان اینجا رد شوید. | use: traverser یعنی «رد شدن از» یا «عبور کردن از» خیابان و میدان. در فرانسوی «از» نمی‌خواهد: traversez la rue یعنی «از خیابان رد شوید». | tip: er وسط مثل «اِر» است، ولی er آخر مثل é. s صدای «س» می‌دهد.
+
+pattern: راه را گفتن: tournez، allez
+ask: خانم رو به سارا نگفت vous tournez. بشنو: وقتی راه را نشان می‌دهد چه می‌گوید؟
+see: Vous tournez à gauche. | شما به چپ می‌پیچید.
+see: Tournez à gauche ! | به چپ بپیچید!
+see: Allez tout droit ! | مستقیم بروید!
+note: در فارسی وقتی راه را نشان می‌دهی، می‌گویی «بپیچید»، «بروید»، «رد شوید».
+note: فرانسوی ساده‌تر است: همان شکلِ vous را می‌گوید، فقط vous را نمی‌گوید.
+note: vous tournez یعنی «شما می‌پیچید»، و tournez تنها یعنی «بپیچید!».
+note: aller هم همین‌طور است: vous allez، و allez یعنی «بروید!».
+row: vous | *tournez* | à | gauche | شما به چپ می‌پیچید
+row: *tournez* | à | gauche | به چپ بپیچید!
+row: vous | *allez* | tout | droit | شما مستقیم می‌روید
+row: *allez* | tout | droit | مستقیم بروید!
+row: *traversez* | la | rue | از خیابان رد شوید!
+
+practice:
+Tournez à gauche. | به چپ بپیچید.
+Allez tout droit ! | مستقیم بروید!
+Traversez la rue, et c'est à droite. | از خیابان رد شوید، و سمت راست است.
+La poste est à gauche. | پست سمت چپ است.
+Vous tournez à droite ? | به راست می‌پیچید؟
+Allez tout droit et tournez à gauche. | مستقیم بروید و به چپ بپیچید.
+La pharmacie ? Elle est à droite, là-bas. | داروخانه؟ آنجا، سمت راست است.

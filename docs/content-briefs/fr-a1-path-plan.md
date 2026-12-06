@@ -36,7 +36,7 @@ How to read section 3: **chunks** are word codes of A1.tsv (the code column wher
 | 7 | `07-en-ville` | در شهر | در شهر راهت را پیدا کنی، بپرسی جایی کجاست، راه را بفهمی و بگویی کجا می‌روی. | Sara explores Lyon: the bank, the post office, the market, the metro, and gets lost once. | 8 | 37 |
 | 8 | `08-quelle-heure` | ساعت و روزها | ساعت را بپرسی و بگویی، از روزهای هفته حرف بزنی، قرار بگذاری و بگویی چقدر وقت‌ها کاری را می‌کنی. | Sara's timetable: classes, a doctor's appointment, being late, and the rhythm of the week. | 8 | 39 |
 | 9 | `09-ma-famille` | خانواده‌ام | خانواده‌ات را معرفی کنی، بگویی چه کسی مال کیست، آدم‌ها را توصیف کنی و دو نفر را مقایسه کنی. | A video call with Sara's family in Tehran (Maryam her mother, Reza her brother), then Sara shows family photos to Inès. | 8 | 40 |
-| 10 | `10-ce-week-end` | برنامهٔ آخر هفته | بگویی می‌خواهی چه کار کنی، کسی را دعوت کنی، پیشنهاد را قبول یا رد کنی و از سرگرمی‌هایت بگویی. | Weekends with the residence friends: sport, a film, music, the Fête de la musique and the first holiday plans. | 8 | 32 |
+| 10 | `10-ce-week-end` | برنامهٔ آخر هفته | بگویی می‌خواهی چه کار کنی، کسی را دعوت کنی، پیشنهاد را قبول یا رد کنی و از سرگرمی‌هایت بگویی. | Weekends with the residence friends: sport, a film, music, a music night in old Lyon and the first holiday plans. | 8 | 32 |
 | 11 | `11-quel-temps` | هوا و فصل‌ها | از هوا حرف بزنی، فصل‌ها و ماه‌ها را بگویی و بگویی تولدت کی است. | Lyon through the seasons: sun, rain, the first snow, a walk in the park and Sara's birthday. | 8 | 40 |
 | 12 | `12-ma-journee` | روز من | روز معمولی‌ات را از صبح تا شب، به ترتیب، تعریف کنی. | One ordinary day of Sara, from the alarm clock to bed, told to Emma and to her mother. | 8 | 36 |
 | 13 | `13-les-courses` | خرید | در بازار و مغازه خرید کنی، لباس انتخاب کنی، رنگ‌ها را بگویی و بپرسی «کدام؟». | Sara shops for food at the Saint-Antoine market and the supermarket, then buys warm clothes for her first winter with Chloé. | 9 | 46 |
@@ -541,7 +541,7 @@ How to read section 3: **chunks** are word codes of A1.tsv (the code column wher
 ### Unit 10: برنامهٔ آخر هفته (`10-ce-week-end`)
 
 - `unit.txt`: `title: برنامهٔ آخر هفته` · `can_do: بگویی می‌خواهی چه کار کنی، کسی را دعوت کنی، پیشنهاد را قبول یا رد کنی و از سرگرمی‌هایت بگویی.`
-- Situation: Weekends with the residence friends: sport, a film, music, the Fête de la musique and the first holiday plans.
+- Situation: Weekends with the residence friends: sport, a film, music, a music night in old Lyon and the first holiday plans.
 
 **fr-u10-l01 · می‌خواهم ورزش کنم** (`01-je-vais-faire.txt`)
 - Scene: Friday in the kitchen; Hugo: «Demain, je vais faire du sport. Je vais jouer au football !»
@@ -585,7 +585,7 @@ How to read section 3: **chunks** are word codes of A1.tsv (the code column wher
 - Pattern: دوست دارم + مصدر — rows: `j'aime | nager` · `je | n'aime | pas | courir` · `j'adore | marcher`
 - Grammar: 06 `verbes-er`
 
-**fr-u10-l07 · جشن موسیقی** (`07-fete-de-la-musique.txt`)
+**fr-u10-l07 · شب موسیقی** (`07-soiree-musique.txt`)
 - Scene: 21 June, music in every street of Lyon: a chanteur sings on a small stage, children play a jeu, a football match on a screen in a bar; Sara: «J'adore la chanson !»
 - Chunks (4): `chanson`, `chanteur`, `jeu`, `match`
 - Small words: none

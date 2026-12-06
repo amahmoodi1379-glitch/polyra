@@ -259,7 +259,7 @@ function PatternPart({ id, lesson, sound, onFinish }: { id: string; lesson: Path
             {pattern.rows.length > 0 ? (
               <div className="pattern-rows">
                 {pattern.rows.map((row, index) => (
-                  <PatternRow key={index} id={`${id}:r${index}`} cells={row.cells} sentence={row.sentence} />
+                  <PatternRow key={index} id={`${id}:r${index}`} cells={row.cells} mark={row.mark ?? row.cells.length - 1} sentence={row.sentence} />
                 ))}
               </div>
             ) : null}
@@ -276,7 +276,7 @@ function PatternPart({ id, lesson, sound, onFinish }: { id: string; lesson: Path
 }
 
 /** A row of a pattern: the forms side by side, the one that changes in colour, the Persian and the sound. */
-function PatternRow({ id, cells, sentence }: { id: string; cells: string[]; sentence: SentenceView }) {
+function PatternRow({ id, cells, mark, sentence }: { id: string; cells: string[]; mark: number; sentence: SentenceView }) {
   const playing = usePlaying(id);
   return (
     <div className={cn("pattern-row", playing && "playing")}>
@@ -284,7 +284,7 @@ function PatternRow({ id, cells, sentence }: { id: string; cells: string[]; sent
         <MiniPlay id={id} speak={sentence.speak} />
         <p className="cells lat" lang={sentence.speak.lang}>
           {cells.map((cell, index) => (
-            <span key={index} className={cn(index === cells.length - 1 && "changes")}>
+            <span key={index} className={cn(index === mark && "changes")}>
               {cell}
             </span>
           ))}

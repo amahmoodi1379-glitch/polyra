@@ -1,0 +1,48 @@
+code: fr-u05-l07
+title: چی می‌خوری؟
+can_do: بگویی چه میوه‌ای می‌خوری و از دیگران بپرسی چه می‌خورند.
+
+scene: عصر، در راهروی خوابگاه. لئو به دیوار تکیه داده و دارد یک سیب گاز می‌زند. سارا هم با یک موز از اتاقش بیرون می‌آید.
+image: The corridor of the student residence in the late afternoon. Léo leans against the wall biting into a red apple; Sara comes out of her room holding a banana and laughing. On a small shelf behind them sits a bowl with one bright orange and a little paper note.
+Léo: Salut, Sara ! Tu manges un fruit ? | سلام، سارا! میوه می‌خوری؟
+Sara: Oui, je mange une banane. Et toi ? | آره، یک موز می‌خورم. تو چی؟
+- Oui, je bois une banane. | آره، یک موز می‌نوشم.
+- Non, merci, je suis une pomme. | نه، ممنون، من یک سیب هستم.
+why: موز را می‌خوریم، نمی‌نوشیم! برای خوردن manger می‌گوییم.
+Léo: Moi, je mange une pomme. | من یک سیب می‌خورم.
+Sara: Et l'orange, là ? C'est pour moi ? | آن پرتقال، آنجا، چی؟ برای من است؟
+- Et l'orange, là ? Elle a quel âge ? | آن پرتقال، آنجا، چی؟ چند سالش است؟
+- Au revoir, Léo ! Bonne nuit ! | خداحافظ، لئو! شب بخیر!
+why: سارا پرتقال روی طاقچه را دیده و می‌پرسد مال کیست. هنوز عصر است، نه شب.
+Léo: Non, non ! L'orange, c'est pour Hugo ! | نه، نه! پرتقال مال هوگوست!
+role: Sara
+
+new:
+manger | Je mange une banane. | من یک موز می‌خورم. | use: manger یعنی «خوردن»، برای غذا و میوه. برای نوشیدنی‌ها boire را داری. | tip: an صدای بینی است و g پیش از e مثل «ژ». er آخر مثل é است.
+fruit | Tu manges un fruit ? | میوه می‌خوری؟ | use: fruit یعنی «میوه». | tip: ui تند و با هم گفته می‌شود، مثل ui در nuit. t آخر خوانده نمی‌شود.
+pomme | C'est une pomme. | این یک سیب است. | use: pomme یعنی «سیب». | tip: o کوتاه و باز است و mm مثل یک «م». e آخر خوانده نمی‌شود.
+banane | Je voudrais une banane. | یک موز می‌خواستم. | use: banane یعنی «موز». | tip: هر دو a مثل «آ» هستند. an اینجا صدای بینی نیست، چون بعد از n یک e آمده؛ پس n شنیده می‌شود.
+orange | L'orange est pour Hugo. | پرتقال برای هوگوست. | use: orange یعنی «پرتقال». این کلمه از «نارنج» فارسی آمده! | tip: o اول کوتاه است و an صدای بینی. ge آخر مثل «ژ» است.
+
+pattern: manger مثل parler است
+ask: parler را بلدی: je parle، tu parles. حالا بشنو: manger چطور عوض می‌شود؟
+see: Je mange une pomme. | من یک سیب می‌خورم.
+see: Tu manges une banane ? | تو یک موز می‌خوری؟
+see: Nous mangeons ensemble. | با هم غذا می‌خوریم.
+note: manger درست مثل parler است: er آخر می‌رود و جایش e یا es می‌آید: je mange، tu manges، il mange.
+note: mange و manges یک‌جور خوانده می‌شوند؛ s آخر صدا ندارد.
+note: با nous، آخرش ons می‌آید و یک e کوچک هم پیش از آن می‌ماند: mangeons. این e فقط برای این است که g صدای «ژ» بدهد و خودش خوانده نمی‌شود.
+row: je | mange | من می‌خورم
+row: tu | manges | تو می‌خوری
+row: il | mange | او می‌خورد
+row: nous | mangeons | ما می‌خوریم
+
+practice:
+Tu manges une pomme ? | تو یک سیب می‌خوری؟
+Je mange une banane. | من یک موز می‌خورم.
+Léo mange un fruit. | لئو میوه می‌خورد.
+Nous mangeons ensemble ? | با هم غذا بخوریم؟
+L'orange, c'est pour moi ! | پرتقال مال من است!
+Une pomme ou une banane ? | سیب یا موز؟
+Hugo mange un sandwich. | هوگو ساندویچ می‌خورد.
+Je mange du pain et du fromage. | من نان و پنیر می‌خورم.

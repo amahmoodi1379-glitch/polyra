@@ -1,0 +1,48 @@
+code: fr-u03-l03
+title: فرانسه حرف می‌زنی؟
+can_do: بگویی چه زبان‌هایی حرف می‌زنی و از کسی بپرسی.
+
+scene: زنگ تفریح. سارا و اما کنار پنجرهٔ کلاس ایستاده‌اند و از زبان‌هایی که بلدند حرف می‌زنند.
+image: Break time in the university corridor by a tall window. Sara and Emma stand chatting, each holding a paper cup of coffee; Emma's notebook full of stickers is under her arm. Both laugh, relaxed. Other students pass in the background.
+Emma: Sara, tu parles français ? | سارا، تو فرانسوی حرف می‌زنی؟
+Sara: Un peu ! Je parle persan. Et toi ? | کمی! من فارسی حرف می‌زنم. تو چی؟
+- Oui, je suis française ! | آره، من فرانسوی‌ام!
+- Non, merci ! Au revoir ! | نه، ممنون! خداحافظ!
+why: اما پرسید فرانسه حرف می‌زنی یا نه. سارا یک کم بلد است، زبان خودش فارسی است، و بعد از اما می‌پرسد.
+Emma: Je parle anglais, et un peu français. | من انگلیسی حرف می‌زنم، و کمی فرانسوی.
+Sara: Tu parles très bien ! | تو خیلی خوب حرف می‌زنی!
+- Il parle très bien ! | او خیلی خوب حرف می‌زند!
+- Vous parlez très bien, monsieur ! | شما خیلی خوب حرف می‌زنید، آقا!
+why: سارا با خود اما حرف می‌زند، پس tu parles. اما «آقا» هم نیست!
+Emma: Ah, merci, Sara ! | آه، ممنون، سارا!
+role: Sara
+
+new:
+parler | Tu parles français{français-noun} ? | فرانسوی حرف می‌زنی؟ | use: parler یعنی «حرف زدن». با اسم یک زبان می‌آید، بدون هیچ کلمهٔ دیگری: Tu parles français ? یعنی «فرانسه حرف می‌زنی؟». | tip: er آخر مثل é خوانده می‌شود و r صدا ندارد. در parles و parle، e و es آخر خوانده نمی‌شوند.
+français-noun | Je parle français{français-noun}. | من فرانسوی حرف می‌زنم. | use: همان français است، این بار به معنی «زبان فرانسه». وقتی تنها از زبان حرف می‌زنی می‌گویی le français، و بعد از parler فقط français. | tip: ç مثل «س» است و s آخر خوانده نمی‌شود.
+persan | Je parle persan. | من فارسی حرف می‌زنم. | use: persan یعنی «زبان فارسی». فرانسوی‌ها به فارسی بیشتر persan می‌گویند. وقتی تنها از خود زبان حرف می‌زنی: le persan. | tip: s مثل «س» است. an آخر از بینی گفته می‌شود و n خوانده نمی‌شود.
+anglais-noun | Emma parle anglais{anglais-noun}. | اما انگلیسی حرف می‌زند. | use: anglais یعنی «زبان انگلیسی». وقتی تنها از خود زبان حرف می‌زنی می‌گویی l'anglais، و بعد از parler فقط anglais. | tip: an اول از بینی است. ai مثل «اِ» باز است و s آخر خوانده نمی‌شود.
+un peu | Je parle un peu français{français-noun}. | من کمی فرانسوی حرف می‌زنم. | use: un peu یعنی «یک کم» یا «کمی». وقتی چیزی را کمی بلدی یا کمی داری، می‌گویی. | tip: eu در peu را فارسی ندارد: لب‌ها را برای «او» گرد کن و «اِ» بگو. n در un خوانده نمی‌شود.
+
+pattern: من حرف می‌زنم، تو حرف می‌زنی
+ask: این سه را بشنو: je parle، tu parles، il parle. فرقی می‌شنوی؟
+see: Je parle persan. | من فارسی حرف می‌زنم.
+see: Tu parles français{français-noun} ? | فرانسوی حرف می‌زنی؟
+see: Emma parle anglais{anglais-noun}. | اما انگلیسی حرف می‌زند.
+note: نه! صدای هر سه یکی است. در فارسی آخر فعل عوض می‌شود: می‌زنم، می‌زنی، می‌زند.
+note: در فرانسوی فقط نوشتن عوض می‌شود: با je و il آخرش e است و با tu آخرش es، ولی هیچ‌کدام خوانده نمی‌شوند.
+note: با vous فرق را می‌شنوی: vous parlez، و ez آخرش مثل é است.
+note: parler شکل اصلی است که در فرهنگ لغت می‌بینی. خیلی از فعل‌های فرانسوی مثل parler با er تمام می‌شوند و همین‌طور عوض می‌شوند.
+row: je | parle | من حرف می‌زنم
+row: tu | parles | تو حرف می‌زنی
+row: il | parle | او حرف می‌زند
+row: vous | parlez | شما حرف می‌زنید
+
+practice:
+Je parle persan et anglais{anglais-noun}. | من فارسی و انگلیسی حرف می‌زنم.
+Hugo, tu parles anglais{anglais-noun} ? | هوگو، تو انگلیسی حرف می‌زنی؟
+Vous parlez persan, monsieur ? | شما فارسی حرف می‌زنید، آقا؟
+Léo parle un peu anglais{anglais-noun}. | لئو کمی انگلیسی حرف می‌زند.
+Oui, je parle un peu français{français-noun}. | آره، کمی فرانسوی حرف می‌زنم.
+Sara parle très bien anglais{anglais-noun}. | سارا خیلی خوب انگلیسی حرف می‌زند.
+Elle parle persan. | او فارسی حرف می‌زند.

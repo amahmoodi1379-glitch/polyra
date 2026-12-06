@@ -1,0 +1,49 @@
+code: fr-u09-l06
+title: موهای بلند، موهای کوتاه
+can_do: بگویی کسی موی بلند یا کوتاه دارد، عینک دارد و چشم‌هایش به چه کسی رفته.
+
+scene: صبح در آشپزخانهٔ خوابگاه. هوگو خانوادهٔ سارا را ندیده و کنجکاو است.
+image: Breakfast in the residence kitchen. Hugo, leaning on the counter with a bowl of cereal, listens with curiosity; Sara, holding a cup of tea, describes someone with her free hand, showing "long hair" with a gesture down her own shoulder. Morning sun through the window.
+Hugo: Elle est comment, ta mère ? | مادرت چه شکلی است؟
+Sara: Elle est petite, et elle a des lunettes. | قدش کوتاه است و عینک دارد.
+- Il est petit, et il a des lunettes. | قدش کوتاه است و عینک دارد.
+- Elle est petite, et elle est des lunettes. | قدش کوتاه است و عینک است.
+why: مادر زن است، پس elle و petite. و عینک را «داریم»، پس elle a des lunettes.
+Hugo: Et ton frère ? | برادرت چی؟
+Sara: Il a les cheveux courts et les yeux de mon père. | موهای کوتاهی دارد و چشم‌هایش به پدرم رفته.
+- Il a le cheveu court et les yeux de mon père. | یک تار موی کوتاه دارد و چشم‌هایش به پدرم رفته.
+- Il a les cheveux courts et les yeux de ma père. | موهای کوتاهی دارد و چشم‌هایش به پدرم رفته.
+why: برای موی سر همیشه جمع می‌گوییم: les cheveux؛ le cheveu یعنی فقط یک تار مو! و père با un می‌آید، پس mon père.
+Hugo: Et toi, tu as les cheveux longs ! | تو هم موهایت بلند است!
+role: Sara
+
+new:
+cheveu | Il y a un cheveu dans mon café ! | توی قهوه‌ام یک مو هست! | use: cheveu یعنی یک تار موی سر. بیشتر جمعش را می‌شنوی: les cheveux یعنی «موها». | tip: ch مثل «ش» است. eu آخر صدای گرد است و x جمع هم خوانده نمی‌شود، پس cheveu و cheveux یک‌جور شنیده می‌شوند.
+œil | J'ai un problème à l'œil. | چشمم مشکل دارد. | use: œil یعنی «چشم». ولی برای دو چشم کلمهٔ کاملاً دیگری می‌گوییم: les yeux. | tip: œil یک صدای گرد است که آخرش به «ی» می‌رسد. l آخر خوانده نمی‌شود.
+long | Le cours est long. | کلاس طولانی است. | use: long یعنی «بلند» یا «طولانی». برای مو، راه و کلاس می‌آید. | tip: on صدای بینی است و g آخر خوانده نمی‌شود.
+court | Mon prénom est court : Sara ! | اسم کوچکم کوتاه است: سارا! | use: court یعنی «کوتاه»؛ برای مو، اسم یا کلاس. برای قد آدم petit می‌گوییم. | tip: ou مثل «او» است و t آخر خوانده نمی‌شود. با cours هم‌صداست.
+lunettes | Ma mère a des lunettes. | مادرم عینک دارد. | use: lunettes یعنی «عینک». همیشه جمع است، چون دو شیشه دارد: les lunettes، des lunettes. | tip: u صدای «او»ی گرد است و e اول خیلی کوتاه. tt خوانده می‌شود، ولی es آخر نه.
+
+pattern: موها و چشم‌ها
+ask: سارا از موها و چشم‌های رضا می‌گوید. بشنو: یک چشم و دو چشم را چطور می‌گوید؟
+see: J'ai un problème à l'œil. | چشمم مشکل دارد.
+see: Il a les yeux de mon père. | چشم‌هایش به پدرم رفته.
+see: Tu as les cheveux longs ! | موهایت بلند است!
+note: در فارسی می‌گوییم «موهایش بلند است». فرانسوی می‌گوید «موهای بلند دارد»: Elle a les cheveux longs.
+note: بیشتر اسم‌ها در جمع یک s می‌گیرند، ولی cheveu یک x می‌گیرد: cheveux. صدایش عوض نمی‌شود.
+note: œil در جمع کاملاً عوض می‌شود: un œil، ولی des yeux.
+note: صفتِ بعد از اسمِ جمع هم s می‌گیرد: les cheveux longs. این s خوانده نمی‌شود.
+row: un | œil | des | yeux | یک چشم، چشم‌ها
+row: un | cheveu | des | cheveux | یک تار مو، موها
+row: les | cheveux | longs | موهای بلند
+row: les | cheveux | courts | موهای کوتاه
+
+practice:
+Ma mère a des lunettes. | مادرم عینک دارد.
+Reza a les cheveux courts. | رضا موهای کوتاهی دارد.
+Tu as les cheveux longs ! | موهایت بلند است!
+Elle a les yeux de sa mère. | چشم‌هایش به مادرش رفته.
+Il y a un cheveu dans mon café ! | توی قهوه‌ام یک مو هست!
+Le cours est long. | کلاس طولانی است.
+Monsieur Dubois a des lunettes. | آقای دوبوا عینک دارد.
+Julie a les cheveux longs, et Thomas a les cheveux courts. | ژولی موهای بلندی دارد، و توما موهای کوتاه.

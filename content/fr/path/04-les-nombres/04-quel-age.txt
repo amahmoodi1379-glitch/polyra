@@ -1,0 +1,49 @@
+code: fr-u04-l04
+title: چند سالته؟
+can_do: سن کسی را بپرسی و سن خودت را بگویی.
+
+scene: آشپزخانهٔ خوابگاه. اینس و سارا چای می‌خورند. هوگو گوشهٔ میز با یک ماشین اسباب‌بازی بازی می‌کند و اینس سر به سرش می‌گذارد.
+image: The shared kitchen of the student residence in the evening. Inès and Sara sit at the table with mugs of tea, chatting; at the end of the table Hugo pushes a small toy car along, and Inès points at him teasingly while Sara laughs.
+Inès: Sara, tu as quel âge ? | سارا، چند سالت است؟
+Sara: J'ai 22 ans. Et toi ? | ۲۲ سال دارم. تو چی؟
+- Je suis 22 ans. Et toi ? | من ۲۲ سال هستم. تو چی؟
+- Je m'appelle Sara. Et toi ? | اسم من سارا است. تو چی؟
+why: اینس سن سارا را پرسید. در فرانسوی سن را «داریم»: j'ai 22 ans. «je suis 22 ans» غلط است.
+Inès: Moi aussi ! Et Hugo a douze ans ! | من هم! و هوگو دوازده سالش است!
+Sara: Douze ans ? Hugo, tu as quel âge ? | دوازده سال؟ هوگو، تو چند سالت است؟
+- Douze ans ? Bonne nuit, Hugo ! | دوازده سال؟ شب بخیر، هوگو!
+- Douze ans ? Tu as une voiture ? | دوازده سال؟ ماشین داری؟
+why: اینس شوخی می‌کند. سارا باور نمی‌کند و سن هوگو را از خودش می‌پرسد.
+Hugo: Non ! J'ai 21 ans ! | نه! من ۲۱ سال دارم!
+role: Sara
+
+new:
+âge | Tu as quel âge ? | چند سالت است؟ | use: âge یعنی «سن». Tu as quel âge ? کلمه‌به‌کلمه یعنی «چه سنی داری؟»، یعنی «چند سالت است؟». با دوست‌ها و هم‌سن‌ها این‌طور می‌پرسی. | tip: â کمی کشیده‌تر از a است. g پیش از e صدای «ژ» می‌دهد و e آخر خوانده نمی‌شود.
+an | J'ai 22 ans. | ۲۲ سال دارم. | use: an یعنی «سال». برای سن با avoir می‌آید: j'ai 22 ans یعنی «۲۲ سال دارم». برای دو سال و بیشتر یک s می‌گیرد: ans. | tip: an یک صدای بینی است و n خوانده نمی‌شود. s آخر ans هم خوانده نمی‌شود. ولی حرف آخرِ عددِ پیشش به ans می‌چسبد: در deux ans، x صدای «ز» می‌دهد.
+quel | Quel numéro ? | کدام شماره؟ | use: quel یعنی «کدام» یا «چه». پیش از اسم می‌آید و با آن سؤال می‌کنی: quel numéro یعنی «کدام شماره» و quel âge یعنی «چه سنی». | tip: qu مثل «ک» است. el کوتاه است، با یک «اِ» باز.
+onze | La chambre onze, c'est ici. | اتاق یازده اینجاست. | use: onze یعنی «یازده». | tip: on یک صدای بینی است؛ n خوانده نمی‌شود. ze آخر مثل «ز» است.
+douze | Hugo a douze ans ! | هوگو دوازده سالش است! | use: douze یعنی «دوازده». | tip: ou مثل «او»ی فارسی است و ze آخر مثل «ز».
+
+pattern: سن را «داریم»
+ask: سارا و هوگو سنشان را می‌گویند. بشنو: «هستم» می‌گویند یا «دارم»؟
+see: J'ai 22 ans. | ۲۲ سال دارم.
+see: Hugo a douze ans ! | هوگو دوازده سالش است!
+see: Tu as quel âge ? | چند سالت است؟
+note: در فارسی هم می‌گوییم «۲۲ سال دارم».
+note: فرانسوی همیشه همین را می‌گوید، با avoir: j'ai 22 ans. je suis 22 ans غلط است.
+note: برای پرسیدن: tu as quel âge ? یعنی «چه سنی داری؟».
+note: یک سال un an است؛ از دو سال به بعد یک s می‌گیرد که خوانده نمی‌شود: deux ans.
+row: j'ai | 22 | ans | من ۲۲ سال دارم
+row: tu | as | quel | âge | تو چند سال داری؟
+row: il | a | 12 | ans | او ۱۲ سال دارد
+row: un | an | یک سال
+
+practice:
+Tu as quel âge ? | چند سالت است؟
+J'ai 22 ans. Et toi ? | ۲۲ سال دارم. تو چی؟
+Il a douze ans. | او دوازده سال دارد.
+Emma a quel âge ? | اما چند سالش است؟
+Le garçon a onze ans. | پسر یازده سالش است.
+Moi aussi, j'ai 21 ans. | من هم ۲۱ سال دارم.
+Un an ? Non, deux ans ! | یک سال؟ نه، دو سال!
+Quel numéro ? Onze ! | کدام شماره؟ یازده!

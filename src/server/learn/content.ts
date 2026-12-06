@@ -834,7 +834,7 @@ function pathLessonOf(
           askFa: body.pattern.ask_fa,
           see: ids(body.pattern.see),
           notesFa: body.pattern.notes_fa,
-          rows: body.pattern.rows.filter((item) => sentences.has(item.s.sentence_id)).map((item) => ({ cells: item.cells, sentenceId: item.s.sentence_id })),
+          rows: body.pattern.rows.filter((item) => sentences.has(item.s.sentence_id)).map((item) => ({ cells: item.cells, mark: item.mark ?? item.cells.length - 1, sentenceId: item.s.sentence_id })),
         }
       : null,
     practice: ids(body.practice),

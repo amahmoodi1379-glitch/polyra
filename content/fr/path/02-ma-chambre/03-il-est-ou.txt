@@ -1,0 +1,46 @@
+code: fr-u02-l03
+title: لئو کجاست؟
+can_do: بپرسی کسی یا چیزی کجاست و بگویی «اینجاست» یا «آنجاست».
+
+scene: سارا در اتاق لئو را می‌زند، ولی کسی جواب نمی‌دهد. اینس در راهرو است.
+image: The corridor of the student residence. Sara stands at Léo's closed door, about to knock again; Inès, mug in hand, points down the corridor towards the kitchen. At the other end, Chloé peeks out of a doorway and waves.
+Inès: Salut, Sara ! Ça va ? | سلام، سارا! خوبی؟
+Sara: Ça va bien ! Où est Léo ? | خوبم! لئو کجاست؟
+- Au revoir, Inès ! Bonne nuit ! | خداحافظ، اینس! شب بخیر!
+- Je suis Léo. | من لئو هستم.
+why: سارا تازه رسیده و دنبال لئو است. جواب حال اینس را می‌دهد و می‌پرسد لئو کجاست. (و سارا لئو نیست!)
+Inès: Léo ? Il est là ! | لئو؟ آنجاست!
+Sara: Merci ! Où est Chloé ? | ممنون! کلوئه کجاست؟
+- Merci ! Où est Inès ? | ممنون! اینس کجاست؟
+- Bonjour, madame ! | سلام خانم!
+why: سارا دارد با خودِ اینس حرف می‌زند! حالا دنبال کلوئه است.
+Inès: Chloé ? Elle est ici ! | کلوئه؟ اینجاست!
+Chloé: Salut, Sara ! Je suis là ! | سلام، سارا! من اینجام!
+role: Sara
+
+new:
+où | Où est Léo ? | لئو کجاست؟ | use: où یعنی «کجا». برای پرسیدن جای کسی یا چیزی می‌گویی Où est ... ? یعنی «... کجاست؟». | tip: ou مثل «او» فارسی است. علامت روی ù فقط در نوشتن است و صدا را عوض نمی‌کند.
+ici | Elle est ici ! | اینجاست! | use: ici یعنی «اینجا»، همان جایی که خودت هستی. | tip: هر دو i مثل «ای» کوتاه‌اند و c پیش از i صدای «س» دارد.
+là | Il est là ! | آنجاست! | use: là یعنی «آنجا». فرانسوی‌ها با آن «همین‌جا» را هم می‌گویند: Je suis là یعنی «من اینجام». | tip: à یک «آ» کوتاه است. علامتش صدا را عوض نمی‌کند.
+ami | C'est un ami. | یک دوست است. | use: ami یعنی «دوست». un ami یعنی «یک دوست». | tip: n در un به ami می‌چسبد: un ami را مثل یک کلمه بگو، با یک «ن» در وسط.
+
+pattern: «او»: il و elle
+ask: بشنو. اینس برای لئو چه می‌گوید و برای کلوئه چه؟
+see: Léo ? Il est là ! | لئو؟ آنجاست!
+see: Chloé ? Elle est ici ! | کلوئه؟ اینجاست!
+note: در فارسی برای مرد و زن هر دو می‌گوییم «او».
+note: فرانسوی دو «او» دارد: il برای مرد و elle برای زن.
+note: «است» برای هر دو est است: il est، elle est. t آخرش خوانده نمی‌شود.
+note: il و elle برای چیزها هم هست: برای اسم گروه un می‌گوییم il و برای اسم گروه une می‌گوییم elle.
+note: برای پرسیدن، où را اول بگو: Où est Léo ? یعنی «لئو کجاست؟».
+row: *il* | est | او ... است (مرد)
+row: *elle* | est | او ... است (زن)
+
+practice:
+Où est Hugo ? | هوگو کجاست؟
+Il est là ! | آنجاست!
+Elle est ici. | اینجاست.
+Léo ? C'est un ami. | لئو؟ یک دوست است.
+Pardon, où est Chloé ? | ببخشید، کلوئه کجاست؟
+Je suis là ! | من اینجام!
+Inès est ici ? Oui ! | اینس اینجاست؟ آره!

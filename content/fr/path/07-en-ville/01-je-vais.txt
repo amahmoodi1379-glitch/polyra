@@ -1,0 +1,49 @@
+code: fr-u07-l01
+title: به بانک می‌روم
+can_do: بپرسی کسی کجا می‌رود و بگویی خودت کجا می‌روی.
+
+scene: صبح شنبه. سارا با عجله از پله‌های خوابگاه پایین می‌رود و هوگو را می‌بیند که او هم دارد بیرون می‌رود.
+image: The wide wooden staircase of the old stone student residence on a sunny Saturday morning. Sara hurries down with her small backpack and a folder of papers under her arm; Hugo, a few steps below, turns round with a big smile, holding an envelope. Light through a tall window.
+Hugo: Salut, Sara ! Tu vas où ? | سلام، سارا! کجا می‌روی؟
+Sara: Je vais à la banque. Et toi ? | به بانک می‌روم. تو چی؟
+- Je vais bien. Et toi ? | خوبم. تو چی؟
+- Je suis la banque. Et toi ? | من بانک هستم. تو چی؟
+why: هوگو پرسید «کجا می‌روی؟»، نه «خوبی؟». سارا می‌گوید به بانک می‌رود. (و سارا که بانک نیست!)
+Hugo: Je vais à la poste, et Léo va à la pharmacie. | من به پست می‌روم، و لئو به داروخانه می‌رود.
+Sara: À la pharmacie ? Léo va bien ? | به داروخانه؟ لئو خوب است؟
+- À la pharmacie ? Je vais bien, merci. | به داروخانه؟ من خوبم، ممنون.
+- Bonne nuit, Hugo ! | شب بخیر، هوگو!
+why: کسی که به داروخانه می‌رود شاید مریض باشد؛ سارا حال لئو را می‌پرسد، نه از حال خودش می‌گوید. شب هم نیست!
+Hugo: Oui, oui, il va très bien ! | آره، آره، خیلی خوب است!
+role: Sara
+
+new:
+aller | Tu vas où ? | کجا می‌روی؟ | use: aller یعنی «رفتن». Tu vas où ? یعنی «کجا می‌روی؟»؛ وقتی دوستت را دمِ در یا توی خیابان می‌بینی، همین را می‌پرسی. | tip: er آخرِ aller مثل é خوانده می‌شود و r آن خوانده نمی‌شود. در vas هم s آخر خوانده نمی‌شود.
+banque | Je vais à la banque. | به بانک می‌روم. | use: banque یعنی «بانک». | tip: an یک صدای بینی است و n خوانده نمی‌شود. que آخر فقط یک «ک» است.
+poste | Où est la poste ? | پست کجاست؟ | use: poste یعنی «ادارهٔ پست». در فرانسه بیشتر فقط می‌گویند la poste. برای فرستادن نامه و بسته به آنجا می‌روی. | tip: s و t هر دو خوانده می‌شوند و e آخر نه. o کوتاه و باز است.
+pharmacie | Il y a une pharmacie ici ? | اینجا داروخانه هست؟ | use: pharmacie یعنی «داروخانه». در فرانسه داروخانه‌ها یک صلیب سبزِ روشن بالای در دارند و از دور پیدا هستند. | tip: ph مثل f خوانده می‌شود. ie آخر یک «ای» کشیده است.
+
+pattern: می‌روم، می‌روی، می‌رود
+ask: هوگو و سارا هر کدام از رفتن حرف می‌زنند. بشنو: aller با هر کس چطور عوض می‌شود؟
+see: Tu vas où ? | کجا می‌روی؟
+see: Je vais à la banque. | به بانک می‌روم.
+see: Léo va à la pharmacie. | لئو به داروخانه می‌رود.
+note: در فارسی «رفتن» با هر کس عوض می‌شود: می‌روم، می‌روی، می‌رود.
+note: فرانسوی هم همین‌طور است، ولی aller خیلی عوض می‌شود: je vais، tu vas، il va.
+note: با nous و vous دوباره شبیه aller می‌شود: nous allons، vous allez. و با ils و elles: vont.
+note: این va را قبلاً شنیده‌ای! ça va کلمه‌به‌کلمه یعنی «آن می‌رود»؛ برای همین je vais bien هم یعنی «خوبم».
+row: je | vais | من می‌روم
+row: tu | vas | تو می‌روی
+row: il | va | او می‌رود
+row: nous | allons | ما می‌رویم
+row: vous | allez | شما می‌روید
+row: ils | vont | آن‌ها می‌روند
+
+practice:
+Je vais à la banque. | به بانک می‌روم.
+Tu vas où ? | کجا می‌روی؟
+Hugo va à la poste. | هوگو به پست می‌رود.
+Nous allons à la pharmacie. | ما به داروخانه می‌رویم.
+Vous allez où, madame ? | کجا می‌روید، خانم؟
+Ils vont à l'université. | آن‌ها به دانشگاه می‌روند.
+Elle va à la banque avec Emma. | او با اما به بانک می‌رود.

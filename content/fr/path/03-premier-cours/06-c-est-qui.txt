@@ -1,0 +1,52 @@
+code: fr-u03-l06
+title: این کیه؟
+can_do: بپرسی کسی کیست، او را معرفی کنی و بگویی چطور آدمی است.
+
+scene: بعد از کلاس، سارا در گوشی‌اش عکسی از دوست‌های خوابگاه را به اما نشان می‌دهد.
+image: A bench in the university courtyard after class. Sara shows Emma a photo on her phone; on the phone screen we glimpse Léo, Inès and Hugo smiling together in the residence kitchen. Emma leans in, curious. Golden afternoon light, fallen leaves.
+Emma: C'est qui ? | این کیست؟
+Sara: C'est Léo. Il est très gentil. | لئو است. خیلی مهربان است.
+- Il est Léo. C'est très gentil. | او لئو است. خیلی لطف داری.
+- Je suis Léo. Il est très gentil. | من لئو هستم. او خیلی مهربان است.
+why: پیش از اسم یک آدم c'est می‌آید و پیش از «مهربان»، il est. سارا هم لئو نیست!
+Emma: Et la fille, là ? | آن دختر چی؟
+Sara: C'est Inès. Elle est sympathique ! | اینس است. خیلی خوش‌برخورد است!
+- C'est Hugo. Il est sympathique ! | هوگو است. خوش‌برخورد است!
+- Elle est Inès. C'est sympathique ! | او اینس است. خوش‌برخورد است!
+why: اما دربارهٔ دختر پرسید؛ هوگو پسر است. و پیش از اسم Inès، c'est می‌آید، نه elle est.
+Emma: Et le garçon ? | آن پسر چی؟
+Sara: C'est Hugo, un ami. Il est très gentil ! | هوگو است، یک دوست. خیلی مهربان است!
+- C'est Inès. Elle est très gentille ! | اینس است. خیلی مهربان است!
+- C'est qui ? | این کیست؟
+why: اما دربارهٔ پسر پرسید، پس هوگو. و اما پرسید «این کیست؟»؛ حالا سارا باید جواب بدهد.
+role: Sara
+
+new:
+qui | C'est qui ? | این کیست؟ | use: qui یعنی «کی» یا «چه کسی». وقتی کسی را نمی‌شناسی می‌پرسی: C'est qui ? یعنی «این کیست؟». | tip: qu مثل «ک» است و u صدا ندارد.
+garçon | Le garçon, là, c'est Hugo. | آن پسر، آنجا، هوگو است. | use: garçon یعنی «پسر». «گارسون» فارسی را با آن یکی نگیر: در فرانسوی به پیشخدمت serveur می‌گویند. | tip: ç مثل «س» است. on آخر از بینی گفته می‌شود و n خوانده نمی‌شود.
+fille | La fille, c'est Inès. | آن دختر اینس است. | use: fille یعنی «دختر»، هم بچه و هم جوان. | tip: ll اینجا صدای «ی» می‌دهد، نه «ل». e آخر خوانده نمی‌شود.
+gentil | Merci, tu es très gentil ! | ممنون، خیلی مهربانی! | use: gentil یعنی «مهربان» یا «خوش‌اخلاق». وقتی کسی برایت کاری می‌کند، با آن تشکر می‌کنی: Tu es très gentil ! | tip: g پیش از e مثل «ژ» است. en از بینی است و l آخر خوانده نمی‌شود.
+sympathique | Inès est sympathique. | اینس خوش‌برخورد است. | use: sympathique یعنی «خوش‌برخورد» یا «دوست‌داشتنی»: کسی که با او راحتی. فرانسوی‌ها در حرف زدن خیلی وقت‌ها کوتاهش می‌کنند و می‌گویند sympa. | tip: th مثل یک «ت» ساده است. ym از بینی گفته می‌شود. que آخر فقط یک «ک» است.
+
+pattern: c'est برای اسم، il est برای «چطور»
+ask: سارا لئو را چطور معرفی کرد؟ کجا c'est گفت و کجا il est؟
+see: C'est Léo. | لئو است.
+see: Il est très gentil. | خیلی مهربان است.
+see: C'est Inès. Elle est sympathique ! | اینس است. خیلی خوش‌برخورد است!
+note: در فارسی برای هر دو «است» می‌گوییم: «لئو است» و «مهربان است».
+note: در فرانسوی پیش از اسم یک آدم یا چیز c'est می‌آید: C'est Léo، C'est un ami.
+note: پیش از کلمه‌ای که می‌گوید آدم چطور است، il est یا elle est می‌آید: Il est gentil.
+note: gentil برای زن یک e و یک l دیگر می‌گیرد: gentille. آخرش صدای «ی» می‌دهد. sympathique خودش e دارد و عوض نمی‌شود.
+row: *c'est* | Léo | لئو است
+row: *c'est* | un | ami | یک دوست است
+row: *il* | est | gentil | او مهربان است (مرد)
+row: *elle* | est | gentille | او مهربان است (زن)
+
+practice:
+C'est qui ? C'est Emma. | این کیست؟ اما است.
+Inès est très gentille. | اینس خیلی مهربان است.
+C'est un ami. Il est français. | یک دوست است. فرانسوی است.
+La fille, là, c'est qui ? | آن دختر، آنجا، کیست؟
+Monsieur Dubois est très gentil. | آقای دوبوا خیلی مهربان است.
+Hugo est un garçon très sympathique. | هوگو پسر خیلی خوش‌برخوردی است.
+Merci, madame, vous êtes très gentille ! | ممنون، خانم، خیلی مهربانید!

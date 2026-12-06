@@ -1,0 +1,51 @@
+code: fr-u09-l01
+title: پدرم، مادرم
+can_do: اعضای خانواده‌ات را معرفی کنی: پدرم، مادرم، برادرم.
+
+scene: عصر است. سارا با خانواده‌اش در تهران تماس تصویری دارد: مادرش مریم و برادرش رضا. اینس کنارش نشسته و می‌خواهد آن‌ها را بشناسد.
+image: Sara's small room in the student residence in the evening. Sara and Inès sit side by side on the bed, looking at a laptop on Sara's knees; on the screen, a video call from Tehran shows Maryam waving warmly and Reza grinning beside her. A desk lamp gives warm light.
+Inès: C'est qui, Sara ? | این کیه، سارا؟
+Sara: C'est ma mère, Maryam. | مادرم است، مریم.
+- C'est mon mère, Maryam. | مادرم است، مریم.
+- C'est mon père, Maryam. | پدرم است، مریم.
+why: مریم مادر ساراست، پس mère. و پیش از mère، ma می‌آید، نه mon.
+Maryam: Bonjour, Inès ! | سلام، اینس!
+Inès: Bonjour, madame ! Et le garçon ? | سلام، خانم! آن پسر چی؟
+Sara: C'est mon frère, Reza. | برادرم است، رضا.
+- C'est ma frère, Reza. | برادرم است، رضا.
+- C'est ma mère, Reza. | مادرم است، رضا.
+why: رضا برادر ساراست، پس frère. و پیش از frère، mon می‌آید، نه ma.
+Reza: Salut, Inès ! Enchanté ! | سلام، اینس! خوشوقتم!
+role: Sara
+
+new:
+famille | C'est ma famille ! | این خانواده‌ام است! | use: famille یعنی «خانواده»: پدر، مادر، خواهر و برادر. با «فامیل» فارسی یکی‌اش نکن؛ famille یعنی همان خانواده. | tip: ille آخر صدای «ی» می‌دهد، درست مثل fille. a اول باز است.
+père | C'est mon père, Ali. | پدرم است، علی. | use: père یعنی «پدر». با «پدر» فارسی هم‌ریشه است؛ گوش کن، شبیه هم‌اند! | tip: è یک «اِ» باز است و e آخر خوانده نمی‌شود. r آخر از ته گلوست.
+mère | C'est ma mère, Maryam. | مادرم است، مریم. | use: mère یعنی «مادر». این هم با «مادر» فارسی هم‌ریشه است. | tip: درست مثل père گفته می‌شود، فقط با m. با mer (دریا) هم‌صداست.
+frère | C'est mon frère, Reza. | برادرم است، رضا. | use: frère یعنی «برادر»، باز هم‌ریشه با فارسی. | tip: f و r را با هم بگو، r از ته گلو. è باز است و e آخر خوانده نمی‌شود.
+sœur | Tu as une sœur ? | خواهر داری؟ | use: sœur یعنی «خواهر». | tip: œu صدایی است که فارسی ندارد: لب‌ها را گرد کن، انگار می‌خواهی «او» بگویی، و «اِ» بگو. r آخر از ته گلوست.
+
+pattern: «ـَم»: mon، ma، mes
+ask: سارا مادر و برادرش را معرفی می‌کند. بشنو: پیش از mère و frère چه می‌گوید؟
+see: C'est ma mère. | مادرم است.
+see: C'est mon frère. | برادرم است.
+see: Voici mes amis, Léo et Hugo ! | این‌ها دوست‌هایم هستند، لئو و هوگو!
+note: در فارسی «ـَم» را به آخر اسم می‌چسبانیم: پدرم، مادرم. در فرانسوی یک کلمهٔ کوچک پیش از اسم می‌آید.
+note: اسم‌هایی که با un می‌آیند، mon می‌گیرند: un père، mon père.
+note: اسم‌هایی که با une می‌آیند، ma می‌گیرند: une mère، ma mère.
+note: برای چند تا، mes می‌گوییم: mes amis. s آخرِ mes به amis می‌چسبد و صدای «ز» می‌دهد.
+row: *mon* | père | پدرم
+row: *mon* | frère | برادرم
+row: *ma* | mère | مادرم
+row: *ma* | sœur | خواهرم
+row: *mes* | amis | دوست‌هایم
+
+practice:
+C'est ma famille. | این خانواده‌ام است.
+Voici mon père et ma mère. | این پدر و مادرم هستند.
+Mon frère s'appelle Reza. | اسم برادرم رضاست.
+Je n'ai pas de sœur. | خواهر ندارم.
+Ma mère est très gentille. | مادرم خیلی مهربان است.
+Mon père parle un peu français. | پدرم کمی فرانسوی حرف می‌زند.
+Voici mes amis, Léo et Hugo ! | این‌ها دوست‌هایم هستند، لئو و هوگو!
+Tu as un frère ? | برادر داری؟

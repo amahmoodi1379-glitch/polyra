@@ -1,0 +1,38 @@
+code: fr-u10-l07
+title: شب موسیقی
+can_do: از آهنگ، خواننده، بازی و مسابقه حرف بزنی و بگویی کدام را دوست داری.
+
+scene: شنبه شب. سارا، هوگو و اینس در یک کافهٔ کوچک در لیونِ قدیم هستند. یک خواننده روی صحنهٔ کوچکی آواز می‌خواند و روی تلویزیونِ بالای پیشخوان یک مسابقهٔ فوتبال پخش می‌شود.
+image: Saturday night in a small lively bar-café in old Lyon. On a tiny stage in the corner a singer with a guitar sings into a microphone; above the counter a television shows a football match. Hugo, at the table, turns towards the screen excitedly; Sara listens to the singer with a happy face; Inès puts a box of a board game on the table. Warm string lights, stone walls.
+Hugo: Sara ! Il y a un match de football ! | سارا! یک مسابقهٔ فوتبال هست!
+Sara: Un match ? Non, merci ! J'écoute le chanteur. | مسابقه؟ نه، ممنون! دارم به خواننده گوش می‌دهم.
+- Un match ? Non, merci ! J'écoute la chanteur. | مسابقه؟ نه، ممنون! دارم به خواننده گوش می‌دهم.
+- Un match ? Oui, je suis un chanteur ! | مسابقه؟ آره، من خواننده هستم!
+why: chanteur با un و le می‌آید: le chanteur. و سارا که خواننده نیست؛ دارد به او گوش می‌دهد!
+Inès: Il chante bien ! Tu aimes la chanson ? | خوب می‌خواند! این آهنگ را دوست داری؟
+Sara: Oui, j'adore la chanson ! | آره، عاشق این آهنگم!
+- Oui, j'adore le chanson ! | آره، عاشق این آهنگم!
+- Oui, je vais jouer au tennis ! | آره، می‌خواهم تنیس بازی کنم!
+why: chanson با une و la می‌آید: la chanson. و اینس از آهنگ پرسید، نه از تنیس!
+Inès: Et on joue à un jeu ensemble ? | بعد با هم یک بازی کنیم؟
+Sara: Bonne idée ! | فکر خوبی است!
+- Bonne nuit ! | شب بخیر!
+- Je ne suis pas un jeu ! | من بازی نیستم!
+why: اینس پیشنهاد داد و سارا قبول می‌کند. هنوز وقتِ رفتن و خوابیدن نیست!
+role: Sara
+
+new:
+chanson | J'adore la chanson ! | عاشق این آهنگم! | use: chanson یعنی «آهنگ» یا «ترانه»، آهنگی که کسی آن را می‌خواند. مؤنث است: une chanson، la chanson. | tip: ch مثل «ش» است. an و on هر دو صدای بینی‌اند و n آن‌ها خوانده نمی‌شود.
+chanteur | Le chanteur chante bien. | خواننده خوب می‌خواند. | use: chanteur یعنی «خواننده»، کسی که آواز می‌خواند. از chanter («آواز خواندن») می‌آید که قبلاً یاد گرفتی. | tip: ch مثل «ش» است. eu آخر با لب‌های گرد گفته می‌شود و r آخر از ته گلوست.
+jeu | On joue à un jeu ? | یک بازی کنیم؟ | use: jeu یعنی «بازی»، مثل بازیِ دور میز یا بازیِ کامپیوتری. jouer à un jeu یعنی «یک بازی کردن». | tip: j مثل «ژ» است. eu یک صدای کوتاه با لب‌های گرد است.
+match | Il y a un match ce soir. | امشب یک مسابقه هست. | use: match یعنی «مسابقه»، بیشتر مسابقهٔ ورزشی: un match de football یعنی «یک مسابقهٔ فوتبال». | tip: a کوتاه است و tch آخر مثل «چ» خوانده می‌شود.
+
+practice:
+Il y a un match de football ce soir. | امشب یک مسابقهٔ فوتبال هست.
+Le chanteur chante une chanson française. | خواننده یک آهنگ فرانسوی می‌خواند.
+J'adore la chanson ! | عاشق این آهنگم!
+On joue à un jeu ? | یک بازی کنیم؟
+Hugo va regarder le match. | هوگو می‌خواهد مسابقه را تماشا کند.
+Tu aimes le chanteur ? | خواننده را دوست داری؟
+Emma chante une chanson anglaise. | اما یک آهنگ انگلیسی می‌خواند.
+Je ne vais pas regarder le match. | نمی‌خواهم مسابقه را تماشا کنم.

@@ -1,0 +1,50 @@
+code: fr-u06-l01
+title: در لیون زندگی می‌کنم
+can_do: بگویی کجا زندگی می‌کنی و بپرسی دیگران کجا زندگی می‌کنند.
+
+scene: بعد از کلاس، سارا و اما در حیاط دانشگاه قدم می‌زنند. اما می‌خواهد بداند خانهٔ سارا کجاست.
+image: The courtyard of the old university building in Lyon after class. Sara and Emma walk side by side with their bags; Emma asks a question with a curious smile, Sara points towards the old town and the river in the distance. Autumn leaves on the ground.
+Emma: Sara, tu habites où ? | سارا، کجا زندگی می‌کنی؟
+Sara: J'habite à Lyon, dans le centre. | در لیون زندگی می‌کنم، در مرکز شهر.
+- Tu habites à Lyon, dans le centre. | تو در لیون زندگی می‌کنی، در مرکز شهر.
+- J'habite à Lyon, dans le sac. | در لیون زندگی می‌کنم، توی کیف.
+why: اما دربارهٔ خودِ سارا پرسید، پس سارا می‌گوید j'habite، نه tu habites. و هیچ‌کس توی کیف زندگی نمی‌کند!
+Emma: Dans une grande rue ? | در یک خیابان بزرگ؟
+Sara: Non, la rue est petite, mais le quartier est grand. Et toi ? | نه، خیابان کوچک است، ولی محله بزرگ است. تو چی؟
+- Non, la rue est petit, mais le quartier est grand. Et toi ? | نه، خیابان کوچک است، ولی محله بزرگ است. تو چی؟
+- Oui, merci ! Bonne nuit, Emma ! | آره، ممنون! شب بخیر، اما!
+why: rue با la می‌آید، پس petite با t که شنیده می‌شود. سارا هم هنوز دارد حرف می‌زند و خداحافظی نمی‌کند.
+Emma: Moi aussi, j'habite dans le centre ! | من هم در مرکز شهر زندگی می‌کنم!
+role: Sara
+
+new:
+habiter | J'habite à Lyon. | من در لیون زندگی می‌کنم. | use: habiter یعنی «زندگی کردن» به معنی «ساکن بودن»: خانه‌ات کجاست. j'habite یعنی «زندگی می‌کنم» و جای خانه بعدش می‌آید. | tip: h اول هیچ‌وقت خوانده نمی‌شود، پس habiter با «آ» شروع می‌شود. er آخر مثل é است.
+rue | J'habite dans une petite rue. | در یک خیابان کوچک زندگی می‌کنم. | use: rue یعنی «خیابان»؛ به کوچه‌های شهر هم rue می‌گویند. مؤنث است: une rue، la rue. | tip: u همان u گرد است: لب‌ها گرد برای «او»، زبان جای «ای». r اول از ته گلوست و e آخر خوانده نمی‌شود.
+quartier | Le quartier est grand. | محله بزرگ است. | use: quartier یعنی «محله»: چند خیابان دور و بر خانه‌ات، با نانوایی و کافه‌هایش. | tip: qu مثل «ک» است. ier آخر صدای «ـِ» روشن دارد، مثل é، و r آخر خوانده نمی‌شود.
+centre | J'habite dans le centre. | در مرکز شهر زندگی می‌کنم. | use: centre یعنی «مرکز». le centre بیشتر یعنی «مرکز شهر»، همان‌جا که مغازه‌ها و کافه‌ها زیادند. | tip: en اول صدای بینی است، نزدیک «آن» بدون ن. tre آخر کوتاه است و e آخر خوانده نمی‌شود.
+
+teaches:
+à | در (پیش از اسم شهر) | J'habite à Lyon. | من در لیون زندگی می‌کنم. | note: à پیش از اسم شهر یعنی «در»: à Lyon یعنی «در لیون» و à Paris یعنی «در پاریس». برای «توی» یک جای بسته، مثل خیابان یا محله، dans را بلدی: dans le centre.
+
+pattern: j' پیش از صدادار: j'habite
+ask: اما می‌پرسد tu habites و سارا جواب می‌دهد j'habite. چرا سارا نمی‌گوید je habite؟
+see: Tu habites où ? | تو کجا زندگی می‌کنی؟
+see: J'habite à Lyon. | من در لیون زندگی می‌کنم.
+note: j'ai را یادت هست؟ وقتی کلمهٔ بعد با صدادار شروع شود، e در je می‌افتد و j' به آن می‌چسبد.
+note: h در habite خوانده نمی‌شود، پس habite با صدادار شروع می‌شود و می‌گوییم j'habite.
+note: habiter مثل parler عوض می‌شود: habite، habites و habite یک‌جور شنیده می‌شوند و فقط vous habitez فرق دارد.
+note: s آخرِ vous به habitez می‌چسبد و صدای «ز» می‌دهد.
+row: j'{je} | habite | من زندگی می‌کنم
+row: tu | habites | تو زندگی می‌کنی
+row: il | habite | او زندگی می‌کند
+row: vous | habitez | شما زندگی می‌کنید
+
+practice:
+J'habite à Lyon. | من در لیون زندگی می‌کنم.
+Tu habites où ? | تو کجا زندگی می‌کنی؟
+Emma habite dans le centre. | اما در مرکز شهر زندگی می‌کند.
+Vous habitez à Paris, madame ? | شما در پاریس زندگی می‌کنید، خانم؟
+Hugo habite dans une petite rue. | هوگو در یک خیابان کوچک زندگی می‌کند.
+Le quartier est très grand. | محله خیلی بزرگ است.
+J'habite à Lyon, mais je viens de Téhéran. | در لیون زندگی می‌کنم، ولی اهل تهرانم.
+Il habite à Téhéran. | او در تهران زندگی می‌کند.

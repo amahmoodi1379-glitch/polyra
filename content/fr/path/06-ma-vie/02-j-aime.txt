@@ -1,0 +1,50 @@
+code: fr-u06-l02
+title: قهوه دوست دارم
+can_do: بگویی چه چیزی را دوست داری، عاشقش هستی یا از آن بدت می‌آید.
+
+scene: صبح شنبه در آشپزخانهٔ خوابگاه. سارا دارد قهوه درست می‌کند و هوگو با یک لیوان شکلات داغ می‌آید.
+image: Saturday morning in the shared kitchen of the student residence. Sara holds a small coffee pot and a cup, smiling; Hugo, sleepy in his striped T-shirt, holds a big mug of hot chocolate and makes a funny face at the coffee. A small radio on the shelf, sunlight on the table.
+Hugo: Salut, Sara ! Tu aimes le café ? | سلام، سارا! قهوه دوست داری؟
+Sara: Oui, j'adore le café ! Et toi ? | آره، عاشق قهوه‌ام! تو چی؟
+- Oui, j'adore café ! Et toi ? | آره، عاشق قهوه‌ام! تو چی؟
+- Non, merci ! Au revoir ! | نه، ممنون! خداحافظ!
+why: بعد از adorer هم، مثل aimer، le یا la می‌آید: j'adore le café. سارا هم دارد قهوه درست می‌کند، پس معلوم است که قهوه دوست دارد!
+Hugo: Moi, je déteste le café ! J'aime le chocolat. | من از قهوه بدم می‌آید! شکلات دوست دارم.
+Sara: Ah ! Et la musique ? Tu aimes la musique ? | آها! موسیقی چی؟ موسیقی دوست داری؟
+- Ah ! Et la musique ? Il aime la musique ? | آها! موسیقی چی؟ او موسیقی دوست دارد؟
+- Ah ! Et le musique ? Tu aimes le musique ? | آها! موسیقی چی؟ موسیقی دوست داری؟
+why: سارا از خودِ هوگو می‌پرسد، پس tu aimes، نه il aime. و musique با la می‌آید، نه le.
+Hugo: Oui, j'adore la musique ! | آره، عاشق موسیقی‌ام!
+role: Sara
+
+new:
+aimer | J'aime le chocolat. | شکلات دوست دارم. | use: aimer یعنی «دوست داشتن». با آن می‌گویی از چه چیزی خوشت می‌آید: غذا، شهر، موسیقی. j'aime یعنی «دوست دارم». | tip: ai مثل «اِ» باز است. در j'aime، e آخر خوانده نمی‌شود و m آخرین صداست.
+adorer | J'adore la musique ! | عاشق موسیقی‌ام! | use: adorer یعنی «خیلی دوست داشتن» یا «عاشق چیزی بودن». از aimer قوی‌تر است و فرانسوی‌ها خیلی زیاد می‌گویندش. | tip: o اول باز است و r از ته گلو. در j'adore، e آخر خوانده نمی‌شود.
+détester | Je déteste le café. | از قهوه بدم می‌آید. | use: détester یعنی «متنفر بودن» یا «بدِ آدم آمدن». برعکسِ adorer است: وقتی چیزی را اصلاً دوست نداری. | tip: هر دو é روشن‌اند. در déteste، s و t با هم می‌آیند و e آخر خوانده نمی‌شود.
+musique | Tu aimes la musique ? | موسیقی دوست داری؟ | use: musique یعنی «موسیقی»، همان «موزیک» فارسی. مؤنث است: la musique. | tip: u گرد است و s اینجا مثل «ز». que آخر مثل یک «ک» کوتاه است.
+chocolat | Un chocolat, s'il vous plaît. | یک شکلات، لطفاً. | use: chocolat را از درس اول می‌شناسی: «شکلات». در کافه، un chocolat یعنی یک فنجان شکلات داغ. | tip: ch مثل «ش» است و t آخر خوانده نمی‌شود.
+
+pattern: دوست دارم: j'aime، و بعدش le و la
+ask: بشنو. هوگو در فرانسوی چه می‌گوید که در فارسی نمی‌گوییم؟
+see: J'aime le chocolat. | شکلات دوست دارم.
+see: Tu aimes la musique ? | موسیقی دوست داری؟
+see: Je déteste le café. | از قهوه بدم می‌آید.
+note: در فارسی می‌گوییم «شکلات دوست دارم»، بدون هیچ کلمه‌ای پیش از شکلات.
+note: فرانسوی بعد از aimer، adorer و détester همیشه le یا la می‌گذارد: j'aime le chocolat، j'adore la musique.
+note: aime و adore هم با صدادار شروع می‌شوند، پس j'aime و j'adore. ولی déteste با d شروع می‌شود و می‌گوییم je déteste.
+note: این سه هم مثل parler عوض می‌شوند: aime، aimes و aime یک‌جور شنیده می‌شوند.
+row: j'{je} | aime | من دوست دارم
+row: tu | aimes | تو دوست داری
+row: il | aime | او دوست دارد
+row: j'{je} | adore | من عاشقِ ... هستم
+row: je | déteste | من از ... بدم می‌آید
+
+practice:
+J'aime la musique. | موسیقی دوست دارم.
+Tu aimes le chocolat ? | شکلات دوست داری؟
+Je déteste le café ! | از قهوه بدم می‌آید!
+Léo adore la musique. | لئو عاشق موسیقی است.
+Inès aime le chocolat et le café. | اینس شکلات و قهوه دوست دارد.
+Moi, j'adore Lyon ! | من عاشق لیونم!
+Elle aime la ville. | او شهر را دوست دارد.
+Hugo aime la musique, mais il déteste le café. | هوگو موسیقی دوست دارد، ولی از قهوه بدش می‌آید.

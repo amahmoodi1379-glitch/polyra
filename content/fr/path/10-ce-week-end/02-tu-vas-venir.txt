@@ -1,0 +1,47 @@
+code: fr-u10-l02
+title: می‌آیی؟
+can_do: کسی را به دیدن فیلم دعوت کنی، بپرسی می‌خواهد چه کار کند و بگویی نمی‌آیی یا حتماً می‌آیی.
+
+scene: شنبه عصر. سارا در اتاقش درس می‌خواند. لئو سرش را از لای در داخل می‌آورد.
+image: Saturday late afternoon in Sara's small room at the residence. Sara sits at her desk with an open notebook; Léo leans in through the half-open door, holding his phone up to show a film poster on the screen, with a hopeful grin. Soft orange light from the window.
+Léo: Sara ! Ce soir, on va voir un film. Tu vas venir ? | سارا! امشب می‌خواهیم یک فیلم ببینیم. می‌آیی؟
+Sara: Peut-être... Qu'est-ce que vous allez voir ? | شاید... چه می‌خواهید ببینید؟
+- Peut-être... Je vais bien, merci ! | شاید... من خوبم، ممنون!
+- Bonne journée, Léo ! | روز خوبی داشته باشی، لئو!
+why: لئو دعوتش کرده؛ سارا هنوز مطمئن نیست و اول می‌پرسد چه فیلمی است. کسی حالش را نپرسیده، و لئو هم نمی‌رود!
+Léo: Un film français{français}, avec Inès et Hugo. | یک فیلم فرانسوی، با اینس و هوگو.
+Sara: Un film français{français} ? Bien sûr, je vais venir ! | فیلم فرانسوی؟ البته که می‌آیم!
+- Un film français{français} ? Bien sûr, je vais viens ! | فیلم فرانسوی؟ البته که می‌آیم!
+- Un film français{français} ? Bien sûr, je ne vais venir pas ! | فیلم فرانسوی؟ البته که نمی‌آیم!
+why: بعد از vais، فعل همان شکلِ اصلی‌اش می‌ماند: venir، نه viens. و ne و pas دورِ vais می‌آیند، نه دورِ venir؛ تازه سارا که می‌خواهد بیاید!
+Léo: Très bien ! À ce soir ! | خیلی خوب! تا امشب!
+role: Sara
+
+new:
+film | On va voir un film. | می‌خواهیم یک فیلم ببینیم. | use: film همان «فیلم» است. un film français{français} یعنی «یک فیلم فرانسوی»؛ برای یاد گرفتنِ زبان هم خیلی خوب است! | tip: i کوتاه است و l و m هر دو خوانده می‌شوند، پشت سر هم.
+voir | Je vais voir Chloé ce soir. | امشب می‌خواهم کلوئه را ببینم. | use: voir یعنی «دیدن». هم برای فیلم است (voir un film) و هم برای دیدن و سر زدن به یک دوست. | tip: oi صدای «وا» می‌دهد و r آخر از ته گلوست.
+peut-être | Peut-être ! | شاید! | use: peut-être یعنی «شاید». وقتی هنوز مطمئن نیستی و نه «آره» می‌گویی نه «نه». | tip: eu در peut صدایی بین «اِ» و «اُ» است، با لب‌های گرد. t آن به être می‌چسبد و دو کلمه مثل یکی گفته می‌شوند.
+bien sûr | Bien sûr ! | البته! | use: bien sûr یعنی «البته» یا «حتماً». وقتی با خوشحالی «آره» می‌گویی و هیچ شکی نداری. | tip: n آخرِ bien خوانده نمی‌شود. u در sûr با لب‌های گرد و زبانِ «ای» گفته می‌شود و r آخر از ته گلوست.
+
+pattern: آیندهٔ نزدیک: سؤال و «نه»
+ask: لئو سارا را دعوت می‌کند. بشنو: در «نمی‌آیم»، ne و pas کجا آمدند؟
+see: Tu vas venir ? | می‌آیی؟
+see: Je ne vais pas venir. | نمی‌آیم.
+see: Qu'est-ce que tu vas faire ? | قرار است چه کار کنی؟
+note: سؤال مثل فارسی است: همان جمله را بگو و صدایت را آخرش بالا ببر: Tu vas venir ?
+note: برای «نه»، ne و pas دورِ vais می‌آیند، نه دورِ venir: je ne vais pas venir.
+note: فعلِ دوم باز هم همان شکلِ اصلی می‌ماند: venir، voir، faire.
+note: با qu'est-ce que می‌پرسی «چه؟»: Qu'est-ce que tu vas faire ? یعنی «می‌خواهی چه کار کنی؟».
+row: tu | vas | venir | تو می‌آیی؟
+row: je | *ne* | vais | pas | venir | من نمی‌آیم
+row: qu'est-ce | que | tu | vas | faire | می‌خواهی چه کار کنی؟
+
+practice:
+On va voir un film ce soir. | امشب می‌خواهیم یک فیلم ببینیم.
+Tu vas venir ? Bien sûr ! | می‌آیی؟ البته!
+Je ne vais pas venir, je vais travailler. | نمی‌آیم، می‌خواهم کار کنم.
+Qu'est-ce que tu vas faire ce soir ? | امشب می‌خواهی چه کار کنی؟
+Emma va voir un film avec Chloé. | اما می‌خواهد با کلوئه یک فیلم ببیند.
+Vous allez venir avec nous ? Peut-être ! | با ما می‌آیید؟ شاید!
+Il ne va pas voir le film. | او نمی‌خواهد فیلم را ببیند.
+Bien sûr, je vais voir Hugo ! | البته، می‌خواهم هوگو را ببینم!

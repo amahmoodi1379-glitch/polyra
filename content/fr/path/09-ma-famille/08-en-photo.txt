@@ -1,0 +1,52 @@
+code: fr-u09-l08
+title: عکس خانوادگی
+can_do: چند نفر را با هم معرفی کنی («این‌ها ... هستند») و بگویی آدم‌ها چطورند.
+
+scene: آخر تماس. همهٔ خانوادهٔ سارا جلوی دوربین جمع شده‌اند و سارا می‌خواهد از صفحه عکس بگیرد. اینس هم کنار اوست.
+image: Sara holds up her phone to take a picture of her laptop screen, where her whole family in Tehran squeezes into the video call: Maryam, Reza, a smiling father with grey temples, and a tiny grandmother in a flowered scarf waving in front. Inès leans into the frame beside Sara, waving back. Evening lamp light.
+Maryam: Sara, tout le monde est là ! | سارا، همه اینجا هستند!
+Sara: Ah ! Je voudrais prendre une photo ! | آه! می‌خواهم یک عکس بگیرم!
+- Ah ! Au revoir, tout le monde ! | آه! خداحافظ، همه!
+- Ah ! Tout le monde sont là ! | آه! همه اینجا هستند!
+why: همه تازه جمع شده‌اند؛ وقت خداحافظی نیست. tout le monde هم فعل یک نفر را می‌گیرد: est، نه sont.
+Reza: Attends ! Voilà grand-mère ! | صبر کن! این هم مادربزرگ!
+Inès: Ce sont des gens très gentils ! | آدم‌های خیلی مهربانی هستند!
+Sara: Oui ! Ce sont mes parents, mon frère et ma grand-mère. | آره! این‌ها پدر و مادرم، برادرم و مادربزرگم هستند.
+- Oui ! Ce sont tes parents, ton frère et ta grand-mère. | آره! این‌ها پدر و مادرت، برادرت و مادربزرگت هستند.
+- Oui ! Ce sont mes parents, ma frère et ma grand-mère. | آره! این‌ها پدر و مادرم، برادرم و مادربزرگم هستند.
+why: این خانوادهٔ خود ساراست، پس mes، mon و ma. و frère با un می‌آید: mon frère.
+role: Sara
+
+new:
+photo | Voici une photo de ma famille. | این یک عکس از خانواده‌ام است. | use: photo را از درس اول می‌شناسی: یعنی «عکس». با une می‌آید: une photo. | tip: ph مثل f است. هر دو o کوتاه‌اند.
+prendre une photo | Je voudrais prendre une photo. | می‌خواهم یک عکس بگیرم. | use: یعنی «عکس گرفتن». prendre یعنی «گرفتن»، درست مثل فارسی: عکس «می‌گیریم». | tip: en صدای بینی است و re آخرِ prendre خیلی کوتاه، تقریباً فقط یک r.
+personne | C'est une personne très gentille. | آدم خیلی مهربانی است. | use: personne یعنی «آدم» یا «شخص». همیشه با une می‌آید، حتی برای یک مرد، پس صفتش هم e می‌گیرد: une personne gentille. | tip: o باز است و nn یک n. e آخر خوانده نمی‌شود.
+gens | Ce sont des gens très gentils. | آدم‌های خیلی مهربانی هستند. | use: gens یعنی «مردم» یا «آدم‌ها». همیشه جمع است: les gens، des gens. | tip: g مثل «ژ» است و en صدای بینی. s آخر خوانده نمی‌شود.
+tout le monde | Tout le monde est là ! | همه اینجا هستند! | use: یعنی «همه»، همهٔ آدم‌ها. کلمه‌به‌کلمه یعنی «همهٔ دنیا»! فعلش مثل یک نفر است: tout le monde est. | tip: t آخرِ tout خوانده نمی‌شود و e در le خیلی کوتاه است.
+
+teaches:
+ce sont | این‌ها ... هستند | Ce sont mes parents. | این‌ها پدر و مادرم هستند. | note: ce sont همان c'est است برای چند نفر یا چند چیز: c'est ma mère، ولی ce sont mes parents.
+
+pattern: c'est و ce sont
+ask: سارا خانواده‌اش را به اینس معرفی می‌کند. بشنو: برای یک نفر چه می‌گوید و برای چند نفر چه؟
+see: C'est ma grand-mère. | این مادربزرگم است.
+see: Ce sont mes parents. | این‌ها پدر و مادرم هستند.
+see: Ils sont très gentils. | خیلی مهربان‌اند.
+note: یادت هست؟ پیش از اسم یک آدم c'est می‌آید، و پیش از «چطور است»، il est یا elle est.
+note: برای چند نفر هم همین است، فقط جمع: ce sont پیش از اسم، و ils sont پیش از «چطورند».
+note: صفت هم برای چند نفر یک s می‌گیرد: gentil، gentils. این s خوانده نمی‌شود.
+note: tout le monde یعنی «همه»، ولی فعلش مثل یک نفر است: tout le monde est là.
+row: *c'est* | ma | mère | مادرم است
+row: *ce sont* | mes | parents | پدر و مادرم هستند
+row: elle | *est* | gentille | او مهربان است (زن)
+row: ils | *sont* | gentils | آن‌ها مهربان‌اند
+
+practice:
+Ce sont mes parents. | این‌ها پدر و مادرم هستند.
+Tout le monde est là ! | همه اینجا هستند!
+Je voudrais prendre une photo. | می‌خواهم یک عکس بگیرم.
+C'est une personne très gentille. | آدم خیلی مهربانی است.
+Ce sont des gens très gentils. | آدم‌های خیلی مهربانی هستند.
+Voici une photo de ma famille. | این یک عکس از خانواده‌ام است.
+Tout le monde parle français ? | همه فرانسوی حرف می‌زنند؟
+Léo et Hugo ? Ils sont très gentils. | لئو و هوگو؟ خیلی مهربان‌اند.

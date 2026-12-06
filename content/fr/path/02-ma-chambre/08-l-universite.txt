@@ -1,0 +1,50 @@
+code: fr-u02-l08
+title: دانشگاه کجاست؟
+can_do: جاهای مهم شهر را نام ببری و بپرسی کجا هستند.
+
+scene: شب است. سارا و لئو از پنجرهٔ بزرگ آشپزخانهٔ خوابگاه به چراغ‌های لیون نگاه می‌کنند. فردا اولین روز دانشگاه است.
+image: Evening in the residence kitchen. Sara and Léo stand side by side at a big window looking out over Lyon at dusk; Léo points to a large old university building in the distance, while closer below there is a small school building and the lit sign-less front of a hotel. City lights, the river.
+Sara: Léo, l'université, c'est où ? | لئو، دانشگاه کجاست؟
+- Léo, la université, c'est où ? | لئو، دانشگاه کجاست؟
+- Bonne nuit ! Bienvenue ! | شب بخیر! خوش آمدی!
+why: پیش از université نمی‌گوییم la؛ a می‌افتد و می‌شود l'université. سارا هم چیزی می‌پرسد، خداحافظی نمی‌کند.
+Léo: L'université ? C'est là ! | دانشگاه؟ آنجاست!
+Léo: Ici, c'est une école. Et là, c'est l'hôtel. | اینجا یک مدرسه است. و آنجا هتل است.
+Sara: La ville est très grande ! | شهر خیلی بزرگ است!
+- La ville est très grand ! | شهر خیلی بزرگ است!
+- La ville est sous la table ! | شهر زیر میز است!
+why: ville با la می‌آید، پس grande با d که شنیده می‌شود.
+Léo: Oui ! Bienvenue, Sara ! | آره! خوش آمدی، سارا!
+role: Sara
+
+new:
+université | L'université est là. | دانشگاه آنجاست. | use: université یعنی «دانشگاه». سارا در دانشگاه لیون درس می‌خواند. | tip: u همان u گرد است. é آخر روشن و کمی کشیده است.
+école | C'est une école. | این یک مدرسه است. | use: école یعنی «مدرسه». به آموزشگاه زبان هم école می‌گویند. | tip: é اول روشن است، o باز، و e آخر خوانده نمی‌شود.
+hôtel | L'hôtel est ici. | هتل اینجاست. | use: hôtel را از درس اول می‌شناسی: «هتل». حالا کارت خودش را دارد. | tip: h در فرانسوی خوانده نمی‌شود: hôtel با «اُ» شروع می‌شود.
+ville | La ville est grande. | شهر بزرگ است. | use: ville یعنی «شهر». لیون یک ville بزرگ است. | tip: ll اینجا مثل یک «ل» ساده است و e آخر خوانده نمی‌شود.
+
+teaches:
+l'{le} | همان le یا la، پیش از a، e، i، o، u و h | L'école est petite. | مدرسه کوچک است. | note: l' همان le یا la است، وقتی اسم با a، e، i، o، u یا h شروع می‌شود: l'hôtel، l'école. به اسم می‌چسبد و با آن یک کلمه گفته می‌شود.
+
+pattern: le و la پیش از a، e، i، o، u: l'
+ask: بشنو: le livre ولی l'hôtel. چرا le کامل نیامد؟
+see: Le livre est ici. | کتاب اینجاست.
+see: L'hôtel est là. | هتل آنجاست.
+see: L'université, c'est où ? | دانشگاه کجاست؟
+note: فرانسوی‌ها دوست ندارند دو صدای «آ، اِ، ای، اُ، او» پشت هم بیایند: le hôtel و la université سخت گفته می‌شوند.
+note: پس وقتی اسم با a، e، i، o، u یا h شروع می‌شود، e در le و a در la می‌افتد و جایش ' می‌آید: l'.
+note: l' هم جای le است و هم جای la؛ پس گروهِ اسم را از un hôtel و une école یاد بگیر.
+row: c'est | le livre | این کتاب است.
+row: c'est | l'hôtel | این هتل است.
+row: c'est | la chambre | این اتاق است.
+row: c'est | l'université | این دانشگاه است.
+row: c'est | l'école | این مدرسه است.
+
+practice:
+L'université est ici. | دانشگاه اینجاست.
+L'hôtel ? Il est là. | هتل؟ آنجاست.
+C'est une école ? Oui ! | این مدرسه است؟ آره!
+Où est l'école ? | مدرسه کجاست؟
+L'école est petite. | مدرسه کوچک است.
+Pardon, l'hôtel, c'est où ? | ببخشید، هتل کجاست؟
+La ville est grande et l'université est très grande. | شهر بزرگ است و دانشگاه خیلی بزرگ.

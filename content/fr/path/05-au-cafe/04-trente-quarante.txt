@@ -1,0 +1,53 @@
+code: fr-u05-l04
+title: سی، چهل، پنجاه
+can_do: تا شصت بشمری، قیمت‌های دورقمی را بگویی و بفهمی و حساب کنی.
+
+scene: آخر هفته است. سارا به کافهٔ کنار رودخانه رفته تا حساب قهوه‌های این هفته را بپردازد.
+image: The small café by the river in the late afternoon. Sara stands at the counter with her wallet open and a puzzled face, holding out a banknote; the Serveur leans forward with a friendly grin and shows a small handwritten bill. Through the window, the river and old stone buildings in golden light.
+Sara: Bonjour, monsieur ! Je voudrais payer, s'il vous plaît. | سلام آقا! می‌خواستم پرداخت کنم، لطفاً.
+- Bonjour, monsieur ! Je voudrais un chien. | سلام آقا! یک سگ می‌خواستم.
+- Au revoir, monsieur ! Un café ! | خداحافظ، آقا! یک قهوه!
+why: سارا آمده حساب قهوه‌ها را بپردازد.
+Serveur: Oui ! Quarante-deux euros, s'il vous plaît. | بله! چهل و دو یورو، لطفاً.
+Sara: Trente-deux euros ? | سی و دو یورو؟
+- Quarante-deux ans ? | چهل و دو سال؟
+- Merci beaucoup ! Bonne nuit ! | خیلی ممنون! شب بخیر!
+why: سارا عدد را خوب نشنیده و دوباره می‌پرسد. حرف از پول است، نه سن.
+Serveur: Non, non : quarante-deux ! | نه، نه: چهل و دو!
+Sara: Ah ! Voilà cinquante euros. | آها! این هم پنجاه یورو.
+- Ah ! Voilà vingt euros. | آها! این هم بیست یورو.
+- Ah ! Je voudrais un croissant. | آها! یک کروسان می‌خواستم.
+why: حساب چهل و دو یوروست؛ بیست یورو کم است. سارا پنجاه یورو می‌دهد.
+Serveur: Merci ! Et voilà huit euros. | ممنون! این هم هشت یورو.
+role: Sara
+
+new:
+trente | Trente-deux euros ? | سی و دو یورو؟ | use: trente یعنی «سی». | tip: en صدای بینی است. t آخر شنیده می‌شود، ولی e بعدش نه.
+quarante | Non, quarante-deux ! | نه، چهل و دو! | use: quarante یعنی «چهل». quatre را در آن می‌شنوی، همان‌طور که «چهار» را در «چهل». | tip: qu مثل «ک» است و an صدای بینی. t آخر شنیده می‌شود.
+cinquante | Voilà cinquante euros. | این هم پنجاه یورو. | use: cinquante یعنی «پنجاه». cinq را در آن می‌شنوی. | tip: cin صدای بینی است و qu مثل «ک». آخرش مثل quarante است: t شنیده می‌شود.
+soixante | Soixante euros ? C'est cher ! | شصت یورو؟ گران است! | use: soixante یعنی «شصت». | tip: oi مثل «وا» است و x اینجا صدای «س» می‌دهد، نه «کس». آخرش مثل quarante است.
+payer | Je voudrais payer, s'il vous plaît. | می‌خواستم پرداخت کنم، لطفاً. | use: payer یعنی «پرداختن» یا «حساب کردن». در کافه یا مغازه، وقت پول دادن می‌گویی Je voudrais payer. بعد از je voudrais همین شکل اصلی فعل می‌آید. | tip: ay صدایی مثل «اِی» دارد و er آخر مثل é است؛ r خوانده نمی‌شود.
+
+pattern: عددهای دورقمی
+ask: بشنو: «بیست و یک» و «بیست و دو» را چطور می‌گویند؟ کجا et می‌آید؟
+see: Vingt et un{un-num} euros. | بیست و یک یورو.
+see: Vingt-deux euros. | بیست و دو یورو.
+see: Quarante-deux euros. | چهل و دو یورو.
+note: درست مثل فارسی است: اول ده‌تایی‌ها، بعد یکی‌ها. quarante-deux یعنی «چهل و دو».
+note: فقط «و» را نمی‌گویند؛ در نوشتن، بین دو عدد یک خط کوچک (-) می‌آید: vingt-deux، trente-cinq.
+note: با «یک» فرق دارد: et می‌آید، یعنی همان «و»: vingt et un، trente et un.
+note: در vingt-deux تا vingt-neuf، t آخر vingt شنیده می‌شود.
+row: vingt | *et* | un{un-num} | بیست و یک (۲۱)
+row: vingt | deux | بیست و دو (۲۲)
+row: trente | *et* | un{un-num} | سی و یک (۳۱)
+row: quarante | cinq | چهل و پنج (۴۵)
+
+practice:
+Je voudrais payer, s'il vous plaît. | می‌خواستم پرداخت کنم، لطفاً.
+Trente-deux euros ? | سی و دو یورو؟
+Non, quarante-deux euros. | نه، چهل و دو یورو.
+Ça coûte vingt et un{un-num} euros. | بیست و یک یورو می‌شود.
+Voilà cinquante euros. | این هم پنجاه یورو.
+Soixante euros ? C'est très cher ! | شصت یورو؟ خیلی گران است!
+Il a trente et un{un-num} ans. | او سی و یک سال دارد.
+Quarante-cinq ? Non, cinquante-cinq ! | چهل و پنج؟ نه، پنجاه و پنج!

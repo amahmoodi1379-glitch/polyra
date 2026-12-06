@@ -1,0 +1,48 @@
+code: fr-u07-l05
+title: روبه‌روی پست
+can_do: بگویی چیزی کنارِ، روبه‌رویِ، جلویِ، پشتِ یا بینِ کجاست.
+
+scene: عصر، سارا پشت پنجرهٔ اتاقش با اما تلفنی حرف می‌زند. اما فردا برای اولین بار به محلهٔ سارا می‌آید.
+image: Sara stands at the open window of her small room in the residence, phone at her ear, smiling and pointing at the street below. Through the window: a little post office with a yellow sign shape but no letters, a small cinema next to it, and trees of a park behind. Late afternoon golden light.
+Emma: Sara, la pharmacie, c'est où ? | سارا، داروخانه کجاست؟
+Sara: Elle est en face de la poste. | روبه‌روی پست است.
+- Je suis en face de la poste. | من روبه‌روی پست هستم.
+- Oui, c'est ça ! Merci ! | آره، درسته! ممنون!
+why: اما پرسید داروخانه کجاست، نه خودِ سارا. سارا جای داروخانه را می‌گوید.
+Emma: Et la banque ? | بانک چی؟
+Sara: Elle est à côté du cinéma ! Et derrière, il y a un parc. | کنارِ سینماست! پشتش هم یک پارک هست.
+- Elle est à côté de la cinéma ! Et derrière, il y a un parc. | کنارِ سینماست! پشتش هم یک پارک هست.
+- Elle va au cinéma ! Et derrière, il y a un parc. | او به سینما می‌رود! پشتش هم یک پارک هست.
+why: cinéma با le می‌آید، پس «کنارِ سینما» می‌شود à côté du cinéma. au cinéma یعنی «به سینما»؛ بانک که جایی نمی‌رود!
+Emma: Ah, c'est très bien ! À demain ! | آه، چه خوب! تا فردا!
+role: Sara
+
+new:
+devant | Léo est devant la porte. | لئو جلوی در است. | use: devant یعنی «جلویِ». بعدش مستقیم اسم می‌آید و de نمی‌خواهد: devant la porte. | tip: e اول خیلی کوتاه است. an آخر صدای بینی است و n و t خوانده نمی‌شوند.
+derrière | Le chat est derrière la chaise. | گربه پشتِ صندلی است. | use: derrière یعنی «پشتِ». این هم de نمی‌خواهد: derrière la chaise. | tip: rr و r آخر هر دو از ته گلوست. è یک «اِ» باز است و e آخر خوانده نمی‌شود.
+entre | La banque est entre la poste et le cinéma. | بانک بینِ پست و سینماست. | use: entre یعنی «بینِ». مثل فارسی دو چیز را با et به هم وصل می‌کنی: entre la poste et le cinéma. | tip: en اول صدای بینی است. tre آخر کوتاه است و e خوانده نمی‌شود.
+à côté de | La pharmacie est à côté de la banque. | داروخانه کنارِ بانک است. | use: à côté de یعنی «کنارِ» یا «بغلِ». سه کلمه است ولی یک معنی دارد. | tip: ô یک «اُ» بسته است. سه کلمه را پشت هم و نرم بگو.
+en face de | La pharmacie est en face de la poste. | داروخانه روبه‌روی پست است. | use: en face de یعنی «روبه‌رویِ». face یعنی «رو»، مثل «روبه‌رو» در فارسی. | tip: en صدای بینی است. c پیش از e صدای «س» می‌دهد و e آخرِ face خوانده نمی‌شود.
+
+pattern: کنارِ و روبه‌رویِ: à côté de و en face de
+ask: سارا گفت en face de la poste و à côté du cinéma. بشنو: آخرِ این دو، de چه شد؟
+see: La pharmacie est en face de la poste. | داروخانه روبه‌روی پست است.
+see: Elle est à côté du cinéma. | کنارِ سینماست.
+see: Léo est devant la porte. | لئو جلوی در است.
+note: در فارسی می‌گوییم «کنارِ سینما» و «روبه‌رویِ پست».
+note: در فرانسوی à côté de و en face de با de تمام می‌شوند، مثل près de در درس «دور است؟».
+note: پس اینجا هم de و le یکی می‌شوند: à côté du cinéma، en face du musée.
+note: devant، derrière و entre de ندارند: devant la porte، derrière le parc.
+row: à côté de | *la* | poste | کنارِ پست
+row: à côté | *du* | cinéma | کنارِ سینما
+row: en face de | *la* | banque | روبه‌روی بانک
+row: en face | *du* | musée | روبه‌روی موزه
+
+practice:
+La pharmacie est à côté de la banque. | داروخانه کنارِ بانک است.
+Le café{café-2} est en face du musée. | کافه روبه‌روی موزه است.
+Léo est devant la porte. | لئو جلوی در است.
+Le chat est derrière le lit. | گربه پشتِ تخت است.
+La poste est entre la banque et le cinéma. | پست بینِ بانک و سینماست.
+Il y a un parc derrière l'université. | پشتِ دانشگاه یک پارک هست.
+Emma est à côté de Sara. | اما کنارِ ساراست.

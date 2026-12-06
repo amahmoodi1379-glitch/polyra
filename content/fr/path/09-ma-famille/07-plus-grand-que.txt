@@ -1,0 +1,51 @@
+code: fr-u09-l07
+title: از من قدبلندتر!
+can_do: دو نفر یا دو چیز را مقایسه کنی: بلندتر، کمتر، به اندازهٔ، و بگویی کسی مثل کیست.
+
+scene: تماس تصویری دوباره. اینس کنار سارا عکسی از سارا و رضا را روی دیوار دیده. رضا و مریم هم پشت خط‌اند و چون اینس آنجاست، کمی فرانسوی حرف می‌زنند.
+image: Sara's residence room in the evening. On the wall, a framed photo of Sara standing next to her brother Reza, who is clearly a head taller. Inès points at the photo, laughing; Sara crosses her arms and pretends to be offended; on the laptop screen Reza grins proudly and Maryam laughs behind him.
+Inès: Sur la photo, ton frère est plus grand que toi ! | توی عکس، برادرت از تو قدبلندتر است!
+Sara: Oui, mais je suis plus intelligente ! | آره، ولی من باهوش‌ترم!
+- Oui, mais je suis plus grande que lui ! | آره، ولی من از او قدبلندترم!
+- Oui, mais je suis plus intelligent ! | آره، ولی من باهوش‌ترم!
+why: اینس دید که رضا بلندتر است؛ پس سارا از چیز دیگری می‌گوید: باهوش‌تر! سارا زن است، پس intelligente با e.
+Reza: Non, non ! Je suis plus intelligent que toi ! | نه، نه! من از تو باهوش‌ترم!
+Maryam: Vous êtes comme votre père ! | شما دو تا مثل پدرتان هستید!
+Sara: Mon père ? Il est plus intelligent que nous ! | پدرم؟ او از ما باهوش‌تر است!
+- Mon père ? Il est plus intelligente que nous ! | پدرم؟ او از ما باهوش‌تر است!
+- Mon père ? Il est plus intelligent que je ! | پدرم؟ او از من باهوش‌تر است!
+why: پدر مرد است، پس intelligent بی e. و بعد از que، je نمی‌آید؛ moi یا nous می‌آید.
+role: Sara
+
+new:
+plus | Reza est plus grand que Sara. | رضا از سارا قدبلندتر است. | use: plus یعنی «بیشتر». پیش از یک صفت، کار «ـتر» فارسی را می‌کند: plus grand یعنی «بزرگ‌تر» یا «قدبلندتر». | tip: s آخر اینجا خوانده نمی‌شود. u صدای «او»ی گرد است.
+moins | Le thé est moins cher. | چای ارزان‌تر است. | use: moins یعنی «کمتر». moins cher کلمه‌به‌کلمه «کمتر گران» است، یعنی «ارزان‌تر». | tip: oin صدای بینی است و s آخر خوانده نمی‌شود.
+intelligent | Tu es très intelligent ! | خیلی باهوشی! | use: intelligent یعنی «باهوش». | tip: in اول صدای بینی است. g مثل «ژ» است. ent آخر هم بینی است و t خوانده نمی‌شود.
+content | Léo est très content. | لئو خیلی خوشحال است. | use: content یعنی «خوشحال» یا «راضی». | tip: on و en هر دو صدای بینی‌اند و t آخر خوانده نمی‌شود.
+comme | Tu es comme ton père ! | تو مثل پدرت هستی! | use: comme یعنی «مثلِ». وقتی کسی شبیه کس دیگری است، می‌گویی comme. | tip: o کوتاه و باز است. e آخر خوانده نمی‌شود.
+
+teaches:
+intelligente | باهوش (برای زن) | Je suis plus intelligente ! | من باهوش‌ترم! | note: intelligente همان intelligent است وقتی دربارهٔ یک زن است. مثل blonde، یک e اضافه می‌شود و t آخر شنیده می‌شود.
+
+pattern: مقایسه: plus ... que
+ask: اینس سارا و رضا را مقایسه می‌کند. بشنو: «از تو قدبلندتر» را چطور می‌گوید؟
+see: Ton frère est plus grand que toi ! | برادرت از تو قدبلندتر است!
+see: Le thé est moins cher que le café. | چای از قهوه ارزان‌تر است.
+see: Je suis aussi grande que ma mère. | من هم‌قد مادرم هستم.
+note: در فارسی «ـتر» را به آخر صفت می‌چسبانیم: بلندتر. در فرانسوی plus پیش از صفت می‌آید: plus grand.
+note: «از» در مقایسه، que است: plus grand que toi یعنی «از تو بلندتر».
+note: برای «کمتر»، moins می‌گوییم، و برای «به اندازهٔ»، aussi: aussi grand que یعنی «هم‌قدِ».
+note: بعد از que، مثل بعد از et، می‌گوییم moi و toi، نه je و tu: plus grand que moi.
+row: *plus* | grand | que | بزرگ‌تر از
+row: *moins* | grand | que | کمتر بزرگ از، کوچک‌تر از
+row: *aussi* | grand | que | به بزرگیِ، هم‌اندازهٔ
+
+practice:
+Reza est plus grand que Sara. | رضا از سارا قدبلندتر است.
+Le thé est moins cher que le café. | چای از قهوه ارزان‌تر است.
+Tu es comme ton père ! | تو مثل پدرت هستی!
+Léo est très content. | لئو خیلی خوشحال است.
+Hugo est aussi grand que Léo. | هوگو هم‌قد لئو است.
+Mon frère est plus jeune que moi. | برادرم از من جوان‌تر است.
+Ma sœur est moins grande que moi. | خواهرم از من قدکوتاه‌تر است.
+Je suis plus intelligente que toi ! | من از تو باهوش‌ترم!

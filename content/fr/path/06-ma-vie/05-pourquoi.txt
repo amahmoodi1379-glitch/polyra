@@ -1,0 +1,38 @@
+code: fr-u06-l05
+title: چرا؟ چون...
+can_do: بپرسی «چرا؟» و با «چون...» دلیلت را بگویی.
+
+scene: سارا و کلوئه در کافهٔ کنار رودخانه نشسته‌اند. کلوئه کنجکاو است بداند سارا چرا به فرانسه آمده.
+image: A small café terrace by the river Saône in Lyon on a sunny autumn afternoon. Chloé leans forward over the round table with a curious, teasing smile; Sara answers with her hands open, laughing. Two cups on the table, old colourful houses on the other bank.
+Chloé: Sara, pourquoi tu étudies le français{français-noun} ? | سارا، چرا فرانسه می‌خوانی؟
+Sara: Parce que j'aime la France ! | چون فرانسه را دوست دارم!
+- Parce que j'aime le France ! | چون فرانسه را دوست دارم!
+- Oui, merci ! Bonne nuit ! | آره، ممنون! شب بخیر!
+why: کلوئه «چرا» پرسید، پس سارا با parce que دلیلش را می‌گوید. France با la می‌آید، نه le.
+Chloé: Vraiment ? | واقعاً؟
+Sara: Vraiment ! Et j'adore le chocolat ! | واقعاً! تازه، عاشق شکلاتم!
+- Vraiment ! Et j'adore la chocolat ! | واقعاً! تازه، عاشق شکلاتم!
+- Pardon, madame ! Tu t'appelles comment ? | ببخشید خانم! اسمت چیه؟
+why: chocolat با le می‌آید. سارا کلوئه را خوب می‌شناسد؛ اسمش را نمی‌پرسد!
+Chloé: Alors, un chocolat ensemble ? | پس با هم یک شکلات داغ بخوریم؟
+Sara: Oui, merci ! | آره، ممنون!
+- Non, je déteste le chocolat ! | نه، از شکلات بدم می‌آید!
+- Au revoir, Chloé ! À demain ! | خداحافظ، کلوئه! تا فردا!
+why: سارا همین الان گفت عاشق شکلات است؛ پس با خوشحالی قبول می‌کند.
+role: Sara
+
+new:
+pourquoi | Pourquoi tu habites à Lyon ? | چرا در لیون زندگی می‌کنی؟ | use: pourquoi یعنی «چرا». در حرف زدنِ روزمره اول جمله می‌آید و بقیهٔ جمله مثل یک جملهٔ معمولی است. | tip: اولش همان pour به معنی «برای» است. oi صدای «وا» می‌دهد و qu مثل «ک» است.
+parce que | Parce que j'étudie à l'université. | چون در دانشگاه درس می‌خوانم. | use: parce que یعنی «چون» یا «برای اینکه». جواب pourquoi با آن شروع می‌شود و دلیل را بعدش می‌گویی. | tip: دو کلمه است، ولی تند و با هم گفته می‌شود. e آخرِ parce و que خیلی کوتاه است یا اصلاً شنیده نمی‌شود.
+alors | Alors, un café ? | خب، یک قهوه؟ | use: alors یعنی «پس» یا «خب». وقتی از حرفِ قبل نتیجه می‌گیری یا حرف تازه‌ای را شروع می‌کنی، می‌گویی alors. | tip: a اول کوتاه است، o باز است و r آخر نرم و از ته گلو.
+vraiment | Vraiment ? | واقعاً؟ | use: vraiment یعنی «واقعاً». با صدای بالا سؤال است و تعجبت را نشان می‌دهد؛ پیش از یک کلمه هم آن را قوی‌تر می‌کند: vraiment gentil. | tip: vr با هم و تند گفته می‌شود. ai مثل «اِ» است، en آخر صدای بینی است و t آخر خوانده نمی‌شود.
+
+practice:
+Pourquoi tu habites à Lyon ? | چرا در لیون زندگی می‌کنی؟
+Parce que j'étudie à l'université. | چون در دانشگاه درس می‌خوانم.
+Vraiment ? Tu aimes le café ? | واقعاً؟ قهوه دوست داری؟
+Alors, tu parles persan ? | خب، فارسی حرف می‌زنی؟
+Pourquoi ? Parce que j'aime la musique ! | چرا؟ چون موسیقی دوست دارم!
+Léo est vraiment gentil. | لئو واقعاً مهربان است.
+Alors, à demain ! | پس، تا فردا!
+Pourquoi tu travailles ? Parce que j'aime le travail ! | چرا کار می‌کنی؟ چون کار را دوست دارم!

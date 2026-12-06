@@ -1,0 +1,51 @@
+code: fr-u08-l08
+title: همیشه، گاهی، هیچ‌وقت
+can_do: بگویی چقدر وقت‌ها کاری را می‌کنی: همیشه، اغلب، گاهی یا هیچ‌وقت.
+
+scene: جمعه عصر در آشپزخانهٔ خوابگاه. هوگو شنیده که سارا این هفته دیر به کلاس رسیده و سربه‌سرش می‌گذارد.
+image: The shared kitchen of the student residence on a Friday evening. Hugo, grinning, counts on his fingers as he teases Sara; Sara, with a cup of tea, crosses her arms and pretends to be offended but is close to laughing. A bus timetable shape without words pinned on the fridge.
+Hugo: Sara ! Tu es toujours en retard ! | سارا! تو همیشه دیر می‌کنی!
+Sara: Non ! Je ne suis jamais en retard ! | نه! من هیچ‌وقت دیر نمی‌کنم!
+- Oui ! Je ne suis jamais en retard ! | آره! من هیچ‌وقت دیر نمی‌کنم!
+- Non ! Je ne suis jamais à l'heure ! | نه! من هیچ‌وقت سر وقت نیستم!
+why: سارا حرف هوگو را قبول ندارد، پس می‌گوید «نه، هیچ‌وقت دیر نمی‌کنم». «آره» با این جمله جور درنمی‌آید، و «هیچ‌وقت سر وقت نیستم» یعنی همان «همیشه دیر می‌کنم»!
+Hugo: Jamais ? Lundi, mardi, jeudi... | هیچ‌وقت؟ دوشنبه، سه‌شنبه، پنجشنبه...
+Sara: Bon... parfois. | خب... گاهی.
+- Bon... bonne nuit, madame. | خب... شب بخیر، خانم.
+- Bon... il est midi. | خب... ساعت دوازده است.
+why: هوگو روزها را شمرد و سارا کمی کوتاه می‌آید: گاهی! هوگو که «خانم» نیست، و ساعت هم ربطی به سؤال ندارد.
+Hugo: Parfois ? Souvent ! | گاهی؟ اغلب!
+Sara: D'accord, souvent ! Mais le bus est toujours en retard ! | باشه، اغلب! ولی اتوبوس همیشه دیر می‌کند!
+- D'accord, jamais ! | باشه، هیچ‌وقت!
+- D'accord, souvent ! Mais je suis toujours en retard ! | باشه، اغلب! ولی من همیشه دیر می‌کنم!
+why: سارا قبول می‌کند «اغلب» و تقصیر را گردن اتوبوس می‌اندازد! «باشه، هیچ‌وقت» حرف هوگو نبود، و «ولی من همیشه دیر می‌کنم» بهانه نیست؛ اعتراف است!
+role: Sara
+
+new:
+toujours | Léo est toujours à l'heure. | لئو همیشه سر وقت است. | use: toujours یعنی «همیشه». معمولاً درست بعد از فعل می‌آید: Léo est toujours à l'heure. | tip: ou مثل «او» است، دو بار. j مثل «ژ» است. r از ته گلوست و s آخر خوانده نمی‌شود.
+souvent | Je vais souvent au parc. | اغلب به پارک می‌روم. | use: souvent یعنی «اغلب» یا «بیشتر وقت‌ها»: کمتر از همیشه، بیشتر از گاهی. | tip: ou مثل «او» است. en آخر صدای بینی است و t خوانده نمی‌شود.
+parfois | Parfois, je mange au café. | گاهی در کافه غذا می‌خورم. | use: parfois یعنی «گاهی» یا «بعضی وقت‌ها». | tip: oi صدای «وا» می‌دهد و s آخر خوانده نمی‌شود.
+jamais | Je ne suis jamais en retard ! | من هیچ‌وقت دیر نمی‌کنم! | use: jamais یعنی «هیچ‌وقت». مثل pas، با ne می‌آید: je ne suis jamais en retard. | tip: j مثل «ژ» است. ai آخر مثل «اِ» باز است و s خوانده نمی‌شود.
+
+pattern: هیچ‌وقت: ne ... jamais
+ask: سارا اول گفت Je ne suis pas ... و حالا می‌گوید Je ne suis jamais en retard. بشنو: به‌جای pas چه آمد؟
+see: Je ne suis pas en retard. | دیر نکرده‌ام.
+see: Je ne suis jamais en retard ! | من هیچ‌وقت دیر نمی‌کنم!
+see: Léo ne mange jamais de viande. | لئو هیچ‌وقت گوشت نمی‌خورد.
+note: در فارسی می‌گوییم «هیچ‌وقت دیر نمی‌کنم»: هم «هیچ‌وقت» داریم و هم «نـ» روی فعل.
+note: فرانسوی هم دو تکه دارد: ne پیش از فعل، و jamais به‌جای pas بعد از فعل.
+note: پیش از صدادار، ne می‌شود n': il n'est jamais là.
+note: درست مثل pas، بعد از jamais هم de می‌آید، نه du یا un: je ne mange jamais de viande.
+row: je | ne | suis | *jamais* | en | retard | من هیچ‌وقت دیر نمی‌کنم
+row: je | ne | mange | *jamais* | de | viande | من هیچ‌وقت گوشت نمی‌خورم
+row: il | n' | est | *jamais* | là | او هیچ‌وقت اینجا نیست
+
+practice:
+Je ne suis jamais en retard ! | من هیچ‌وقت دیر نمی‌کنم!
+Hugo est toujours en retard. | هوگو همیشه دیر می‌کند.
+Je vais souvent à la bibliothèque. | اغلب به کتابخانه می‌روم.
+Parfois, je mange au café. | گاهی در کافه غذا می‌خورم.
+Léo ne mange jamais de viande. | لئو هیچ‌وقت گوشت نمی‌خورد.
+Le samedi, Emma n'est jamais là. | اما شنبه‌ها هیچ‌وقت نیست.
+Tu vas souvent au cinéma ? | اغلب سینما می‌روی؟
+Le matin, je bois toujours un café. | صبح‌ها همیشه یک قهوه می‌خورم.

@@ -1,0 +1,48 @@
+code: fr-u05-l08
+title: بدون شکر، لطفاً
+can_do: بگویی چیزی را بدون شکر یا نمک می‌خواهی، بگویی چه نمی‌خوری و نمی‌نوشی، و بگویی غذا خوشمزه است.
+
+scene: باز هم کافهٔ کنار رودخانه، این بار با کلوئه. گارسون چای سارا را آورده و می‌پرسد چیز دیگری هم می‌خواهند یا نه.
+image: A small terrace table of the café by the river on a sunny afternoon. The Serveur, notebook in hand, offers a little sugar bowl; Sara, holding a cup of tea, shakes her head with a smile; Chloé, in her yellow raincoat, excitedly points at a tall ice cream on the next table. The river and old buildings behind.
+Serveur: Voilà un thé ! Du sucre ? | این هم چای! شکر؟
+Sara: Non, merci, sans sucre. | نه، ممنون، بدون شکر.
+- Oui, du sel, s'il vous plaît. | آره، نمک، لطفاً.
+- Bonne nuit, monsieur ! | شب بخیر، آقا!
+why: سارا چایش را بدون شکر می‌نوشد. نمک در چای؟ نه!
+Serveur: Et un dessert ? | دسر هم می‌خواهید؟
+Sara: Non, merci, pas de dessert. | نه، ممنون، دسر نمی‌خواهم.
+- Oui, je ne mange pas de dessert. | آره، دسر نمی‌خورم.
+- Un dessert ? C'est qui ? | دسر؟ کیست؟
+why: سارا دسر نمی‌خواهد؛ پس جوابش «نه» است، نه «آره».
+Chloé: Moi, oui ! Une glace, s'il vous plaît ! | من آره! یک بستنی، لطفاً!
+role: Sara
+
+new:
+sans | Un thé sans sucre. | یک چای بدون شکر. | use: sans یعنی «بدون» یا «بی». در کافه زیاد به کارش می‌بری: sans sucre یعنی «بدون شکر». | tip: an صدای بینی است و s آخر خوانده نمی‌شود.
+sel | Le sel, s'il te plaît ! | نمک را بده، لطفاً! | use: sel یعنی «نمک». با le می‌آید: le sel. | tip: e مثل «اِ» باز است و l آخر شنیده می‌شود.
+glace | Une glace, s'il vous plaît ! | یک بستنی، لطفاً! | use: glace یعنی «بستنی». معنی دیگرش «یخ» است. | tip: gl با هم گفته می‌شود و a مثل «آ». ce آخر مثل «س» است.
+dessert | Un dessert ? | دسر می‌خواهید؟ | use: dessert یعنی «دسر»: چیز شیرینی که آخر غذا می‌خوری، مثل یک glace یا یک gâteau. | tip: e اول مثل é است و ss مثل «س». e دوم مثل «اِ» باز است و r نرم؛ t آخر خوانده نمی‌شود.
+bon | C'est très bon ! | خیلی خوشمزه است! | use: bon یعنی «خوب». دربارهٔ غذا و نوشیدنی یعنی «خوشمزه»: C'est bon ! یعنی «خوشمزه است!». با bien قاطی‌اش نکن: «خوبم» می‌شود Ça va bien. | tip: on صدای بینی است و n خوانده نمی‌شود.
+
+pattern: بعد از «نه»: du و de la می‌شوند de
+ask: در درس «سگ ندارم» دیدی که un بعد از ne ... pas عوض می‌شود. حالا بشنو: du چه می‌شود؟
+see: Tu bois du lait ? | شیر می‌نوشی؟
+see: Non, je ne bois pas de lait. | نه، شیر نمی‌نوشم.
+note: یادت هست؟ j'ai un chien، ولی je n'ai pas de chien.
+note: du، de la و de l' هم همین‌طورند: بعد از ne ... pas همه‌شان فقط de می‌شوند.
+note: je mange de la viande، ولی je ne mange pas de viande.
+note: پیش از صدادار، de می‌شود d': je ne bois pas d'eau.
+row: je | bois | *du* | lait | من شیر می‌نوشم
+row: je | ne | bois | pas | *de* | lait | من شیر نمی‌نوشم
+row: je | mange | de | *la* | viande | من گوشت می‌خورم
+row: je | ne | mange | pas | *de* | viande | من گوشت نمی‌خورم
+
+practice:
+Un thé sans sucre, s'il vous plaît. | یک چای بدون شکر، لطفاً.
+Je ne bois pas de lait. | من شیر نمی‌نوشم.
+Hugo ne mange pas de viande. | هوگو گوشت نمی‌خورد.
+Pas de dessert, merci. | دسر نه، ممنون.
+Une glace ? C'est très bon ! | بستنی؟ خیلی خوشمزه است!
+Le sel, s'il te plaît ! | نمک را بده، لطفاً!
+Le gâteau est très bon ! | کیک خیلی خوشمزه است!
+Tu ne manges pas de fromage ? | تو پنیر نمی‌خوری؟

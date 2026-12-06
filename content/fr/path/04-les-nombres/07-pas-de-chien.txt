@@ -1,0 +1,47 @@
+code: fr-u04-l07
+title: سگ ندارم
+can_do: بگویی چه چیزی نداری یا جایی نیست، و بگویی «مشکلی نیست».
+
+scene: سارا در راه‌پله به خانم رو برمی‌خورد. سگ کوچک خانم رو کیف سارا را بو می‌کند.
+image: The spiral stone staircase of the old Lyon building. Madame Roux's small dog sniffs Sara's backpack curiously, wagging its tail; Madame Roux holds the leash and looks apologetic; Sara crouches down and smiles at the dog.
+Madame Roux: Pardon, Sara ! Il est gentil. | ببخشید، سارا! مهربان است.
+Sara: Pas de problème, madame ! | مشکلی نیست، خانم!
+- Bonne nuit, madame ! | شب بخیر، خانم!
+- Il y a cinq étages ! | پنج طبقه هست!
+why: خانم رو عذرخواهی می‌کند؛ سارا با لبخند می‌گوید اشکالی ندارد.
+Madame Roux: Vous avez un chien ? | شما سگ دارید؟
+Sara: Non, je n'ai pas de chien. Et pas de chat ! | نه، سگ ندارم. گربه هم ندارم!
+- Oui, je n'ai pas de chien. | بله، سگ ندارم.
+- Non, je suis un chien. | نه، من یک سگ هستم.
+why: سارا سگ ندارد؛ پس جوابش «نه» است، نه «بله». و سارا که سگ نیست!
+role: Sara
+
+new:
+chien | Vous avez un chien ? | شما سگ دارید؟ | use: chien یعنی «سگ». | tip: ch مثل «ش» است. ien یک صدای بینی است و n خوانده نمی‌شود.
+chat | Il y a un chat ici ! | اینجا یک گربه هست! | use: chat یعنی «گربه». | tip: ch مثل «ش» است و t آخر خوانده نمی‌شود.
+problème | Il y a un problème, Léo ? | مشکلی هست، لئو؟ | use: problème یعنی «مشکل». وقتی می‌بینی کسی ناراحت است یا چیزی درست کار نمی‌کند، می‌پرسی: Il y a un problème ? | tip: è یک «اِ» باز است و e آخر خوانده نمی‌شود.
+pas de problème | Pas de problème, madame ! | مشکلی نیست، خانم! | use: یعنی «مشکلی نیست» یا «اشکالی ندارد». وقتی کسی عذرخواهی می‌کند یا چیزی از تو می‌خواهد، با لبخند می‌گویی. خودمانی است ولی بی‌ادبی نیست. | tip: s آخر pas خوانده نمی‌شود و de خیلی کوتاه است. سه کلمه را با هم بگو.
+
+pattern: «ندارم» و «نیست»: un و une می‌شوند de
+ask: سارا «یک سگ» نمی‌گوید. بشنو: پیش از chien چه آمده؟
+see: Vous avez un chien ? | شما سگ دارید؟
+see: Non, je n'ai pas de chien. | نه، سگ ندارم.
+see: Il n'y a pas de chaise ! | صندلی نیست!
+note: در فارسی وقتی چیزی را نداری، «یک» را نمی‌گویی: «یک سگ دارم» ولی «سگ ندارم».
+note: فرانسوی هم چیزی شبیه این دارد: بعد از ne ... pas، un و une می‌شوند de.
+note: j'ai un chien، ولی je n'ai pas de chien. il y a une chaise، ولی il n'y a pas de chaise.
+note: ne پیش از صدادار می‌شود n': n'ai، n'y.
+row: j'ai | un | من یک ... دارم
+row: je | n'ai | pas | de | من ... ندارم
+row: il | y | a | une | یک ... هست
+row: il | n'y | a | pas | de | ... نیست
+
+practice:
+Je n'ai pas de chien. | من سگ ندارم.
+Vous avez un chat ? | شما گربه دارید؟
+Il n'y a pas de chaise ! | صندلی نیست!
+Pas de problème, Léo ! | مشکلی نیست، لئو!
+Tu as une voiture ? Non, je n'ai pas de voiture. | ماشین داری؟ نه، ماشین ندارم.
+Il y a un problème ? Non, pas de problème. | مشکلی هست؟ نه، مشکلی نیست.
+Léo n'a pas de portable ! | لئو موبایل ندارد!
+Il y a un chat dans la chambre. | توی اتاق یک گربه هست.

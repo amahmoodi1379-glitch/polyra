@@ -1,0 +1,49 @@
+code: fr-u02-l02
+title: un یا une؟
+can_do: بگویی «یک ...» و بدانی کدام اسم un می‌گیرد و کدام une.
+
+scene: لئو آمده کمک کند. سارا جعبهٔ دوم را باز می‌کند و لئو چیزهای بزرگ‌تر را از راهرو می‌آورد.
+image: Sara's room in the residence. Léo comes through the door carrying a small wooden table and calls it something, smiling; Sara, next to an open box with a key and a small desk lamp in it, laughs and points at the table. Late afternoon.
+Léo: Salut, Sara ! Voilà une clé ! | سلام، سارا! این هم یک کلید!
+Sara: Merci, Léo ! C'est une lampe ? | ممنون، لئو! این چراغ است؟
+- Bonne nuit, Léo ! | شب بخیر، لئو!
+- Je suis une lampe ! | من یک چراغ هستم!
+why: لئو کمک می‌کند و چیزها را بیرون می‌آورد. سارا تشکر می‌کند و دربارهٔ چیز بعدی می‌پرسد.
+Léo: Oui, c'est ça ! Voilà une chaise. | آره، درسته! این هم یک صندلی.
+Sara: Une chaise ? Non, c'est une table ! | صندلی؟ نه، این یک میز است!
+- Une chaise ? Non, c'est un table ! | صندلی؟ نه، این یک میز است!
+- Oui, merci ! Au revoir ! | آره، ممنون! خداحافظ!
+why: چیزی که لئو آورده میز است، نه صندلی. و table با une می‌آید، نه un.
+Léo: Ah, oui ! Une table ! | آها، آره! یک میز!
+role: Sara
+
+new:
+clé | Voilà une clé ! | این هم یک کلید! | use: clé یعنی «کلید». une clé یعنی «یک کلید». | tip: c و l با هم و بی‌فاصله گفته می‌شوند. é صدای «ـِ» روشن و کمی کشیده دارد.
+lampe | C'est une lampe. | این یک چراغ است. | use: lampe یعنی «چراغ» یا «لامپ»، مثل چراغ روی میز. | tip: am صدای بینی است، نزدیک «آن» بدون ن. بعدش p کوتاه می‌آید و e آخر خوانده نمی‌شود.
+chaise | C'est une chaise ? | این صندلی است؟ | use: chaise یعنی «صندلی». | tip: ch در فرانسوی مثل «ش» است. ai صدای «اِ» باز دارد و s اینجا مثل «ز» است.
+table | Une table, s'il vous plaît. | یک میز، لطفاً. | use: table یعنی «میز». در کافه هم وقتی جا می‌خواهی، می‌گویی une table. | tip: نوشتنش مثل انگلیسی است، ولی a یک «آ» کوتاه است و e آخر خوانده نمی‌شود.
+
+teaches:
+une | یک (برای گروه دوم اسم‌ها) | Voilà une clé ! | این هم یک کلید! | note: une هم یعنی «یک»، مثل un. بعضی اسم‌ها با un می‌آیند و بعضی با une: un livre، ولی une clé. n در une خوانده می‌شود، ولی در un نه.
+
+pattern: هر اسم یا با un است یا با une
+ask: بشنو: پیش از livre چه می‌آید و پیش از clé چه؟
+see: C'est un livre. | این یک کتاب است.
+see: C'est une clé. | این یک کلید است.
+note: در فارسی همیشه می‌گوییم «یک»: یک کتاب، یک کلید.
+note: فرانسوی دو «یک» دارد: un و une.
+note: هر اسم فرانسوی در یکی از این دو گروه است: گروه un یا گروه une. به این دو گروه «مذکر» و «مؤنث» می‌گویند، ولی به معنی ربطی ندارد: میز و کلید که مرد و زن ندارند!
+note: پس هر اسم تازه را با un یا une‌اش یاد بگیر: un sac، une lampe.
+row: *un* | livre | یک کتاب
+row: *un* | sac | یک کیف
+row: *une* | clé | یک کلید
+row: *une* | lampe | یک چراغ
+
+practice:
+Voilà une clé ! | این هم یک کلید!
+C'est une lampe ? | این چراغ است؟
+Non, c'est une table. | نه، این یک میز است.
+Une chaise, s'il vous plaît. | یک صندلی، لطفاً.
+C'est une chaise ? Oui, c'est ça ! | این صندلی است؟ آره، درسته!
+Merci ! Une lampe ! | ممنون! یک چراغ!
+Bonjour ! Une table, s'il vous plaît. | سلام! یک میز، لطفاً.

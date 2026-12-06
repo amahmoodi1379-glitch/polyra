@@ -1,0 +1,38 @@
+code: fr-u08-l07
+title: تا بعد!
+can_do: بسته به اینکه کی دوباره کسی را می‌بینی، درست خداحافظی کنی: تا چند ساعت دیگر، تا بعد، تا فردا، تا دیدار بعد.
+
+scene: یک روز سارا از صبح تا عصر: صبح با لئو در راهرو، بعد با اما جلوی کلاس، و عصر با خانم رو جلوی ساختمان.
+image: Three small panels in one picture, left to right: morning, Sara and Léo wave to each other in the residence corridor, Léo holding a coffee cup; midday, Sara and Emma part outside a classroom door, Emma walking off with a pile of books; evening, Sara says goodbye to Madame Roux and her small dog at the door of the old stone building, the sky turning pink.
+Léo: Salut, Sara ! On mange ensemble à midi ? À tout à l'heure ! | سلام، سارا! ظهر با هم غذا بخوریم؟ فعلاً، می‌بینمت!
+Sara: D'accord ! À tout à l'heure, Léo ! | باشه! تا چند ساعت دیگر، لئو!
+- D'accord ! Bonne nuit, Léo ! | باشه! شب بخیر، لئو!
+- D'accord ! À demain, Léo ! | باشه! تا فردا، لئو!
+why: صبح است و ظهر همین امروز دوباره هم را می‌بینند؛ پس à tout à l'heure، نه فردا و نه شب بخیر.
+Emma: Je vais à la bibliothèque. À plus tard ! | من می‌روم کتابخانه. تا بعد!
+Sara: À plus tard, Emma ! | تا بعد، اما!
+- Bonjour, Emma ! | سلام، اما!
+- Enchantée{enchanté}, Emma ! | خوشوقتم، اما!
+why: اما دارد می‌رود؛ bonjour برای رسیدن است. enchantée هم فقط بار اولِ آشنایی است و سارا و اما خیلی وقت است هم را می‌شناسند.
+Madame Roux: Au revoir, Sara ! À bientôt ! | خداحافظ، سارا! به امید دیدار!
+Sara: À bientôt, madame ! | به امید دیدار، خانم!
+- À bientôt, Léo ! | به امید دیدار، لئو!
+- Salut, madame ! À tout à l'heure ! | خداحافظ، خانم! تا چند ساعت دیگر!
+why: این خانم رو است، نه لئو. salut هم با او زیادی خودمانی است.
+role: Sara
+
+new:
+demain | Demain, c'est samedi ! | فردا شنبه است! | use: demain یعنی «فردا». از à demain («تا فردا») می‌شناسی‌اش؛ حالا تنها هم به کارش می‌بری. | tip: e اول خیلی کوتاه است. ain آخر صدای بینی است و n خوانده نمی‌شود.
+à plus tard | À plus tard ! | تا بعد! | use: یعنی «تا بعد» یا «بعداً می‌بینمت»: امروز یا روزهای بعد دوباره هم را می‌بینید، ولی معلوم نیست کی. جوان‌ها کوتاهش می‌کنند و فقط می‌گویند «à plus». | tip: s آخرِ plus و d آخرِ tard خوانده نمی‌شوند.
+à tout à l'heure | À tout à l'heure ! | فعلاً، می‌بینمت! | use: یعنی «تا چند ساعت دیگر» یا «فعلاً»: همین امروز دوباره هم را می‌بینید، مثلاً ظهر یا عصر. | tip: t آخرِ tout به à می‌چسبد و خوانده می‌شود. h در heure خوانده نمی‌شود.
+bientôt | Le week-end, c'est bientôt ! | آخر هفته نزدیک است! | use: bientôt یعنی «به‌زودی». | tip: ien صدای بینی است. ô یک «اُ» کشیده و گرد است و t آخر خوانده نمی‌شود.
+à bientôt | À bientôt, madame ! | به امید دیدار، خانم! | use: یعنی «به امید دیدار» یا «تا بعد»: به کسی می‌گویی که به‌زودی دوباره می‌بینی‌اش، ولی نه همین امروز. با همه می‌شود گفت. | tip: à کوتاه است و به bientôt می‌چسبد.
+
+practice:
+À tout à l'heure, Léo ! | تا چند ساعت دیگر، لئو!
+À plus tard, Emma ! | تا بعد، اما!
+Au revoir, madame. À bientôt ! | خداحافظ، خانم. به امید دیدار!
+Demain, c'est dimanche. | فردا یکشنبه است.
+Le week-end, c'est bientôt ! | آخر هفته نزدیک است!
+On mange ensemble demain ? | فردا با هم غذا بخوریم؟
+Salut ! À plus tard ! | خداحافظ! تا بعد!

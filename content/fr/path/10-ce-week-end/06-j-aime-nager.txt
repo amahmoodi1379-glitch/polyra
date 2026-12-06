@@ -1,0 +1,46 @@
+code: fr-u10-l06
+title: شنا دوست دارم
+can_do: بگویی چه کاری را دوست داری و از چه کاری بدت می‌آید.
+
+scene: بعد از کلاس، سارا و اما در کافهٔ دانشگاه نشسته‌اند و از سرگرمی‌هایشان می‌گویند.
+image: The university café after class. Sara and Emma sit at a small table by a big window; Sara mimes swimming with her arms and laughs, Emma, with her sticker notebook open, makes a horrified face at the idea of running. Two cups of tea, students in the background.
+Emma: Sara, tu aimes le sport ? | سارا، ورزش دوست داری؟
+Sara: Oui ! J'aime nager. Je vais à la piscine. | آره! شنا دوست دارم. به استخر می‌روم.
+- Oui ! J'aime le nager. Je vais à la piscine. | آره! شنا دوست دارم. به استخر می‌روم.
+- Non, merci ! Bonne nuit ! | نه، ممنون! شب بخیر!
+why: بعد از aime، فعل بدون le می‌آید: j'aime nager. و اما چیزی تعارف نکرده؛ فقط پرسیده!
+Emma: Moi, je n'aime pas nager. J'adore marcher ! | من شنا دوست ندارم. عاشق پیاده‌روی‌ام!
+Sara: Et courir ? Tu aimes courir ? | دویدن چی؟ دویدن دوست داری؟
+- Et courir ? Tu aimes le courir ? | دویدن چی؟ دویدن دوست داری؟
+- Et courir ? Il aime courir ? | دویدن چی؟ او دویدن دوست دارد؟
+why: اینجا هم بعد از aimes، فعل بدون le می‌آید. سارا هم از خودِ اما می‌پرسد، پس tu aimes.
+Emma: Non ! Je déteste courir ! | نه! از دویدن متنفرم!
+role: Sara
+
+new:
+nager | J'aime nager. | شنا دوست دارم. | use: nager یعنی «شنا کردن». در لیون استخرهای زیادی هست، حتی یک استخرِ روباز کنارِ رودخانه. | tip: a کوتاه است و g اینجا مثل «ژ» است. er آخر مثل é است و r خوانده نمی‌شود.
+courir | Je n'aime pas courir. | دویدن دوست ندارم. | use: courir یعنی «دویدن». خیلی‌ها در لیون صبح‌ها کنار رودخانه می‌دوند. | tip: ou مثل «او» است. r اول و r آخر هر دو از ته گلو و خوانده می‌شوند.
+marcher | J'adore marcher. | عاشق پیاده‌روی‌ام. | use: marcher یعنی «راه رفتن» یا «قدم زدن». j'adore marcher یعنی «عاشقِ پیاده‌روی‌ام». | tip: ch مثل «ش» است. er آخر مثل é است و r خوانده نمی‌شود.
+
+pattern: دوست دارم + فعل
+ask: اما و سارا از کارهایی که دوست دارند می‌گویند. بشنو: بعد از j'aime چه آمد؟
+see: J'aime nager. | شنا دوست دارم.
+see: Je n'aime pas courir. | دویدن دوست ندارم.
+see: J'adore marcher ! | عاشق پیاده‌روی‌ام!
+note: در فارسی می‌گوییم «شنا دوست دارم» یا «دوست دارم شنا کنم».
+note: فرانسوی بعد از aime، adore و déteste شکلِ اصلیِ فعل را می‌آورد: j'aime nager.
+note: یادت هست بعد از j'aime همیشه le یا la می‌آمد؟ این فقط برای اسم‌هاست: j'aime le sport، ولی j'aime nager.
+note: «نه» هم مثل همیشه است: ne و pas دورِ aime می‌آیند: je n'aime pas courir.
+row: j'{je} | aime | nager | من شنا دوست دارم
+row: je | n' | aime | pas | courir | من دویدن دوست ندارم
+row: j'{je} | adore | marcher | من عاشق پیاده‌روی‌ام
+
+practice:
+J'aime nager. | شنا دوست دارم.
+Je n'aime pas courir. | دویدن دوست ندارم.
+J'adore marcher dans la ville. | عاشق قدم زدن در شهرم.
+Tu aimes nager ? | شنا دوست داری؟
+Emma déteste courir. | اما از دویدن متنفر است.
+Hugo aime courir au parc. | هوگو دوست دارد در پارک بدود.
+On va marcher au parc ? | برویم در پارک قدم بزنیم؟
+Léo n'aime pas nager, mais il adore le football. | لئو شنا دوست ندارد، ولی عاشق فوتبال است.

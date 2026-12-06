@@ -130,7 +130,7 @@ export function pathLessonView(content: Content, lesson: PathLessonC): PathLesso
           notes: pattern.notesFa,
           rows: present(pattern.rows.map((row) => {
             const sentence = view(row.sentenceId);
-            return sentence ? { cells: row.cells, sentence } : null;
+            return sentence ? { cells: row.cells, mark: row.mark, sentence } : null;
           })),
         }
       : null,
@@ -222,13 +222,14 @@ export function pathChecks(env: BuildEnv, lesson: PathLessonC, before: readonly 
     return gapQuestion(env, lesson, [...others, ...(example ? [example] : [])], form, form, [...smallForms, ...chunkForms]);
   });
   const rows = (lesson.pattern?.rows ?? []).filter((row) => row.cells.length >= 2);
-  const lastCells = lessons.flatMap((other) => (other.pattern?.rows ?? []).filter((row) => row.cells.length >= 2).map((row) => row.cells.at(-1)!));
+  const marked = (row: { cells: string[]; mark: number }) => row.cells[row.mark] ?? row.cells.at(-1)!;
+  const lastCells = lessons.flatMap((other) => (other.pattern?.rows ?? []).filter((row) => row.cells.length >= 2).map(marked));
   const pattern: Ex[] = [];
   const used = new Set<number>();
   for (const row of shuffle(env.rng, rows)) {
     if (pattern.length >= 2) break;
     const free = [...lines, ...present((lesson.pattern?.see ?? []).map(sentenceOf))].filter((sentence) => !used.has(sentence.id));
-    const ex = gapQuestion(env, lesson, free, row.cells.join(" "), row.cells.at(-1)!, lastCells);
+    const ex = gapQuestion(env, lesson, free, row.cells.join(" "), marked(row), lastCells);
     if (!ex) continue;
     used.add(ex.sentenceId!);
     pattern.push(ex);
@@ -294,18 +295,24 @@ export function pathPractice(env: BuildEnv, lesson: PathLessonC, before: readonl
       const pairs = Object.fromEntries(group.map((word) => [`w${word.id}`, `m${word.id}`]));
       return baseEx(env, "M2", key, {}, { kind: "pairs", left, right, pairs, target: `w${group[0].id}` });
     },
-    // Who goes with which form: the pattern's two-cell rows, this lesson's first (je | suis).
+    // Who goes with which form: the rest of a pattern row with its coloured part (je | suis, livre | un), this lesson's first.
     M7: () => {
-      const rows = [lesson, ...[...before].reverse()].flatMap((other) => other.pattern?.rows ?? []).filter((row) => row.cells.length >= 2);
+      const rows = [lesson, ...[...before].reverse()]
+        .flatMap((other) => other.pattern?.rows ?? [])
+        .filter((row) => row.cells.length >= 2)
+        .map((row) => {
+          const mark = row.cells[row.mark] !== undefined ? row.mark : row.cells.length - 1;
+          return { row, rest: row.cells.filter((_, i) => i !== mark).join(" "), part: row.cells[mark] };
+        });
       const chosen: typeof rows = [];
-      for (const row of rows) {
+      for (const item of rows) {
         if (chosen.length >= SHAPE.pathPairs) break;
-        if (chosen.some((other) => other.cells[0] === row.cells[0] || other.cells[1] === row.cells[1])) continue;
-        chosen.push(row);
+        if (chosen.some((other) => fold(other.rest) === fold(item.rest) || fold(other.part) === fold(item.part))) continue;
+        chosen.push(item);
       }
-      if (chosen.length < 2 || !lesson.pattern?.rows.some((row) => chosen.includes(row))) return null;
-      const left = shuffle(rng, chosen.map((row, i): Choice => ({ id: `a${i}`, text: row.cells[0], lang: "target" })));
-      const right = shuffle(rng, chosen.map((row, i): Choice => ({ id: `b${i}`, text: row.cells[1], lang: "target" })));
+      if (chosen.length < 2 || !lesson.pattern?.rows.some((row) => chosen.some((item) => item.row === row))) return null;
+      const left = shuffle(rng, chosen.map((item, i): Choice => ({ id: `a${i}`, text: item.rest, lang: "target" })));
+      const right = shuffle(rng, chosen.map((item, i): Choice => ({ id: `b${i}`, text: item.part, lang: "target" })));
       const pairs = Object.fromEntries(chosen.map((_, i) => [`a${i}`, `b${i}`]));
       return baseEx(env, "M7", key, {}, { kind: "pairs", left, right, pairs, target: "a0" });
     },

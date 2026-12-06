@@ -1,0 +1,52 @@
+code: fr-u07-l02
+title: به سینما، به پارک
+can_do: بگویی به سینما، پارک، موزه، بازار یا کافه می‌روی.
+
+scene: آشپزخانهٔ خوابگاه، جمعه شب. اینس برنامهٔ فردای همه را روی تختهٔ کنار یخچال می‌نویسد.
+image: The shared kitchen of the student residence in the evening. Inès writes on a small whiteboard stuck on the fridge, a mug in her other hand; Sara sits at the table with a city map spread out in front of her and points at it happily. Warm lamp light, Lyon rooftops in the dark window.
+Inès: Léo va au cinéma, et moi, je vais au marché. Et toi ? | لئو به سینما می‌رود و من به بازار می‌روم. تو چی؟
+Sara: Moi, je vais au musée ! | من به موزه می‌روم!
+- Moi, je vais à le musée ! | من به موزه می‌روم!
+- Moi, je suis un musée ! | من یک موزه هستم!
+why: فرانسوی هیچ‌وقت «à le» نمی‌گوید؛ à و le با هم می‌شوند au: au musée. (و سارا که موزه نیست!)
+Inès: Au musée ? Avec qui ? | به موزه؟ با کی؟
+Sara: Avec Emma. Et nous allons au café ! | با اما. بعد هم به کافه می‌رویم!
+- Avec Emma. Et nous allons à la café ! | با اما. بعد هم به کافه می‌رویم!
+- Avec Emma. Et vous allez au café ! | با اما. بعد هم شما به کافه می‌روید!
+why: café با un می‌آید، پس با le؛ و à و le می‌شود au café. دوم اینکه خودِ سارا و اما به کافه می‌روند، پس nous allons.
+role: Sara
+
+new:
+café-2 | Nous allons au café{café-2}. | ما به کافه می‌رویم. | use: café یعنی «قهوه»، ولی به خودِ کافه هم café می‌گویند. وقتی می‌گویی au café، یعنی «به کافه»، جایی که با دوست‌ها می‌نشینی. | tip: é آخر روشن و کمی کشیده است، مثل همان café که در درس اول شنیدی.
+cinéma | Léo va au cinéma. | لئو به سینما می‌رود. | use: cinéma یعنی «سینما». | tip: c پیش از i صدای «س» می‌دهد. é وسط روشن است و a آخر کوتاه.
+parc | Tu vas au parc ? | به پارک می‌روی؟ | use: parc یعنی «پارک». لیون یک پارک خیلی بزرگ دارد که همه برای قدم زدن به آن می‌روند. | tip: r از ته گلوست و c آخر خوانده می‌شود، مثل «ک».
+musée | Le musée est grand ! | موزه بزرگ است! | use: musée یعنی «موزه». با اینکه به ée تمام می‌شود، با un و le می‌آید: un musée، le musée. | tip: s بین دو صدادار صدای «ز» می‌دهد. u فرانسوی را با لب‌های گرد و زبانِ «ای» بگو.
+marché | Inès va au marché. | اینس به بازار می‌رود. | use: marché یعنی «بازار»، بیشتر بازارِ روزِ میوه و سبزی که چند روز در هفته در خیابان برپا می‌شود. | tip: ch مثل «ش» است. é آخر روشن است.
+
+teaches:
+au | به (à + le) | Je vais au cinéma. | به سینما می‌روم. | note: au همان à و le است که با هم یکی شده‌اند. پیش از اسمی که le می‌گیرد، به‌جای à le همیشه au می‌گویی: au cinéma، au parc. au فقط یک «اُ» کوتاه است.
+aux | به (à + les) | Il va aux toilettes. | او به دستشویی می‌رود. | note: aux همان à و les است. پیش از اسم‌هایی که les می‌گیرند می‌آید، مثل aux toilettes. صدایش مثل au است و x آخر خوانده نمی‌شود.
+
+pattern: à + le می‌شود au
+ask: سارا گفت à la banque، ولی اینس گفت au marché. بشنو: چرا اینجا à le نیامد؟
+see: Je vais à la banque. | به بانک می‌روم.
+see: Ils vont à l'université. | آن‌ها به دانشگاه می‌روند.
+see: Je vais au marché. | به بازار می‌روم.
+note: در فارسی برای جایی که می‌روی «به» می‌گوییم: به بانک، به بازار. فرانسوی à می‌گوید.
+note: با la و l' چیزی عوض نمی‌شود: à la banque، à l'université.
+note: ولی à و le هیچ‌وقت کنار هم نمی‌آیند؛ با هم یکی می‌شوند و می‌شوند au: au marché، au cinéma.
+note: à و les هم با هم می‌شوند aux: aux toilettes.
+row: à | *la* | banque | به بانک
+row: à | *l'{le}* | université | به دانشگاه
+row: *au* | cinéma | به سینما
+row: *au* | parc | به پارک
+row: *aux* | toilettes | به دستشویی
+
+practice:
+Je vais au cinéma avec Hugo. | با هوگو به سینما می‌روم.
+Tu vas au parc ? | به پارک می‌روی؟
+Inès va au marché. | اینس به بازار می‌رود.
+Nous allons au musée. | به موزه می‌رویم.
+Vous allez au café{café-2}, madame ? | به کافه می‌روید، خانم؟
+Elle va à la poste, et moi, je vais au marché. | او به پست می‌رود و من به بازار.
+Léo ? Il va aux toilettes. | لئو؟ دارد به دستشویی می‌رود.

@@ -1,0 +1,49 @@
+code: fr-u06-l06
+title: کجا؟ کی؟ چه چیزی؟
+can_do: دنبال چیزی بگردی، بگویی پیدایش نمی‌کنی، و با où، quand و quoi سؤال کنی.
+
+scene: سارا باید به کلاس برود، ولی کلیدش نیست. همهٔ اتاق را زیر و رو کرده. لئو از جلوی در رد می‌شود.
+image: Sara's room turned upside down: open drawers, clothes and books on the floor, the bag emptied on the bed. Sara on her knees looks under the bed with a worried face; Léo stands in the open doorway, amused, holding his backpack. Morning light.
+Léo: Sara ? Tu cherches quoi ? | سارا؟ دنبال چی می‌گردی؟
+Sara: La clé ! Je ne trouve pas la clé ! | کلید! کلید را پیدا نمی‌کنم!
+- Le clé ! Je ne trouve pas le clé ! | کلید! کلید را پیدا نمی‌کنم!
+- Un café, s'il vous plaît ! | یک قهوه، لطفاً!
+why: clé با la می‌آید، نه le. و لئو گارسون نیست!
+Léo: Elle est dans le sac ? | توی کیف است؟
+Sara: Non... Ah, voilà ! Elle est sous le lit ! | نه... آها، ایناهاش! زیر تخت است!
+- Non... Ah, voilà ! Il est sous le lit ! | نه... آها، ایناهاش! زیر تخت است!
+- Non, merci. Bonne nuit, Léo ! | نه، ممنون. شب بخیر، لئو!
+why: برای la clé می‌گوییم elle، نه il. صبح است و سارا هم دارد کلید را پیدا می‌کند؛ وقت شب بخیر نیست.
+Léo: Très bien ! Alors, à demain ! | خیلی خوب! خب، تا فردا!
+role: Sara
+
+new:
+quand | Tu travailles quand ? | کِی کار می‌کنی؟ | use: quand یعنی «کِی» یا «چه وقت». برای پرسیدن زمانِ یک کار می‌آید. | tip: qu مثل «ک» است. an صدای بینی است و d آخر خوانده نمی‌شود.
+chercher | Tu cherches la clé ? | دنبال کلید می‌گردی؟ | use: chercher یعنی «دنبالِ چیزی گشتن». بعدش خودِ چیز می‌آید، بدون هیچ کلمه‌ای مثل «دنبالِ»: chercher la clé. | tip: هر دو ch مثل «ش» است. er وسط مثل «اِ» باز است و er آخر مثل é.
+trouver | Je ne trouve pas la clé. | کلید را پیدا نمی‌کنم. | use: trouver یعنی «پیدا کردن». اول chercher می‌کنی و بعد، اگر خوش‌شانس باشی، trouver! | tip: tr با هم است و ou مثل «او». er آخر مثل é است.
+
+teaches:
+trouve | پیدا می‌کنم | Je ne trouve pas le livre. | کتاب را پیدا نمی‌کنم. | note: trouve شکلِ trouver با je است، مثل je parle. اینجا بین ne و pas آمده: je ne trouve pas یعنی «پیدا نمی‌کنم».
+
+pattern: کلمهٔ پرسشی آخر جمله
+ask: لئو در فارسی می‌پرسد «دنبال چی می‌گردی؟». در فرانسوی «چی» کجای جمله آمد؟
+see: Tu cherches quoi ? | دنبال چی می‌گردی؟
+see: Tu habites où ? | تو کجا زندگی می‌کنی؟
+see: Tu travailles quand ? | کِی کار می‌کنی؟
+note: در فارسی کلمهٔ پرسشی، مثل «کجا» و «کِی»، وسط جمله می‌آید.
+note: در فرانسویِ روزمره کلمهٔ پرسشی آخر جمله می‌آید: Tu habites où ? کلمه‌به‌کلمه یعنی «تو زندگی می‌کنی کجا؟».
+note: راه دوم: کلمهٔ پرسشی را اول بگذار و بعدش est-ce que: Où est-ce que tu habites ? معنی یکی است.
+row: tu | habites | où | تو کجا زندگی می‌کنی؟
+row: tu | travailles | quand | کِی کار می‌کنی؟
+row: tu | cherches | quoi | دنبال چی می‌گردی؟
+row: *où* | est-ce | que | tu | habites | کجا زندگی می‌کنی؟
+
+practice:
+Tu cherches quoi ? | دنبال چی می‌گردی؟
+Tu travailles quand ? | کِی کار می‌کنی؟
+Où est-ce que tu habites ? | کجا زندگی می‌کنی؟
+Je ne trouve pas le stylo. | خودکار را پیدا نمی‌کنم.
+Tu cherches le livre ? Il est sur la table. | دنبال کتاب می‌گردی؟ روی میز است.
+Tu as un cours quand ? | کِی کلاس داری؟
+Tu habites où ? Dans le centre ? | کجا زندگی می‌کنی؟ در مرکز شهر؟
+Je ne trouve pas la rue. | خیابان را پیدا نمی‌کنم.

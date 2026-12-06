@@ -1,0 +1,55 @@
+code: fr-u08-l05
+title: ساعت چند؟
+can_do: بپرسی کاری ساعت چند شروع می‌شود، و بگویی ساعت چند یا حدود چه ساعتی قرار داری.
+
+scene: آخر کلاس است. سارا از آقای دوبوا می‌پرسد کلاس دوشنبه کی شروع می‌شود. بعد اما برای ناهار قرار می‌گذارد.
+image: The end of a class in a bright university classroom. Sara stands by the teacher's desk with her notebook open, asking a question; Monsieur Dubois, books under his arm, holds up nine fingers with a friendly smile. Emma waits at the door with her bag, waving to Sara.
+Sara: Pardon, monsieur. Lundi, le cours commence à quelle heure ? | ببخشید آقا. دوشنبه کلاس ساعت چند شروع می‌شود؟
+- Pardon, monsieur. Tu as quel âge ? | ببخشید آقا. چند سالت است؟
+- Salut ! Lundi, le cours commence à quelle heure ? | سلام! دوشنبه کلاس ساعت چند شروع می‌شود؟
+why: سارا ساعت کلاس را می‌پرسد. salut برای استاد زیادی خودمانی است، و سن پرسیدن آن هم با tu اصلاً مؤدبانه نیست!
+Monsieur Dubois: À neuf heures. À l'heure, s'il vous plaît ! | ساعت نه. لطفاً سر وقت!
+Sara: D'accord, monsieur ! À neuf heures ! | باشه آقا! ساعت نه!
+- D'accord, monsieur ! À neuf heures et demie ! | باشه آقا! ساعت نه و نیم!
+- D'accord ! Bonne nuit, monsieur ! | باشه! شب بخیر، آقا!
+why: آقای دوبوا گفت ساعت نه، نه نه و نیم. الان هم روز است، نه شب.
+Emma: Sara, on mange ensemble ? Vers midi ? | سارا، با هم غذا بخوریم؟ حدود ظهر؟
+Sara: Vers midi... non, j'ai rendez-vous à midi. Vers une{un-num} heure ? | حدود ظهر... نه، ظهر قرار دارم. حدود ساعت یک؟
+- Vers midi... non, j'ai rendez-vous à un heure. | حدود ظهر... نه، ساعت یک قرار دارم.
+- Vers midi... non, j'ai rendez-vous à neuf heures. | حدود ظهر... نه، ساعت نه قرار دارم.
+why: سارا ظهر قرار دارد، پس ساعت دیگری پیشنهاد می‌کند. قرارِ ساعت نه که جلوی ناهار را نمی‌گیرد! و heure مؤنث است: une heure، نه un heure.
+Emma: D'accord ! Vers une{un-num} heure ! | باشه! حدود ساعت یک!
+role: Sara
+
+new:
+commencer | Le cours commence à neuf heures. | کلاس ساعت نه شروع می‌شود. | use: commencer یعنی «شروع کردن» و «شروع شدن». Le cours commence یعنی «کلاس شروع می‌شود». | tip: c اول مثل «ک» است و c دوم، پیش از e، مثل «س». en صدای بینی است. er آخر مثل é است.
+rendez-vous | Un rendez-vous ? À quelle heure ? | قرار؟ ساعت چند؟ | use: rendez-vous یعنی «قرار» با یک دوست، یا «وقت» پیش دکتر و بانک. | tip: en صدای بینی است. z و s آخر خوانده نمی‌شوند. دو تکه را با هم و مثل یک کلمه بگو.
+avoir rendez-vous | J'ai rendez-vous à midi. | ظهر قرار دارم. | use: avoir rendez-vous یعنی «قرار داشتن» یا «وقت داشتن». مثل فارسی با «داشتن» است: j'ai rendez-vous یعنی «قرار دارم». | tip: j'ai مثل یک کلمه است. rendez-vous را بی‌مکث بعدش بگو.
+vers | Vers midi ? D'accord ! | حدود ظهر؟ باشه! | use: vers پیش از ساعت یعنی «حدودِ» یا «طرف‌های»: vers midi یعنی «حدود ظهر». وقتی ساعت دقیق نیست، vers می‌گویی. | tip: e یک «اِ» باز است. r از ته گلوست و s آخر خوانده نمی‌شود.
+à l'heure | Léo est à l'heure ? | لئو سر وقت آمده؟ | use: à l'heure یعنی «سر وقت»: نه دیر و نه زود. je suis à l'heure یعنی «سر وقتم» یا «سر وقت آمده‌ام». | tip: l' به heure می‌چسبد. h خوانده نمی‌شود.
+
+teaches:
+commence | شروع می‌شود | Le cours commence à neuf heures. | کلاس ساعت نه شروع می‌شود. | note: commence شکلِ commencer است با il و elle (و با je هم همین است: je commence). مثل mange و parle، e آخرش خوانده نمی‌شود.
+
+pattern: ساعتِ ...: à neuf heures
+ask: آقای دوبوا گفت À neuf heures. بشنو: پیش از ساعت چه کلمه‌ای آمد؟ و اما چه گفت؟
+see: Le cours commence à neuf heures. | کلاس ساعت نه شروع می‌شود.
+see: J'ai rendez-vous à midi. | ظهر قرار دارم.
+see: Vers une{un-num} heure ? | حدود ساعت یک؟
+note: در فارسی می‌گوییم «ساعتِ نه» یا «سرِ ساعتِ نه».
+note: فرانسوی به‌جایش پیش از ساعت à می‌گذارد: à neuf heures یعنی «ساعتِ نه».
+note: اگر ساعت دقیق نیست، به‌جای à می‌گویی vers: vers neuf heures یعنی «حدود ساعت نه».
+note: برای پرسیدن: à quelle heure ? یعنی «ساعتِ چند؟».
+row: *à* | neuf | heures | ساعتِ نه
+row: *vers* | neuf | heures | حدود ساعت نه
+row: *à* | midi | ظهر، ساعت دوازده
+
+practice:
+Le cours commence à quelle heure ? | کلاس ساعت چند شروع می‌شود؟
+Le cours commence à neuf heures. | کلاس ساعت نه شروع می‌شود.
+J'ai rendez-vous à dix heures. | ساعت ده قرار دارم.
+On mange vers midi ? | حدود ظهر غذا بخوریم؟
+Vers une{un-num} heure ? D'accord ! | حدود ساعت یک؟ باشه!
+Tu es à l'heure ! | سر وقتی!
+Le dîner commence à huit heures. | شام ساعت هشت شروع می‌شود.
+Tu as rendez-vous à quelle heure ? | ساعت چند قرار داری؟

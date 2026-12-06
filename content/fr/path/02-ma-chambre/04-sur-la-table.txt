@@ -1,0 +1,46 @@
+code: fr-u02-l04
+title: کلید روی میز است
+can_do: بگویی چیزی روی، زیر یا توی چیز دیگری است.
+
+scene: سارا می‌خواهد برود بیرون، ولی کلید اتاقش را پیدا نمی‌کند. هوگو جلوی در منتظر است.
+image: Sara's room. Sara searches through her bag with a worried face; Hugo, leaning in the doorway, laughs and points at the key lying in plain sight on the small table. A lamp and some books on the table.
+Sara: Hugo ! Où est la clé ? | هوگو! کلید کجاست؟
+- Hugo ! Où est une clé ? | هوگو! یک کلید کجاست؟
+- Bonne nuit ! C'est la clé. | شب بخیر! این کلید است.
+why: سارا دنبال کلیدِ خودش است، همان کلیدی که هوگو هم می‌شناسد؛ پس la clé، نه une clé.
+Hugo: La clé ? Elle est sous la table ? Non... | کلید؟ زیر میز است؟ نه...
+Hugo: Ah ! Elle est là, sur la table ! | آها! آنجاست، روی میز!
+Sara: Sur la table ! Merci, Hugo ! | روی میز! ممنون، هوگو!
+- Sous la table ! Merci, Hugo ! | زیر میز! ممنون، هوگو!
+- Pardon, madame ! | ببخشید خانم!
+why: هوگو کلید را روی میز دیده، نه زیر میز. سارا خوشحال است و تشکر می‌کند.
+role: Sara
+
+new:
+sur | La clé est sur la table. | کلید روی میز است. | use: sur یعنی «روی». می‌گوید چیزی بالای چیز دیگری است و به آن چسبیده. | tip: u فرانسوی در فارسی نیست: لب‌ها را مثل «او» گرد کن، ولی بگو «ای». r آخر نرم و از ته گلوست.
+sous | Le sac est sous la table. | کیف زیر میز است. | use: sous یعنی «زیرِ». | tip: ou مثل «او» است و s آخر خوانده نمی‌شود. با sur قاطی‌اش نکن: sous با «او» است و sur با آن u گرد.
+dans | Le livre est dans le sac. | کتاب توی کیف است. | use: dans یعنی «توی» یا «داخلِ». | tip: an صدای بینی است، نزدیک «آن» بدون ن. s آخر خوانده نمی‌شود.
+porte | Où est la porte ? | در کجاست؟ | use: porte یعنی «در»، درِ اتاق یا خانه. «در» به معنی «توی» را با dans می‌گوییم، نه porte. | tip: r از ته گلو و نرم است و e آخر خوانده نمی‌شود.
+
+pattern: un و le: «یک کلید» و «همان کلید»
+ask: لئو گفت une clé و سارا گفت la clé. فرقشان چیست؟
+see: Voilà une clé ! | این هم یک کلید!
+see: Où est la clé ? | کلید کجاست؟
+note: در فارسی می‌گوییم «یک کلید» برای هر کلیدی، و فقط «کلید» برای کلیدی که هر دو می‌دانیم کدام است.
+note: فرانسوی برای این «کلیدِ مشخص» هم کلمه‌ای پیش از اسم می‌گذارد: le یا la.
+note: اسمی که با un می‌آید، le می‌گیرد: un livre، le livre. و اسمی که با une می‌آید، la: une clé، la clé.
+note: سارا دنبال کلیدِ خودش است، همانی که هوگو هم می‌شناسد؛ پس می‌گوید la clé.
+row: *un* | livre | یک کتاب
+row: *le* | livre | کتاب (همان کتاب)
+row: *une* | clé | یک کلید
+row: *la* | clé | کلید (همان کلید)
+
+practice:
+La clé est sur la table. | کلید روی میز است.
+Le sac est sous la chaise. | کیف زیر صندلی است.
+Le livre est dans le sac. | کتاب توی کیف است.
+Le stylo ? Il est sur le livre. | خودکار؟ روی کتاب است.
+La lampe est là. | چراغ آنجاست.
+La porte ? Elle est ici ! | در؟ اینجاست!
+Voilà la clé ! | این هم کلید!
+Où est le sac ? | کیف کجاست؟

@@ -1,0 +1,50 @@
+code: fr-u02-l05
+title: کوچک یا بزرگ؟
+can_do: بگویی چیزی کوچک است یا بزرگ.
+
+scene: کلوئه برای اولین بار به اتاق سارا سر می‌زند و همه‌جا را نگاه می‌کند.
+image: Sara's small room in the residence, now set up. Chloé, in her yellow raincoat, stands in the doorway looking around with amused eyes; Sara proudly shows the room with open arms. A surprisingly big bed that fills half the room, and a tall window with a view of Lyon roofs.
+Chloé: Salut, Sara ! La chambre est petite ! | سلام، سارا! اتاق کوچک است!
+Sara: Oui... Et le lit ? Il est grand ! | آره... ولی تخت را ببین! بزرگ است!
+- Oui... Et le lit ? Il est grande ! | آره... ولی تخت را ببین! بزرگ است!
+- Non, c'est une table. | نه، این یک میز است.
+why: lit با le می‌آید، پس می‌گوییم grand، نه grande. و این اتاق است، نه میز!
+Chloé: Oui ! Et la fenêtre est grande ! | آره! پنجره هم بزرگ است!
+Sara: Oui, la fenêtre est très grande ! | آره، پنجره خیلی بزرگ است!
+- Oui, la fenêtre est très grand ! | آره، پنجره خیلی بزرگ است!
+- Non, la fenêtre est sous le lit ! | نه، پنجره زیر تخت است!
+why: fenêtre با la می‌آید، پس grande با d که شنیده می‌شود. پنجره هم که زیر تخت نیست!
+role: Sara
+
+new:
+chambre | La chambre est petite. | اتاق کوچک است. | use: chambre یعنی «اتاق»، بیشتر اتاق خواب. اتاق سارا در خوابگاه یک chambre است. | tip: ch مثل «ش» است و am صدای بینی دارد. br آخر با هم می‌آید و e آخر خوانده نمی‌شود.
+lit | Le lit est grand. | تخت بزرگ است. | use: lit یعنی «تخت»، تختِ خواب. | tip: i مثل «ای» است و t آخر خوانده نمی‌شود.
+fenêtre | La fenêtre est grande. | پنجره بزرگ است. | use: fenêtre یعنی «پنجره». | tip: e اول خیلی کوتاه است و ê مثل «اِ» باز. tre آخر کوتاه و با هم گفته می‌شود.
+grand | Le sac est grand. | کیف بزرگ است. | use: grand یعنی «بزرگ». برای آدم یعنی «قدبلند». | tip: an صدای بینی است و d آخر خوانده نمی‌شود. ولی در grande، d شنیده می‌شود.
+petit | Le stylo est petit. | خودکار کوچک است. | use: petit یعنی «کوچک». برای آدم یعنی «قدکوتاه». | tip: t آخر خوانده نمی‌شود. ولی در petite، t شنیده می‌شود.
+
+teaches:
+et | و | Une table et une chaise. | یک میز و یک صندلی. | note: et یعنی «و». دو چیز یا دو جمله را به هم وصل می‌کند، درست مثل «و» در فارسی. همان et در et toi است و t آخرش خوانده نمی‌شود.
+
+pattern: petit یا petite؟
+ask: بشنو. آخرِ این دو جمله چه فرقی دارد؟
+see: Le lit est petit. | تخت کوچک است.
+see: La chambre est petite. | اتاق کوچک است.
+note: در فارسی «کوچک» همیشه «کوچک» است، چه برای تخت چه برای اتاق.
+note: در فرانسوی کلمه‌ای که می‌گوید چیزی چطور است، مثل petit و grand، برای اسم گروه une (با la) یک e در آخر می‌گیرد: petite، grande.
+note: این بار صدا هم عوض می‌شود: t در petit خوانده نمی‌شود، ولی در petite شنیده می‌شود. grand و grande هم همین‌طور.
+note: یادت هست enchanté و enchantée؟ همان e است، ولی آنجا فقط در نوشتن بود.
+row: le | lit | est | petit | تخت کوچک است.
+row: la | chambre | est | petite | اتاق کوچک است.
+row: le | lit | est | grand | تخت بزرگ است.
+row: la | fenêtre | est | grande | پنجره بزرگ است.
+
+practice:
+La chambre est petite. | اتاق کوچک است.
+Le lit est grand. | تخت بزرگ است.
+La fenêtre est très grande ! | پنجره خیلی بزرگ است!
+Une table et une chaise. | یک میز و یک صندلی.
+La lampe est petite et la table est grande. | چراغ کوچک است و میز بزرگ.
+Le sac est sur le lit. | کیف روی تخت است.
+La clé est petite. | کلید کوچک است.
+Hugo est grand ! | هوگو قدبلند است!

@@ -1,0 +1,46 @@
+code: fr-u02-l06
+title: این همه کتاب!
+can_do: از چند چیز با هم حرف بزنی: des livres، les clés.
+
+scene: هوگو با یک جعبهٔ سنگین وارد می‌شود و آن را روی زمین می‌گذارد. هدیهٔ دانشجوهای خوابگاه است.
+image: Sara's room. Hugo, out of breath and grinning, has just put down a heavy cardboard box full of books, notebooks and coloured pencils; Sara bends over it, delighted, holding up a handful of pencils.
+Hugo: Voilà ! Des livres et des cahiers pour Sara ! | بفرما! کتاب و دفتر برای سارا!
+Sara: Merci, Hugo ! Et des crayons ! | ممنون، هوگو! مداد هم هست!
+- Au revoir, Hugo ! Bonne nuit ! | خداحافظ، هوگو! شب بخیر!
+- Non, merci ! C'est une porte. | نه، ممنون! این یک در است.
+why: هوگو برایش هدیه آورده. سارا تشکر می‌کند و توی جعبه را نگاه می‌کند.
+Hugo: Et une petite chose pour Hugo ? | یک چیز کوچک هم برای هوگو؟
+Sara: Oui ! Un café pour Hugo ! | آره! یک قهوه برای هوگو!
+- Oui ! Un café pour Sara ! | آره! یک قهوه برای سارا!
+- Non, merci ! Au revoir ! | نه، ممنون! خداحافظ!
+why: هوگو شوخی می‌کند و برای خودش هم چیزی می‌خواهد. سارا به او یک قهوه تعارف می‌کند.
+role: Sara
+
+new:
+pour | Un café pour Hugo ! | یک قهوه برای هوگو! | use: pour یعنی «برای». | tip: ou مثل «او» است و r آخر نرم و از ته گلو.
+cahier | C'est un cahier. | این یک دفتر است. | use: cahier یعنی «دفتر»، دفتری که در کلاس در آن می‌نویسی. | tip: h خوانده نمی‌شود و r آخر هم نه. ier آخر صدای «ـِ» روشن دارد، مثل é.
+crayon | Voilà un crayon. | این هم یک مداد. | use: crayon یعنی «مداد». | tip: cr با هم می‌آید. on آخر صدای بینی است و n آن شنیده نمی‌شود.
+chose | C'est une chose pour Sara. | این چیزی برای ساراست. | use: chose یعنی «چیز». وقتی اسم چیزی را نمی‌دانی یا نمی‌خواهی بگویی، می‌گویی une chose. | tip: ch مثل «ش» است و s بین دو صدا مثل «ز». e آخر خوانده نمی‌شود.
+
+pattern: یکی و چندتا: des و les
+ask: بشنو: un livre و des livres. خودِ livre در صدا عوض شد؟
+see: Un livre pour Sara. | یک کتاب برای سارا.
+see: Des livres pour Sara ! | کتاب‌هایی برای سارا!
+note: در فارسی برای چندتا «ها» می‌گذاریم: کتاب، کتاب‌ها.
+note: فرانسوی در نوشتن یک s به آخر اسم اضافه می‌کند: livre، livres. ولی این s خوانده نمی‌شود!
+note: پس از کجا بفهمیم چندتاست؟ از کلمهٔ پیش از آن: un و une برای چندتا می‌شوند des («چند»)، و le و la می‌شوند les.
+note: s در des و les هم خوانده نمی‌شود. ولی e در les روشن است، مثل é؛ پس le و les فرق دارند.
+row: un | livre | *des* | livres | یک کتاب، چند کتاب
+row: une | clé | *des* | clés | یک کلید، چند کلید
+row: un | cahier | *des* | cahiers | یک دفتر، چند دفتر
+row: le | crayon | *les* | crayons | مداد، مدادها
+row: la | chaise | *les* | chaises | صندلی، صندلی‌ها
+
+practice:
+Voilà des crayons ! | این هم چند مداد!
+Les clés ? Sur la table ! | کلیدها؟ روی میز!
+Des cahiers et des livres. | چند دفتر و چند کتاب.
+Un crayon pour Sara, s'il vous plaît. | یک مداد برای سارا، لطفاً.
+Les chaises ? Ici ! | صندلی‌ها؟ اینجا!
+Une chose pour la chambre ! | یک چیز برای اتاق!
+Le livre est pour Hugo. | کتاب برای هوگوست.

@@ -1,0 +1,34 @@
+code: fr-u04-l02
+title: تا ده
+can_do: از شش تا ده بشمری و یک شمارهٔ تلفن را بگویی و بفهمی.
+
+scene: سارا شمارهٔ فرانسوی تازه‌اش را گرفته. هوگو می‌خواهد آن را در موبایلش ذخیره کند، ولی اشتباه می‌نویسد.
+image: The corridor of the student residence. Hugo types on his phone with a big grin, reading the number aloud; Sara leans in to look at his screen, laughing and shaking her head, pointing at the screen.
+Hugo: Le numéro, c'est zéro six, huit, neuf ? | شماره‌ات صفر شش، هشت، نه است؟
+Sara: Non ! Zéro six, sept, dix. | نه! صفر شش، هفت، ده.
+- Oui, merci ! Au revoir ! | آره، ممنون! خداحافظ!
+- Bonne nuit, Hugo ! | شب بخیر، هوگو!
+why: هوگو شماره را اشتباه گفته؛ سارا شمارهٔ درست را می‌گوید.
+Hugo: Sept, dix... Voilà ! | هفت، ده... تمام!
+Sara: Merci, Hugo ! | ممنون، هوگو!
+- Pardon, madame ! | ببخشید خانم!
+- Non ! Huit, neuf ! | نه! هشت، نه!
+why: هوگو حالا شمارهٔ درست را نوشته؛ سارا تشکر می‌کند. هشت و نه همان اشتباه اول بود!
+role: Sara
+
+new:
+six | Cinq, six, sept ! | پنج، شش، هفت! | use: six یعنی «شش». با «شش» فارسی هم‌ریشه است. | tip: x آخر وقتی six تنها می‌آید، صدای «س» می‌دهد.
+sept | Zéro six, sept, dix. | صفر شش، هفت، ده. | use: sept یعنی «هفت». | tip: p نوشته می‌شود ولی خوانده نمی‌شود. t آخر خوانده می‌شود.
+huit | Huit ? Non, dix ! | هشت؟ نه، ده! | use: huit یعنی «هشت». | tip: h فرانسوی هیچ‌وقت خوانده نمی‌شود. ui تند و با هم گفته می‌شود، مثل ui در nuit، و t آخر خوانده می‌شود.
+neuf | Huit, neuf, dix ! | هشت، نه، ده! | use: neuf یعنی «نُه». با «نُه» فارسی هم‌ریشه است. | tip: eu همان صدای deux است، کمی بازتر. f آخر خوانده می‌شود.
+dix | La chambre dix ? Oui, c'est ça ! | اتاق ده؟ آره، درسته! | use: dix یعنی «دَه». با «دَه» فارسی هم‌ریشه است. | tip: x آخر وقتی dix تنها می‌آید، صدای «س» می‌دهد.
+numéro | Le numéro, c'est zéro six. | شماره صفر شش است. | use: numéro یعنی «شماره»: شمارهٔ تلفن، شمارهٔ اتاق. شمارهٔ موبایل در فرانسه با zéro six یا zéro sept شروع می‌شود. | tip: u فرانسوی در فارسی نیست: لب‌ها را برای «او» گرد کن و زبان را جای «ای» نگه دار. é آخر روشن است.
+
+practice:
+Six, sept, huit, neuf, dix ! | شش، هفت، هشت، نه، ده!
+Le numéro, c'est zéro six ? | شماره صفر شش است؟
+Le numéro ? Zéro sept, huit, neuf. | شماره؟ صفر هفت، هشت، نه.
+Huit ? Non, dix ! | هشت؟ نه، ده!
+C'est la chambre six. | این اتاق شش است.
+Sept ? Oui, c'est ça ! | هفت؟ آره، درسته!
+Pardon, le numéro ? | ببخشید، شماره چند است؟

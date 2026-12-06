@@ -1,0 +1,52 @@
+code: fr-u04-l03
+title: یک موبایل دارم
+can_do: بگویی چه داری و از کسی بپرسی «... داری؟».
+
+scene: سارا به یک مغازهٔ موبایل‌فروشی می‌رود. موبایلش ایرانی است و هنوز شمارهٔ فرانسوی ندارد.
+image: A small bright phone shop in Lyon with phones in glass cases. The Vendeur leans on the counter with a friendly smile; Sara holds out her own phone to show him, a little shy but determined.
+Vendeur: Bonjour, madame ! Vous avez un portable ? | سلام، خانم! موبایل دارید؟
+Sara: Oui, j'ai un portable. Voilà ! | بله، یک موبایل دارم. بفرمایید!
+- Oui, je suis un portable. | بله، من یک موبایل هستم.
+- Non, j'ai une voiture. | نه، یک ماشین دارم.
+why: فروشنده پرسید موبایل دارد یا نه. سارا موبایل دارد و آن را نشان می‌دهد. (و سارا موبایل نیست!)
+Vendeur: Très bien ! Et vous avez un numéro ? | خیلی خوب! شماره هم دارید؟
+Sara: Non. Un numéro, s'il vous plaît ! | نه. یک شماره، لطفاً!
+- Oui, j'ai une voiture. | بله، یک ماشین دارم.
+- Merci ! Au revoir ! | ممنون! خداحافظ!
+why: سارا هنوز شمارهٔ فرانسوی ندارد و برای همین به مغازه آمده؛ پس یک شماره می‌خواهد.
+Vendeur: Voilà le numéro ! | این هم شماره!
+role: Sara
+
+new:
+avoir | J'ai un portable. | من یک موبایل دارم. | use: avoir یعنی «داشتن». این شکل اصلی فعل است، همان که در فرهنگ لغت می‌آید؛ در جمله با هر کس شکلش عوض می‌شود: j'ai یعنی «دارم». | tip: avoir را با «آ» شروع کن؛ oi صدای «وا» می‌دهد و r آخر از ته گلوست.
+téléphone | J'ai un téléphone. | من یک تلفن دارم. | use: téléphone یعنی «تلفن»، درست مثل فارسی. هم برای تلفن خانه است، هم برای موبایل. | tip: ph مثل «ف» خوانده می‌شود. هر دو é روشن‌اند و e آخر خوانده نمی‌شود.
+portable | Vous avez un portable ? | شما موبایل دارید؟ | use: portable یعنی «موبایل». فرانسوی‌ها در گفتگو به موبایل بیشتر portable می‌گویند تا téléphone. | tip: r از ته گلوست و e آخر خوانده نمی‌شود: ble آخر کوتاه است.
+voiture | Tu as une voiture ? | تو ماشین داری؟ | use: voiture یعنی «ماشین» (اتومبیل). مؤنث است، پس با une می‌آید: une voiture. | tip: oi صدای «وا» می‌دهد. u را با لب‌های گرد و زبانِ جای «ای» بگو، و e آخر خوانده نمی‌شود.
+
+teaches:
+j'ai | (من) دارم | J'ai un téléphone. | من یک تلفن دارم. | note: j'ai یعنی «دارم». j' همان je است: وقتی کلمهٔ بعدی با صدادار شروع می‌شود، e می‌افتد و j' به آن کلمه می‌چسبد. پس j'ai می‌گوییم، نه je ai.
+
+pattern: دارم، داری، دارد
+ask: سارا و فروشنده هر دو از «داشتن» حرف می‌زنند. بشنو: «دارم» و «دارید» در فرانسوی چه شکلی دارند؟
+see: J'ai un portable. | من یک موبایل دارم.
+see: Vous avez un portable ? | شما موبایل دارید؟
+see: Tu as une voiture ? | تو ماشین داری؟
+note: در فارسی «داشتن» با هر کس شکل دیگری دارد: دارم، داری، دارد، دارید.
+note: فرانسوی هم همین‌طور است: j'ai، tu as، il a، elle a، vous avez.
+note: tu as و il a یک‌جور شنیده می‌شوند، چون s آخرِ as خوانده نمی‌شود؛ فقط در نوشتن فرق دارند.
+note: در vous avez، s آخرِ vous به avez می‌چسبد و صدای «ز» می‌دهد.
+row: j'{je} | ai | من ... دارم
+row: tu | as | تو ... داری
+row: il | a | او ... دارد (مرد)
+row: elle | a | او ... دارد (زن)
+row: vous | avez | شما ... دارید
+
+practice:
+J'ai un portable. | من یک موبایل دارم.
+Tu as une voiture ? | تو ماشین داری؟
+Vous avez un téléphone ? | شما تلفن دارید؟
+Léo a une voiture. | لئو ماشین دارد.
+Elle a un portable. | او یک موبایل دارد.
+Oui, j'ai un numéro. | بله، یک شماره دارم.
+Hugo a un stylo et un livre. | هوگو یک خودکار و یک کتاب دارد.
+Tu as un téléphone ? Oui, voilà ! | تلفن داری؟ آره، بفرما!

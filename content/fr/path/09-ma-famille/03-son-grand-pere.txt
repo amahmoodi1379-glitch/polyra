@@ -1,0 +1,51 @@
+code: fr-u09-l03
+title: پدربزرگش، مادربزرگش
+can_do: بگویی چیزی یا کسی مال اوست: پدربزرگش، خاله‌اش، مدرسه‌اش.
+
+scene: سارا در گوشی‌اش یک عکس قدیمی را به اینس نشان می‌دهد: رضا در اصفهان، پیش پدربزرگ و مادربزرگشان.
+image: Close-up of Sara's hands holding her phone, Inès looking over her shoulder. On the phone screen, a photo of a young Reza in a garden in Isfahan between his smiling grandfather with a white moustache and his grandmother in a flowered scarf, a turquoise-tiled wall behind them.
+Inès: Et la photo, là ? C'est Reza ? | این عکس چی؟ رضا است؟
+Sara: Oui, c'est Reza avec son grand-père. | آره، رضا با پدربزرگش است.
+- Oui, c'est Reza avec sa grand-père. | آره، رضا با پدربزرگش است.
+- Oui, c'est Reza avec ton grand-père. | آره، رضا با پدربزرگِ تو است.
+why: grand-père با un می‌آید، پس son، نه sa. و این پدربزرگِ رضاست، نه پدربزرگِ اینس؛ پس ton نه.
+Inès: Et la femme ? | و آن زن؟
+Sara: C'est sa grand-mère. Ses grands-parents sont à Ispahan. | مادربزرگش است. پدربزرگ و مادربزرگش در اصفهان هستند.
+- C'est son grand-mère. Ses grands-parents sont à Ispahan. | مادربزرگش است. پدربزرگ و مادربزرگش در اصفهان هستند.
+- C'est sa grand-mère. Son grands-parents sont à Ispahan. | مادربزرگش است. پدربزرگ و مادربزرگش در اصفهان هستند.
+why: grand-mère با une می‌آید، پس sa. grands-parents دو نفرند، پس ses، نه son.
+Inès: Et ton oncle ? Il est à Ispahan aussi ? | عمویت چی؟ او هم در اصفهان است؟
+Sara: Non, mon oncle et ma tante sont à Chiraz. | نه، عمو و عمه‌ام در شیراز هستند.
+- Non, mon oncle et mon tante sont à Chiraz. | نه، عمو و عمه‌ام در شیراز هستند.
+- Non, mon oncle et ma tante est à Chiraz. | نه، عمو و عمه‌ام در شیراز است.
+why: tante با une می‌آید، پس ma tante. و دو نفرند، پس sont، نه est.
+role: Sara
+
+new:
+grand-père | C'est mon grand-père. | پدربزرگم است. | use: grand-père یعنی «پدربزرگ»؛ کلمه‌به‌کلمه «پدرِ بزرگ»، درست مثل فارسی. | tip: d آخرِ grand خوانده نمی‌شود. grand-père را یکسره، مثل یک کلمه بگو.
+grand-mère | Ma grand-mère est à Ispahan. | مادربزرگم در اصفهان است. | use: grand-mère یعنی «مادربزرگ». اینجا grand بی e می‌ماند، با اینکه mère با une می‌آید. | tip: d خوانده نمی‌شود و grand-mère یکسره گفته می‌شود.
+grands-parents | Mes grands-parents sont à Ispahan. | پدربزرگ و مادربزرگم در اصفهان هستند. | use: grands-parents یعنی «پدربزرگ و مادربزرگ» با هم. همیشه جمع است: les grands-parents، mes grands-parents. | tip: هیچ‌کدام از s‌ها خوانده نمی‌شود؛ صدایش مثل grand-parent است.
+oncle | Mon oncle est à Chiraz. | عمویم در شیراز است. | use: oncle یعنی «عمو» و «دایی»؛ فرانسوی برای هر دو یک کلمه دارد. | tip: on صدای بینی است و e آخر خوانده نمی‌شود. mon و oncle به هم می‌چسبند: n میانشان شنیده می‌شود.
+tante | Ma tante est très gentille. | خاله‌ام خیلی مهربان است. | use: tante یعنی «عمه» و «خاله»، هر دو. | tip: an صدای بینی است. t آخر خوانده می‌شود، ولی e آخر نه.
+
+pattern: «ـَش»: son، sa، ses
+ask: سارا عکس رضا را نشان می‌دهد. بشنو: «پدربزرگش» و «مادربزرگش» را چطور می‌گوید؟
+see: C'est Reza avec son grand-père. | رضا با پدربزرگش است.
+see: C'est sa grand-mère. | مادربزرگش است.
+see: Ses grands-parents sont à Ispahan. | پدربزرگ و مادربزرگش در اصفهان هستند.
+note: برای «او» هم همان راه است، این بار با s: son برای اسم‌های un، sa برای اسم‌های une، ses برای چند تا.
+note: مثل «ـَش» فارسی، son و sa نمی‌گویند صاحبش زن است یا مرد. sa grand-mère هم «مادربزرگِ رضا» است، هم «مادربزرگِ سارا».
+note: یک نکتهٔ کوچک: پیش از اسمِ une که با صدادار شروع می‌شود، son می‌گوییم، نه sa: une école، ولی son école. برای گفتن راحت‌تر است. mon و ton هم همین‌طورند.
+row: *son* | oncle | عمویش
+row: *sa* | tante | خاله‌اش
+row: *ses* | grands-parents | پدربزرگ و مادربزرگش
+row: *son* | école | مدرسه‌اش
+
+practice:
+C'est mon grand-père. | پدربزرگم است.
+Reza est avec sa grand-mère. | رضا با مادربزرگش است.
+Mes grands-parents sont à Ispahan. | پدربزرگ و مادربزرگم در اصفهان هستند.
+Inès a un oncle à Nice. | اینس یک عمو در نیس دارد.
+Sa tante est très sympathique. | خاله‌اش خیلی خوش‌برخورد است.
+Son école est près d'ici ? | مدرسه‌اش نزدیک اینجاست؟
+Mon oncle et ma tante sont à Chiraz. | عمو و عمه‌ام در شیراز هستند.

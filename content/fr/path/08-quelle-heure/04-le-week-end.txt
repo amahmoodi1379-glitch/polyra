@@ -1,0 +1,48 @@
+code: fr-u08-l04
+title: آخر هفته
+can_do: بگویی امروز چه روزی است و بگویی شنبه‌ها و یکشنبه‌ها چه کار می‌کنی.
+
+scene: جمعه عصر در آشپزخانهٔ خوابگاه. کلوئه خوشحال است: کلاس‌ها تمام شده و آخر هفته شروع می‌شود.
+image: Friday evening in the shared kitchen of the student residence. Chloé, in her yellow raincoat, throws her arms up happily with a paintbrush still in one hand; Sara laughs, putting her backpack down on a chair. A wall calendar without numbers or words, two squares at the end of the row coloured pink. Golden evening light.
+Chloé: Sara ! Aujourd'hui, c'est vendredi ! | سارا! امروز جمعه است!
+Sara: Oui ! Samedi et dimanche, c'est le week-end ! | آره! شنبه و یکشنبه آخر هفته است!
+- Oui ! Aujourd'hui, c'est lundi ! | آره! امروز دوشنبه است!
+- Oui ! Samedi et dimanche, on a cours de français. | آره! شنبه و یکشنبه کلاس فرانسه داریم.
+why: کلوئه گفت امروز جمعه است، نه دوشنبه. و شنبه و یکشنبه آخر هفته است؛ کلاسی در کار نیست!
+Chloé: Le samedi, je vais au marché. Et toi ? | من شنبه‌ها می‌روم بازار. تو چی؟
+Sara: Moi, le dimanche, je vais au parc. | من یکشنبه‌ها می‌روم پارک.
+- Moi, le dimanche, je vais à le parc. | من یکشنبه‌ها می‌روم پارک.
+- Moi, je suis le dimanche. | من یکشنبه هستم.
+why: à و le کنار هم نمی‌آیند و می‌شوند au: au parc. و سارا که یکشنبه نیست!
+Chloé: Très bien ! Bon week-end ! | خیلی خوب! آخر هفتهٔ خوبی داشته باشی!
+role: Sara
+
+new:
+samedi | Samedi, on va au cinéma ? | شنبه برویم سینما؟ | use: samedi یعنی «شنبه». در فرانسه شنبه اولین روزِ آخر هفته است. | tip: a کوتاه است و e وسط تقریباً خوانده نمی‌شود.
+dimanche | Le dimanche, je vais au parc. | یکشنبه‌ها می‌روم پارک. | use: dimanche یعنی «یکشنبه»، روز آخر هفته. در فرانسه یکشنبه‌ها بیشتر مغازه‌ها بسته‌اند. | tip: an صدای بینی است. ch مثل «ش» است و e آخر خوانده نمی‌شود.
+week-end | Bon week-end ! | آخر هفتهٔ خوبی داشته باشی! | use: week-end یعنی «آخر هفته»، یعنی شنبه و یکشنبه. Bon week-end ! را جمعه‌ها موقع خداحافظی می‌گویند. | tip: کلمه از انگلیسی آمده: w مثل «و» است. en آخر اینجا صدای بینی ندارد: n و d آخر هر دو خوانده می‌شوند.
+semaine | La semaine, je suis à l'université. | در طول هفته دانشگاهم. | use: semaine یعنی «هفته». la semaine یعنی روزهای کاری هفته، از دوشنبه تا جمعه، در برابرِ le week-end. | tip: ai مثل «اِ» باز است و e آخر خوانده نمی‌شود.
+aujourd'hui | Aujourd'hui, c'est vendredi ! | امروز جمعه است! | use: aujourd'hui یعنی «امروز». برای گفتنِ روزِ امروز: Aujourd'hui, c'est vendredi. | tip: au مثل «اُ» است. j مثل «ژ» است و d' به hui می‌چسبد؛ h خوانده نمی‌شود.
+
+pattern: dimanche یعنی «یکشنبه»، le dimanche یعنی «یکشنبه‌ها»
+ask: سارا گفت Samedi et dimanche, c'est le week-end و بعد Le dimanche, je vais au parc. بشنو: کجا le آمد؟
+see: Aujourd'hui, c'est vendredi ! | امروز جمعه است!
+see: Samedi, on va au cinéma ? | شنبه برویم سینما؟
+see: Le dimanche, je vais au parc. | یکشنبه‌ها می‌روم پارک.
+note: در فارسی «یکشنبه» یعنی همین یکشنبه، و «یکشنبه‌ها» یعنی هر یکشنبه.
+note: فرانسوی به‌جای «ـها» یک le پیش از روز می‌گذارد: le dimanche یعنی «یکشنبه‌ها».
+note: بدون le فقط همین یک روز است: samedi یعنی «همین شنبه».
+note: برای گفتنِ اینکه امروز چه روزی است c'est می‌گویی: c'est vendredi.
+row: *c'est* | samedi | شنبه است
+row: *le* | samedi | شنبه‌ها
+row: *le* | week-end | آخر هفته‌ها
+
+practice:
+Aujourd'hui, c'est samedi ! | امروز شنبه است!
+Le dimanche, je vais au parc. | یکشنبه‌ها می‌روم پارک.
+Bon week-end, Chloé ! | آخر هفتهٔ خوبی داشته باشی، کلوئه!
+La semaine, je suis à l'université. | در طول هفته دانشگاهم.
+Le samedi, Chloé va au marché. | کلوئه شنبه‌ها به بازار می‌رود.
+Samedi, on va au cinéma ? | شنبه برویم سینما؟
+Aujourd'hui, c'est le week-end ! | امروز آخر هفته است!
+Le week-end, je ne travaille pas. | آخر هفته‌ها کار نمی‌کنم.

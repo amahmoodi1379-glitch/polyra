@@ -1,0 +1,48 @@
+code: fr-u04-l06
+title: اینجا ... هست
+can_do: بگویی جایی چه چیزهایی هست و بپرسی چندتا هست.
+
+scene: اما، هم‌کلاسی انگلیسی سارا، برای اولین بار به خوابگاه آمده. سارا ساختمان را نشانش می‌دهد.
+image: The hall of the old stone student residence in Lyon, with a wide wooden staircase winding up five floors. Sara points up the stairs proudly; Emma, holding her notebook full of stickers, looks up amazed.
+Emma: C'est ici ? L'immeuble est grand ! | اینجاست؟ ساختمان بزرگ است!
+Sara: Oui ! Il y a cinq étages. | آره! پنج طبقه دارد.
+- Oui ! J'ai cinq ans. | آره! من پنج سالم است.
+- Non, merci. Au revoir ! | نه، ممنون. خداحافظ!
+why: اما از ساختمان حرف زد؛ سارا می‌گوید چند طبقه دارد. (و سارا پنج ساله نیست!)
+Emma: Il y a combien de chambres ? | چند تا اتاق هست؟
+Sara: Il y a seize chambres. Et voilà l'escalier ! | شانزده تا اتاق هست. این هم راه‌پله!
+- Il y a seize ans. Et voilà l'escalier ! | شانزده سال هست. این هم راه‌پله!
+- J'ai seize chambres. Et voilà l'escalier ! | من شانزده تا اتاق دارم. این هم راه‌پله!
+why: اما می‌پرسد در ساختمان چند تا اتاق هست. seize ans سن است، و سارا خودش شانزده اتاق ندارد!
+Emma: Ah ! Il est grand, l'escalier ! | آه! چه راه‌پلهٔ بزرگی!
+role: Sara
+
+new:
+il y a | Il y a un lit. | یک تخت هست. | use: il y a یعنی «هست» یا «وجود دارد». با آن می‌گویی جایی چه چیزی هست، چه یکی، چه چندتا. | tip: سه کلمه را با هم و تند بگو، مثل یک کلمه. y مثل «ای» است.
+étage | Il y a cinq étages. | پنج طبقه هست. | use: étage یعنی «طبقه» (طبقهٔ ساختمان). در فرانسه طبقهٔ همکف را نمی‌شمارند: طبقهٔ یک، اولین طبقه بالای همکف است. | tip: é روشن است. g پیش از e صدای «ژ» می‌دهد و e آخر خوانده نمی‌شود.
+escalier | Et voilà l'escalier ! | این هم راه‌پله! | use: escalier یعنی «راه‌پله» یا «پله‌ها». در فرانسوی همهٔ پله‌ها با هم یک escalier است. | tip: er آخر مثل é خوانده می‌شود و r آن خوانده نمی‌شود.
+immeuble | L'immeuble est grand ! | ساختمان بزرگ است! | use: immeuble یعنی «ساختمان» چندطبقه، با چند خانه یا اتاق در آن، مثل خوابگاه سارا. | tip: im اینجا صدای بینی نیست، چون دو m پشت هم آمده. eu مثل eu در neuf است و e آخر خوانده نمی‌شود.
+
+pattern: il y a: «... هست»، برای یکی و چندتا
+ask: سارا از یک راه‌پله و از شانزده اتاق حرف می‌زند. بشنو: اول هر دو جمله چه می‌آید؟
+see: Il y a un lit. | یک تخت هست.
+see: Il y a seize chambres. | شانزده تا اتاق هست.
+see: Il y a combien de chambres ? | چند تا اتاق هست؟
+note: در فارسی می‌گوییم «یک تخت هست» و «شانزده اتاق هست»؛ «هست» برای یکی و چندتا یکی است.
+note: فرانسوی هم همین‌طور است: il y a، هم برای یکی و هم برای چندتا. فقط il y a اول جمله می‌آید.
+note: il y a را کلمه‌به‌کلمه معنی نکن؛ هر سه کلمه با هم یعنی «هست».
+note: برای پرسیدن تعداد بگو il y a combien de ...؟ پیش از اسم، de می‌آید: combien de chambres یعنی «چند تا اتاق».
+row: il | y | a | *un* | lit | یک تخت هست
+row: il | y | a | *une* | chaise | یک صندلی هست
+row: il | y | a | *des* | livres | چند تا کتاب هست
+row: il | y | a | *cinq* | étages | پنج طبقه هست
+row: il | y | a | combien | de | chambres | چند تا اتاق هست؟
+
+practice:
+Il y a un lit et une table. | یک تخت و یک میز هست.
+Il y a combien de chambres ? | چند تا اتاق هست؟
+Il y a cinq étages. | پنج طبقه هست.
+Ici, il y a un escalier. | اینجا یک راه‌پله هست.
+Il y a des livres sur le lit. | روی تخت چند کتاب هست.
+L'immeuble est grand ! | ساختمان بزرگ است!
+Il y a une chaise pour Emma. | یک صندلی برای اما هست.

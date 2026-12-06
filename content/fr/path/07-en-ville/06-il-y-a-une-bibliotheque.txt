@@ -1,0 +1,49 @@
+code: fr-u07-l06
+title: اینجا کتابخانه هست؟
+can_do: بپرسی در یک محله چه جاهایی هست و بفهمی چه چیزی نیست.
+
+scene: سارا با چند کتاب زیر بغل در حیاط ساختمان است. خانم رو روی نیمکت نشسته و سگش کنارش است.
+image: The stone courtyard of the old Lyon building in the afternoon. Madame Roux sits on a green bench with her small dog beside her; Sara, holding a pile of books against her chest, leans towards her with a hopeful question. Pigeons on the cobblestones.
+Sara: Pardon, madame ! Il y a une bibliothèque ici ? | ببخشید خانم! اینجا کتابخانه هست؟
+- Pardon, madame ! Il y a un bibliothèque ici ? | ببخشید خانم! اینجا کتابخانه هست؟
+- Salut ! Il y a une bibliothèque ici ? | سلام! اینجا کتابخانه هست؟
+why: bibliothèque با une می‌آید: une bibliothèque. و با خانم رو salut نمی‌گوییم.
+Madame Roux: Oui, sur la place, à côté de la poste. | بله، توی میدان، کنارِ پست.
+Sara: Merci ! Et il y a une piscine ? | ممنون! استخر هم هست؟
+- Merci ! Et il y a un piscine ? | ممنون! استخر هم هست؟
+- Merci ! Et je suis une piscine ? | ممنون! من یک استخر هستم؟
+why: piscine هم با une می‌آید: une piscine. و سارا می‌پرسد استخر هست یا نه.
+Madame Roux: Non, il n'y a pas de piscine. Mais il y a des magasins ! | نه، استخر نیست. ولی چند تا مغازه هست!
+Sara: Pas de piscine... Pas de problème ! Merci, madame ! | استخر نیست... مشکلی نیست! ممنون خانم!
+- Ah, il y a une piscine ! Merci, madame ! | آها، استخر هست! ممنون خانم!
+- Oui, j'ai une piscine ! Merci, madame ! | آره، من استخر دارم! ممنون خانم!
+why: خانم رو گفت استخر نیست. سارا ناراحت نمی‌شود و با لبخند می‌گوید مشکلی نیست.
+role: Sara
+
+new:
+bibliothèque | Il y a une bibliothèque ici ? | اینجا کتابخانه هست؟ | use: bibliothèque یعنی «کتابخانه»، جایی که کتاب می‌گیری و درس می‌خوانی. | tip: th مثل «ت» است و qu مثل «ک». è یک «اِ» باز است و e آخر خوانده نمی‌شود.
+piscine | La piscine est grande ! | استخر بزرگ است! | use: piscine یعنی «استخر». در فرانسه بیشتر محله‌ها یک استخر عمومی دارند. | tip: sc مثل یک «س» است. ine آخر مثل «این» است و n آن خوانده می‌شود.
+place | La poste est sur la place. | پست توی میدان است. | use: place یعنی «میدان»، جای باز و بزرگی در شهر با مغازه و کافه دورش. «در میدان» در فرانسوی می‌شود sur la place. | tip: c پیش از e صدای «س» می‌دهد و e آخر خوانده نمی‌شود. a روشن است.
+magasin | Il y a un magasin là-bas. | آنجا یک مغازه هست. | use: magasin یعنی «مغازه» یا «فروشگاه». | tip: s بین دو صدادار صدای «ز» می‌دهد. in آخر صدای بینی است و n خوانده نمی‌شود.
+
+pattern: «... هست» و «... نیست»، با des هم
+ask: خانم رو گفت il y a des magasins و il n'y a pas de piscine. بشنو: بعد از pas، une و des چه می‌شوند؟
+see: Il y a une piscine ? | استخر هست؟
+see: Non, il n'y a pas de piscine. | نه، استخر نیست.
+see: Il y a des magasins. | چند تا مغازه هست.
+note: در فارسی می‌گوییم «یک استخر هست»، ولی «استخر نیست»؛ «یک» را نمی‌گوییم.
+note: درس سگ و گربه یادت هست؟ بعد از ne ... pas، un و une می‌شوند de.
+note: des هم همین‌طور است: il y a des magasins، ولی il n'y a pas de magasins.
+row: il | y | a | *une* | piscine | یک استخر هست
+row: il | n'y | a | pas | *de* | piscine | استخر نیست
+row: il | y | a | *des* | magasins | چند تا مغازه هست
+row: il | n'y | a | pas | *de* | magasins | مغازه نیست
+
+practice:
+Il y a une bibliothèque sur la place. | توی میدان یک کتابخانه هست.
+Il n'y a pas de piscine ici. | اینجا استخر نیست.
+Il y a des magasins près du marché. | نزدیکِ بازار چند تا مغازه هست.
+Il n'y a pas de magasins ici. | اینجا مغازه نیست.
+La bibliothèque est à côté de la poste. | کتابخانه کنارِ پست است.
+Il y a une piscine près du parc ? | نزدیکِ پارک استخر هست؟
+Le magasin est en face de la banque. | مغازه روبه‌روی بانک است.

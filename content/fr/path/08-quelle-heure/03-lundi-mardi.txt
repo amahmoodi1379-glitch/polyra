@@ -1,0 +1,34 @@
+code: fr-u08-l03
+title: دوشنبه، سه‌شنبه...
+can_do: روزهای کاری هفته را بگویی و بگویی کدام روز چه کار می‌کنی.
+
+scene: سارا برنامهٔ کلاس‌هایش را از تابلوی دانشگاه در دفترش می‌نویسد. اما کنارش است و برنامه را نمی‌بیند.
+image: A university corridor in Lyon with a big cork notice board covered with timetables made of coloured squares, without any words. Sara copies the timetable into her notebook; Emma stands on tiptoe behind her, trying to see over the shoulders of other students.
+Emma: Sara, on a cours de français quand ? | سارا، کلاس فرانسه کی داریم؟
+Sara: Lundi, mardi et jeudi. | دوشنبه، سه‌شنبه و پنجشنبه.
+- À la bibliothèque, près du{du-contr} parc. | در کتابخانه، نزدیکِ پارک.
+- Avec Monsieur Dubois. | با آقای دوبوا.
+why: اما پرسید «کِی» (quand)، نه «کجا» یا «با چه کسی». پس سارا روزها را می‌گوید.
+Emma: Et mercredi ? | و چهارشنبه؟
+Sara: Mercredi, pas de cours. On va à la bibliothèque ? | چهارشنبه کلاس نداریم. برویم کتابخانه؟
+- Mercredi, c'est jeudi. | چهارشنبه، پنجشنبه است.
+- Mercredi, pas de cours. Bonne nuit ! | چهارشنبه کلاس نداریم. شب بخیر!
+why: چهارشنبه کلاس نیست، پس سارا پیشنهاد کتابخانه می‌دهد. چهارشنبه هم که پنجشنبه نیست!
+Emma: D'accord ! Et vendredi, on va au cinéma ! | باشه! و جمعه می‌رویم سینما!
+role: Sara
+
+new:
+lundi | Lundi, on a cours de français. | دوشنبه کلاس فرانسه داریم. | use: lundi یعنی «دوشنبه». در فرانسه هفته از lundi شروع می‌شود، نه از شنبه. | tip: un صدای بینی است. i آخر کوتاه و روشن است. همهٔ روزها با di تمام می‌شوند.
+mardi | Mardi, je vais à la banque. | سه‌شنبه به بانک می‌روم. | use: mardi یعنی «سه‌شنبه». | tip: ar کوتاه است و r از ته گلو. i آخر روشن است.
+mercredi | Mercredi, pas de cours ! | چهارشنبه کلاس نداریم! | use: mercredi یعنی «چهارشنبه». در فرانسه بچه‌های مدرسه چهارشنبه‌ها معمولاً کلاس ندارند یا نیم‌روزند. | tip: er اول یک «اِ» باز است با r از ته گلو. e وسط تقریباً خوانده نمی‌شود.
+jeudi | Jeudi, je travaille. | پنجشنبه کار می‌کنم. | use: jeudi یعنی «پنجشنبه». | tip: j مثل «ژ» است. eu صدایی است بین «اِ» و «او»، با لب‌های گرد.
+vendredi | Vendredi, on va au cinéma ? | جمعه برویم سینما؟ | use: vendredi یعنی «جمعه». ولی حواست باشد: در فرانسه جمعه روز کار و کلاس است؛ تعطیلی شنبه و یکشنبه است. | tip: en اول صدای بینی است. e وسط تقریباً خوانده نمی‌شود.
+
+practice:
+Lundi, mardi, mercredi, jeudi, vendredi. | دوشنبه، سه‌شنبه، چهارشنبه، پنجشنبه، جمعه.
+On a cours lundi et jeudi. | دوشنبه و پنجشنبه کلاس داریم.
+Mardi, je vais à la banque. | سه‌شنبه به بانک می‌روم.
+Jeudi, je travaille à la bibliothèque. | پنجشنبه در کتابخانه کار می‌کنم.
+Vendredi, on va au cinéma ? | جمعه برویم سینما؟
+Mercredi, pas de cours ! | چهارشنبه کلاس نداریم!
+Tu es où jeudi ? | پنجشنبه کجایی؟

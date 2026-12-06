@@ -1,0 +1,37 @@
+code: fr-u08-l06
+title: دیر کردم!
+can_do: بگویی دیر کرده‌ای و عذرخواهی کنی، و بگویی زود است یا دیر.
+
+scene: دوشنبه صبح. اتوبوس دیر آمده و سارا ساعت نه و بیست دقیقه نفس‌زنان به کلاس می‌رسد.
+image: A university classroom on a Monday morning. Sara bursts through the door out of breath, hair messy from running, holding her backpack strap; Monsieur Dubois stands at the board and taps his wristwatch with a half-stern, half-amused face. Emma, at her desk, hides a smile behind her notebook.
+Sara: Pardon, monsieur ! Je suis en retard ! | ببخشید آقا! دیر کردم!
+- Salut ! Je suis en retard ! | سلام! دیر کردم!
+- Pardon, monsieur ! Je suis à l'heure ! | ببخشید آقا! سر وقتم!
+why: کلاس ساعت نه بود و سارا دیر رسیده؛ پس عذرخواهی می‌کند. salut هم برای استاد زیادی خودمانی است.
+Monsieur Dubois: Il est neuf heures vingt, Sara ! | ساعت نه و بیست دقیقه است، سارا!
+Sara: Pardon ! Le bus est en retard ! | ببخشید! اتوبوس دیر کرد!
+- Pardon ! Le bus est à l'heure ! | ببخشید! اتوبوس سر وقت بود!
+- Pardon ! Le bus est petit ! | ببخشید! اتوبوس کوچک است!
+why: سارا دلیلِ دیر رسیدنش را می‌گوید: اتوبوس دیر کرد. اگر اتوبوس سر وقت بود، چرا دیر کرده؟ کوچک بودنِ اتوبوس هم بهانه نیست!
+Monsieur Dubois: Alors, mardi, allez à pied ! Et tôt ! | پس سه‌شنبه پیاده بیایید! و زود!
+Sara: D'accord, monsieur ! Mardi, je suis à l'heure ! | باشه آقا! سه‌شنبه سر وقتم!
+- D'accord, monsieur ! Mardi, je suis en retard ! | باشه آقا! سه‌شنبه دیر می‌کنم!
+- Vite, vite, monsieur ! | زود باشید، زود باشید، آقا!
+why: سارا قول می‌دهد سه‌شنبه سر وقت بیاید. به استاد هم نمی‌گویی «زود باش»!
+role: Sara
+
+new:
+retard | Pardon pour le retard ! | ببخشید برای تأخیر! | use: retard یعنی «تأخیر». Pardon pour le retard ! جملهٔ مؤدبانه‌ای است که وقتی دیر می‌رسی می‌گویی. | tip: e اول خیلی کوتاه است. ar کوتاه است با r از ته گلو. d آخر خوانده نمی‌شود.
+être en retard | Hugo est en retard ! | هوگو دیر کرده! | use: یعنی «دیر کردن». فرانسوی می‌گوید «در تأخیر بودن»: Hugo est en retard یعنی «هوگو دیر کرده»، و je suis en retard یعنی «دیر کرده‌ام» یا «دیرم شده». | tip: est و en را با هم و نرم بگو؛ t آخرِ est به en می‌چسبد. d آخرِ retard خوانده نمی‌شود.
+tôt | Il est six heures ? C'est tôt ! | ساعت شش است؟ زود است! | use: tôt یعنی «زود»، پیش از وقت معمول. | tip: ô یک «اُ» کشیده و گرد است. t آخر خوانده نمی‌شود.
+tard | Il est tard. Bonne nuit ! | دیر است. شب بخیر! | use: tard یعنی «دیر»: Il est tard یعنی «دیر وقت است». ولی برای «دیر کردم» tard نمی‌گویی؛ می‌گویی je suis en retard. | tip: a کوتاه است. r از ته گلوست و d آخر خوانده نمی‌شود.
+vite | Vite, vite ! Le cours commence ! | زود باش، زود باش! کلاس شروع می‌شود! | use: vite یعنی «تند» یا «با عجله». Vite ! یعنی «زود باش!». | tip: i کوتاه و روشن است. t آخر اینجا خوانده می‌شود، چون e بعدش هست.
+
+practice:
+Pardon, je suis en retard ! | ببخشید، دیر کردم!
+Pardon pour le retard ! | ببخشید برای تأخیر!
+Il est tard. Bonne nuit ! | دیر است. شب بخیر!
+Le bus est en retard. | اتوبوس دیر کرده.
+Vite, vite ! Le cours commence ! | زود باش، زود باش! کلاس شروع می‌شود!
+Il est six heures ? C'est tôt ! | ساعت شش است؟ زود است!
+Emma est à l'heure, mais Hugo est en retard. | اما سر وقت است، ولی هوگو دیر کرده.

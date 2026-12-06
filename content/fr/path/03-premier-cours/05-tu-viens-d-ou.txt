@@ -1,0 +1,51 @@
+code: fr-u03-l05
+title: اهل کجایی؟
+can_do: بپرسی کسی اهل کجاست و بگویی خودت از کدام شهر و کشور آمده‌ای.
+
+scene: ظهر، در صف سلف دانشگاه. اما از سارا می‌پرسد اهل کجاست. آقای دوبوا هم پشت سرشان در صف است.
+image: The university canteen at lunchtime. Sara and Emma stand in the queue holding trays; Emma turns to Sara with a curious smile. Just behind them, Monsieur Dubois holds a tray with a baguette sandwich and listens, amused. Busy, warm atmosphere.
+Emma: Sara, tu viens d'où ? | سارا، اهل کجایی؟
+Sara: Je viens d'Iran, de Téhéran. Et toi ? | من اهل ایرانم، اهل تهران. تو چی؟
+- Je viens de Lyon. Et toi ? | من اهل لیونم. تو چی؟
+- Je suis étudiante. Et toi ? | من دانشجو هستم. تو چی؟
+why: اما پرسید اهل کجایی. سارا از تهران آمده، نه از لیون.
+Emma: Je viens de Londres. | من اهل لندنم.
+Sara: Ah, tu es anglaise ! | آها، تو انگلیسی هستی!
+- Ah, tu es française ! | آها، تو فرانسوی هستی!
+- Ah, je suis anglaise ! | آها، من انگلیسی‌ام!
+why: لندن در انگلستان است، پس اما انگلیسی است. و سارا دربارهٔ اما حرف می‌زند، نه خودش.
+Emma: Oui ! Et vous, monsieur ? Vous venez d'où ? | آره! شما چی، آقا؟ شما اهل کجایید؟
+Monsieur Dubois: Je viens de Lyon, ici ! | من اهل لیونم، همین‌جا!
+role: Sara
+
+new:
+venir | Tu viens d'où ? | اهل کجایی؟ | use: venir یعنی «آمدن». Tu viens d'où ? کلمه‌به‌کلمه یعنی «از کجا می‌آیی؟» و با آن می‌پرسی کسی اهل کجاست. | tip: e اول venir خیلی کوتاه است و تقریباً شنیده نمی‌شود. در viens، ien از بینی است و n و s خوانده نمی‌شوند.
+pays | L'Iran est un grand pays. | ایران کشور بزرگی است. | use: pays یعنی «کشور»، مثل ایران یا فرانسه. | tip: دو تکه است: pa و بعد ys که مثل «ای» است. s آخر خوانده نمی‌شود.
+nationalité | Nationalité : iranienne. | ملیت: ایرانی. | use: nationalité یعنی «ملیت». این کلمه را بیشتر در فرم‌ها و مدارک می‌بینی، مثل فرم ثبت‌نام دانشگاه. | tip: t در ti اینجا صدای «س» می‌دهد. é آخر روشن است.
+
+teaches:
+de | از، اهلِ | Je viens de Téhéran. | من اهل تهرانم. | note: de اینجا یعنی «از». بعد از venir می‌آید و می‌گوید کسی از کجا آمده: Je viens de Lyon یعنی «اهل لیونم».
+d'{de} | از (پیش از صدادار) | Je viens d'Iran. | اهل ایرانم. | note: این همان de است. وقتی کلمهٔ بعد با صدادار شروع شود، e می‌افتد و d' به کلمهٔ بعد می‌چسبد: d'Iran، d'où.
+
+pattern: من می‌آیم، تو می‌آیی
+ask: اما، سارا و آقای دوبوا هر کدام چه گفتند؟ venir چطور عوض شد؟
+see: Tu viens d'où ? | اهل کجایی؟
+see: Je viens de Londres. | من اهل لندنم.
+see: Vous venez d'où ? | اهل کجایید؟
+note: در فارسی هم «آمدن» با هر کس عوض می‌شود: می‌آیم، می‌آیی، می‌آید.
+note: venir شکل اصلی است. با je و tu می‌شود viens، با il و elle می‌شود vient؛ صدای این سه یکی است.
+note: با vous می‌شود venez، و ez آخرش مثل é است.
+note: برای گفتن شهر یا کشور، بعدش de می‌آید، و پیش از صدادار d': Je viens d'Iran.
+row: je | viens | من می‌آیم
+row: tu | viens | تو می‌آیی
+row: il | vient | او می‌آید
+row: vous | venez | شما می‌آیید
+
+practice:
+Je viens de Téhéran. | من اهل تهرانم.
+Vous venez d'où, madame ? | شما اهل کجایید، خانم؟
+Emma vient de Londres. | اما اهل لندن است.
+Léo vient de Lyon. Il est français. | لئو اهل لیون است. او فرانسوی است.
+Elle vient d'Angleterre. | او اهل انگلستان است.
+La France est un grand pays. | فرانسه کشور بزرگی است.
+Nationalité : française. | ملیت: فرانسوی.

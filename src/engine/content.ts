@@ -225,7 +225,7 @@ export type PathLessonC = {
   chunks: { wordId: number; sayId: number; useFa: string | null; tipFa: string | null }[];
   /** Small words the lesson shows without a card (un, voilà): the word, an example and what it is, each explained before it is asked. */
   teaches: { id: number; exampleId: number | null; noteFa: string | null }[];
-  pattern: { titleFa: string; askFa: string | null; see: number[]; notesFa: string[]; rows: { cells: string[]; sentenceId: number }[] } | null;
+  pattern: { titleFa: string; askFa: string | null; see: number[]; notesFa: string[]; rows: { cells: string[]; /** The cell that changes: coloured and asked about. */ mark: number; sentenceId: number }[] } | null;
   practice: number[];
   forms: string[];
 };

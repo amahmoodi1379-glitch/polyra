@@ -1,0 +1,49 @@
+code: fr-u10-l01
+title: می‌خواهم ورزش کنم
+can_do: بگویی فردا یا امشب می‌خواهی چه کار کنی.
+
+scene: جمعه شب در آشپزخانهٔ خوابگاه. هوگو با کفش‌های فوتبالش وارد می‌شود و از برنامهٔ فردایش می‌گوید.
+image: Friday evening in the shared kitchen of the student residence. Hugo comes in proudly holding a football under his arm and a pair of football boots in his hand; Sara, at the table with a cup of tea, looks up and smiles. Warm lamp light, dark window with Lyon rooftops.
+Hugo: Salut, Sara ! Demain, je vais faire du sport. | سلام، سارا! فردا می‌خواهم ورزش کنم.
+Sara: Ah oui ? Tu vas faire quoi ? | آره؟ می‌خواهی چه کار کنی؟
+- Ah oui ? Je vais bien, merci. | آره؟ من خوبم، ممنون.
+- Bonne nuit, Hugo ! | شب بخیر، هوگو!
+why: هوگو از برنامهٔ فردایش گفت؛ سارا کنجکاو است و می‌پرسد چه ورزشی. کسی حالش را نپرسیده، و هنوز وقت خواب هم نیست!
+Hugo: Je vais jouer au football avec Léo. Et toi ? | می‌خواهم با لئو فوتبال بازی کنم. تو چی؟
+Sara: Moi aussi, je vais faire du sport ! Je vais aller à la piscine. | من هم می‌خواهم ورزش کنم! می‌خواهم به استخر بروم.
+- Moi aussi, je va faire du sport ! Je va aller à la piscine. | من هم می‌خواهم ورزش کنم! می‌خواهم به استخر بروم.
+- Moi aussi, je vais un football ! | من هم یک فوتبال می‌روم!
+why: با je همیشه vais می‌آید، نه va. و بعد از vais یک فعل می‌آید، مثل faire یا aller؛ «یک فوتبال می‌روم» معنی ندارد!
+Hugo: Très bien ! À demain ! | خیلی خوب! تا فردا!
+role: Sara
+
+new:
+sport | Léo adore le sport. | لئو عاشق ورزش است. | use: sport یعنی «ورزش»: فوتبال، شنا، دویدن، همه sport هستند. حواست باشد: در فارسی «اسپرت» یعنی لباس راحت، ولی sport فرانسوی یعنی خودِ «ورزش». | tip: r از ته گلوست و t آخر خوانده نمی‌شود. o کوتاه و باز است.
+faire du sport | Je vais faire du sport. | می‌خواهم ورزش کنم. | use: یعنی «ورزش کردن». فرانسوی برای ورزش کردن faire («کردن») می‌گوید و پیش از sport یک du می‌گذارد: faire du sport. | tip: سه کلمه را با هم و پشت سر هم بگو. du کوتاه است و u آن با لب‌های گرد گفته می‌شود.
+football | Tu aimes le football ? | فوتبال دوست داری؟ | use: football همان «فوتبال» است. فرانسوی‌ها خیلی وقت‌ها کوتاهش می‌کنند و فقط می‌گویند le foot. | tip: oo مثل «او»ی کوتاه است. آخرش، all، به «اُل» نزدیک است، نه «آل».
+jouer au football | Je vais jouer au football. | می‌خواهم فوتبال بازی کنم. | use: یعنی «فوتبال بازی کردن». jouer یعنی «بازی کردن»، و پیش از اسم بازی au می‌آید: jouer au football. | tip: ou در jouer مثل «او» است و er آخر مثل é؛ r خوانده نمی‌شود. au فقط یک «اُ» کوتاه است.
+
+pattern: آیندهٔ نزدیک: aller + فعل
+ask: هوگو از فردا حرف می‌زند. بشنو: بعد از je vais چه می‌آید؟
+see: Je vais faire du sport. | می‌خواهم ورزش کنم.
+see: Je vais jouer au football. | می‌خواهم فوتبال بازی کنم.
+see: Nous allons danser ce soir ! | امشب می‌خواهیم برقصیم!
+note: در فارسی برای کاری که به‌زودی می‌کنیم می‌گوییم «می‌خواهم بروم» یا «قرار است ورزش کنم».
+note: فرانسوی همان aller («رفتن») را می‌گوید و بعدش شکلِ اصلیِ یک فعل را: je vais manger یعنی «می‌خواهم غذا بخورم».
+note: شکلِ اصلی همان است که در فرهنگ لغت می‌آید و بیشترِ وقت‌ها آخرش er است: manger، jouer، danser.
+note: فقط aller با هر کس عوض می‌شود: je vais، tu vas، il va، nous allons. فعلِ دوم هیچ‌وقت عوض نمی‌شود.
+note: این راه خیلی به‌درد می‌خورد: با هر فعلی که بلدی، از فردا و امشب حرف بزن!
+row: je | vais | manger | من می‌خواهم غذا بخورم
+row: tu | vas | travailler | تو می‌خواهی کار کنی
+row: il | va | jouer | او می‌خواهد بازی کند
+row: nous | allons | danser | ما می‌خواهیم برقصیم
+
+practice:
+Demain, je vais faire du sport. | فردا می‌خواهم ورزش کنم.
+Je vais jouer au football avec Hugo. | می‌خواهم با هوگو فوتبال بازی کنم.
+Tu vas travailler ce soir ? | امشب می‌خواهی کار کنی؟
+Léo ? Il va jouer au football. | لئو؟ می‌خواهد فوتبال بازی کند.
+Nous allons danser ce soir ! | امشب می‌خواهیم برقصیم!
+Je vais manger chez Inès. | می‌خواهم خانهٔ اینس غذا بخورم.
+Vous allez faire du sport, madame ? | می‌خواهید ورزش کنید، خانم؟
+Hugo adore le football. | هوگو عاشق فوتبال است.

@@ -1,0 +1,54 @@
+code: fr-u05-l03
+title: چند است؟
+can_do: قیمت چیزی را بپرسی، جوابش را بفهمی و بگویی گران است.
+
+scene: سارا با نان‌هایش جلوی صندوق نانوایی است. نمی‌داند چقدر باید بپردازد و صدای نانوا را هم خوب نمی‌شنود...
+image: The till of the small bakery on Sara's street. Sara, holding two baguettes under her arm, leans forward with wide surprised eyes; the Boulangère laughs kindly and holds up two fingers. A small cash register and a basket of croissants on the counter.
+Sara: C'est combien ? | چند است؟
+- C'est qui ? | این کیست؟
+- Tu as quel âge ? | چند سالت است؟
+why: سارا می‌خواهد قیمت را بداند، نه اسم یا سن نانوا را.
+Boulangère: Ça coûte deux euros. | دو یورو می‌شود.
+Sara: Vingt euros ?! C'est cher ! | بیست یورو؟! گران است!
+- Vingt ans ?! C'est cher ! | بیست سال؟! گران است!
+- Merci ! C'est ça ! | ممنون! درسته!
+why: سارا خیال کرده «بیست» شنیده و تعجب کرده. حرف از پول است، نه سن.
+Boulangère: Non, non : deux euros ! | نه، نه: دو یورو!
+Sara: Ah ! Deux euros ! Voilà ! Merci ! | آها! دو یورو! بفرمایید! ممنون!
+- Ah ! Vingt euros ! Voilà ! | آها! بیست یورو! بفرمایید!
+- Pardon, c'est qui ? | ببخشید، این کیست؟
+why: قیمت دو یوروست، نه بیست. سارا خیالش راحت می‌شود و پول را می‌دهد.
+role: Sara
+
+new:
+euro | Ça coûte un euro. | یک یورو می‌شود. | use: euro یعنی «یورو»، پول فرانسه و خیلی از کشورهای اروپا. یک euro، دو euros. | tip: eu اول در فارسی نیست: لب‌ها را برای «او» گرد کن و «اِ» بگو. بعد ro با r نرم. در un euro، n به euro می‌چسبد.
+coûter | Ça coûte combien ? | چقدر می‌شود؟ | use: coûter یعنی «قیمت داشتن». Ça coûte combien ? یعنی «قیمتش چند است؟» و جوابش Ça coûte ... euros است: «... یورو می‌شود». | tip: ou مثل «او» است. در coûte، t شنیده می‌شود ولی e آخر نه. در coûter، er مثل é است.
+prix | Le prix, c'est combien ? | قیمتش چند است؟ | use: prix یعنی «قیمت». | tip: r بعد از p نرم و از ته گلوست. x آخر خوانده نمی‌شود.
+cher | C'est cher ! | گران است! | use: cher یعنی «گران». وقتی قیمت زیاد است می‌گویی C'est cher ! و اگر خیلی زیاد بود C'est très cher ! | tip: ch مثل «ش» است و e مثل «اِ» باز. r آخر این بار خوانده می‌شود، نرم و از ته گلو.
+vingt | Ça coûte vingt euros. | بیست یورو می‌شود. | use: vingt یعنی «بیست». | tip: in صدای بینی است و g و t آخر خوانده نمی‌شوند. ولی پیش از کلمه‌ای که با صدادار شروع می‌شود، مثل euros، t شنیده می‌شود و به آن می‌چسبد.
+
+teaches:
+ça | این، آن | Ça coûte deux euros. | دو یورو می‌شود. | note: ça یعنی «این» یا «آن»، وقتی به چیزی اشاره می‌کنی و اسمش را نمی‌گویی. همان ça در ça va و c'est ça است. در مغازه زیاد می‌شنوی: Ça coûte combien ?
+
+pattern: پرسیدن قیمت
+ask: بشنو: سارا چطور قیمت را می‌پرسد و نانوا چطور جواب می‌دهد؟
+see: Ça coûte combien ? | چقدر می‌شود؟
+see: Ça coûte deux euros. | دو یورو می‌شود.
+note: در فارسی می‌پرسیم «چند است؟» یا «قیمتش چند است؟».
+note: فرانسوی می‌گوید Ça coûte combien ? یعنی کلمه‌به‌کلمه «این قیمت دارد چقدر؟». combien را از درس عددها می‌شناسی.
+note: کوتاه‌ترش هم خیلی رایج است: C'est combien ?
+note: یک euro، ولی دو euros: s جمع، مثل deux baguettes، که خوانده نمی‌شود.
+row: ça | coûte | combien | چقدر می‌شود؟
+row: ça | coûte | un | euro | یک یورو می‌شود.
+row: ça | coûte | deux | euros | دو یورو می‌شود.
+row: c'est | cher | گران است.
+
+practice:
+C'est combien ? | چند است؟
+Ça coûte combien ? | چقدر می‌شود؟
+Ça coûte vingt euros. | بیست یورو می‌شود.
+Le croissant ? Un euro. | کروسان؟ یک یورو.
+C'est cher ! | گران است!
+Vingt euros ? C'est très cher ! | بیست یورو؟ خیلی گران است!
+Le prix, c'est combien ? | قیمتش چند است؟
+La baguette ? Ça coûte deux euros. | باگت؟ دو یورو می‌شود.

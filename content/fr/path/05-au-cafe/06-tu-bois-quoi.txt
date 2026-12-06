@@ -1,0 +1,49 @@
+code: fr-u05-l06
+title: چی می‌نوشی؟
+can_do: بپرسی کسی چه می‌نوشد، دو چیز را پیشنهاد کنی و از دوستت خودمانی چیزی بخواهی.
+
+scene: شب در آشپزخانهٔ خوابگاه. سارا درس می‌خواند و هوگو جلوی یخچال ایستاده و برای همه نوشیدنی می‌آورد.
+image: Evening in the shared kitchen of the student residence. Hugo stands at the open fridge holding a carton of juice in one hand and a box of tea in the other, looking over his shoulder; Sara sits at the table with an open book and points at the tea, smiling. A glass of water on the counter.
+Hugo: Sara, tu bois quoi ? Un thé ou un jus ? | سارا، چی می‌نوشی؟ چای یا آب‌میوه؟
+Sara: Un thé, s'il te plaît ! | یک چای، لطفاً!
+- Un thé, s'il vous plaît, monsieur ! | یک چای، لطفاً، آقا!
+- Un chien, s'il te plaît ! | یک سگ، لطفاً!
+why: هوگو دوست سارا است؛ به او «آقا» نمی‌گوید و s'il te plaît می‌گوید، نه s'il vous plaît.
+Hugo: Voilà ! Moi, je bois de l'eau. | بفرما! من آب می‌نوشم.
+Sara: Et Inès ? Elle boit quoi ? | اینس چی؟ او چی می‌نوشد؟
+- Et Inès ? Elle a quel âge ? | اینس چی؟ چند سالش است؟
+- Au revoir, Hugo ! À demain ! | خداحافظ، هوگو! تا فردا!
+why: سارا می‌خواهد برای اینس هم نوشیدنی ببرند.
+Hugo: Inès ? Du lait, avec du sucre ! | اینس؟ شیر، با شکر!
+role: Sara
+
+new:
+boire | Moi, je bois de l'eau. | من آب می‌نوشم. | use: boire یعنی «نوشیدن». ما در فارسی می‌گوییم «چای می‌خورم»، ولی فرانسوی برای هر نوشیدنی boire می‌گوید. | tip: oi مثل «وا» است و r آخر نرم و از ته گلو. e آخر خوانده نمی‌شود.
+boisson | Une boisson ? | نوشیدنی می‌خواهی؟ | use: boisson یعنی «نوشیدنی»: هر چیزی که می‌نوشی، از آب تا چای. | tip: oi مثل «وا» و ss مثل «س». on آخر صدای بینی است و n خوانده نمی‌شود.
+quoi | Tu bois quoi ? | چی می‌نوشی؟ | use: quoi یعنی «چی». در حرف زدن خودمانی آخر سؤال می‌آید: Tu bois quoi ? یعنی «چی می‌نوشی؟» و C'est quoi ? یعنی «این چیه؟». | tip: qu مثل «ک» است و oi مثل «وا».
+ou | Un thé ou un jus ? | چای یا آب‌میوه؟ | use: ou یعنی «یا». وقتی دو چیز را برای انتخاب پیشنهاد می‌کنی، بینشان ou می‌گذاری. | tip: ou مثل «او» است، درست همان صدای où. علامت فقط در نوشتن است: où یعنی «کجا» و ou یعنی «یا».
+s'il te plaît | Un thé, s'il te plaît ! | یک چای، لطفاً! | use: این هم یعنی «لطفاً»، ولی برای کسی که «تو» صدایش می‌کنی، مثل دوست‌ها. با غریبه یا آدم بزرگ‌تر همان s'il vous plaît را بگو. | tip: te خیلی کوتاه است. مثل s'il vous plaît، t آخر plaît خوانده نمی‌شود.
+
+pattern: می‌نوشم، می‌نوشی
+ask: بشنو: هوگو چطور می‌پرسد «تو چی می‌نوشی؟» و چطور می‌گوید «من آب می‌نوشم»؟
+see: Tu bois quoi ? | چی می‌نوشی؟
+see: Moi, je bois de l'eau. | من آب می‌نوشم.
+see: Inès boit du lait. | اینس شیر می‌نوشد.
+note: boire مثل parler نیست و شکل‌هایش را باید جدا یاد گرفت؛ خوشبختانه کم‌اند.
+note: je bois، tu bois و il boit هر سه یک‌جور خوانده می‌شوند. فقط در نوشتن فرق دارند: s یا t آخر خوانده نمی‌شود.
+note: با vous شکلش عوض می‌شود: vous buvez.
+note: بعد از boire هم، مثل درس قبل، du، de la و de l' می‌آید: je bois du lait.
+row: je | bois | من می‌نوشم
+row: tu | bois | تو می‌نوشی
+row: il | boit | او می‌نوشد
+row: vous | buvez | شما می‌نوشید
+
+practice:
+Tu bois quoi ? | چی می‌نوشی؟
+Je bois un jus. | من آب‌میوه می‌نوشم.
+Un thé ou un café ? | چای یا قهوه؟
+Un jus, s'il te plaît ! | یک آب‌میوه، لطفاً!
+Vous buvez un café, madame ? | شما قهوه می‌نوشید، خانم؟
+Léo boit du lait. | لئو شیر می‌نوشد.
+Une boisson, Inès ? | نوشیدنی می‌خواهی، اینس؟
+C'est quoi ? C'est du thé. | این چیه؟ چای است.

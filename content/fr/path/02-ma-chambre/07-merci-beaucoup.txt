@@ -1,0 +1,35 @@
+code: fr-u02-l07
+title: خیلی ممنون!
+can_do: به کسی خوش‌آمد بگویی، چیزی را به او بدهی و گرم تشکر کنی و جواب تشکر را بدهی.
+
+scene: خانم رو، همسایهٔ طبقه، در اتاق سارا را می‌زند. در دستش یک هدیهٔ کوچک است.
+image: The doorway of Sara's room. Madame Roux, with her small dog on a leash, holds out a small vintage table lamp as a welcome gift; Sara, surprised and touched, puts a hand on her heart. Warm evening light in the corridor.
+Madame Roux: Bonjour, Sara ! Bienvenue ! | سلام، سارا! خوش آمدید!
+Sara: Bonjour, madame ! Merci ! | سلام، خانم! ممنون!
+- Salut ! Ça va ? | سلام! خوبی؟
+- Bonne nuit, madame ! | شب بخیر، خانم!
+why: خانم رو تازه رسیده و خوش‌آمد می‌گوید. salut برای یک خانم مسن زیادی خودمانی است، و bonne nuit برای رفتن به خواب است.
+Madame Roux: Voici une lampe pour vous. | این هم یک چراغ برای شما.
+Sara: Merci beaucoup, madame ! | خیلی ممنون، خانم!
+- De rien, madame ! | خواهش می‌کنم، خانم!
+- Bienvenue, madame ! | خوش آمدید، خانم!
+why: خانم رو هدیه داده، پس سارا تشکر می‌کند. de rien جواب تشکر است، و خوش‌آمد گفتن هم کار خانم روست، نه سارا.
+Madame Roux: De rien ! Au revoir, Sara ! | خواهش می‌کنم! خداحافظ، سارا!
+role: Sara
+
+new:
+voici | Voici une lampe pour vous. | این هم یک چراغ برای شما. | use: voici یعنی «این هم ...» یا «بفرما»، وقتی چیزی را به کسی می‌دهی یا نشانش می‌دهی. کمی رسمی‌تر از voilà است. | tip: oi در فرانسوی صدای «وا» دارد. ci آخر کوتاه است و c پیش از i صدای «س» دارد.
+voilà | Voilà ! C'est pour vous. | بفرمایید! این برای شماست. | use: voilà را از درس اول می‌شناسی: «بفرما» یا «این هم ...». فرانسوی‌ها خیلی زیاد voilà می‌گویند؛ در حرف زدن روزمره بیشتر از voici. | tip: oi مثل voici صدای «وا» دارد و à یک «آ» کوتاه است.
+beaucoup | Merci beaucoup ! | خیلی ممنون! | use: beaucoup یعنی «خیلی» یا «زیاد». merci beaucoup یعنی «خیلی ممنون». پیش از bien یا grand اما très می‌آید، نه beaucoup. | tip: eau مثل «اُ» است و ou مثل «او». p آخر خوانده نمی‌شود.
+de rien | De rien, Sara ! | خواهش می‌کنم، سارا! | use: وقتی کسی به تو merci می‌گوید، جواب می‌دهی de rien. کلمه‌به‌کلمه یعنی «از هیچ»، یعنی «کاری نکردم». | tip: e در de خیلی کوتاه است. ien مثل bien صدای بینی دارد و n آخرش شنیده نمی‌شود.
+bienvenue | Bienvenue, Sara ! | خوش آمدی، سارا! | use: bienvenue یعنی «خوش آمدی» یا «خوش آمدید». به کسی می‌گویی که تازه به جایی رسیده. | tip: اولش را مثل bien بگو. u آخر همان u گرد است و e آخر خوانده نمی‌شود.
+
+practice:
+Merci beaucoup, madame ! | خیلی ممنون، خانم!
+De rien, Hugo ! | خواهش می‌کنم، هوگو!
+Bienvenue, Inès ! | خوش آمدی، اینس!
+Voici la clé ! | این هم کلید!
+Voilà un café pour vous. | این هم یک قهوه برای شما.
+Voici Léo, un ami. | این لئو است، یک دوست.
+Bienvenue ! Voici la chambre. | خوش آمدی! این هم اتاق.
+Merci beaucoup ! De rien ! | خیلی ممنون! خواهش می‌کنم!

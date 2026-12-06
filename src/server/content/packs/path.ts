@@ -35,7 +35,7 @@ export type PathRecord = {
   chunks: { code: string; say: PathSentence; use_fa: string | null; tip_fa: string | null }[];
   /** Small words, each explained before any question asks about it (owner, 6 Dec 2026): the word, an example, the note. */
   teaches: PathSmall[];
-  pattern: { title_fa: string; ask_fa: string | null; see: PathSentence[]; notes_fa: string[]; rows: { cells: string[]; s: PathSentence }[] } | null;
+  pattern: { title_fa: string; ask_fa: string | null; see: PathSentence[]; notes_fa: string[]; rows: { cells: string[]; mark?: number; s: PathSentence }[] } | null;
   practice: PathSentence[];
   /** The forms this lesson teaches first (`formKey`), in the order met. */
   forms: string[];
@@ -402,9 +402,18 @@ export function buildPath(analyzer: Analyzer, contentRoot: string, language: str
               fail(at, "a row is «form | form … | Persian»");
               break;
             }
-            const forms = cells.slice(0, -1);
+            // «*une* | clé»: the starred cell is the one that changes (coloured, and asked about); else the last one.
+            const raw = cells.slice(0, -1);
+            const starred = raw.findIndex((cell) => /^\*.+\*$/u.test(cell));
+            if (raw.filter((cell) => /^\*.+\*$/u.test(cell)).length > 1) {
+              fail(at, "a row stars at most one cell (the one that changes)");
+              break;
+            }
+            const forms = raw.map((cell) => cell.replace(/^\*(.+)\*$/u, "$1"));
             const made = sentence(at, `${forms.join(" ")} | ${cells.at(-1)}`);
-            if (made) pattern.rows.push({ cells: forms, s: made.s });
+            // What the learner sees: the forms without the reading marks («j'{je}» shows as «j'»).
+            const shown = forms.map((cell) => cell.replace(/\{[^}]*\}/gu, ""));
+            if (made) pattern.rows.push({ cells: shown, ...(starred >= 0 ? { mark: starred } : {}), s: made.s });
           } else fail(at, "in a pattern: «ask:», «see:», «note:» or «row:»");
           break;
         }

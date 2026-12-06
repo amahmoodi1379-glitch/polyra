@@ -1,0 +1,36 @@
+code: fr-u02-l01
+title: این یک کتاب است؟
+can_do: چیزی را نشان بدهی و بپرسی «این ... است؟».
+
+scene: سارا تازه در اتاقش جا افتاده. هوگو جعبه‌ای می‌آورد که دانشجوی قبلی جا گذاشته، و سارا یکی‌یکی چیزها را بیرون می‌آورد.
+image: Sara's small, still half-empty room in the student residence. Hugo has just put a cardboard box on the floor; Sara kneels beside it and holds up a book with a questioning look, a pen and a bag still in the box. Afternoon light from the window.
+Hugo: Salut, Sara ! Voilà ! | سلام، سارا! بفرما!
+Sara: Merci, Hugo ! C'est un livre ? | ممنون، هوگو! این کتاب است؟
+- Bonne nuit, Hugo ! | شب بخیر، هوگو!
+- Un taxi, s'il vous plaît ! | یک تاکسی، لطفاً!
+why: هوگو برایش جعبه‌ای آورده. سارا تشکر می‌کند و می‌پرسد توی جعبه چیست. تازه، روز است، نه شب!
+Hugo: Oui, c'est ça ! Un livre, un stylo, un sac... | آره، درسته! یک کتاب، یک خودکار، یک کیف...
+Sara: Un sac ? Merci, Hugo ! | یک کیف؟ ممنون، هوگو!
+- Au revoir, madame ! | خداحافظ، خانم!
+- Je suis un sac ! | من یک کیف هستم!
+why: هوگو خانم نیست و دارد چیزی می‌دهد، نه خداحافظی. سارا هم کیف نیست! پس تشکر می‌کند.
+role: Sara
+
+new:
+livre | C'est un livre. | این یک کتاب است. | use: livre یعنی «کتاب». un livre یعنی «یک کتاب». | tip: e آخر خوانده نمی‌شود؛ vr با هم و تند گفته می‌شود و r آخر نرم و از ته گلوست.
+stylo | Voilà un stylo ! | این هم یک خودکار! | use: stylo یعنی «خودکار»، همان که با آن می‌نویسی. | tip: y اینجا مثل «ای» است. o آخر یک «اُ» گرد و کمی کشیده است.
+sac | Un sac, s'il vous plaît. | یک کیف، لطفاً. | use: sac یعنی «کیف» یا «کیسه». «ساک» در فارسی هم از همین کلمه آمده! | tip: c آخر خوانده می‌شود، مثل یک «ک» کوتاه.
+c'est ça | Oui, c'est ça ! | آره، درسته! | use: یعنی «همین است» یا «درسته». وقتی کسی درست گفته یا درست حدس زده، می‌گویی c'est ça. | tip: c' به est می‌چسبد و t آخرِ est خوانده نمی‌شود. ç با آن دُم کوچکش صدای «س» دارد.
+
+teaches:
+c'est | این ... است | C'est un livre. | این یک کتاب است. | note: c'est یعنی «این ... است». با آن چیزی را نشان می‌دهی و اسمش را می‌گویی. اگر صدایت آخرش بالا برود، سؤال است: C'est un livre ? یعنی «این کتاب است؟».
+
+practice:
+C'est un livre ? | این کتاب است؟
+Oui, c'est ça ! | آره، درسته!
+C'est un stylo. | این یک خودکار است.
+Non, c'est un sac. | نه، این یک کیف است.
+Voilà un livre, Sara ! | این هم یک کتاب، سارا!
+C'est un café ? Oui, c'est ça. | این قهوه است؟ آره، درسته.
+Un stylo, s'il vous plaît. | یک خودکار، لطفاً.
+C'est un hôtel ? | اینجا هتل است؟

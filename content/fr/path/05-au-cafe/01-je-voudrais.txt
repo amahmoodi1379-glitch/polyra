@@ -1,0 +1,38 @@
+code: fr-u05-l01
+title: یک چای می‌خواستم
+can_do: در کافه مؤدبانه چای، آب‌میوه، کروسان یا ساندویچ سفارش بدهی.
+
+scene: چند هفته از اولین صبح سارا در لیون گذشته. او دوباره به کافهٔ کوچک کنار رودخانه می‌رود؛ این بار گرسنه است و می‌خواهد مثل یک لیونی سفارش بدهد.
+image: Morning in the small café by the river in Lyon. Sara stands confidently at the wooden counter and points at the croissants under a glass dome; the Serveur behind the counter smiles and prepares a small teapot and a glass of orange juice. Through the window, the river and old stone buildings.
+Serveur: Bonjour, madame ! | سلام خانم!
+Sara: Bonjour, monsieur ! Je voudrais un thé et un croissant, s'il vous plaît. | سلام آقا! یک چای و یک کروسان می‌خواستم، لطفاً.
+- Bonjour, monsieur ! Je voudrais un taxi, s'il vous plaît. | سلام آقا! یک تاکسی می‌خواستم، لطفاً.
+- Au revoir, monsieur ! Un croissant ! | خداحافظ، آقا! یک کروسان!
+why: سارا در کافه است و صبحانه می‌خواهد. تازه رسیده، پس bonjour می‌گوید، نه au revoir.
+Serveur: Un thé et un croissant. Et un sandwich ? | یک چای و یک کروسان. ساندویچ هم می‌خواهید؟
+Sara: Non, merci. Un jus, s'il vous plaît ! | نه، ممنون. یک آب‌میوه، لطفاً!
+- Non, merci. Je suis un sandwich ! | نه، ممنون. من یک ساندویچ هستم!
+- Bonne nuit, monsieur ! | شب بخیر، آقا!
+why: سارا ساندویچ نمی‌خواهد، ولی آب‌میوه چرا. (و سارا ساندویچ نیست!)
+Serveur: Voilà ! Bonne journée ! | بفرمایید! روز خوبی داشته باشید!
+Sara: Merci, monsieur ! Bonne journée ! | ممنون، آقا! روز خوبی داشته باشید!
+- Bonjour, monsieur ! | سلام آقا!
+- Je voudrais un hôtel. | یک هتل می‌خواستم.
+why: گارسون سفارش را آورده؛ سارا تشکر می‌کند و روز خوبی برایش آرزو می‌کند.
+role: Sara
+
+new:
+je voudrais | Je voudrais un thé, s'il vous plaît. | یک چای می‌خواستم، لطفاً. | use: je voudrais یعنی «می‌خواستم»؛ راه مؤدبانهٔ گفتن «می‌خواهم». در کافه، مغازه یا هر جا که چیزی می‌خواهی، اول je voudrais می‌گویی و بعد اسم آن چیز را. | tip: ou در voudrais مثل «او» است و ais آخرش مثل «اِ» باز؛ s آخر خوانده نمی‌شود. r وسط نرم و از ته گلوست.
+thé | Un thé, s'il vous plaît. | یک چای، لطفاً. | use: thé یعنی «چای». در کافه‌های فرانسه چای معمولاً کیسه‌ای است و با یک قوری کوچک آب داغ می‌آید. | tip: h خوانده نمی‌شود؛ th همان صدای «ت» ساده است. é روشن و کمی کشیده است.
+jus | Un jus, s'il vous plaît ! | یک آب‌میوه، لطفاً! | use: jus یعنی «آب‌میوه»، مثل آب پرتقال یا آب سیب. | tip: j مثل «ژ» است و u همان u گرد. s آخر خوانده نمی‌شود.
+croissant | Je voudrais un croissant. | یک کروسان می‌خواستم. | use: croissant همان «کروسان» است: نان کره‌ای و هلالی‌شکل صبحانهٔ فرانسوی. | tip: oi مثل «وا» است و ss مثل «س». an آخر صدای بینی دارد و t خوانده نمی‌شود.
+sandwich | Un sandwich pour Hugo, s'il vous plaît. | یک ساندویچ برای هوگو، لطفاً. | use: sandwich یعنی «ساندویچ». در فرانسه بیشتر با نان باگت درست می‌شود. | tip: an اول صدای بینی است. بقیه‌اش را تقریباً مثل انگلیسی بگو؛ w مثل «و».
+
+practice:
+Je voudrais un thé, s'il vous plaît. | یک چای می‌خواستم، لطفاً.
+Bonjour ! Je voudrais un croissant et un jus. | سلام! یک کروسان و یک آب‌میوه می‌خواستم.
+Un sandwich, s'il vous plaît. | یک ساندویچ، لطفاً.
+Je voudrais un café et un croissant. | یک قهوه و یک کروسان می‌خواستم.
+Un jus pour moi, merci ! | یک آب‌میوه برای من، ممنون!
+Un thé ? Non, merci. Un café ! | چای؟ نه، ممنون. قهوه!
+Je voudrais un sandwich et un thé, s'il vous plaît. | یک ساندویچ و یک چای می‌خواستم، لطفاً.

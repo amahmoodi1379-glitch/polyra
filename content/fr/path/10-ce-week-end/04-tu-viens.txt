@@ -1,0 +1,50 @@
+code: fr-u10-l04
+title: تو هم می‌آیی؟
+can_do: بپرسی کسی وقت آزاد دارد، دعوتش کنی که با شما بیاید و بگویی وقت داری.
+
+scene: سارا در راهروی خوابگاه کلوئه را می‌بیند. کلوئه برای شنبهٔ آینده برنامه‌ای دارد.
+image: The corridor of the student residence. Chloé, in her yellow raincoat with paint on her fingers, waves a small museum leaflet at Sara with an excited face; Sara, holding a bag of groceries, listens with interest. A noticeboard with colourful papers on the wall behind them.
+Chloé: Sara, samedi prochain, tu es libre ? | سارا، شنبهٔ آینده آزادی؟
+Sara: Oui, je suis libre samedi. Pourquoi ? | آره، شنبه آزادم. چرا؟
+- Oui, tu es libre samedi. Pourquoi ? | آره، تو شنبه آزادی. چرا؟
+- Oui, je suis Sara. Pourquoi ? | آره، من سارا هستم. چرا؟
+why: کلوئه از برنامهٔ خودِ سارا می‌پرسد، پس سارا می‌گوید je suis libre. اسمش را هم که کلوئه می‌داند!
+Chloé: On va au musée avec Inès. Tu viens avec nous ? | با اینس به موزه می‌رویم. تو هم با ما می‌آیی؟
+Sara: Oui, j'ai le temps ! Je viens ! | آره، وقت دارم! می‌آیم!
+- Oui, j'ai le temps ! Je vient ! | آره، وقت دارم! می‌آیم!
+- Non, je n'ai pas le temps. Je viens ! | نه، وقت ندارم. می‌آیم!
+why: با je می‌گوییم viens؛ vient برای il و elle است. و کسی که وقت ندارد که نمی‌آید!
+Chloé: Très bien ! Samedi, alors ! | خیلی خوب! پس شنبه!
+role: Sara
+
+new:
+libre | Tu es libre ce soir ? | امشب آزادی؟ | use: libre یعنی «آزاد». Tu es libre ? یعنی «وقت آزاد داری؟» یا «کاری نداری؟»؛ پیش از دعوت کردن همین را می‌پرسی. | tip: li و bre پشت سر هم؛ r از ته گلوست و e آخر خوانده نمی‌شود.
+prochain | Samedi prochain, je suis libre. | شنبهٔ آینده آزادم. | use: prochain یعنی «بعدی» یا «آینده». بعد از روز می‌آید: samedi prochain یعنی «شنبهٔ آینده». | tip: o کوتاه است و ch مثل «ش». ain آخر یک صدای بینی است و n خوانده نمی‌شود.
+temps | Je n'ai pas beaucoup de temps. | وقت زیادی ندارم. | use: temps یعنی «وقت» یا «زمان». با le می‌آید: le temps. | tip: فقط یک صدای بینی است، نزدیک «آن» بدون ن. m، p و s هیچ‌کدام خوانده نمی‌شوند!
+avoir le temps | J'ai le temps ! | وقت دارم! | use: یعنی «وقت داشتن». مثل فارسی، فرانسوی هم وقت را «دارد»: j'ai le temps یعنی «وقت دارم» و je n'ai pas le temps یعنی «وقت ندارم». | tip: j'ai را به le بچسبان و سه کلمه را با هم بگو.
+
+pattern: می‌آیم، می‌آییم، می‌آیند
+ask: کلوئه گفت Tu viens avec nous ? بشنو: venir با nous و ils چه می‌شود؟
+see: Tu viens avec nous ? | با ما می‌آیی؟
+see: Nous venons ! | ما می‌آییم!
+see: Ils viennent samedi. | آن‌ها شنبه می‌آیند.
+note: venir را از کلاس اول می‌شناسی: یعنی «آمدن». Je viens d'Iran یعنی کلمه‌به‌کلمه «از ایران می‌آیم».
+note: برای دعوت کردن خیلی به‌درد می‌خورد: Tu viens ? یعنی «می‌آیی؟».
+note: viens، viens و vient یک‌جور شنیده می‌شوند. با nous و vous شبیه venir می‌شود: venons، venez.
+note: با ils صدا عوض می‌شود: viennent. ent آخرش خوانده نمی‌شود.
+row: je | viens | من می‌آیم
+row: tu | viens | تو می‌آیی
+row: il | vient | او می‌آید
+row: nous | venons | ما می‌آییم
+row: vous | venez | شما می‌آیید
+row: ils | viennent | آن‌ها می‌آیند
+
+practice:
+Tu viens avec nous ? | با ما می‌آیی؟
+Oui, je viens ! | آره، می‌آیم!
+Nous venons avec Hugo. | ما با هوگو می‌آییم.
+Vous venez ce soir, madame ? | امشب می‌آیید، خانم؟
+Inès et Chloé ? Elles viennent samedi. | اینس و کلوئه؟ شنبه می‌آیند.
+Ils viennent samedi prochain. | شنبهٔ آینده می‌آیند.
+Tu es libre ce soir ? | امشب آزادی؟
+Je n'ai pas le temps, je travaille. | وقت ندارم، کار دارم.

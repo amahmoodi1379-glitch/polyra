@@ -1,0 +1,51 @@
+code: fr-u05-l02
+title: در نانوایی
+can_do: در نانوایی نان و کیک بخری و بگویی یکی یا چندتا می‌خواهی.
+
+scene: نانوایی سر کوچهٔ سارا. صبح زود است، بوی نان تازه همه‌جا را پر کرده و نانوا پشت پیشخوان لبخند می‌زند.
+image: A small bakery on Sara's street early in the morning. Behind a counter full of long baguettes and golden croissants, the Boulangère smiles and holds up a baguette; Sara, in her scarf, points at a small cake in the glass case. Warm light, a little flour in the air.
+Boulangère: Bonjour, madame ! Une baguette ? | سلام خانم! یک باگت؟
+Sara: Bonjour ! Deux baguettes et un gâteau, s'il vous plaît. | سلام! دو باگت و یک کیک، لطفاً.
+- Bonjour ! Une chambre, s'il vous plaît. | سلام! یک اتاق، لطفاً.
+- Au revoir, madame ! Un gâteau ! | خداحافظ، خانم! یک کیک!
+why: سارا تازه به نانوایی رسیده و نان می‌خواهد. اتاق را باید در هتل خواست، نه نانوایی!
+Boulangère: Voilà ! Et un croissant ? | بفرمایید! کروسان هم می‌خواهید؟
+Sara: Oui, trois croissants, s'il vous plaît ! | آره، سه کروسان، لطفاً!
+- Oui, trois ans, s'il vous plaît ! | آره، سه سال، لطفاً!
+- Non, je suis un croissant. | نه، من یک کروسان هستم.
+why: سارا کروسان می‌خواهد، سه‌تا. حرف از سن نیست!
+Boulangère: Trois croissants ! Voilà ! Bonne journée ! | سه کروسان! بفرمایید! روز خوبی داشته باشید!
+Sara: Merci, madame ! Bonne journée ! | ممنون، خانم! روز خوبی داشته باشید!
+- Bonjour, madame ! | سلام خانم!
+- Bonne nuit, madame ! | شب بخیر، خانم!
+why: سارا دارد می‌رود و صبح است؛ پس bonne journée، نه bonne nuit.
+role: Sara
+
+new:
+boulangerie | La boulangerie est là. | نانوایی آنجاست. | use: boulangerie یعنی «نانوایی». در فرانسه تقریباً سر هر کوچه یکی هست و صبح‌ها مردم برای نان تازه صف می‌کشند. | tip: ou مثل «او» است و an صدای بینی دارد. g پیش از e مثل «ژ» است و e آخر خوانده نمی‌شود.
+baguette | Une baguette, s'il vous plaît. | یک باگت، لطفاً. | use: baguette همان نان دراز و باریک فرانسوی است. خیلی از فرانسوی‌ها هر روز یک baguette تازه می‌خرند. | tip: gu اینجا فقط صدای «گ» دارد و u خوانده نمی‌شود. آخرش t شنیده می‌شود، ولی e آخر نه.
+pain | Voilà le pain ! | این هم نان! | use: pain یعنی «نان»، هر جور نانی. baguette هم یک جور pain است. | tip: ain صدای بینی است و n خوانده نمی‌شود؛ دهان کمی باز، مثل وقتی «اِ» می‌گویی.
+gâteau | Un gâteau pour Hugo ! | یک کیک برای هوگو! | use: gâteau یعنی «کیک» یا «شیرینی». | tip: â یک «آ» کمی کشیده است و eau آخر فقط یک «اُ».
+
+pattern: یکی و چندتا: s آخر
+ask: سارا دو باگت خواست. بشنو: «یک باگت» و «دو باگت» در گفتن چه فرقی دارند؟
+see: Une baguette, s'il vous plaît. | یک باگت، لطفاً.
+see: Deux baguettes, s'il vous plaît. | دو باگت، لطفاً.
+note: در صدا هیچ فرقی نیست! baguette و baguettes یک‌جور خوانده می‌شوند.
+note: در فارسی بعد از عدد اسم را جمع نمی‌بندیم: «دو باگت».
+note: ولی در فرانسوی، برای بیش از یکی، در نوشتن یک s به آخر اسم اضافه می‌شود، حتی بعد از عدد: deux baguettes. همان s که در des livres دیدی.
+note: این s خوانده نمی‌شود؛ در حرف زدن، عدد به تو می‌گوید چندتاست.
+row: une | baguette | یک باگت
+row: deux | baguettes | دو باگت
+row: un | croissant | یک کروسان
+row: trois | croissants | سه کروسان
+
+practice:
+Une baguette, s'il vous plaît. | یک باگت، لطفاً.
+Deux baguettes et un gâteau. | دو باگت و یک کیک.
+Trois croissants, s'il vous plaît ! | سه کروسان، لطفاً!
+La boulangerie est ici. | نانوایی اینجاست.
+Le pain est sur la table. | نان روی میز است.
+Voilà deux croissants pour Inès. | این هم دو کروسان برای اینس.
+Quatre baguettes ? Non, deux ! | چهار باگت؟ نه، دوتا!
+Un gâteau ? Non, merci ! | کیک؟ نه، ممنون!

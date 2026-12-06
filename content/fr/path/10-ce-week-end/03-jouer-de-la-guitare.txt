@@ -1,0 +1,51 @@
+code: fr-u10-l03
+title: گیتار می‌زنی؟
+can_do: بگویی چه سازی می‌زنی و چه ورزشی بازی می‌کنی.
+
+scene: یکشنبه صبح در حیاط خوابگاه. اینس روی پله نشسته و گیتار می‌زند. سارا با فنجان قهوه‌اش کنارش می‌نشیند.
+image: Sunday morning in the small courtyard of the student residence. Inès sits on the stone steps playing an acoustic guitar, eyes half closed; Sara sits down next to her with a cup of coffee, listening happily. Ivy on the walls, a bicycle against the wall, soft sunlight.
+Inès: Salut, Sara ! Tu joues de la guitare ? | سلام، سارا! تو گیتار می‌زنی؟
+Sara: Non, je joue du{du-contr} piano. | نه، من پیانو می‌زنم.
+- Non, je joue au piano. | نه، من پیانو می‌زنم.
+- Non, je suis un piano. | نه، من یک پیانو هستم.
+why: پیانو ساز است، پس با de می‌آید و de و le می‌شوند du: je joue du piano. au برای بازی‌هاست. (و سارا که پیانو نیست!)
+Inès: Du{du-contr} piano ? C'est très bien ! Et le sport ? | پیانو؟ خیلی خوب است! ورزش چی؟
+Sara: J'adore le tennis ! Je joue au tennis avec Emma. | عاشق تنیسم! با اما تنیس بازی می‌کنم.
+- J'adore le tennis ! Je joue de la tennis avec Emma. | عاشق تنیسم! با اما تنیس بازی می‌کنم.
+- J'adore le tennis ! Tu joues au tennis avec Emma. | عاشق تنیسم! تو با اما تنیس بازی می‌کنی.
+why: تنیس بازی است، نه ساز؛ پس jouer au tennis. و سارا از خودش حرف می‌زند، پس je joue، نه tu joues.
+role: Sara
+
+new:
+jouer | Je vais jouer avec Hugo. | می‌خواهم با هوگو بازی کنم. | use: jouer یعنی «بازی کردن». در فرانسوی برای ساز زدن هم jouer می‌گویند؛ فارسی آنجا «زدن» می‌گوید. | tip: ou مثل «او» است و er آخر مثل é؛ r خوانده نمی‌شود.
+guitare | Inès a une guitare. | اینس یک گیتار دارد. | use: guitare همان «گیتار» است، و مؤنث: une guitare، la guitare. | tip: gu مثل «گ» است و u آن خوانده نمی‌شود. r آخر از ته گلوست و e آخر خوانده نمی‌شود.
+jouer de la guitare | Je vais jouer de la guitare. | می‌خواهم گیتار بزنم. | use: یعنی «گیتار زدن». برای ساز، بعد از jouer کلمهٔ de می‌آید: jouer de la guitare. | tip: de خیلی کوتاه است. چهار کلمه را با هم و نرم بگو.
+piano | Il y a un piano à l'université. | در دانشگاه یک پیانو هست. | use: piano همان «پیانو» است: un piano، le piano. | tip: ia را تند و با هم بگو. o آخر کوتاه و بسته است.
+tennis | Tu aimes le tennis ? | تنیس دوست داری؟ | use: tennis همان «تنیس» است: le tennis. | tip: e مثل «اِ» است و s آخر، برخلافِ خیلی از کلمه‌ها، خوانده می‌شود.
+
+teaches:
+joue | بازی می‌کنم، می‌زنم | Je joue du{du-contr} piano. | من پیانو می‌زنم. | note: joue شکلِ jouer با je است، مثل je parle. با il و elle هم همین است: il joue. e آخرش خوانده نمی‌شود.
+joues | بازی می‌کنی، می‌زنی | Tu joues au tennis ? | تنیس بازی می‌کنی؟ | note: joues شکلِ jouer با tu است، مثل tu parles. صدایش درست مثل joue است؛ فقط در نوشتن یک s آخرش دارد.
+
+pattern: jouer au برای بازی، jouer de برای ساز
+ask: اینس و سارا از گیتار و تنیس حرف می‌زنند. بشنو: بعد از jouer چه کلمه‌ای آمد؟
+see: Je joue au tennis. | تنیس بازی می‌کنم.
+see: Tu joues de la guitare ? | گیتار می‌زنی؟
+see: Je joue du{du-contr} piano. | من پیانو می‌زنم.
+note: در فارسی فوتبال را «بازی می‌کنیم» ولی گیتار را «می‌زنیم».
+note: فرانسوی برای هر دو jouer می‌گوید؛ فرقشان در کلمهٔ بعد از jouer است.
+note: برای بازی و ورزش au می‌آید: jouer au football، jouer au tennis.
+note: برای ساز de می‌آید: jouer de la guitare. و de و le با هم می‌شوند du: jouer du piano.
+row: jouer | *au* | football | فوتبال بازی کردن
+row: jouer | *au* | tennis | تنیس بازی کردن
+row: jouer | *de* | la | guitare | گیتار زدن
+row: jouer | *du{du-contr}* | piano | پیانو زدن
+
+practice:
+Tu joues de la guitare ? | گیتار می‌زنی؟
+Je joue du{du-contr} piano. | من پیانو می‌زنم.
+Inès va jouer de la guitare ce soir. | اینس امشب می‌خواهد گیتار بزند.
+Je vais jouer au tennis avec Emma. | می‌خواهم با اما تنیس بازی کنم.
+Hugo joue au football avec Léo. | هوگو با لئو فوتبال بازی می‌کند.
+Tu vas jouer du{du-contr} piano ? | می‌خواهی پیانو بزنی؟
+On va jouer au football ? | فوتبال بازی کنیم؟

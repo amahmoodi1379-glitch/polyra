@@ -1,0 +1,54 @@
+code: fr-u09-l05
+title: بور یا موقهوه‌ای؟
+can_do: بگویی کسی جوان یا پیر، لاغر یا چاق، بور یا موقهوه‌ای است؛ برای مرد و برای زن.
+
+scene: اینس عکس برادر و خواهرش را نشان می‌دهد: توما و ژولی. سگ پیر خانواده هم در عکس هست.
+image: A framed family photo held up by Inès in the residence kitchen. In the photo, on a beach in Nice: Thomas, a skinny blond teenage boy, and Julie, a tall slim young woman with long brown hair, laughing; between them sits an old, round, sleepy dog. Sara looks at the photo and smiles.
+Inès: Voici mon frère, Thomas, et ma sœur, Julie. | این برادرم توما است، و خواهرم ژولی.
+Sara: Il est blond, et elle est brune ! | توما بور است، و ژولی موقهوه‌ای!
+- Il est blonde, et elle est brune ! | توما بور است، و ژولی موقهوه‌ای!
+- Il est blond, et elle est brun ! | توما بور است، و ژولی موقهوه‌ای!
+why: توما پسر است: blond، بی e. ژولی دختر است: brune با e، و n آخرش شنیده می‌شود.
+Inès: Oui ! Thomas est jeune, il a 17 ans. | آره! توما جوان است، هفده سالش است.
+Sara: Et Julie ? Elle est grande et mince ! | ژولی چی؟ قدبلند و لاغر است!
+- Et Julie ? Elle est grand et mince ! | ژولی چی؟ قدبلند و لاغر است!
+- Et Julie ? Il est grande et mince ! | ژولی چی؟ قدبلند و لاغر است!
+why: ژولی زن است، پس elle و grande. mince خودش e دارد و عوض نمی‌شود.
+Inès: Et voilà notre chien. Il est vieux et un peu gros ! | و این هم سگ ما. پیر است و یک کم چاق!
+Sara: Il est gentil, ton chien ! | سگت مهربان است!
+- Elle est gentille, ton chien ! | سگت مهربان است!
+- Il est gentil, ta chien ! | سگت مهربان است!
+why: chien با un می‌آید: il، gentil و ton chien.
+role: Sara
+
+new:
+jeune | Thomas est jeune. | توما جوان است. | use: jeune یعنی «جوان». با «جوان» فارسی هم‌ریشه است. چون خودش e دارد، برای زن هم همین است. | tip: j مثل «ژ» است. eu صدای گرد است: لب‌ها را گرد کن و «اِ» بگو. e آخر خوانده نمی‌شود.
+vieux | Notre chien est vieux. | سگ ما پیر است. | use: vieux یعنی «پیر» برای آدم و حیوان، و «کهنه» یا «قدیمی» برای چیزها. | tip: x آخر خوانده نمی‌شود. ieu را با هم و گرد بگو.
+blond | Thomas est blond. | توما بور است. | use: blond یعنی «بور»، کسی که موی روشن و طلایی دارد. در فارسی هم «بلوند» می‌گوییم. | tip: on صدای بینی است و d آخر خوانده نمی‌شود.
+brun | Mon père est brun. | پدرم موقهوه‌ای است. | use: brun یعنی کسی که موی تیره دارد، قهوه‌ای یا مشکی. | tip: un صدای بینی است و n خوانده نمی‌شود.
+mince | Julie est mince. | ژولی لاغر است. | use: mince یعنی «لاغر» یا «باریک». خودش e دارد، پس برای مرد و زن یکی است. | tip: in صدای بینی است و ce آخر فقط یک «س» است.
+gros | Le chien est un peu gros ! | سگ یک کم چاق است! | use: gros یعنی «چاق» یا «درشت». گفتنش دربارهٔ یک آدم کمی بی‌ادبی است؛ برای حیوان و چیزها راحت می‌گویند. | tip: s آخر خوانده نمی‌شود. o بسته است.
+
+pattern: برای زن: یک e (و چند شکل خاص)
+ask: سارا دربارهٔ توما و ژولی حرف می‌زند. بشنو: blond و blonde یک‌جور شنیده می‌شوند؟
+see: Thomas est blond. | توما بور است.
+see: Julie est blonde. | ژولی بور است.
+see: Il est brun, elle est brune. | او (مرد) موقهوه‌ای است، او (زن) موقهوه‌ای است.
+note: در فارسی «بور» برای زن و مرد یکی است. در فرانسوی، برای زن معمولاً یک e به آخر اضافه می‌شود، مثل petit و petite.
+note: این e حرفِ ساکتِ آخر را بیدار می‌کند: در blond صدای d نیست، ولی در blonde هست. در brune هم n شنیده می‌شود.
+note: بعضی‌ها کمی بیشتر عوض می‌شوند: gros می‌شود grosse، و vieux می‌شود vieille.
+note: اگر صفت خودش e داشته باشد، عوض نمی‌شود: jeune و mince برای همه یکی‌اند.
+row: il | est | blond | elle | est | blonde | او بور است (مرد، زن)
+row: il | est | brun | elle | est | brune | او موقهوه‌ای است (مرد، زن)
+row: il | est | gros | elle | est | grosse | او چاق است (مرد، زن)
+row: il | est | vieux | elle | est | vieille | او پیر است (مرد، زن)
+
+practice:
+Thomas est blond, et Julie est brune. | توما بور است، و ژولی موقهوه‌ای.
+Mon père est grand et mince. | پدرم قدبلند و لاغر است.
+Le chien de madame Roux est vieux. | سگ خانم رو پیر است.
+Ma grand-mère est petite et mince. | مادربزرگم ریزه و لاغر است.
+Tu es jeune ! | تو جوانی!
+Elle est blonde ? Non, elle est brune. | بور است؟ نه، موقهوه‌ای است.
+Mon grand-père est vieux, mais il va très bien. | پدربزرگم پیر است، ولی حالش خیلی خوب است.
+Le chat de Léo est gros ! | گربهٔ لئو چاق است!

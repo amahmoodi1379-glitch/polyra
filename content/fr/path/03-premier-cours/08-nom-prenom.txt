@@ -1,0 +1,54 @@
+code: fr-u03-l08
+title: اسم و فامیل
+can_do: اسم و فامیلت را بگویی، اسم کس دیگری را بپرسی و بگویی، و مؤدبانه «ببخشید» بگویی.
+
+scene: آخر هفتهٔ اول. آقای دوبوا با دفتر حضور و غیاب کنار میز سارا و اما می‌آید تا اسم‌ها را بنویسد.
+image: The French classroom at the end of the first week. Monsieur Dubois bends over Sara and Emma's desk with an open register and a pen, glasses on his nose; Sara answers politely, Emma smiles beside her. Sunlight on the desks, a few books piled on the teacher's table.
+Monsieur Dubois: Excusez-moi, vous vous appelez comment ? | ببخشید، اسمتان چیست؟
+Sara: Je m'appelle Sara. | اسم من سارا است.
+- Tu t'appelles comment ? | اسمت چیه؟
+- Il s'appelle Sara. | اسم او سارا است.
+why: استاد اسم خود سارا را پرسید؛ سارا دربارهٔ خودش جواب می‌دهد: je m'appelle.
+Monsieur Dubois: Sara, c'est le prénom. Et le nom ? | سارا اسم کوچک است. فامیلی چی؟
+Sara: Le nom, c'est Karimi. | فامیلی‌ام کریمی است.
+- Le nom, c'est Sara. | فامیلی‌ام سارا است.
+- Le prénom, c'est Karimi. | اسم کوچکم کریمی است.
+why: Sara اسم کوچک است و Karimi فامیلی. استاد حالا فامیلی را می‌خواهد.
+Monsieur Dubois: Merci ! Et elle ? Elle s'appelle comment ? | ممنون! و ایشان؟ اسمش چیست؟
+Sara: Elle s'appelle Emma. | اسمش اما است.
+- Je m'appelle Emma. | اسم من اما است.
+- Il s'appelle Emma. | اسمش اما است.
+why: سارا دربارهٔ اما حرف می‌زند، نه خودش؛ و اما یک دختر است، پس elle.
+role: Sara
+
+new:
+nom | Le nom, c'est Dubois. | فامیلی دوبوا است. | use: nom یعنی «اسم». در فرم‌ها و سر کلاس بیشتر یعنی «نام خانوادگی» یا «فامیلی»: Nom : Karimi. | tip: m آخر خوانده نمی‌شود و صدا از بینی است. صدایش درست مثل non است.
+prénom | Le prénom, c'est Sara. | اسم کوچک سارا است. | use: prénom یعنی «اسم کوچک»: اسمی که دوست‌ها با آن صدایت می‌زنند، مثل Sara. | tip: é روشن است و om آخر مثل nom از بینی گفته می‌شود.
+s'appeler | Elle s'appelle Emma. | اسمش اما است. | use: s'appeler یعنی «اسم داشتن». je m'appelle و tu t'appelles را بلدی؛ این شکل اصلی همان فعل است که در فرهنگ لغت می‌بینی. | tip: s' به a می‌چسبد و یک صدا می‌شود. er آخر مثل é است.
+excusez-moi | Excusez-moi, monsieur ! | ببخشید، آقا! | use: excusez-moi یعنی «ببخشید» یا «معذرت می‌خواهم». با کسی که «شما» صدایش می‌کنی، برای جلب توجه یا عذرخواهی؛ کمی مؤدبانه‌تر از pardon است. | tip: x مثل «کس» است و ez مثل é. oi در moi مثل «وا» است.
+comment | Il s'appelle comment ? | اسمش چیست؟ | use: comment یعنی «چطور». اسم را با آن می‌پرسی، و اگر حرفی را نشنیدی، تنها می‌گویی Comment ? یعنی «ببخشید، چی؟». | tip: en از بینی گفته می‌شود و t آخر خوانده نمی‌شود.
+
+pattern: اسم من، اسم او، اسم شما
+ask: سارا دربارهٔ خودش و دربارهٔ اما چه گفت؟ کلمهٔ کوچک وسط چطور عوض شد؟
+see: Je m'appelle Sara. | اسم من سارا است.
+see: Elle s'appelle Emma. | اسمش اما است.
+see: Vous vous appelez comment ? | اسمتان چیست؟
+note: در فارسی می‌گوییم «اسم من»، «اسم تو»، «اسم او». در فرانسوی هم یک کلمهٔ کوچک وسط با هر کس عوض می‌شود.
+note: m' برای من، t' برای تو، s' برای او (il یا elle): il s'appelle.
+note: با vous، خود vous دو بار می‌آید: vous vous appelez، و ez آخرش مثل é است.
+note: صدای آخرِ m'appelle، t'appelles و s'appelle یکی است؛ فقط نوشتن فرق دارد.
+row: je | m'appelle | اسم من ... است
+row: tu | t'appelles | اسم تو ... است
+row: il | s'appelle | اسم او (مرد) ... است
+row: elle | s'appelle | اسم او (زن) ... است
+row: vous | vous | appelez | اسم شما ... است
+
+practice:
+Excusez-moi, vous vous appelez comment ? | ببخشید، اسمتان چیست؟
+Il s'appelle Léo. Il est très gentil. | اسمش لئو است. خیلی مهربان است.
+Le professeur s'appelle comment ? | اسم استاد چیست؟
+Elle s'appelle Inès. Elle est française. | اسمش اینس است. فرانسوی است.
+Nom : Karimi. Prénom : Sara. | نام خانوادگی: کریمی. نام: سارا.
+Comment ? Karimi ? | ببخشید، چی؟ کریمی؟
+Excusez-moi, madame ! | ببخشید، خانم!
+Le prénom, c'est Emma. Le nom ? | اسم کوچک اما است. فامیلی؟

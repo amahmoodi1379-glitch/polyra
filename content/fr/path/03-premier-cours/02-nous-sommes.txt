@@ -1,0 +1,57 @@
+code: fr-u03-l02
+title: ما اینجاییم
+can_do: بگویی «ما هستیم» و «آن‌ها هستند»، و از مرد و زن و آقا حرف بزنی.
+
+scene: سارا و اما، دختری انگلیسی، کنار هم سر کلاس نشسته‌اند. اما آقایی را دم تخته نشان می‌دهد. بعد استاد حضور و غیاب می‌کند.
+image: The French classroom before the lesson starts. Sara and Emma sit side by side at a desk; Emma points discreetly at Monsieur Dubois, who is writing on the blackboard. In the doorway, two young male students rush in late with their bags.
+Emma: Le monsieur, là, c'est le professeur ? | آن آقا، آنجا، استاد است؟
+Sara: Oui, c'est monsieur Dubois. | آره، آقای دوبواست.
+- Oui, c'est Léo. | آره، لئو است.
+- Non, c'est une femme. | نه، یک زن است.
+why: آن آقا استاد است، آقای دوبوا. لئو دوستِ خوابگاه است، نه استاد!
+Monsieur Dubois: Sara ? Emma ? Vous êtes là ? | سارا؟ اما؟ اینجایید؟
+Sara: Oui, monsieur ! Nous sommes là. | بله، آقا! ما اینجاییم.
+- Oui, monsieur ! Vous êtes là. | بله، آقا! شما اینجایید.
+- Salut ! Ça va ? | سلام! خوبی؟
+why: استاد پرسید «شما اینجایید؟». سارا دربارهٔ خودش و اما جواب می‌دهد، پس می‌گوید «ما»: nous sommes.
+Monsieur Dubois: Très bien ! Et Ali et Lucas ? Ils sont où ? | خیلی خوب! علی و لوکا چی؟ کجا هستند؟
+Sara: Ils sont là, monsieur ! | آنجا هستند، آقا!
+- Elles sont là, monsieur ! | آنجا هستند، آقا!
+- Nous sommes là, monsieur ! | ما اینجاییم، آقا!
+why: علی و لوکا دو پسرند، پس ils، نه elles. و استاد دربارهٔ آن دو پرسید، نه سارا و اما.
+role: Sara
+
+new:
+être | Être étudiante, c'est très bien ! | دانشجو بودن خیلی خوب است! | use: être یعنی «بودن». این شکل اصلی است که در فرهنگ لغت پیدا می‌کنی؛ suis، es، est و êtes که بلدی، همه شکل‌های همین فعل‌اند. | tip: ê مثل «اِ» باز است. r از ته گلوست و e آخر خوانده نمی‌شود.
+classe | La classe est grande. | کلاس بزرگ است. | use: classe یعنی «کلاس»: هم اتاق درس و هم بچه‌هایی که با هم درس می‌خوانند. | tip: ss مثل «س» است و e آخر خوانده نمی‌شود.
+homme | L'homme, là, c'est Hugo ? | آن مرد، آنجا، هوگو است؟ | use: homme یعنی «مرد». وقتی دربارهٔ یک مرد حرف می‌زنی و می‌خواهی مؤدب‌تر باشی، monsieur بهتر است. | tip: h در فرانسوی هیچ‌وقت خوانده نمی‌شود. o کوتاه است و e آخر صدا ندارد.
+femme | La femme, là, c'est madame Roux ? | آن زن، آنجا، خانم رو است؟ | use: femme یعنی «زن». | tip: e در femme برخلاف انتظار مثل «آ» خوانده می‌شود. mm مثل یک «م» است و e آخر صدا ندارد.
+monsieur | Le monsieur, là, c'est le professeur ? | آن آقا، آنجا، استاد است؟ | use: monsieur را برای صدا زدن یک مرد بلدی. حالا برای حرف زدن دربارهٔ یک مرد هم هست: le monsieur یعنی «آن آقا»، و از homme مؤدبانه‌تر است. | tip: on اینجا تقریباً یک «اِ» کوتاه است و r آخر خوانده نمی‌شود.
+
+pattern: ما هستیم، آن‌ها هستند
+ask: سارا دربارهٔ خودش و اما چه گفت؟ و دربارهٔ آن دو پسر؟ بشنو.
+see: Nous sommes là. | ما اینجاییم.
+see: Ils sont là ! | آنجا هستند!
+see: Inès et Chloé ? Elles sont ici. | اینس و کلوئه؟ آن‌ها اینجا هستند.
+note: در فارسی «بودن» شش شکل دارد: هستم، هستی، است، هستیم، هستید، هستند.
+note: فرانسوی هم همین را دارد. suis، es، est و êtes را بلدی؛ تازه‌ها: nous sommes یعنی «ما هستیم» و ils sont یعنی «آن‌ها هستند».
+note: «آن‌ها» در فرانسوی دو جور است: ils برای مردها، یا گروهی که حتی یک مرد دارد؛ elles فقط برای زن‌ها.
+note: s آخرِ ils و elles خوانده نمی‌شود. sont را با est اشتباه نگیر: sont صدای بینی دارد.
+row: je | suis | من ... هستم
+row: tu | es | تو ... هستی
+row: il | est | او ... است (مرد)
+row: elle | est | او ... است (زن)
+row: nous | sommes | ما ... هستیم
+row: vous | êtes | شما ... هستید
+row: ils | sont | آن‌ها (مردها) ... هستند
+row: elles | sont | آن‌ها (زن‌ها) ... هستند
+
+practice:
+Nous sommes là. | ما اینجاییم.
+Ils sont où ? | آن‌ها کجا هستند؟
+Inès et Chloé ? Elles sont ici. | اینس و کلوئه؟ آن‌ها اینجا هستند.
+Ali et Lucas sont là. | علی و لوکا اینجا هستند.
+La femme, là, elle est française. | آن زن، آنجا، فرانسوی است.
+Léo et Hugo ? Ils sont dans la chambre. | لئو و هوگو؟ آن‌ها در اتاق هستند.
+La classe est petite. | کلاس کوچک است.
+Vous êtes là, monsieur ? | آنجایید، آقا؟

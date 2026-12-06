@@ -1,0 +1,52 @@
+code: fr-u07-l07
+title: با اتوبوس یا مترو؟
+can_do: بگویی با چه وسیله‌ای به جایی می‌روی و بلیت بخواهی.
+
+scene: صبح دوشنبه، ایستگاه اتوبوس جلوی خوابگاه. ناتان منتظر است. سارا با عجله می‌رسد.
+image: A bus stop with a glass shelter on a Lyon street on a grey morning. Nathan stands under the shelter with his hands in his pockets, looking at the road; Sara arrives quickly with her backpack, a metro sign shape without letters visible at the corner behind them. A city bus is coming in the distance.
+Nathan: Salut, Sara ! Tu vas à l'université en bus ? | سلام، سارا! با اتوبوس به دانشگاه می‌روی؟
+Sara: Non, en métro. Et toi ? | نه، با مترو. تو چی؟
+- Non, à métro. Et toi ? | نه، با مترو. تو چی؟
+- Non, en pied. Et toi ? | نه، پیاده. تو چی؟
+why: برای وسیله‌ها en می‌گوییم: en métro. فقط پیاده فرق دارد: à pied.
+Nathan: Moi, je vais en bus. J'attends Léo. | من با اتوبوس می‌روم. منتظر لئو هستم.
+Sara: Tu as un ticket ? | بلیت داری؟
+- Tu as un taxi ? | تاکسی داری؟
+- Tu es un ticket ? | تو بلیت هستی؟
+why: سوار اتوبوس که می‌شوی بلیت لازم داری؛ سارا همین را می‌پرسد. (و ناتان که بلیت نیست!)
+Nathan: Oui ! Et un ticket pour Léo ! | آره! یک بلیت هم برای لئو!
+role: Sara
+
+new:
+bus | Le bus est là ! | اتوبوس آنجاست! | use: bus یعنی «اتوبوس». | tip: s آخرِ bus برخلاف بیشتر کلمه‌ها خوانده می‌شود. u فرانسوی را با لب‌های گرد و زبانِ «ای» بگو.
+métro | Je vais à l'université en métro. | با مترو به دانشگاه می‌روم. | use: métro یعنی «مترو». لیون چند خط مترو دارد. | tip: é روشن است. tr را با هم بگو و r را از ته گلو.
+taxi | Un taxi, s'il vous plaît ! | یک تاکسی، لطفاً! | use: taxi را از درس اول می‌شناسی: یعنی «تاکسی». حالا آن را به کار می‌بری: en taxi یعنی «با تاکسی». | tip: x مثل «کس» است. i آخر کوتاه و روشن است.
+ticket | Un ticket, s'il vous plaît. | یک بلیت، لطفاً. | use: ticket یعنی «بلیت» اتوبوس و مترو. یک ticket برای اتوبوس، مترو و تراموای لیون یکی است. | tip: et آخر مثل «اِ» است و t آخر خوانده نمی‌شود.
+attendre | Tu attends le bus ? | منتظر اتوبوسی؟ | use: attendre یعنی «منتظر ماندن» یا «صبر کردن». در فرانسوی «منتظرِ» نمی‌خواهد: j'attends le bus یعنی «منتظر اتوبوسم». | tip: tt یک «ت» است. en صدای بینی است. dre آخر کوتاه است.
+
+teaches:
+en | با (وسیله) | Je vais en bus. | با اتوبوس می‌روم. | note: en اینجا یعنی «با» برای وسیله‌ها: en bus، en métro، en taxi. بعد از en، un یا le نمی‌آید: en bus، نه en le bus.
+attends | منتظرم، منتظری | J'attends Léo. | منتظر لئو هستم. | note: attends شکلِ attendre است با je و tu: j'attends، tu attends. d و s آخرش خوانده نمی‌شوند.
+
+pattern: en bus و en métro، ولی à pied
+ask: ناتان با اتوبوس می‌رود و سارا با مترو. بشنو: فرانسوی به‌جای «با» چه می‌گوید؟
+see: Je vais en bus. | با اتوبوس می‌روم.
+see: Non, en métro. | نه، با مترو.
+see: Je vais à pied. | پیاده می‌روم.
+note: در فارسی می‌گوییم «با اتوبوس»، «با مترو»، «با تاکسی».
+note: فرانسوی برای وسیله‌ها en می‌گوید: en bus، en métro، en taxi.
+note: پیاده فرق دارد، چون پا وسیله نیست: à pied.
+row: *en* | bus | با اتوبوس
+row: *en* | métro | با مترو
+row: *en* | taxi | با تاکسی
+row: *à* | pied | پیاده
+
+practice:
+Je vais en métro. | با مترو می‌روم.
+Tu vas à l'université en bus ? | با اتوبوس به دانشگاه می‌روی؟
+J'attends le bus. | منتظر اتوبوسم.
+Un ticket, s'il vous plaît. | یک بلیت، لطفاً.
+Nathan va au cinéma en taxi. | ناتان با تاکسی به سینما می‌رود.
+Non, je vais à pied. C'est près ! | نه، پیاده می‌روم. نزدیک است!
+Tu attends Léo ? | منتظر لئو هستی؟
+Le métro, c'est là-bas. | مترو آنجاست.

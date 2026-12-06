@@ -1,0 +1,35 @@
+code: fr-u04-l05
+title: چندتا؟
+can_do: تا شانزده بشمری و بپرسی «چندتا؟».
+
+scene: امشب در آشپزخانهٔ خوابگاه یک مهمانی کوچک است. اینس صندلی‌ها را می‌شمارد و سارا کمکش می‌کند.
+image: The shared kitchen of the student residence before a small party, with paper garlands on the wall. Inès, holding a mug, counts a long row of mismatched chairs with her finger; Sara carries one more chair and smiles.
+Inès: Treize, quatorze... Sara, combien ? | سیزده، چهارده... سارا، چندتا؟
+Sara: Quinze ! | پانزده!
+- Douze ans ! | دوازده سال!
+- Tu as quel âge ? | چند سالت است؟
+why: اینس صندلی‌ها را می‌شمارد و می‌پرسد چندتا شد. بعد از quatorze می‌آید quinze.
+Inès: Quinze chaises. Et nous, nous sommes combien ? | پانزده صندلی. ما چند نفریم؟
+Sara: Seize, avec moi ! | با من، شانزده نفر!
+- Seize ans, avec moi ! | با من، شانزده سال!
+- Treize, s'il vous plaît. | سیزده، لطفاً.
+why: پانزده صندلی هست، ولی با سارا شانزده نفرند.
+Inès: Ah ! Une chaise pour Sara ! | آه! یک صندلی برای سارا!
+role: Sara
+
+new:
+treize | Treize, quatorze ! | سیزده، چهارده! | use: treize یعنی «سیزده». | tip: tr با r از ته گلوست. ei مثل یک «اِ» باز است و ze آخر مثل «ز».
+quatorze | Quatorze chaises. | چهارده صندلی. | use: quatorze یعنی «چهارده». در آن quatre را می‌شنوی: «چهار» و «چهارده» در فارسی هم به هم شبیه‌اند. | tip: qu مثل «ک» است، r از ته گلوست و ze آخر مثل «ز».
+quinze | Quinze ! | پانزده! | use: quinze یعنی «پانزده». | tip: qu مثل «ک» است و in یک صدای بینی است. ze آخر مثل «ز».
+seize | Seize, avec moi ! | با من، شانزده نفر! | use: seize یعنی «شانزده». | tip: s اول مثل «س» است و ze آخر مثل «ز». seize را با treize قاطی نکن: یکی با «س» شروع می‌شود و یکی با «ت».
+combien | Combien ? Quinze ! | چندتا؟ پانزده! | use: combien یعنی «چندتا» یا «چقدر». وقتی تعداد چیزی را می‌پرسی می‌گویی؛ بعدها برای پرسیدن قیمت هم به کارش می‌بری. | tip: com و bien هر دو صدای بینی دارند. m و n خوانده نمی‌شوند.
+
+practice:
+Treize, quatorze, quinze, seize ! | سیزده، چهارده، پانزده، شانزده!
+Combien ? Quatorze ? | چندتا؟ چهارده؟
+Quinze chaises. | پانزده صندلی.
+Nous sommes seize ! | ما شانزده نفریم!
+Combien ? Treize ! | چندتا؟ سیزده!
+Seize ans ? Non, quinze ans ! | شانزده سال؟ نه، پانزده سال!
+Il a quatorze ans. | او چهارده سالش است.
+Quinze livres et seize cahiers. | پانزده کتاب و شانزده دفتر.

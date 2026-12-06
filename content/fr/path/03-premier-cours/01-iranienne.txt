@@ -1,0 +1,51 @@
+code: fr-u03-l01
+title: من ایرانی‌ام
+can_do: بگویی اهل کدام کشوری و دانشجویی، هم برای خودت و هم برای دیگران.
+
+scene: اولین کلاس فرانسوی سارا در دانشگاه. استاد وارد کلاس می‌شود و با تک‌تک دانشجوها آشنا می‌شود.
+image: A bright university classroom in Lyon on the first morning of the course. Monsieur Dubois stands by the blackboard with his pile of books and greets the class warmly; Sara sits in the front row with an open notebook and raises her hand to answer, a little shy. Tall windows, autumn trees outside.
+Monsieur Dubois: Bonjour ! Je suis monsieur Dubois, le professeur. | سلام! من آقای دوبوا هستم، استاد.
+Sara: Bonjour, monsieur ! Je suis Sara. | سلام، آقا! من سارا هستم.
+- Salut ! Ça va ? | سلام! خوبی؟
+- Bonne nuit, monsieur ! | شب بخیر، آقا!
+why: با استاد مؤدبانه سلام می‌کنی: bonjour، نه salut. صبح هم هست، پس bonne nuit نه.
+Monsieur Dubois: Vous êtes française ? | شما فرانسوی هستید؟
+Sara: Non, je suis iranienne. Je suis étudiante. | نه، من ایرانی هستم. دانشجو هستم.
+- Non, je suis iranien. Je suis étudiant. | نه، من ایرانی هستم. دانشجو هستم.
+- Oui, je suis française. | بله، من فرانسوی هستم.
+why: سارا یک دختر است، پس می‌گوید iranienne و étudiante. و او فرانسوی نیست، ایرانی است!
+Monsieur Dubois: Ah, très bien ! Bienvenue, Sara ! | آها، خیلی خوب! خوش آمدی، سارا!
+role: Sara
+
+new:
+iranien | Reza est iranien. | رضا ایرانی است. | use: iranien یعنی «ایرانی». با آن می‌گویی یک مرد یا پسر اهل ایران است. برای یک زن یا دختر، شکلش کمی فرق دارد: iranienne. | tip: ien آخرش از بینی گفته می‌شود و n خوانده نمی‌شود. r وسطش از ته گلوست، مثل یک «غ» نرم.
+français | Léo est français. | لئو فرانسوی است. | use: français یعنی «فرانسوی». با آن می‌گویی کسی اهل فرانسه است، مثل لئو. | tip: ç با آن دُم کوچک صدای «س» می‌دهد. ai مثل «اِ» باز است و s آخر خوانده نمی‌شود.
+étudiant | Hugo est étudiant. | هوگو دانشجوست. | use: étudiant یعنی «دانشجو». وقتی می‌گویی کسی دانشجوست، un نمی‌آید: Hugo est étudiant، یعنی «هوگو دانشجوست». | tip: u را فارسی ندارد: لب‌ها را برای «او» گرد کن و زبان را جای «ای» نگه دار. t آخر خوانده نمی‌شود.
+professeur | Monsieur Dubois est professeur. | آقای دوبوا استاد است. | use: professeur یعنی «معلم» یا «استاد»؛ به هر معلمی می‌گویند، از مدرسه تا دانشگاه. «پروفسور» فارسی را با آن یکی نگیر. | tip: eu آخرش در فارسی نیست: لب‌ها را گرد کن، مثل «او»، و همان وقت «اِ» بگو. r آخر از ته گلوست.
+
+pattern: «ایرانی» برای زن و برای مرد
+ask: رضا و سارا هر دو ایرانی‌اند. بشنو: کلمه برای سارا چه فرقی کرد؟
+see: Reza est iranien. | رضا ایرانی است.
+see: Sara est iranienne. | سارا ایرانی است.
+see: Léo est français. | لئو فرانسوی است.
+see: Inès est française. | اینس فرانسوی است.
+note: در فارسی «ایرانی» و «دانشجو» برای زن و مرد یکی است.
+note: در فرانسوی، وقتی دربارهٔ یک زن یا دختر حرف می‌زنی، این کلمه‌ها یک e در آخر می‌گیرند، مثل petite در واحد قبل.
+note: این بار صدا هم عوض می‌شود: در iranienne یک «ن» روشن شنیده می‌شود، در française یک «ز» و در étudiante یک «ت».
+note: پس سارا دربارهٔ خودش می‌گوید: Je suis iranienne. Je suis étudiante.
+row: il | est | iranien | او ایرانی است (مرد)
+row: elle | est | iranienne | او ایرانی است (زن)
+row: il | est | français | او فرانسوی است (مرد)
+row: elle | est | française | او فرانسوی است (زن)
+row: il | est | étudiant | او دانشجوست (مرد)
+row: elle | est | étudiante | او دانشجوست (زن)
+
+practice:
+Je suis iranienne. | من ایرانی هستم.
+Vous êtes française ? | شما فرانسوی هستید؟
+Léo: Je suis français{français}. | من فرانسوی هستم.
+Inès est française. Elle est étudiante. | اینس فرانسوی است. او دانشجوست.
+Le professeur est français. | استاد فرانسوی است.
+Hugo, tu es étudiant ? | هوگو، تو دانشجویی؟
+Sara est iranienne et Léo est français. | سارا ایرانی است و لئو فرانسوی.
+Non, je suis étudiante. | نه، من دانشجو هستم.

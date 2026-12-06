@@ -1,0 +1,52 @@
+code: fr-u08-l02
+title: صبح، بعدازظهر، شب
+can_do: بگویی صبح‌ها، بعدازظهرها و عصرها کجا هستی، و الان کجایی.
+
+scene: بعد از کلاس، سارا و اما در کافه نشسته‌اند. اما می‌پرسد سارا روزهایش را چطور می‌گذراند.
+image: A small café terrace by the river Saône in the early afternoon. Sara and Emma sit at a round table with two cups; Emma has her sticker notebook open and listens with her chin on her hand, while Sara counts on her fingers as she talks. Old stone buildings and a footbridge behind them.
+Emma: Sara, le matin, tu es à l'université ? | سارا، صبح‌ها دانشگاهی؟
+Sara: Oui. Le matin, je suis à l'université. L'après-midi, je suis à la bibliothèque. | آره. صبح‌ها دانشگاهم. بعدازظهرها کتابخانه‌ام.
+- Oui. Bonne nuit, Emma ! | آره. شب بخیر، اما!
+- Oui. Le matin, je suis la bibliothèque. | آره. صبح‌ها من کتابخانه هستم.
+why: اما پرسید سارا صبح‌ها کجاست. سارا جای خودش را می‌گوید؛ خودِ سارا که کتابخانه نیست! و الان وقت شب بخیر نیست.
+Emma: Et le soir ? | و عصرها؟
+Sara: Le soir, je suis avec Léo et Hugo. | عصرها با لئو و هوگو هستم.
+- Le soir, je suis une chaise. | عصرها من یک صندلی هستم.
+- Le soir ? Bonjour, Léo ! | عصرها؟ سلام، لئو!
+why: اما پرسید عصرها کجاست و با کیست. لئو هم اینجا نیست که سارا به او سلام کند!
+Emma: Et maintenant ? | و الان؟
+Sara: Maintenant, je suis avec toi ! | الان با تو هستم!
+- Maintenant, je suis à la piscine ! | الان در استخرم!
+- Maintenant, tu es Léo ! | الان تو لئو هستی!
+why: سارا و اما همین الان با هم در کافه نشسته‌اند!
+role: Sara
+
+new:
+matin | Le matin, je suis à l'université. | صبح‌ها دانشگاهم. | use: matin یعنی «صبح». le matin یعنی «صبح‌ها» یا «صبح»، وقتی از کاری حرف می‌زنی که صبح انجام می‌دهی. | tip: in آخر صدای بینی است، نزدیک «اَن» ولی بدون ن.
+après-midi | L'après-midi, je suis à la bibliothèque. | بعدازظهرها کتابخانه‌ام. | use: après-midi یعنی «بعدازظهر»: après یعنی «بعد از» و midi یعنی «ظهر»، درست مثل فارسی! | tip: s آخرِ après خوانده نمی‌شود. è یک «اِ» باز است. دو تکه را با هم بگو.
+soir | Le soir, je suis avec Léo et Hugo. | عصرها با لئو و هوگو هستم. | use: soir یعنی «عصر» یا «سرِ شب»: وقت شام و بیرون رفتن با دوست‌ها. از ce soir یادت هست: «امشب». | tip: oi صدای «وا» می‌دهد. r آخر از ته گلوست.
+nuit | La nuit, je ne travaille pas. | شب‌ها کار نمی‌کنم. | use: nuit یعنی «شب»، وقتی همه خوابند. از bonne nuit می‌شناسی‌اش. | tip: ui تند و با هم گفته می‌شود، چیزی شبیه «وی». t آخر خوانده نمی‌شود.
+maintenant | Il est quelle heure maintenant ? | الان ساعت چند است؟ | use: maintenant یعنی «حالا» یا «الان». | tip: ain و en هر دو صدای بینی‌اند. t آخر خوانده نمی‌شود.
+
+pattern: le matin یعنی «صبح‌ها»
+ask: سارا گفت Le matin, je suis à l'université. بشنو: پیش از matin و soir چه کلمه‌ای آمد؟
+see: Le matin, je suis à l'université. | صبح‌ها دانشگاهم.
+see: Le soir, je suis avec Léo et Hugo. | عصرها با لئو و هوگو هستم.
+see: La nuit, je ne travaille pas. | شب‌ها کار نمی‌کنم.
+note: در فارسی می‌گوییم «صبح‌ها» یا «صبح» وقتی کاری را معمولاً آن وقتِ روز می‌کنیم.
+note: فرانسوی پیش از آن وقتِ روز le یا la می‌گذارد: le matin یعنی «صبح‌ها».
+note: matin و soir le می‌گیرند و nuit la. après-midi با صدادار شروع می‌شود، پس l'après-midi.
+row: *le* | matin | صبح‌ها
+row: *l'{le}* | après-midi | بعدازظهرها
+row: *le* | soir | عصرها
+row: *la* | nuit | شب‌ها
+
+practice:
+Le matin, je suis à l'université. | صبح‌ها دانشگاهم.
+L'après-midi, je vais à la bibliothèque. | بعدازظهرها به کتابخانه می‌روم.
+Le soir, je mange avec Inès. | عصرها با اینس غذا می‌خورم.
+La nuit, je ne travaille pas. | شب‌ها کار نمی‌کنم.
+Maintenant, je suis avec toi ! | الان با تو هستم!
+Il est quelle heure maintenant ? | الان ساعت چند است؟
+Léo, tu es où maintenant ? | لئو، الان کجایی؟
+Le soir, je suis avec Léo et Hugo. | عصرها با لئو و هوگو هستم.

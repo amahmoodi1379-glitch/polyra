@@ -1,0 +1,51 @@
+code: fr-u06-l08
+title: امشب با هم؟
+can_do: کسی را برای امشب دعوت کنی، دعوت را قبول کنی و با on بگویی «ما».
+
+scene: عصر است. سارا با خریدهایش به خوابگاه برمی‌گردد. اینس در راهرو منتظرش است و فکری در سر دارد.
+image: Late afternoon in the residence corridor. Sara comes back with a full cloth shopping bag, a baguette sticking out; Inès, excited, holds her phone and counts on her fingers who to invite. Warm golden light through the corridor window.
+Inès: Sara ! On fait un dîner ce soir ? | سارا! امشب یک شام درست کنیم؟
+Sara: D'accord ! Dans la cuisine ? | باشه! در آشپزخانه؟
+- D'accord ! Dans le sac ? | باشه! توی کیف؟
+- Pardon, madame ! Au revoir ! | ببخشید خانم! خداحافظ!
+why: سارا دعوت را قبول می‌کند و می‌پرسد شام کجاست؛ معلوم است که در آشپزخانه، نه توی کیف! اینس هم «خانم» نیست.
+Inès: Oui ! J'invite Léo, Hugo et Chloé. | آره! لئو، هوگو و کلوئه را دعوت می‌کنم.
+Sara: Alors, on est cinq ! | پس پنج نفریم!
+- Alors, on sont cinq ! | پس پنج نفریم!
+- Alors, on est trois ! | پس سه نفریم!
+why: on مثل il است، پس on est، نه on sont. و بشمار: اینس، سارا، لئو، هوگو و کلوئه؛ پنج نفرند!
+Inès: Très bien ! À ce soir ! | خیلی خوب! تا امشب!
+role: Sara
+
+new:
+ce soir | Qu'est-ce que tu fais ce soir ? | امشب چه کار می‌کنی؟ | use: ce soir یعنی «امشب»: همین امروز، وقتی هوا تاریک شد. à ce soir یعنی «تا امشب»، مثل à demain. | tip: e در ce خیلی کوتاه است. oi در soir صدای «وا» می‌دهد و r آخر از ته گلوست.
+dîner | On fait un dîner ce soir. | امشب یک شام درست می‌کنیم. | use: dîner یعنی «شام». فرانسوی‌ها شام را معمولاً دیر و با هم می‌خورند. un dîner یعنی «یک شام» یا «یک مهمانیِ شام». | tip: î مثل «ای» است و er آخر مثل é؛ r خوانده نمی‌شود.
+inviter | J'invite Hugo. | هوگو را دعوت می‌کنم. | use: inviter یعنی «دعوت کردن». کسی را که دعوت می‌کنی درست بعدش می‌گویی. | tip: in اول صدای بینی است و n شنیده نمی‌شود. er آخر مثل é است.
+d'accord | D'accord ! | باشه! | use: d'accord یعنی «باشه» یا «موافقم». وقتی پیشنهادی را قبول می‌کنی، می‌گویی d'accord. | tip: d' به accord می‌چسبد و مثل یک کلمه گفته می‌شود. cc مثل یک «ک» است و d آخر خوانده نمی‌شود.
+
+teaches:
+on | ما (خودمانی) | On mange ensemble ? | با هم غذا بخوریم؟ | note: on در حرف زدنِ روزمره یعنی «ما». فرانسوی‌ها بین دوست‌ها خیلی بیشتر از nous، on می‌گویند. فعلش مثل فعلِ il است.
+invite | دعوت می‌کنم | J'invite Emma ce soir. | امشب اما را دعوت می‌کنم. | note: invite شکلِ inviter با je است، مثل je parle. invite با صدادار شروع می‌شود، پس je می‌شود j': j'invite.
+
+pattern: on یعنی «ما»، ولی فعلش مثل il
+ask: اینس و سارا دارند می‌گویند «ما». بشنو: کدام کلمه را به‌جای nous گفتند؟
+see: On fait un dîner ce soir ? | امشب یک شام درست کنیم؟
+see: Alors, on est cinq ! | پس پنج نفریم!
+note: در فارسی برای «ما» یک کلمه داریم: «ما».
+note: فرانسوی دو تا دارد: nous، و on که خودمانی است. در حرفِ روزمره on را خیلی بیشتر می‌شنوی.
+note: ولی فعلِ on شکلِ فعلِ il را دارد: nous sommes، ولی on est.
+note: پس on آسان‌تر است: on mange مثل il mange است.
+row: nous | mangeons | ما می‌خوریم
+row: on | mange | ما می‌خوریم (خودمانی)
+row: nous | sommes | ما ... هستیم
+row: on | est | ما ... هستیم (خودمانی)
+
+practice:
+On est cinq ce soir. | امشب پنج نفریم.
+D'accord, à ce soir ! | باشه، تا امشب!
+J'invite Emma et Chloé. | اما و کلوئه را دعوت می‌کنم.
+On mange ensemble ? | با هم غذا بخوریم؟
+Ce soir, on fait la cuisine. | امشب آشپزی می‌کنیم.
+Un dîner chez moi ce soir ? | امشب شام خانهٔ من؟
+On écoute de la musique ? | موسیقی گوش بدهیم؟
+Inès invite Léo et Hugo. | اینس لئو و هوگو را دعوت می‌کند.

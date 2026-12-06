@@ -121,7 +121,7 @@ pattern: من هستم، تو هستی                 // optional: one small pa
 ask: این دو را بشنو. کدام «من» است و کدام «تو»؟
 see: Je suis Sara. | من سارا هستم.
 note: در فارسی می‌گوییم «من هستم» و «تو هستی». …   // one to five plain Persian lines, one idea each
-row: je | suis | من ... هستم              // forms | Persian; the last form is the one coloured
+row: je | suis | من ... هستم              // forms | Persian; the last form is coloured and asked, or star one: *une* | clé
 
 practice:                                // 3 to 10 sentences the lesson's exercises are made from
 Bonjour ! Un café, s'il vous plaît. | سلام! یک قهوه، لطفاً.

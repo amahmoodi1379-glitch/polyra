@@ -1,0 +1,56 @@
+code: fr-u09-l04
+title: خانهٔ ما در نیس
+can_do: از خانه و خانوادهٔ «ما»، «شما» و «آن‌ها» بگویی و بگویی کسی متأهل است یا مجرد.
+
+scene: حالا نوبت اینس است. او در لپ‌تاپ عکس‌های خانه و خانواده‌اش در نیس را به سارا نشان می‌دهد.
+image: Inès and Sara at the kitchen table of the residence, a laptop open between them. On the screen, a sunny photo of a pastel house with blue shutters in Nice; in front of it a young man in a suit with his arm around his smiling wife, and a woman in her forties waving. Two mugs of tea on the table.
+Inès: Voici notre maison, à Nice. | این خانهٔ ماست، در نیس.
+Sara: Elle est grande ! Et le garçon, c'est ton frère ? | چه بزرگ است! آن پسر برادرت است؟
+- Il est grande ! Et le garçon, c'est ton frère ? | چه بزرگ است! آن پسر برادرت است؟
+- Elle est grande ! Et le garçon, c'est ta frère ? | چه بزرگ است! آن پسر برادرت است؟
+why: maison با une می‌آید، پس دربارهٔ آن elle می‌گوییم. frère با un می‌آید، پس ton frère.
+Inès: Non, c'est mon cousin, Lucas. Il est marié ! | نه، پسرعمویم است، لوکاس. متأهل است!
+Sara: Marié ? Il a quel âge ? | متأهل؟ چند سالش است؟
+- Marié ? Il est quel âge ? | متأهل؟ چند سالش است؟
+- Marié ? Tu as quel âge ? | متأهل؟ تو چند سالت است؟
+why: سن را با avoir می‌پرسیم: il a quel âge. و سارا سن لوکاس را می‌پرسد، نه سن اینس.
+Inès: Il a 25 ans. Et ma tante, là, elle est célibataire. | ۲۵ سالش است. و خاله‌ام، آنجا، مجرد است.
+Sara: Ta famille est très sympathique ! | خانواده‌ات خیلی خوش‌برخورد است!
+- Ton famille est très sympathique ! | خانواده‌ات خیلی خوش‌برخورد است!
+- Notre famille est très sympathique ! | خانوادهٔ ما خیلی خوش‌برخورد است!
+why: famille با une می‌آید، پس ta famille. و این خانوادهٔ اینس است، نه خانوادهٔ «ما».
+role: Sara
+
+new:
+cousin | C'est mon cousin, Lucas. | پسرعمویم است، لوکاس. | use: cousin یعنی پسرِ عمو، دایی، عمه یا خاله. فرانسوی برای همه‌شان همین یک کلمه را دارد. | tip: ou مثل «او» است. in آخر صدای بینی است و n خوانده نمی‌شود.
+mari | Voici ma sœur et son mari. | این خواهرم و شوهرش است. | use: mari یعنی «شوهر». | tip: r وسط از ته گلوست. i آخر کوتاه و روشن است.
+marié | Lucas est marié. | لوکاس متأهل است. | use: marié یعنی «متأهل»، کسی که همسر دارد. برای یک خانم، در نوشتن یک e اضافه می‌شود، مثل enchantée؛ صدایش یکی است. | tip: é آخر روشن است، مثل café.
+célibataire | Ma tante est célibataire. | خاله‌ام مجرد است. | use: célibataire یعنی «مجرد»، کسی که همسر ندارد. برای مرد و زن یکی است. | tip: c اول مثل «س» است. ai مثل «اِ» باز، و e آخر خوانده نمی‌شود.
+maison | Notre maison est à Nice. | خانهٔ ما در نیس است. | use: maison یعنی «خانه». à la maison یعنی «در خانه». | tip: s میان دو صدادار صدای «ز» می‌دهد. on آخر صدای بینی است.
+
+pattern: «ـِمان»، «ـِتان»، «ـِشان»
+ask: اینس از خانه و خانواده‌اش می‌گوید. بشنو: «خانهٔ ما» و «پدر و مادرمان» را چطور می‌گوید؟
+see: Voici notre maison. | این خانهٔ ماست.
+see: Nos parents sont à Nice. | پدر و مادرمان در نیس هستند.
+see: Léo et Hugo ? Leur chambre est petite. | لئو و هوگو؟ اتاقشان کوچک است.
+note: برای «ما»، «شما» و «آن‌ها» کار راحت‌تر است: un و une فرقی نمی‌کند.
+note: برای یک چیز: notre (ما)، votre (شما)، leur (آن‌ها). برای چند تا: nos، vos، leurs.
+note: votre و vos «شما»ی مؤدبانه هم هستند: به خانم رو می‌گویی votre maison، نه ta maison.
+note: s آخرِ nos، vos و leurs پیش از صدادار به کلمهٔ بعد می‌چسبد و «ز» می‌شود: vos enfants.
+row: *notre* | maison | خانهٔ ما
+row: *nos* | parents | پدر و مادرمان
+row: *votre* | famille | خانوادهٔ شما
+row: *vos* | enfants | بچه‌های شما
+row: *leur* | maison | خانهٔ آن‌ها
+row: *leurs* | enfants | بچه‌هایشان
+
+practice:
+Notre maison est à Nice. | خانهٔ ما در نیس است.
+Mon cousin est marié. | پسرعمویم متأهل است.
+Ma tante est célibataire. | خاله‌ام مجرد است.
+Monsieur Dubois est marié ? | آقای دوبوا متأهل است؟
+Voici ma sœur et son mari. | این خواهرم و شوهرش است.
+Nos parents sont à la maison. | پدر و مادرمان در خانه هستند.
+Madame, votre maison est très grande ! | خانم، خانهٔ شما خیلی بزرگ است!
+Léo et Hugo ? Leur chambre est petite. | لئو و هوگو؟ اتاقشان کوچک است.
+Vos enfants sont ici ? | بچه‌هایتان اینجا هستند؟

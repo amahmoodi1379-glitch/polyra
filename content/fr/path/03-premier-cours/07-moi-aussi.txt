@@ -1,0 +1,53 @@
+code: fr-u03-l07
+title: من هم!
+can_do: بگویی «من هم» و «با او»، و کسی را به خانه‌ات دعوت کنی.
+
+scene: بعد از کلاس، لئو جلوی دانشگاه منتظر ساراست. اما هم کنار ساراست.
+image: In front of the old university building after class. Léo, hands in his hoodie pocket, waves at Sara; Sara walks out with Emma, both carrying notebooks. Students chat on the steps behind them, late afternoon light.
+Léo: Salut, Sara ! Un café chez moi, avec Hugo ? | سلام، سارا! یک قهوه خانهٔ من، با هوگو؟
+Sara: Oui, merci ! Et Emma aussi ? | آره، ممنون! اما هم بیاید؟
+- Bonne nuit, Léo ! À demain ! | شب بخیر، لئو! تا فردا!
+- Non, je ne parle pas anglais. | نه، من انگلیسی حرف نمی‌زنم.
+why: لئو سارا را دعوت کرده؛ وقت خداحافظی نیست. سارا قبول می‌کند و می‌پرسد اما هم بیاید.
+Léo: Oui, ensemble ! | آره، همه با هم!
+Emma: Hugo ? C'est qui, lui ? | هوگو؟ او کیست؟
+Sara: Lui ? C'est un ami. Il est très sympathique ! | او؟ یک دوست است. خیلی خوش‌برخورد است!
+- Moi ? Je suis Sara. | من؟ من سارا هستم.
+- Lui ? Elle est très sympathique ! | او؟ خیلی خوش‌برخورد است!
+why: اما دربارهٔ هوگو پرسید، نه سارا. هوگو پسر است، پس il، نه elle.
+Emma: Moi aussi, je suis très sympathique ! | من هم خیلی خوش‌برخوردم!
+role: Sara
+
+new:
+aussi | Moi aussi ! | من هم! | use: aussi یعنی «هم» یا «همچنین». وقتی چیزی دربارهٔ تو هم درست است، می‌گویی Moi aussi ! یعنی «من هم!». | tip: au مثل یک «اُ» کوتاه است و ss مثل «س».
+avec | Je suis avec Emma. | من با اما هستم. | use: avec یعنی «با». پیش از یک آدم یا چیز می‌آید: avec Hugo یعنی «با هوگو». | tip: c آخر خوانده می‌شود، مثل «ک».
+ensemble | Un café ensemble ? | با هم یک قهوه بخوریم؟ | use: ensemble یعنی «با هم». وقتی دو یا چند نفر کاری را کنار هم می‌کنند، می‌گویی. | tip: en و em هر دو از بینی گفته می‌شوند. e آخر خوانده نمی‌شود.
+chez | Un café chez moi ? | یک قهوه خانهٔ من؟ | use: chez یعنی «خانهٔ ...» یا «پیشِ ...». chez moi یعنی «خانهٔ من» و chez Léo یعنی «خانهٔ لئو». | tip: ch مثل «ش» است. ez آخر مثل é است و z خوانده نمی‌شود.
+
+teaches:
+moi | من (تنها) | Tu viens avec moi ? | با من می‌آیی؟ | note: moi هم یعنی «من»، ولی وقتی «من» تنها می‌آید یا بعد از کلمه‌هایی مثل avec و chez: avec moi یعنی «با من». je فقط درست پیش از فعل می‌آید.
+lui | او (تنها، برای مرد) | Je suis avec lui. | من با او هستم. | note: lui یعنی «او» برای یک مرد یا پسر، وقتی تنها می‌آید یا بعد از avec و chez. پیش از فعل همان il را می‌گویی.
+
+pattern: من، تو، او: وقتی تنها می‌آیند
+ask: لئو گفت chez moi و اما گفت Moi aussi. چرا اینجا je نیامد؟
+see: Moi aussi ! | من هم!
+see: Un café chez moi ? | یک قهوه خانهٔ من؟
+see: Lui ? C'est un ami. | او؟ یک دوست است.
+note: در فارسی «من» همیشه «من» است: «من سارا هستم»، «من هم!»، «خانهٔ من».
+note: در فرانسوی je فقط درست پیش از فعل می‌آید: je suis، je parle.
+note: هر جای دیگر، تنها یا بعد از avec و chez، je می‌شود moi، tu می‌شود toi و il می‌شود lui. elle همان elle می‌ماند.
+note: moi و toi را برای تأکید اول جمله هم می‌گوییم: Moi, je suis Emma یعنی «من، من اما هستم».
+row: je | moi | من
+row: tu | toi | تو
+row: il | lui | او (مرد)
+row: elle | elle | او (زن)
+
+practice:
+Tu viens avec moi ? | با من می‌آیی؟
+Sara est chez Léo. | سارا خانهٔ لئوست.
+Emma parle anglais{anglais-noun}. Moi aussi ! | اما انگلیسی حرف می‌زند. من هم!
+Je suis avec lui. | من با او هستم.
+Toi, tu es très gentil ! | تو خیلی مهربانی!
+Un café chez Hugo, avec Inès et Léo. | یک قهوه خانهٔ هوگو، با اینس و لئو.
+Elle aussi, elle est étudiante. | او هم دانشجوست.
+Nous sommes ensemble. | ما با هم هستیم.

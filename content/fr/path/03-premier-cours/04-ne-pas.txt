@@ -1,0 +1,50 @@
+code: fr-u03-l04
+title: آلمانی حرف نمی‌زنم
+can_do: بگویی چه زبانی حرف نمی‌زنی و چه نیستی، و با mais «ولی» بگویی.
+
+scene: سر کلاس، آقای دوبوا از دانشجوها می‌پرسد چه زبان‌هایی بلدند.
+image: The French classroom in mid-morning. Monsieur Dubois stands between the desks holding a book and asks the class a question with a friendly smile; Emma shakes her head and laughs, Sara answers with a small apologetic shrug. A world map hangs on the wall.
+Monsieur Dubois: Emma, vous parlez allemand ? | اما، شما آلمانی حرف می‌زنید؟
+Emma: Non, je ne parle pas allemand. Je suis anglaise ! | نه، من آلمانی حرف نمی‌زنم. من انگلیسی‌ام!
+Monsieur Dubois: Et vous, Sara ? | شما چی، سارا؟
+Sara: Non, je ne parle pas allemand, mais je parle anglais. | نه، من آلمانی حرف نمی‌زنم، ولی انگلیسی حرف می‌زنم.
+- Oui, je suis anglaise. | بله، من انگلیسی‌ام.
+- Non, je ne suis pas Sara. | نه، من سارا نیستم.
+why: استاد پرسید آلمانی حرف می‌زنی یا نه. سارا آلمانی بلد نیست، ولی انگلیسی بلد است. انگلیسی هم اما است، نه سارا!
+Monsieur Dubois: Très bien ! Et le persan ? | خیلی خوب! فارسی چی؟
+Sara: Le persan ? Oui, très bien ! | فارسی؟ بله، خیلی خوب!
+- Le persan ? Non, je ne parle pas persan. | فارسی؟ نه، من فارسی حرف نمی‌زنم.
+- Le persan ? Je suis française. | فارسی؟ من فرانسوی‌ام.
+why: فارسی زبان خود ساراست، پس خیلی خوب بلد است!
+role: Sara
+
+new:
+allemand | Je ne parle pas allemand. | من آلمانی حرف نمی‌زنم. | use: allemand یعنی «آلمانی»: هم کسی که اهل آلمان است، هم زبان آلمانی. | tip: دو l مثل یک «ل» است. and آخر از بینی گفته می‌شود و d خوانده نمی‌شود.
+anglais | Tu es anglais{anglais} ? | تو انگلیسی هستی؟ | use: anglais یعنی «انگلیسی»، برای کسی که اهل انگلستان است. برای یک زن، مثل اما، می‌گویی anglaise. | tip: صدایش با anglais (زبان) یکی است و s آخر خوانده نمی‌شود.
+langue | Le persan est une grande langue. | فارسی زبان بزرگی است. | use: langue یعنی «زبان»، مثل فارسی یا فرانسه. به زبانی که در دهان داریم هم langue می‌گویند! | tip: an از بینی گفته می‌شود. gue فقط یک «گ» است و u و e آخر صدا ندارند.
+mais | Je ne parle pas allemand, mais je parle anglais{anglais-noun}. | من آلمانی حرف نمی‌زنم، ولی انگلیسی حرف می‌زنم. | use: mais یعنی «ولی» یا «اما». دو تکهٔ جمله را به هم وصل می‌کند، وقتی تکهٔ دوم با اولی فرق دارد. | tip: ai مثل «اِ» باز است و s آخر خوانده نمی‌شود.
+
+teaches:
+anglaise{anglais} | انگلیسی (برای زن) | Emma est anglaise{anglais}. | اما انگلیسی است. | note: این همان anglais است، وقتی دربارهٔ یک زن یا دختر حرف می‌زنی؛ مثل française. s آخرش اینجا خوانده می‌شود، مثل «ز».
+
+pattern: «نه» دور فعل: ne ... pas
+ask: این دو را بشنو. کدام یعنی «حرف می‌زنم» و کدام «حرف نمی‌زنم»؟
+see: Je parle anglais{anglais-noun}. | من انگلیسی حرف می‌زنم.
+see: Je ne parle pas allemand. | من آلمانی حرف نمی‌زنم.
+note: در فارسی برای منفی کردن یک «نـ» به فعل می‌چسبانیم: می‌زنم، نمی‌زنم؛ هستم، نیستم.
+note: فرانسوی دو تکه دارد: ne پیش از فعل و pas بعد از آن؛ فعل وسط این دو است، مثل لای یک ساندویچ.
+note: اگر فعل با یک صدادار شروع شود، ne کوتاه می‌شود و n' می‌شود: tu n'es pas، il n'est pas.
+note: فرانسوی‌ها در حرف زدن روزمره ne را خیلی وقت‌ها نمی‌گویند؛ pas همیشه هست. تو هر دو را بگو.
+row: je | *ne* | parle | pas | من حرف نمی‌زنم
+row: je | *ne* | suis | pas | من نیستم
+row: tu | *n'* | es | pas | تو نیستی
+row: il | *n'* | est | pas | او نیست
+
+practice:
+Je ne parle pas allemand. | من آلمانی حرف نمی‌زنم.
+Tu n'es pas française ? | تو فرانسوی نیستی؟
+Léo n'est pas anglais, il est français. | لئو انگلیسی نیست، فرانسوی است.
+Emma est anglaise{anglais}, mais elle parle français{français-noun}. | اما انگلیسی است، ولی فرانسه حرف می‌زند.
+Je ne suis pas professeur, je suis étudiante. | من استاد نیستم، دانشجو هستم.
+Il ne parle pas persan, mais il parle anglais{anglais-noun}. | او فارسی حرف نمی‌زند، ولی انگلیسی حرف می‌زند.
+Non, je ne suis pas Hugo ! | نه، من هوگو نیستم!

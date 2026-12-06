@@ -96,7 +96,7 @@ export type PathLessonView = {
   chunks: number[];
   /** Small words, each with an example and what it is (a plan made before 6 Dec 2026 has the bare sentences: `teaches` part). */
   teaches: PathSmallView[];
-  pattern: { title: string; ask: string | null; see: SentenceView[]; notes: string[]; rows: { cells: string[]; sentence: SentenceView }[] } | null;
+  pattern: { title: string; ask: string | null; see: SentenceView[]; notes: string[]; rows: { cells: string[]; mark?: number; sentence: SentenceView }[] } | null;
   /** French or German words in the lesson's Persian notes, to touch (PRD §5.9). */
   glossary?: Glossary;
 };

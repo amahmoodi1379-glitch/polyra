@@ -1,0 +1,49 @@
+code: fr-u10-l05
+title: فکر خوبی است!
+can_do: پیشنهادی را قبول کنی، بگویی موافقی یا موافق نیستی و نظرت را بگویی.
+
+scene: شنبه ظهر در آشپزخانهٔ خوابگاه. هوگو یک پیشنهاد دارد، ولی لئو پشت لپ‌تاپش نشسته است.
+image: Saturday noon in the shared kitchen of the student residence. Hugo stands by the window pointing outside, full of energy; Sara nods with a big smile; Léo sits at the table behind a laptop and a pile of papers, shaking his head with a tired face. Bright light, a green park visible through the window.
+Hugo: On va au parc ? | به پارک برویم؟
+Sara: Bonne idée ! Je pense que c'est super. | فکر خوبی است! به نظرم عالی است.
+- Bonjour ! Je vais à la banque. | سلام! من به بانک می‌روم.
+- Bonne idée ! Je ne suis pas d'accord. | فکر خوبی است! موافق نیستم.
+why: هوگو پیشنهاد داد و سارا خوشش آمده. «فکر خوبی است» و «موافق نیستم» با هم جور درنمی‌آیند!
+Léo: Moi, je ne suis pas d'accord. Je travaille ! | من موافق نیستم. کار دارم!
+Sara: Alors, demain ? Tu es d'accord ? | پس فردا؟ موافقی؟
+- Alors, demain ? Je suis d'accord ? | پس فردا؟ من موافقم؟
+- Alors, au revoir, Léo ! | پس خداحافظ، لئو!
+why: سارا از خودِ لئو می‌پرسد، پس tu es d'accord. سارا هم نمی‌خواهد بدونِ لئو برود؛ برای همین روز دیگری را پیشنهاد می‌دهد.
+Léo: Demain ? D'accord ! | فردا؟ باشه!
+role: Sara
+
+new:
+idée | J'ai une idée ! | یک فکری دارم! | use: idée یعنی «فکر» یا «ایده». وقتی پیشنهادی به ذهنت می‌رسد، می‌گویی J'ai une idée ! | tip: i اول کوتاه است و é آخر روشن و کمی کشیده.
+bonne idée | Bonne idée ! | فکر خوبی است! | use: یعنی «فکر خوبی است!». وقتی کسی پیشنهادی می‌دهد و خوشت می‌آید، با خوشحالی همین را می‌گویی. | tip: ne آخرِ bonne به idée می‌چسبد؛ دو کلمه مثل یکی گفته می‌شوند.
+être d'accord | Nous sommes d'accord ! | ما موافقیم! | use: یعنی «موافق بودن». d'accord تنها یعنی «باشه»، ولی با être می‌شود «موافق بودن»: nous sommes d'accord یعنی «ما موافقیم» و je suis d'accord یعنی «موافقم». | tip: s آخرِ sommes خوانده نمی‌شود؛ sommes و d'accord را با هم بگو. d آخرِ accord هم خوانده نمی‌شود.
+penser | Je pense que c'est super. | به نظرم عالی است. | use: penser یعنی «فکر کردن». je pense que ... یعنی «فکر می‌کنم که ...» یا «به نظرم ...». | tip: en یک صدای بینی است و n خوانده نمی‌شود. در pense، e آخر خوانده نمی‌شود و s آخرین صداست.
+super | C'est super ! | عالی است! | use: super یعنی «عالی» یا «خیلی خوب»، و فرانسوی‌ها خیلی زیاد می‌گویندش. حواست باشد: «سوپر» در فارسی یعنی بقالی، ولی super یعنی «عالی». | tip: u با لب‌های گرد و زبانِ «ای» گفته می‌شود. r آخر از ته گلوست.
+
+pattern: موافقم، موافق نیستم
+ask: سارا و لئو هر دو از d'accord حرف می‌زنند. بشنو: با «باشه»ی تنها چه فرقی دارد؟
+see: D'accord ! | باشه!
+see: Moi, je suis d'accord ! | من موافقم!
+see: Je ne suis pas d'accord. | موافق نیستم.
+note: d'accord تنها یعنی «باشه»: پیشنهاد را قبول می‌کنی.
+note: با suis و es می‌شود «موافق بودن»: je suis d'accord یعنی «موافقم» و tu es d'accord ? یعنی «موافقی؟».
+note: برای «موافق نیستم»، ne و pas دورِ suis می‌آیند: je ne suis pas d'accord.
+note: برای گفتنِ نظرت، اول je pense que بگو، بعد نظرت را: je pense que c'est super یعنی «به نظرم عالی است».
+row: je | *suis* | d'accord | من موافقم
+row: tu | *es* | d'accord | تو موافقی
+row: je | *ne* | suis | pas | d'accord | من موافق نیستم
+row: je | pense | *que* | c'est | super | به نظرم عالی است
+
+practice:
+Bonne idée ! | فکر خوبی است!
+Je suis d'accord avec toi. | با تو موافقم.
+Tu es d'accord avec moi ? | با من موافقی؟
+Je ne suis pas d'accord ! | موافق نیستم!
+Je pense que c'est super. | به نظرم عالی است.
+J'ai une idée ! On va au cinéma ? | یک فکری دارم! به سینما برویم؟
+Léo n'est pas d'accord. | لئو موافق نیست.
+Le film ? C'est super ! | فیلم؟ عالی است!

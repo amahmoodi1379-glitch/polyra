@@ -1,0 +1,52 @@
+code: fr-u08-l01
+title: ساعت چند است؟
+can_do: ساعت را بپرسی و بگویی: ساعت دو، دو و نیم، سه و ربع، ظهر.
+
+scene: اولین هفتهٔ کلاس فرانسه. کلاس طولانی است و سارا گرسنه است. آرام از اما، هم‌کلاسی‌اش، ساعت را می‌پرسد.
+image: A university classroom in Lyon at the end of the morning. Sara leans towards Emma and whispers behind her hand; Emma, her sticker-covered notebook open, glances at her wristwatch and smiles. In the background Monsieur Dubois writes at the blackboard with his back turned; a round wall clock without numbers shows a quarter past twelve.
+Sara: Pardon, Emma... Il est quelle heure ? | ببخشید، اما... ساعت چند است؟
+- Pardon, Emma... Tu as quel âge ? | ببخشید، اما... چند سالت است؟
+- Bonne nuit, Emma... Il est quelle heure ? | شب بخیر، اما... ساعت چند است؟
+why: سارا می‌خواهد بداند ساعت چند است، نه سنِ اما. و ظهر است، نه وقت خواب!
+Emma: Il est midi et quart. | ساعت دوازده و ربع است.
+Sara: Midi et quart ? Merci ! J'ai faim ! | دوازده و ربع؟ ممنون! گرسنه‌ام!
+- Une{un-num} heure ? Merci ! J'ai faim ! | ساعت یک؟ ممنون! گرسنه‌ام!
+- Midi et quart ? Bonne nuit ! | دوازده و ربع؟ شب بخیر!
+why: اما گفت midi et quart، یعنی دوازده و ربع، نه ساعت یک. و هنوز ظهر است؛ وقت شب بخیر نیست.
+Emma: Moi aussi ! | من هم!
+role: Sara
+
+new:
+heure | Il est une{un-num} heure. | ساعت یک است. | use: heure یعنی «ساعت»، یعنی وقت، نه ساعتِ مچی. Il est une heure یعنی «ساعت یک است». | tip: h اول خوانده نمی‌شود. eu صدایی است بین «اِ» و «او»: لب‌ها را گرد کن و «اِ» بگو. r آخر از ته گلوست.
+midi | Il est midi ! | ظهر است! | use: midi یعنی «ظهر»، یعنی ساعت دوازدهِ روز. فرانسوی‌ها برای دوازده ظهر douze heures نمی‌گویند؛ می‌گویند midi. | tip: دو i کوتاه و روشن، مثل «ای» کوتاه.
+minute | Une minute, s'il vous plaît ! | یک دقیقه، لطفاً! | use: minute یعنی «دقیقه». Une minute ! را مثل فارسی می‌گویی وقتی می‌خواهی کسی کمی صبر کند. | tip: u فرانسوی را با لب‌های گرد مثل «او» بگو، ولی زبان را جای «ای» نگه دار. e آخر خوانده نمی‌شود.
+demi | Il est midi et demi. | ساعت دوازده و نیم است. | use: demi یعنی «نیم». et demi یعنی «و نیم»: midi et demi یعنی «دوازده و نیم». | tip: e اول خیلی کوتاه و کم‌رنگ است. i آخر مثل «ای» است.
+quart | Il est midi et quart. | ساعت دوازده و ربع است. | use: quart یعنی «ربع». et quart یعنی «و ربع»، درست مثل فارسی: midi et quart یعنی «دوازده و ربع». | tip: qu مثل «ک» است. r از ته گلوست و t آخر خوانده نمی‌شود.
+
+teaches:
+quelle | چه، کدام (پیش از اسم مؤنث) | Il est quelle heure ? | ساعت چند است؟ | note: quelle همان quel است که می‌شناسی (quel âge)، ولی پیش از اسم مؤنث مثل heure می‌آید. صدایش با quel هیچ فرقی ندارد. Il est quelle heure ? یعنی «ساعت چند است؟».
+
+pattern: ساعت چند است؟ il est ... heures
+ask: اما گفت Il est midi et quart. بشنو: فرانسوی برای «ساعت دو است» چه می‌گوید؟ بعد از عدد چه می‌آید؟
+see: Il est une{un-num} heure. | ساعت یک است.
+see: Il est deux heures. | ساعت دو است.
+see: Il est trois heures et demie. | ساعت سه و نیم است.
+note: در فارسی می‌گوییم «ساعت دو است». فرانسوی می‌گوید il est deux heures؛ کلمه‌به‌کلمه یعنی «دو ساعت است».
+note: از دو به بعد، heure یک s می‌گیرد: deux heures. این s خوانده نمی‌شود.
+note: آخرِ عدد به heures می‌چسبد: s آخرِ deux و trois صدای «ز» می‌دهد، و f آخرِ neuf صدای «و».
+note: «و نیم» می‌شود et demie و «و ربع» et quart. بعد از heure، demi یک e می‌گیرد (deux heures et demie)، ولی بعد از midi نه: midi et demi. صدایشان یکی است.
+row: il | est | une{un-num} | heure | ساعت یک است
+row: il | est | deux | heures | ساعت دو است
+row: il | est | midi | ساعت دوازده (ظهر) است
+row: il | est | deux | heures | et | demie | ساعت دو و نیم است
+row: il | est | trois | heures | et | quart | ساعت سه و ربع است
+
+practice:
+Il est quelle heure ? | ساعت چند است؟
+Il est deux heures. | ساعت دو است.
+Il est midi et quart. | ساعت دوازده و ربع است.
+Il est trois heures et demie. | ساعت سه و نیم است.
+Une minute, s'il vous plaît ! | یک دقیقه، لطفاً!
+Il est une{un-num} heure ? Merci ! | ساعت یک است؟ ممنون!
+Pardon, madame, il est quelle heure ? | ببخشید خانم، ساعت چند است؟
+Il est onze heures et quart. | ساعت یازده و ربع است.

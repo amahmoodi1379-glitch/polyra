@@ -1,0 +1,53 @@
+code: fr-u05-l05
+title: کمی نان، کمی آب
+can_do: سر میز صبحانه بگویی کمی نان، پنیر، شیر یا آب می‌خواهی.
+
+scene: صبح یکشنبه در آشپزخانهٔ خوابگاه. اینس و هوگو صبحانه چیده‌اند و سارا را صدا می‌زنند.
+image: A sunny Sunday breakfast in the shared kitchen of the student residence. Inès holds out a basket of sliced baguette and a plate of cheese; Hugo stands at the open fridge holding a jug of milk and a small packet of sliced meat; Sara sits down at the table with a big smile. A sugar bowl and a carafe of water on the table.
+Inès: Salut, Sara ! Du pain ? Du fromage ? | سلام، سارا! نان؟ پنیر؟
+Sara: Oui, merci ! Et de l'eau ! | آره، ممنون! آب هم!
+- Oui, merci ! Et un taxi ! | آره، ممنون! یک تاکسی هم!
+- Bonne nuit, Inès ! | شب بخیر، اینس!
+why: صبح است و وقت صبحانه. سارا نان و پنیر و کمی آب می‌خواهد.
+Hugo: Voilà de l'eau ! Et de la viande ? | این هم آب! گوشت هم می‌خواهی؟
+Sara: Non, merci ! Du pain et du fromage, c'est très bien. | نه، ممنون! نان و پنیر خیلی خوب است.
+- Oui, je suis de la viande. | آره، من گوشت هستم.
+- Non, merci ! Je voudrais un hôtel. | نه، ممنون! یک هتل می‌خواستم.
+why: سارا گوشت نمی‌خواهد؛ نان و پنیر برایش بس است.
+Inès: Du lait pour le café ? | شیر برای قهوه؟
+Sara: Oui, merci ! Et du sucre ! | آره، ممنون! شکر هم!
+- Oui, merci ! Et une voiture ! | آره، ممنون! یک ماشین هم!
+- Non, je ne suis pas Inès. | نه، من اینس نیستم.
+why: سارا قهوه‌اش را با شیر و شکر دوست دارد.
+role: Sara
+
+new:
+eau | De l'eau, s'il vous plaît. | آب، لطفاً. | use: eau یعنی «آب»، آبی که می‌نوشی. با la می‌آید و چون با صدادار شروع می‌شود می‌شود l'eau. | tip: eau فقط یک «اُ» است: سه حرف، یک صدا. در l'eau، l به آن می‌چسبد.
+lait | Du lait, Sara ? | شیر می‌خواهی، سارا؟ | use: lait یعنی «شیر»، شیری که می‌نوشی یا در قهوه می‌ریزی. با le می‌آید: le lait. | tip: ai مثل «اِ» باز است و t آخر خوانده نمی‌شود.
+sucre | Du sucre ? | شکر می‌خواهی؟ | use: sucre یعنی «شکر» یا «قند». این کلمه از «شکر» فارسی آمده! با le می‌آید: le sucre. | tip: u همان u گرد است. cre آخر با هم و کوتاه گفته می‌شود و e آخر خوانده نمی‌شود.
+fromage | Du fromage ? Oui, merci ! | پنیر؟ آره، ممنون! | use: fromage یعنی «پنیر». فرانسه صدها جور پنیر دارد و فرانسوی‌ها بعد از غذا هم پنیر می‌خورند. | tip: o مثل «اُ» است و ge آخر مثل «ژ».
+viande | De la viande ? Non, merci ! | گوشت؟ نه، ممنون! | use: viande یعنی «گوشت». با la می‌آید: la viande. | tip: vi کوتاه است و an صدای بینی. d آخر شنیده می‌شود.
+
+pattern: «کمی» از چیزی: du، de la، de l'
+ask: اینس نمی‌پرسد «یک نان؟». بشنو: پیش از pain و viande و eau چه آمده؟
+see: Du pain ? | نان؟
+see: De la viande ? | گوشت؟
+see: De l'eau ! | آب!
+note: در فارسی برای چیزهایی مثل آب، نان و پنیر، که با عدد نمی‌شماریم، چیزی پیش از اسم نمی‌گوییم: «نان می‌خوری؟».
+note: فرانسوی اینجا یک کلمهٔ کوچک می‌گذارد که یعنی «کمی از»: du pain یعنی «کمی نان».
+note: با اسم‌هایی که le می‌گیرند du می‌آید: du pain، du lait.
+note: با اسم‌هایی که la می‌گیرند de la می‌آید: de la viande. پیش از صدادار de l' می‌آید: de l'eau.
+row: *du* | pain | (کمی) نان
+row: *du* | lait | (کمی) شیر
+row: de | *la* | viande | (کمی) گوشت
+row: de | *l'{le}* | eau | (کمی) آب
+
+practice:
+Du pain ? Du fromage ? | نان؟ پنیر؟
+De l'eau, s'il vous plaît. | آب، لطفاً.
+Du lait et du sucre ? | شیر و شکر؟
+De la viande ? Non, merci ! | گوشت؟ نه، ممنون!
+Voilà du fromage pour Sara. | این هم پنیر برای سارا.
+Il y a du pain sur la table. | روی میز نان هست.
+Je voudrais du sucre, s'il vous plaît. | کمی شکر می‌خواستم، لطفاً.
+Du café ? Oui, merci ! | قهوه؟ آره، ممنون!

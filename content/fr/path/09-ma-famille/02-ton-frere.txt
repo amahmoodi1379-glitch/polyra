@@ -1,0 +1,52 @@
+code: fr-u09-l02
+title: برادرت چند سالش است؟
+can_do: از خانوادهٔ یک دوست بپرسی: برادرت، خواهرت، پدر و مادرت.
+
+scene: تماس تمام شده. اینس هنوز کنار سارا نشسته و دربارهٔ خانوادهٔ او سؤال می‌کند. بعد نوبت خودش است.
+image: The same small residence room, a little later. Inès sits cross-legged on Sara's bed and shows Sara a photo of a tiny baby on her phone; Sara leans in, delighted. The closed laptop lies beside them. Warm lamp light.
+Inès: Ton frère a quel âge, Sara ? | برادرت چند سالش است، سارا؟
+Sara: Il a 19 ans. Il est étudiant. | نوزده سالش است. دانشجوست.
+- Il est 19 ans. Il est étudiant. | نوزده سالش است. دانشجوست.
+- J'ai 19 ans. Il est étudiant. | من نوزده سالم است. او دانشجوست.
+why: برای سن، فرانسوی «داشتن» می‌گوید، نه «بودن»: il a 19 ans. و اینس سن رضا را پرسید، نه سن سارا.
+Inès: Et tes parents ? | پدر و مادرت چه؟
+Sara: Mes parents sont à Téhéran. Et ta famille ? | پدر و مادرم در تهران هستند. خانوادهٔ تو چی؟
+- Tes parents sont à Téhéran. Et ma famille ? | پدر و مادرت در تهران هستند. خانوادهٔ من چی؟
+- Mes parents sont à Téhéran. Et ton famille ? | پدر و مادرم در تهران هستند. خانوادهٔ تو چی؟
+why: سارا از پدر و مادر خودش می‌گوید، پس mes. و famille با une می‌آید، پس ta famille، نه ton famille.
+Inès: Ma sœur a un fils. C'est un bébé ! | خواهرم یک پسر دارد. یک نوزاد است!
+Sara: Ah ! Tu as une photo ? | آه! عکس داری؟
+- Ah ! Tu as un bébé ? | آه! تو بچه داری؟
+- Ah ! Ton père a quel âge ? | آه! پدرت چند سالش است؟
+why: بچه مال خواهر اینس است، نه خود اینس. سارا می‌خواهد عکس نوزاد را ببیند؛ سن پدر اینس اینجا ربطی ندارد.
+role: Sara
+
+new:
+parent | Mes parents sont à Téhéran. | پدر و مادرم در تهران هستند. | use: parent یعنی «پدر یا مادر». بیشتر جمع می‌آید: mes parents یعنی «پدر و مادرم». | tip: an صدای بینی است. t آخر و s جمع خوانده نمی‌شوند.
+enfant | Vous avez un enfant, madame ? | شما بچه دارید، خانم؟ | use: enfant یعنی «بچه»، هم پسر هم دختر. وقتی می‌پرسی کسی بچه دارد، همین را می‌گویی. | tip: en اول و an آخر هر دو صدای بینی‌اند. t آخر خوانده نمی‌شود.
+fils | Ma sœur a un fils. | خواهرم یک پسر دارد. | use: fils یعنی «پسر»، وقتی بچهٔ کسی است. پسری که در خیابان می‌بینی garçon است؛ پسرِ کسی fils است. | tip: l خوانده نمی‌شود، ولی s آخر خوانده می‌شود!
+bébé | C'est un bébé ! | یک نوزاد است! | use: bébé یعنی «نوزاد»، بچهٔ خیلی کوچک. | tip: هر دو é روشن‌اند، مثل é در café.
+
+pattern: «ـَت»: ton، ta، tes
+ask: اینس از خانوادهٔ سارا می‌پرسد. بشنو: به‌جای mon، ma و mes چه می‌گوید؟
+see: Ton frère a quel âge ? | برادرت چند سالش است؟
+see: Ta sœur s'appelle comment ? | اسم خواهرت چیه؟
+see: Et tes parents ? | پدر و مادرت چه؟
+note: در فارسی برای «تو» «ـَت» را به آخر اسم می‌چسبانیم: برادرت، خواهرت.
+note: در فرانسوی همان mon، ma و mes است، فقط با t: ton، ta، tes.
+note: ton برای اسم‌های un، ta برای اسم‌های une، و tes برای چند تا.
+note: ton و ta مال «تو»ی خودمانی است، برای دوست‌ها. برای «شما»ی مؤدبانه کلمهٔ دیگری هست که در درس‌های بعد می‌بینی.
+row: *ton* | frère | برادرت
+row: *ton* | père | پدرت
+row: *ta* | sœur | خواهرت
+row: *tes* | parents | پدر و مادرت
+
+practice:
+Ton frère a quel âge ? | برادرت چند سالش است؟
+Mes parents sont à Téhéran. | پدر و مادرم در تهران هستند.
+Vous avez un enfant, madame ? | شما بچه دارید، خانم؟
+Ma sœur a un fils. | خواهرم یک پسر دارد.
+Ta sœur s'appelle comment ? | اسم خواهرت چیه؟
+Tes parents sont à Lyon ? | پدر و مادرت در لیون هستند؟
+Il n'a pas d'enfant. | بچه ندارد.
+C'est ton fils ? Il est très petit ! | پسرت است؟ خیلی کوچک است!

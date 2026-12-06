@@ -1,0 +1,50 @@
+code: fr-u06-l04
+title: ما گوش می‌دهیم، آن‌ها می‌رقصند
+can_do: بگویی چه کسی چه کار می‌کند، با همهٔ شکل‌های فعل: من، تو، او، ما، شما، آن‌ها.
+
+scene: شب جمعه در آشپزخانهٔ خوابگاه مهمانی کوچکی است. سارا از راه می‌رسد و صدای موسیقی را می‌شنود.
+image: A small Friday-night party in the residence kitchen, fairy lights on the shelves. Chloé greets Sara at the door; behind them Léo and Inès dance, and Hugo sings into a wooden spoon like a microphone with his eyes closed. A small speaker plays music on the table.
+Chloé: Salut, Sara ! Nous écoutons de la musique. Et toi ? | سلام، سارا! داریم موسیقی گوش می‌دهیم. تو چی؟
+Sara: Oui ! J'adore la musique ! | آره! عاشق موسیقی‌ام!
+- Non, j'écoute un café. | نه، دارم یک قهوه گوش می‌دهم.
+- Oui ! J'adore le musique ! | آره! عاشق موسیقی‌ام!
+why: کسی قهوه را گوش نمی‌دهد! و musique با la می‌آید، نه le.
+Chloé: Léo et Inès dansent, et Hugo chante ! | لئو و اینس می‌رقصند، و هوگو آواز می‌خواند!
+Sara: Ah oui ! Il chante très bien ! | آره! خیلی خوب آواز می‌خواند!
+- Ah oui ! Elle chante très bien ! | آره! (آن زن) خیلی خوب آواز می‌خواند!
+- Ah oui ! Je déteste la musique ! | آره! از موسیقی بدم می‌آید!
+why: هوگو مرد است، پس il، نه elle. سارا همین الان گفت عاشق موسیقی است!
+Hugo: Merci, Sara ! | ممنون، سارا!
+role: Sara
+
+new:
+écouter | J'écoute de la musique. | موسیقی گوش می‌دهم. | use: écouter یعنی «گوش دادن». j'écoute یعنی «گوش می‌دهم». برای موسیقی، آدم‌ها و حرف‌ها می‌آید. | tip: é اول روشن است و ou مثل «او». در j'écoute، e آخر خوانده نمی‌شود و t آخرین صداست.
+regarder | Tu regardes Hugo ? | هوگو را نگاه می‌کنی؟ | use: regarder یعنی «نگاه کردن» یا «تماشا کردن». هر وقت چشمت به چیزی است، می‌گویی regarder. | tip: re اول خیلی کوتاه است. r وسط از ته گلوست و er آخر مثل é.
+chanter | Hugo chante très bien. | هوگو خیلی خوب آواز می‌خواند. | use: chanter یعنی «آواز خواندن». il chante یعنی «آواز می‌خواند». | tip: ch مثل «ش» است و an صدای بینی، نزدیک «آن» بدون ن. e آخرِ chante خوانده نمی‌شود.
+danser | Léo et Inès dansent. | لئو و اینس می‌رقصند. | use: danser یعنی «رقصیدن». | tip: an صدای بینی است و s مثل «س». در dansent، ent آخر هیچ صدایی ندارد.
+
+pattern: همهٔ شکل‌ها: من، تو، او، ما، شما، آن‌ها
+ask: بشنو. il chante و ils dansent: آخر کدام را می‌شنوی؟
+see: Hugo chante ! | هوگو آواز می‌خواند!
+see: Léo et Inès dansent. | لئو و اینس می‌رقصند.
+see: Nous écoutons de la musique. | ما موسیقی گوش می‌دهیم.
+note: در فارسی آخر فعل با هر کس عوض می‌شود و همه را می‌شنویم: می‌رقصم، می‌رقصی، می‌رقصند.
+note: در فرانسوی، با je، tu، il و ils آخرِ فعل در نوشتن فرق دارد، ولی صدایش یکی است. ent آخرِ dansent اصلاً خوانده نمی‌شود!
+note: فقط دو شکل صدای تازه دارند: با nous آخرش ons است و با vous آخرش ez.
+note: ils یعنی «آن‌ها». s آخرش خوانده نمی‌شود، پس «او می‌رقصد» و «آن‌ها می‌رقصند» در فرانسوی یک‌جور شنیده می‌شوند. از جمله می‌فهمی چند نفرند.
+row: j'{je} | écoute | من گوش می‌دهم
+row: tu | regardes | تو نگاه می‌کنی
+row: il | chante | او آواز می‌خواند
+row: nous | écoutons | ما گوش می‌دهیم
+row: vous | regardez | شما نگاه می‌کنید
+row: ils | dansent | آن‌ها می‌رقصند
+
+practice:
+Nous écoutons de la musique. | ما موسیقی گوش می‌دهیم.
+Vous regardez Hugo ? | شما هوگو را نگاه می‌کنید؟
+Ils dansent très bien ! | آن‌ها خیلی خوب می‌رقصند!
+Inès chante, et Léo et Hugo dansent. | اینس آواز می‌خواند، و لئو و هوگو می‌رقصند.
+Emma et Chloé dansent ensemble. | اما و کلوئه با هم می‌رقصند.
+Tu regardes la ville ? | داری شهر را تماشا می‌کنی؟
+J'écoute monsieur Dubois. | به آقای دوبوا گوش می‌دهم.
+Nous écoutons, et vous regardez. | ما گوش می‌دهیم، و شما نگاه می‌کنید.

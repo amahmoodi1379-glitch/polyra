@@ -1,0 +1,49 @@
+code: fr-u06-l03
+title: کار می‌کنی؟
+can_do: با est-ce que سؤال بله و نه بپرسی و بگویی کار می‌کنی یا درس می‌خوانی.
+
+scene: کلاس فرانسه. آقای دوبوا از دانشجوها دربارهٔ زندگی‌شان می‌پرسد.
+image: Sara's French classroom at the university. Monsieur Dubois stands by the board with a friendly questioning gesture; Emma, with her sticker notebook, answers proudly with a hand raised, and Sara sits next to her waiting for her turn. Other students at wooden desks.
+Monsieur Dubois: Emma, est-ce que vous travaillez ? | اما، شما کار می‌کنید؟
+Emma: Oui, je travaille dans un café. | بله، در یک کافه کار می‌کنم.
+Monsieur Dubois: Et vous, Sara ? Est-ce que vous travaillez ? | و شما، سارا؟ شما کار می‌کنید؟
+Sara: Non, je ne travaille pas. J'étudie ! | نه، کار نمی‌کنم. درس می‌خوانم!
+- Non, je ne travaille pas. Tu étudies ! | نه، کار نمی‌کنم. تو درس می‌خوانی!
+- Est-ce que vous travaillez, Sara ? | شما کار می‌کنید، سارا؟
+why: سارا دربارهٔ خودش جواب می‌دهد، پس j'étudie، نه tu étudies. و سؤالِ استاد را تکرار نمی‌کند؛ جوابش را می‌دهد.
+Monsieur Dubois: Très bien ! Étudier, c'est un travail aussi ! | خیلی خوب! درس خواندن هم یک کار است!
+role: Sara
+
+new:
+travailler | Est-ce que tu travailles ? | آیا کار می‌کنی؟ | use: travailler یعنی «کار کردن». مثل parler عوض می‌شود: je travaille، tu travailles، vous travaillez. | tip: ail آخرِ travaille صدای «آی» می‌دهد و e آخرش خوانده نمی‌شود. در travailler، er آخر مثل é است.
+travail | J'ai un travail ! | من یک کار دارم! | use: travail یعنی «کار»، هم شغل و هم کاری که باید انجام بدهی. un travail یعنی «یک شغل». | tip: ail آخر صدای «آی» می‌دهد و l آخر خوانده نمی‌شود.
+étudier | Tu étudies le français{français-noun} ? | فرانسه می‌خوانی؟ | use: étudier یعنی «درس خواندن» یا «چیزی را خواندن و یاد گرفتن». j'étudie یعنی «درس می‌خوانم». | tip: é اول روشن است و u گرد. ier آخر مثل é است.
+cours | J'ai un cours à l'université. | در دانشگاه یک کلاس دارم. | use: cours یعنی «کلاس درس»: ساعتی که استاد درس می‌دهد. un cours یعنی «یک کلاس». | tip: ou مثل «او» است و s آخر خوانده نمی‌شود.
+
+teaches:
+est-ce que | آیا | Est-ce que tu travailles ? | آیا کار می‌کنی؟ | note: est-ce que یعنی «آیا». اول جمله می‌آید و جمله را سؤال می‌کند، بی‌آنکه چیز دیگری عوض شود. سه کلمه است، ولی مثل یک کلمه و تند گفته می‌شود.
+travaille | (من) کار می‌کنم | Je travaille dans un café. | من در یک کافه کار می‌کنم. | note: travaille شکلِ travailler با je است، مثل je parle. صدایش با tu travailles یکی است؛ فقط در نوشتن s ندارد.
+j'étudie | درس می‌خوانم | J'étudie à Lyon. | من در لیون درس می‌خوانم. | note: j'étudie یعنی «درس می‌خوانم». étudie با صدادار شروع می‌شود، پس je می‌شود j'، مثل j'habite.
+
+pattern: سؤال بله و نه: با صدا یا با est-ce que
+ask: این دو سؤال را بشنو. معنی‌شان فرقی دارد؟
+see: Tu travailles ? | کار می‌کنی؟
+see: Est-ce que tu travailles ? | آیا کار می‌کنی؟
+note: نه، هر دو یعنی «کار می‌کنی؟».
+note: در فارسی سؤال را با بالا بردن صدا می‌پرسیم، یا «آیا» را اول جمله می‌گذاریم.
+note: فرانسوی هم دقیقاً همین دو راه را دارد: صدا را آخر جمله بالا ببر، یا est-ce que را اول جمله بگذار.
+note: پیش از صدادار، مثل il یا elle، que می‌شود qu': est-ce qu'il étudie ?
+row: est-ce | que | tu | travailles | آیا تو کار می‌کنی؟
+row: est-ce | que | vous | travaillez | آیا شما کار می‌کنید؟
+row: est-ce | qu'{que} | il | étudie | آیا او درس می‌خواند؟
+row: est-ce | que | tu | étudies | آیا تو درس می‌خوانی؟
+
+practice:
+Est-ce que tu travailles ? | آیا کار می‌کنی؟
+Je travaille dans un café. | من در یک کافه کار می‌کنم.
+J'étudie à l'université. | در دانشگاه درس می‌خوانم.
+Est-ce que vous travaillez, madame ? | شما کار می‌کنید، خانم؟
+Est-ce qu'il étudie le français{français-noun} ? | آیا او فرانسه می‌خواند؟
+Emma a un travail dans un café. | اما در یک کافه کار دارد.
+Tu as un cours ici ? | اینجا کلاس داری؟
+Est-ce que tu étudies avec Emma ? | با اما درس می‌خوانی؟
