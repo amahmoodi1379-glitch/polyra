@@ -3,7 +3,8 @@ import { levelIndex, type Content, type PathLessonC, type SentenceC, type WordC 
 import type { Choice, Ex } from "../ex";
 import { SHAPE } from "../exercises";
 import { glossaryOf } from "../gloss";
-import { readableAt, readPieces, taughtForms } from "../pathforms";
+import { fold } from "../tokens";
+import { formSpan, readableAt, readPieces, taughtForms } from "../pathforms";
 import type { DialogueTurnView, DialogueView, SpeakView } from "../production";
 import { shuffle } from "../random";
 import { num, type Settings } from "../settings";
@@ -117,7 +118,10 @@ export function pathLessonView(content: Content, lesson: PathLessonC): PathLesso
     role: lesson.role,
     roleFa: lesson.scene?.lines.find((line) => line.speaker === lesson.role)?.speakerFa ?? null,
     chunks: lesson.chunks.map((chunk) => chunk.wordId),
-    teaches: present(lesson.teaches.map(view)),
+    teaches: present(lesson.teaches.map((item) => {
+      const word = view(item.id);
+      return word ? { word, example: item.exampleId === null ? null : view(item.exampleId), note: item.noteFa } : null;
+    })),
     pattern: pattern
       ? {
           title: pattern.titleFa,
@@ -130,7 +134,7 @@ export function pathLessonView(content: Content, lesson: PathLessonC): PathLesso
           })),
         }
       : null,
-    glossary: glossaryOf(content, [lesson.scene?.fa, pattern?.titleFa, pattern?.askFa, ...(pattern?.notesFa ?? []), ...lesson.chunks.map((chunk) => chunk.tipFa)]),
+    glossary: glossaryOf(content, [lesson.scene?.fa, pattern?.titleFa, pattern?.askFa, ...(pattern?.notesFa ?? []), ...lesson.chunks.flatMap((chunk) => [chunk.useFa, chunk.tipFa]), ...lesson.teaches.map((item) => item.noteFa)]),
   };
 }
 
@@ -159,6 +163,77 @@ export function pathRole(env: BuildEnv, lesson: PathLessonC): DialogueView | nul
 export function pathSay(content: Content, lesson: PathLessonC): SpeakView | null {
   const sentence = viewOf(content, lesson.practice[0]);
   return sentence ? { sentence } : null;
+}
+
+// ───────────────────────────── a question right after each explanation (M10) ─────────────────────────────
+
+/** A form with its first letter as the gap's («Un café» → «Voilà», «Merci»). */
+const caseLike = (form: string, surface: string) => (/^\p{Lu}/u.test(surface) ? form.charAt(0).toUpperCase() + form.slice(1) : form);
+
+/**
+ * «کدام در جای خالی می‌آید؟» (M10, owner 6 Dec 2026: explain, then ask at once): a sentence of the lesson with `form` taken out
+ * (in `part`, when only part of the form is asked: «suis» of «je suis»), the right one and up to two wrong ones from `pool`.
+ */
+function gapQuestion(env: BuildEnv, lesson: PathLessonC, sentences: SentenceC[], form: string, part: string, pool: string[]): Ex | null {
+  const { content, rng } = env;
+  for (const sentence of sentences) {
+    const whole = formSpan(sentence.text, form);
+    if (!whole) continue;
+    const inner = formSpan(sentence.text.slice(whole[0], whole[1]), part);
+    if (!inner) continue;
+    const start = whole[0] + inner[0];
+    const end = whole[0] + inner[1];
+    const surface = sentence.text.slice(start, end);
+    const wrong = shuffle(rng, pool.filter((other, i, list) => fold(other) !== fold(part) && list.findIndex((item) => fold(item) === fold(other)) === i)).slice(
+      0,
+      SHAPE.pathOptions - 1,
+    );
+    if (wrong.length === 0) return null;
+    const options = shuffle(rng, [
+      { id: "right", text: surface, lang: "target" as const },
+      ...wrong.map((text, i): Choice => ({ id: `g${i}`, text: caseLike(text, surface), lang: "target" })),
+    ]);
+    const marked = `${sentence.text.slice(0, start)}{{${surface}}}${sentence.text.slice(end)}`;
+    return baseEx(env, "M10", pathKey(lesson.id), { sentence: sentenceViewOf(sentence, content, { marked, translation: true }) }, { kind: "choice", options, correct: "right" }, {
+      sentenceId: sentence.id,
+      after: sentence.speak,
+    });
+  }
+  return null;
+}
+
+/**
+ * The questions that follow an explanation at once (owner, 6 Dec 2026: nothing is asked before it is explained, and each
+ * explanation is asked about right away): one gap per small word, on another sentence of the lesson where there is one,
+ * then up to two gaps on the pattern's changing part (je suis / tu es).
+ */
+export function pathChecks(env: BuildEnv, lesson: PathLessonC, before: readonly PathLessonC[]): { small: (Ex | null)[]; pattern: Ex[] } {
+  const { content } = env;
+  const sentenceOf = (id: number) => content.sentences.get(id) ?? null;
+  const lessons = [lesson, ...[...before].reverse()];
+  const lines = present([...lesson.practice, ...(lesson.scene?.lines ?? []).map((line) => line.sentenceId)].map(sentenceOf));
+  const smallForms = lessons.flatMap((other) => present(other.teaches.map((item) => sentenceOf(item.id)?.text ?? null)));
+  const chunkForms = lessons.flatMap((other) => present(other.chunks.map((chunk) => content.words.get(chunk.wordId)?.lemma ?? null)));
+  const small = lesson.teaches.map((item) => {
+    const form = sentenceOf(item.id)?.text;
+    if (!form) return null;
+    const example = item.exampleId === null ? null : sentenceOf(item.exampleId);
+    const others = lines.filter((sentence) => sentence.id !== example?.id);
+    return gapQuestion(env, lesson, [...others, ...(example ? [example] : [])], form, form, [...smallForms, ...chunkForms]);
+  });
+  const rows = (lesson.pattern?.rows ?? []).filter((row) => row.cells.length >= 2);
+  const lastCells = lessons.flatMap((other) => (other.pattern?.rows ?? []).filter((row) => row.cells.length >= 2).map((row) => row.cells.at(-1)!));
+  const pattern: Ex[] = [];
+  const used = new Set<number>();
+  for (const row of shuffle(env.rng, rows)) {
+    if (pattern.length >= 2) break;
+    const free = [...lines, ...present((lesson.pattern?.see ?? []).map(sentenceOf))].filter((sentence) => !used.has(sentence.id));
+    const ex = gapQuestion(env, lesson, free, row.cells.join(" "), row.cells.at(-1)!, lastCells);
+    if (!ex) continue;
+    used.add(ex.sentenceId!);
+    pattern.push(ex);
+  }
+  return { small, pattern };
 }
 
 // ───────────────────────────── lesson exercises (M1–M9) ─────────────────────────────
@@ -286,7 +361,7 @@ export function pathPractice(env: BuildEnv, lesson: PathLessonC, before: readonl
       const order = tileWords(sentence.text).map(cased);
       const extra = shuffle(
         rng,
-        [...words.map((word) => word.lemma), ...[lesson, ...before].flatMap((other) => present(other.teaches.map((id) => sentenceOf(id)?.text ?? null)))]
+        [...words.map((word) => word.lemma), ...[lesson, ...before].flatMap((other) => present(other.teaches.map((item) => sentenceOf(item.id)?.text ?? null)))]
           .filter((text) => tileWords(text).length === 1)
           .map((text) => cased(tileWords(text)[0]))
           .filter((tile) => !order.some((item) => item.toLowerCase() === tile.toLowerCase())),

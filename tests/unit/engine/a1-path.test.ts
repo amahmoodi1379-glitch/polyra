@@ -86,12 +86,15 @@ const lessons: PathLessonC[] = [
     },
     role: "Sara",
     chunks: [
-      { wordId: 1, sayId: 103, tipFa: "n آخر شنیده نمی‌شود." },
-      { wordId: 2, sayId: 106, tipFa: null },
-      { wordId: 3, sayId: 109, tipFa: null },
-      { wordId: 4, sayId: 104, tipFa: null },
+      { wordId: 1, sayId: 103, useFa: "برای سلام کردن به هر کس.", tipFa: "n آخر شنیده نمی‌شود." },
+      { wordId: 2, sayId: 106, useFa: null, tipFa: null },
+      { wordId: 3, sayId: 109, useFa: null, tipFa: null },
+      { wordId: 4, sayId: 104, useFa: null, tipFa: null },
     ],
-    teaches: [110, 105],
+    teaches: [
+      { id: 110, exampleId: 109, noteFa: "un یعنی «یک». پیش از اسم می‌آید." },
+      { id: 105, exampleId: 112, noteFa: "voilà یعنی «بفرما» یا «این هم»." },
+    ],
     pattern: null,
     practice: [104, 111, 112, 113, 114, 115],
     forms: ["taxi", "hôtel", "bonjour", "merci", "café", "s'il vous plaît", "un", "voilà"].map(formKey),
@@ -114,8 +117,8 @@ const lessons: PathLessonC[] = [
     },
     role: "Sara",
     chunks: [
-      { wordId: 9, sayId: 201, tipFa: null },
-      { wordId: 8, sayId: 202, tipFa: null },
+      { wordId: 9, sayId: 201, useFa: null, tipFa: null },
+      { wordId: 8, sayId: 202, useFa: null, tipFa: null },
     ],
     teaches: [],
     pattern: { titleFa: "دو جور سلام", askFa: "فرقشان چیست؟", see: [103, 201], notesFa: ["bonjour برای همه است."], rows: [] },
@@ -153,7 +156,7 @@ describe("the A1 path (PRD §8ج)", () => {
     expect(pathInfo(withPath({ pathComplete: true }), done)).toBeNull();
   });
 
-  it("a lesson's cards come in its order: known words, scene, each chunk, small words, practice, say, role play, end", () => {
+  it("a lesson's cards come in its order: known words, scene, each chunk, each small word and its question, practice, say, role play, end", () => {
     const plan = planOf(withPath());
     const cards = lessonCards(plan, 1);
     const parts = cards.map((card) => (card.t === "intro" ? `intro:${card.item}` : card.t === "pathq" ? "practice" : card.path!.part));
@@ -161,7 +164,18 @@ describe("the A1 path (PRD §8ج)", () => {
     expect(parts[1]).toBe("scene");
     const intros = parts.filter((part) => part.startsWith("intro:"));
     expect(intros).toEqual(["intro:w:1", "intro:w:2", "intro:w:3", "intro:w:4"]);
-    expect(parts.indexOf("teaches")).toBeGreaterThan(parts.lastIndexOf("intro:w:4"));
+    // Each small word is explained on its own card, and its question comes right after it (owner, 6 Dec 2026).
+    const smalls = parts.flatMap((part, i) => (part === "small" ? [i] : []));
+    expect(smalls).toHaveLength(2);
+    expect(smalls[0]).toBeGreaterThan(parts.lastIndexOf("intro:w:4"));
+    for (const at of smalls) expect(parts[at + 1]).toBe("practice");
+    const checks = cards.filter((card) => card.t === "pathq" && card.ex?.code === "M10");
+    expect(checks.length).toBeGreaterThanOrEqual(1);
+    for (const card of checks) {
+      const ex = card.ex!;
+      expect(ex.a.kind).toBe("choice");
+      expect(ex.q.sentence?.segments.some((segment) => segment.t === "blank")).toBe(true);
+    }
     expect(parts.filter((part) => part === "practice").length).toBeGreaterThanOrEqual(4);
     expect(parts.at(-1)).toBe("end");
     expect(parts.indexOf("role")).toBeGreaterThan(parts.lastIndexOf("practice"));
@@ -170,6 +184,7 @@ describe("the A1 path (PRD §8ج)", () => {
     // The chunk's word card carries its listening tip and plays the lesson's sentence.
     const bonjour = plan.words[1];
     expect(bonjour.tipFa).toBe("n آخر شنیده نمی‌شود.");
+    expect(bonjour.useFa).toBe("برای سلام کردن به هر کس.");
     expect(bonjour.example?.id).toBe(103);
   });
 
@@ -177,7 +192,8 @@ describe("the A1 path (PRD §8ج)", () => {
     const content = withPath();
     const plan = planOf(content);
     const practice = plan.queue.filter((card) => card.t === "pathq" && card.path?.lessonId === 1);
-    const codes = practice.map((card) => shownEx(plan, card)!.code);
+    // The questions right after an explanation (M10) stand beside their card; the rest never repeats a type in a row.
+    const codes = practice.map((card) => shownEx(plan, card)!.code).filter((code) => code !== "M10");
     codes.slice(1).forEach((code, i) => expect(code).not.toBe(codes[i]));
     const reader = pathReader(content, [lessons[0]]);
     for (const card of practice)

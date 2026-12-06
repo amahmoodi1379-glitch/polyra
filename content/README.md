@@ -111,21 +111,26 @@ Sara: Bonjour ! Un café, s'il vous plaît. | سلام! یک قهوه، لطفا
 why: سارا در کافه است و قهوه می‌خواهد.    // why, after the wrong choices
 role: Sara                               // the speaker the learner plays
 
-new:                                     // 1 to 6 chunks: «word code | its sentence | Persian | tip: …»
-bonjour | Bonjour ! | سلام! | tip: n آخرِ bon تقریباً شنیده نمی‌شود …
+new:                                     // 1 to 6 chunks: «word code | its sentence | Persian | use: … | tip: …»
+bonjour | Bonjour ! | سلام! | use: bonjour یعنی «سلام». هر وقت به جایی می‌رسی … | tip: n آخرِ bon تقریباً شنیده نمی‌شود …
 
-teaches:                                 // optional: small words shown without a card, «form | Persian»
-un | یک
+teaches:                                 // optional: small words without a card, «form | Persian | example | its Persian | note: …»
+un | یک | Un café, s'il vous plaît. | یک قهوه، لطفاً. | note: un یعنی «یک». پیش از اسم چیزها می‌آید …
 
 pattern: من هستم، تو هستی                 // optional: one small pattern, found by looking first
 ask: این دو را بشنو. کدام «من» است و کدام «تو»؟
 see: Je suis Sara. | من سارا هستم.
-note: در فارسی می‌گوییم «من هستم» و «تو هستی». …   // at most three plain Persian lines
+note: در فارسی می‌گوییم «من هستم» و «تو هستی». …   // one to five plain Persian lines, one idea each
 row: je | suis | من ... هستم              // forms | Persian; the last form is the one coloured
 
 practice:                                // 3 to 10 sentences the lesson's exercises are made from
 Bonjour ! Un café, s'il vous plaît. | سلام! یک قهوه، لطفاً.
 ```
+
+Nothing is asked before it is explained (owner, 6 Dec 2026). Every chunk has `use:`: what it means and when we say it, in
+one or two plain, warm Persian sentences (the card shows it above the listening tip `tip:`). Every small word has an example
+that writes it whole and a `note:` that says what it is and when it comes; the lesson shows it on its own card and asks a
+gap question about it at once (M10), and the pattern is followed by up to two gap questions on its coloured part.
 
 The 100% rule: every form a lesson writes was taught in it or before it (its chunks with their display, `known`,
 `teaches`, the pattern's rows); names from `names.txt` and digits aside. A chunk is a word of the A1 list with a review

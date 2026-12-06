@@ -782,6 +782,20 @@ function questionOf(row: TextRow["questions"][number]): QuestionC | null {
   }
 }
 
+/**
+ * A lesson's small words; a lesson stored before 6 Dec 2026 holds the bare sentence, without its example and note (the next
+ * content load writes the new form onto it).
+ */
+function smallWords(list: unknown, sentences: Map<number, SentenceC>): PathLessonC["teaches"] {
+  if (!Array.isArray(list)) return [];
+  return list.flatMap((item: { sentence_id?: number; s?: { sentence_id: number }; example?: { sentence_id: number }; note_fa?: string }) => {
+    const id = item.s?.sentence_id ?? item.sentence_id;
+    if (typeof id !== "number" || !sentences.has(id)) return [];
+    const example = item.example?.sentence_id;
+    return [{ id, exampleId: typeof example === "number" && sentences.has(example) ? example : null, noteFa: item.note_fa ?? null }];
+  });
+}
+
 /** A stored path lesson as the engine reads it (PRD §8ج); a sentence the learner cannot see yet is left out. */
 function pathLessonOf(
   row: { id: number; code: string; unit_no: number; lesson_no: number; title_fa: string; body: unknown },
@@ -812,8 +826,8 @@ function pathLessonOf(
     role: body.role,
     chunks: body.chunks
       .filter((chunk) => words.has(chunk.word_id) && sentences.has(chunk.say.sentence_id))
-      .map((chunk) => ({ wordId: chunk.word_id, sayId: chunk.say.sentence_id, tipFa: chunk.tip_fa })),
-    teaches: ids(body.teaches),
+      .map((chunk) => ({ wordId: chunk.word_id, sayId: chunk.say.sentence_id, useFa: chunk.use_fa ?? null, tipFa: chunk.tip_fa })),
+    teaches: smallWords(body.teaches, sentences),
     pattern: body.pattern
       ? {
           titleFa: body.pattern.title_fa,

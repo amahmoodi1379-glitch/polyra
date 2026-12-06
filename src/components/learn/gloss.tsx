@@ -1,6 +1,7 @@
 "use client";
 
-import { Fragment, useEffect, useId, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import type { Gloss } from "@/engine/ex";
 import { glossMatches, type Glossary } from "@/engine/gloss";
 import { t } from "@/i18n";
@@ -11,7 +12,12 @@ import { splitLatin } from "@/lib/bidi";
  * form, its dictionary form under it (suis: être). One label at a time on a screen: opening one closes the others.
  */
 
-type Open = { key: string; meaning: string; lemma: string | null; lang: string | undefined; x: number; y: number };
+/** The word's box (from the host's corner) and the host the label is drawn in. */
+type Open = { key: string; meaning: string; lemma: string | null; lang: string | undefined; x: number; top: number; bottom: number; host: HTMLElement };
+
+/** Room kept between the label and the screen's edge, and between the label and its word. */
+const EDGE = 8;
+const GAP = 10;
 
 const CLOSE = "polyra:gloss";
 /** Long enough to read a meaning and the word's form under it. */
@@ -20,6 +26,7 @@ const SHOWN_MS = 3200;
 export function useGlossBubble() {
   const id = useId();
   const [open, setOpen] = useState<Open | null>(null);
+  const label = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     const other = (event: Event) => {
       if ((event as CustomEvent<string>).detail !== id) setOpen(null);
@@ -41,14 +48,31 @@ export function useGlossBubble() {
 
   const show = (key: string, meaning: string, lemma: string | null | undefined, lang: string | undefined, el: HTMLElement) => {
     const box = el.getBoundingClientRect();
-    // Inside the panel's phone frame (`data-phone`, which holds fixed elements) the label is placed from its corner.
-    const frame = el.closest("[data-phone]")?.getBoundingClientRect();
-    setOpen(open?.key === key ? null : { key, meaning, lemma: lemma ?? null, lang, x: box.left + box.width / 2 - (frame?.left ?? 0), y: box.top - (frame?.top ?? 0) });
+    // The label is drawn at the root of the app (or of the panel's phone frame, `data-phone`, which holds fixed elements),
+    // so no moving card or bubble around the word can cover it or move it (owner, 6 Dec 2026).
+    const host = (el.closest("[data-phone]") ?? el.closest(".lx") ?? document.body) as HTMLElement;
+    const frame = host.matches("[data-phone]") ? host.getBoundingClientRect() : null;
+    const left = frame?.left ?? 0;
+    const top = frame?.top ?? 0;
+    setOpen(open?.key === key ? null : { key, meaning, lemma: lemma ?? null, lang, x: box.left + box.width / 2 - left, top: box.top - top, bottom: box.bottom - top, host });
     window.dispatchEvent(new CustomEvent(CLOSE, { detail: id }));
   };
 
+  // Kept inside the screen: moved sideways from the screen's edge, and under the word when there is no room above it.
+  useLayoutEffect(() => {
+    const node = label.current;
+    if (!open || !node) return;
+    const width = open.host.matches("[data-phone]") ? open.host.clientWidth : document.documentElement.clientWidth;
+    const { offsetWidth: w, offsetHeight: h } = node;
+    const x = Math.min(Math.max(open.x - w / 2, EDGE), Math.max(EDGE, width - EDGE - w));
+    const y = open.top - GAP - h >= EDGE ? open.top - GAP - h : open.bottom + GAP;
+    node.style.left = `${x}px`;
+    node.style.top = `${y}px`;
+    node.style.visibility = "visible";
+  }, [open]);
+
   const bubble = open ? (
-    <span className="gloss" role="status" style={{ left: open.x, top: open.y }}>
+    <span ref={label} className="gloss" role="status" style={{ visibility: "hidden" }}>
       <span>{open.meaning}</span>
       {open.lemma ? (
         <span className="gloss-lemma lat" lang={open.lang} dir="ltr">
@@ -57,7 +81,7 @@ export function useGlossBubble() {
       ) : null}
     </span>
   ) : null;
-  return { openKey: open?.key ?? null, show, bubble };
+  return { openKey: open?.key ?? null, show, bubble: open && bubble ? createPortal(bubble, open.host) : null };
 }
 
 type Show = ReturnType<typeof useGlossBubble>["show"];

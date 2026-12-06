@@ -18,8 +18,8 @@ Léo: Au revoir, Sara ! | خداحافظ، سارا!
 role: Sara
 
 new:
-je suis | Je suis Sara. | من سارا هستم. | tip: je suis را تند و با هم بگو، مثل یک کلمه. s آخرِ suis خوانده نمی‌شود.
-au revoir | Au revoir ! | خداحافظ! | tip: au یک صدای کوتاه «اُ» است، نه «آئو». r آخر از ته گلوست.
+je suis | Je suis Sara. | من سارا هستم. | use: je یعنی «من» و suis یعنی «هستم». با je suis خودت را معرفی می‌کنی و اسمت را آخر می‌گویی: Je suis Sara یعنی «من سارا هستم». | tip: je suis را تند و با هم بگو، مثل یک کلمه. s آخرِ suis خوانده نمی‌شود.
+au revoir | Au revoir ! | خداحافظ! | use: au revoir یعنی «خداحافظ». موقع رفتن می‌گویی، به هر کسی، چه دوست چه غریبه. | tip: au یک صدای کوتاه «اُ» است، نه «آئو». r آخر از ته گلوست.
 
 practice:
 Je suis Sara. | من سارا هستم.

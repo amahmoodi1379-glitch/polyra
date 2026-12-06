@@ -222,9 +222,9 @@ export type PathLessonC = {
   /** The speaker whose lines the learner picks in the role play. */
   role: string | null;
   /** New chunks: word cards, each with the sentence its card plays and a reading tip. */
-  chunks: { wordId: number; sayId: number; tipFa: string | null }[];
-  /** Small words the lesson shows without a card (madame, voilà). */
-  teaches: number[];
+  chunks: { wordId: number; sayId: number; useFa: string | null; tipFa: string | null }[];
+  /** Small words the lesson shows without a card (un, voilà): the word, an example and what it is, each explained before it is asked. */
+  teaches: { id: number; exampleId: number | null; noteFa: string | null }[];
   pattern: { titleFa: string; askFa: string | null; see: number[]; notesFa: string[]; rows: { cells: string[]; sentenceId: number }[] } | null;
   practice: number[];
   forms: string[];

@@ -20,7 +20,7 @@ type PathParams = { code: string; order_no: number };
 
 type Stored<T> = T extends PathSentence ? StoredPathSentence : T extends (infer U)[] ? Stored<U>[] : T extends object ? { [K in keyof T]: Stored<T[K]> } : T;
 /** `path_lesson.body`. */
-export type PathBody = Omit<Stored<PathRecord>, "chunks"> & { chunks: { code: string; word_id: number; say: StoredPathSentence; tip_fa: string | null }[] };
+export type PathBody = Omit<Stored<PathRecord>, "chunks"> & { chunks: { code: string; word_id: number; say: StoredPathSentence; use_fa?: string | null; tip_fa: string | null }[] };
 
 const isSentence = (value: unknown): value is PathSentence =>
   !!value && typeof value === "object" && typeof (value as PathSentence).text === "string" && Array.isArray((value as PathSentence).tokens);

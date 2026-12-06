@@ -35,10 +35,13 @@ export type Entry =
   /** A round of the grammar sample after placement (PRD §11.4): typed sentences with no card, one block. */
   | (Base & { t: "sample"; questions: Ex[]; targetIds: number[] })
   /** An A1 path lesson (PRD §8ج.3), one block, placed by the build after the warm-up reviews (§8ج.4); `planItems` are its new chunks'. */
-  | (Base & { t: "path"; lesson: PathLessonC; chunks: PathChunk[]; practice: Ex[]; say: SpeakView | null; role: DialogueView | null; planItems: PlanItem[] });
+  | (Base & { t: "path"; lesson: PathLessonC; chunks: PathChunk[]; practice: Ex[]; checks: PathChecks; say: SpeakView | null; role: DialogueView | null; planItems: PlanItem[] });
 
 /** A chunk of a path lesson: its word's intro card and, for a word new to the learner, its first exercise (PRD §8ج.3 step 2). */
-export type PathChunk = { word: WordC; sayId: number; tipFa: string | null; ex: Ex | null; alt: Ex | null; isNew: boolean };
+export type PathChunk = { word: WordC; sayId: number; useFa: string | null; tipFa: string | null; ex: Ex | null; alt: Ex | null; isNew: boolean };
+
+/** The questions right after an explanation (owner, 6 Dec 2026): one per small word (null where none could be made), then the pattern's. */
+export type PathChecks = { small: (Ex | null)[]; pattern: Ex[] };
 
 /** «بگو، بعد بشنو» comes after the session's first three items (PRD §10.7). */
 const SPEAK_AFTER = 3;

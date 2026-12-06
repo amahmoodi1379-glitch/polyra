@@ -242,6 +242,15 @@ export function WordFace({ id, card, muted, autoplay, animate }: { id: string; c
           ) : null}
         </div>
       </div>
+      {card.useFa ? (
+        <div className="ear-tip use-note">
+          <Icon name="l-info" className="i s" />
+          <p>
+            <b>{t("learn.path.use")}</b>
+            <GlossText text={card.useFa} glossary={card.glossary} lang={word.speak.lang} />
+          </p>
+        </div>
+      ) : null}
       {card.tipFa ? (
         <div className="ear-tip">
           <Icon name="l-spk1" className="i s" />

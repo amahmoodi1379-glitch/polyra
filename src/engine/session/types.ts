@@ -52,11 +52,11 @@ export type CardKind =
   | "errorfix"
   /** A part of an A1 path lesson that is not an exercise (PRD §8ج.3): `path.part` says which; its item is `a:<lesson id>`. */
   | "path"
-  /** One exercise of an A1 path lesson (M1–M9, PRD §8ج.5), never scored; its item is `a:<lesson id>`. */
+  /** One exercise of an A1 path lesson (M1–M10, PRD §8ج.5), never scored; its item is `a:<lesson id>`. */
   | "pathq";
 
 /** The parts of an A1 path lesson in the order they come (PRD §8ج.3); a chunk is a word's intro card and first exercise. */
-export type PathPart = "known" | "scene" | "teaches" | "pattern" | "practice" | "say" | "role" | "end";
+export type PathPart = "known" | "scene" | "small" | "teaches" | "pattern" | "practice" | "say" | "role" | "end";
 
 export type PathCard = {
   lessonId: number;
@@ -67,7 +67,12 @@ export type PathCard = {
   role?: DialogueView;
   /** A lesson exercise answered wrong, once more at the end of the lesson. */
   retry?: boolean;
+  /** «small»: which of the lesson's small words this card explains (its question follows it at once). */
+  small?: number;
 };
+
+/** A small word of a path lesson as its card shows it: the word, its example, what it is. */
+export type PathSmallView = { word: SentenceView; example: SentenceView | null; note: string | null };
 
 /** A line of a path scene as its card shows it. */
 export type PathLineView = { speaker: string; speakerFa: string; line: SentenceView };
@@ -89,7 +94,8 @@ export type PathLessonView = {
   roleFa: string | null;
   /** The chunks' words, in order (their cards are in `SessionPlan.words`). */
   chunks: number[];
-  teaches: SentenceView[];
+  /** Small words, each with an example and what it is (a plan made before 6 Dec 2026 has the bare sentences: `teaches` part). */
+  teaches: PathSmallView[];
   pattern: { title: string; ask: string | null; see: SentenceView[]; notes: string[]; rows: { cells: string[]; sentence: SentenceView }[] } | null;
   /** French or German words in the lesson's Persian notes, to touch (PRD §5.9). */
   glossary?: Glossary;
@@ -217,6 +223,8 @@ export type WordCard = {
   glossary?: Glossary;
   /** A chunk of the A1 path: its reading tip, compared with the nearest Persian sound (PRD §8ج.1). */
   tipFa?: string | null;
+  /** A path chunk: what it means and when it is said, in plain Persian (PRD §8ج.3). */
+  useFa?: string | null;
 };
 
 /** `glossary`: the meaning of the verb's forms and the pronouns, to touch (PRD §5.9); absent in plans saved before it. */

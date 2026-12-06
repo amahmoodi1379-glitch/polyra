@@ -21,6 +21,12 @@ describe("the French A1 path (content/fr/path)", () => {
       expect(prompt, lesson.code).toMatch(/^Warm editorial picture-book illustration/);
       expect(prompt, lesson.code).toContain("Scene: ");
       expect(prompt, lesson.code).toContain("People: ");
+      // Nothing is asked before it is explained (owner, 6 Dec 2026): each chunk says what it means, each small word has an example and a note.
+      for (const chunk of lesson.record.chunks) expect(chunk.use_fa, `${lesson.code} ${chunk.code}`).toBeTruthy();
+      for (const small of lesson.record.teaches) {
+        expect(small.note_fa, lesson.code).toBeTruthy();
+        expect(small.example.text.toLowerCase(), lesson.code).toContain(small.s.text.toLowerCase().replace(/[.!?]/g, "").trim());
+      }
     }
   });
 });

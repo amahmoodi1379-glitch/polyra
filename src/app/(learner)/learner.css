@@ -2598,7 +2598,7 @@
   /* ───────── word touch ───────── */
   & .gloss {
     position: fixed;
-    z-index: 45;
+    z-index: 80;
     max-width: min(280px, calc(100vw - 32px));
     padding: 8px 14px;
     border-radius: 14px;
@@ -2608,7 +2608,6 @@
     font-weight: 700;
     box-shadow: var(--shadow-1);
     pointer-events: none;
-    transform: translate(-50%, calc(-100% - 10px));
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -5180,11 +5179,59 @@
     font-size: 12.5px;
     color: var(--brand-text);
   }
+  /* «یعنی چه و کی می‌گوییم»: the plain-Persian explanation, on a calm ground so it reads before the listening tip */
+  & .ear-tip.use-note {
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1.5px var(--tint);
+  }
+
+  /* one small word, explained before it is asked (un, voilà) */
+  & .path-kicker {
+    margin: 0;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--brand-text);
+  }
+  & .small-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  & .small-word-text {
+    margin: 0;
+    font: 600 64px/1.05 var(--font-lat);
+    font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 144;
+    letter-spacing: -0.025em;
+    overflow-wrap: anywhere;
+  }
+  & .small-meaning {
+    margin: 0;
+    font-weight: 800;
+    font-size: 30px;
+    line-height: 1.4;
+  }
+  & .small-example {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  & .small-example .heard {
+    background: var(--surface);
+    box-shadow: var(--shadow-1);
+  }
 
   @media (prefers-reduced-motion: no-preference) {
     & .scene-line,
-    & .pattern-found {
+    & .pattern-found,
+    & .small-card > * {
       animation: lx-fade-up 0.5s var(--ease-out) both;
+    }
+    & .small-card > :nth-child(3) {
+      animation-delay: 0.1s;
+    }
+    & .small-card > :nth-child(n + 4) {
+      animation-delay: 0.2s;
     }
     & .scene-line:nth-child(2) {
       animation-delay: 0.08s;

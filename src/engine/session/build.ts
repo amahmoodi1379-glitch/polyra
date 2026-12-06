@@ -48,7 +48,7 @@ import {
 import { addDays, tehranDate, tehranDayStart } from "../time";
 import { conjCandidates, introducedCardWords, nextNewWords, nextUnit } from "./newmaterial";
 import { orderEntries, type Entry, type PathChunk } from "./order";
-import { pathEnv, pathInfo, pathKey, pathLessonView, pathPractice, pathRole, pathSay, type PathInfo } from "./lesson-path";
+import { pathChecks, pathEnv, pathInfo, pathKey, pathLessonView, pathPractice, pathRole, pathSay, type PathInfo } from "./lesson-path";
 import type { Card, PhonicsPlan, PlanItem, Scope, SessionPlan } from "./types";
 import { lessonView, makeEnv, tableView, textView, wordCard } from "./views";
 
@@ -1147,7 +1147,7 @@ function pathLessonEntry(ctx: Ctx, lesson: PathLessonC, before: PathLessonC[]): 
   for (const chunk of lesson.chunks) {
     const word = content.words.get(chunk.wordId);
     if (!word) continue;
-    const base = { word, sayId: chunk.sayId, tipFa: chunk.tipFa };
+    const base = { word, sayId: chunk.sayId, useFa: chunk.useFa, tipFa: chunk.tipFa };
     // A chunk the learner has a card for already: its card only (PRD §8ج.3 step 2).
     if (ctx.states.has(itemKey("word", word.id))) {
       chunks.push({ ...base, ex: null, alt: null, isNew: false, item: null });
@@ -1158,12 +1158,14 @@ function pathLessonEntry(ctx: Ctx, lesson: PathLessonC, before: PathLessonC[]): 
     chunks.push({ ...base, ex: built.primary, alt, isNew: true, item: built.primary ? built.item : null });
   }
   const practice = pathPractice(env, lesson, before, { audio: ctx.audio, count: num(settings, "path.practice_count") });
+  const checks = pathChecks(env, lesson, before);
   return {
     t: "path",
     key: pathKey(lesson.id),
     lesson,
-    chunks: chunks.map((chunk) => ({ word: chunk.word, sayId: chunk.sayId, tipFa: chunk.tipFa, ex: chunk.ex, alt: chunk.alt, isNew: chunk.isNew })),
+    chunks: chunks.map((chunk) => ({ word: chunk.word, sayId: chunk.sayId, useFa: chunk.useFa, tipFa: chunk.tipFa, ex: chunk.ex, alt: chunk.alt, isNew: chunk.isNew })),
     practice,
+    checks,
     say: ctx.audio ? pathSay(content, lesson) : null,
     role: pathRole(env, lesson),
     planItems: chunks.flatMap((chunk) => (chunk.item ? [chunk.item] : [])),
@@ -1186,7 +1188,7 @@ function assemble(
   const { content, env, learner, settings } = ctx;
   const groups = ordered ?? orderEntries(entries, seeded(opts.seed, "order"), phonicsEntry ? { entry: phonicsEntry, position: num(settings, "phonics.position") } : null);
   const pathViews: NonNullable<SessionPlan["path"]> = {};
-  const chunkCards: { wordId: number; sayId: number; tipFa: string | null; env: BuildEnv }[] = [];
+  const chunkCards: { wordId: number; sayId: number; useFa: string | null; tipFa: string | null; env: BuildEnv }[] = [];
   let phonics: PhonicsPlan | null = null;
   let n = 0;
   const id = () => `k${++n}`;
@@ -1251,12 +1253,22 @@ function assemble(
       const lessonEnv = pathEnv(env, ctx.path ? [...ctx.path.finished, lesson] : [lesson], lesson.unit.no, settings);
       for (const chunk of entry.chunks) {
         const key = itemKey("word", chunk.word.id);
-        chunkCards.push({ wordId: chunk.word.id, sayId: chunk.sayId, tipFa: chunk.tipFa, env: lessonEnv });
+        chunkCards.push({ wordId: chunk.word.id, sayId: chunk.sayId, useFa: chunk.useFa, tipFa: chunk.tipFa, env: lessonEnv });
         queue.push({ id: id(), t: "intro", item: key, block, fresh: true, ...(chunk.isNew ? {} : { reason: "again" as const }) });
         if (chunk.ex) queue.push({ id: id(), t: "ex", item: key, kind: "review", ex: chunk.ex, alt: chunk.alt ?? null, block, fresh: true });
       }
-      if (view.teaches.length > 0) part("teaches");
-      if (view.pattern) part("pattern");
+      // Each small word explained, then asked about at once; the pattern, then its own questions (owner, 6 Dec 2026).
+      const check = (ex: Ex | null) => {
+        if (ex) queue.push({ id: id(), t: "pathq", item: entry.key, ex, alt: null, block, fresh: true, path: { lessonId: lesson.id, part: "practice" } });
+      };
+      view.teaches.forEach((_, small) => {
+        part("small", { small });
+        check(entry.checks.small[small] ?? null);
+      });
+      if (view.pattern) {
+        part("pattern");
+        entry.checks.pattern.forEach(check);
+      }
       for (const ex of entry.practice) queue.push({ id: id(), t: "pathq", item: entry.key, ex, alt: null, block, fresh: true, path: { lessonId: lesson.id, part: "practice" } });
       if (entry.say) part("say", { say: entry.say });
       if (entry.role) part("role", { role: entry.role });
@@ -1341,7 +1353,7 @@ function assemble(
     const word = content.words.get(chunk.wordId);
     const say = content.sentences.get(chunk.sayId);
     if (!word) continue;
-    words[chunk.wordId] = { ...wordCard(chunk.env, word), ...(say ? { example: sentenceViewOf(say, content, { translation: true }) } : {}), tipFa: chunk.tipFa };
+    words[chunk.wordId] = { ...wordCard(chunk.env, word), ...(say ? { example: sentenceViewOf(say, content, { translation: true }) } : {}), useFa: chunk.useFa, tipFa: chunk.tipFa };
   }
   const reviews = entries.filter((entry) => entry.t === "single" || entry.t === "round" || entry.t === "sample" || entry.t === "drill" || (entry.t === "text" && entry.pick.attempt > 1)).length;
   const newTexts = entries.filter((entry) => entry.t === "text" && entry.pick.attempt === 1 && !entry.pick.resume).length;
