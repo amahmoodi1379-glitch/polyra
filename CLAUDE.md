@@ -62,7 +62,9 @@ Local setup: PostgreSQL running, `cp .env.example .env`, `npm install` (also gen
 | `npm run content:load` | Loads what is new in the content packs into the database (the server does this at every start with `--skip-unchanged` and a 448 MB heap, then starts the voice generator; `CONTENT_PACKS=off` skips it) |
 | `npm run simulate` | PRD §16.3 simulator: synthetic learners through the real engine, checked against the pass marks (`-- --quick` for a fast look, `--seed=x`). Long random test: `RANDOM_USERS=400 RANDOM_DAYS=30 npx vitest run tests/unit/engine/random.test.ts` |
 
-Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session branch and move `main` forward
+Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). `docker-entrypoint.sh` puts the app, the content load and the machine
+voice on one processor when the service's share is below two (`scripts/server/processors.ts`, `src/server/processor-plan.ts`;
+`PIN_PROCESSORS=off` leaves them free). Work on the session branch and move `main` forward
 (fast-forward) only when unit, database and browser tests are all green.
 
 ## Code map
@@ -102,8 +104,9 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `generate.ts` (`MachineGenerator.pass`, `makeMachineFile`), `store.ts` (`storeMachineAudio` keeps a file only if the slot still
   says `made_from`, `joinMachineText`, `removeMachineAudio`/`allowMachineAudio` with `audio_declined`). Piper itself:
   `scripts/audio/piper.ts` (one process per voice), `scripts/audio/worker.ts` (the loop; `waitForQuiet` in `src/server/app-busy.ts` holds each
-  file and each look at the list up to 20 s while the app is busy; the list is kept between looks until `content_version` moves or 15 min
-  pass, `listFreshMs`), `scripts/audio/voices` (the models,
+  file and each look at the list up to 20 s while the app is busy, and `nextHold` there stops Piper itself (SIGSTOP) while the app works,
+  letting it run 5 s after 10 s held; the list is kept between looks until `content_version` moves or 15 min pass, `listFreshMs`; at start
+  `checkSoundFiles` in `src/server/content/audio/disk-check.ts` marks stale the sounds whose file the disk lacks), `scripts/audio/voices` (the models,
   in the repository), `scripts/audio/requirements.txt` (pinned for the Dockerfile). Panel: a line on «خانه» while it works,
   a row when it stopped; credits on «درباره». Tests use a tone in place of Piper.
 - Errors (PRD §15.9): `src/server/errors.ts` `logError()` stores a row and returns its short code (`src/lib/error-code.ts`;
@@ -112,7 +115,8 @@ Deploy: Runflare builds `main` (`docs/deploy-runflare.md`). Work on the session 
   `src/server/request-error.ts` (render errors are coded from their digest) and, at start, `src/server/process-errors.ts`; slow queries
   of the running app come from `src/server/db.ts` (pool settings; a burst of slow queries becomes one `slow server` row with its cause
   from `src/server/slow-queries.ts`: an event loop that stood still, connections waited for, or the database; a stall without a slow query
-  too; `factLines` adds who used the processor and memory from `src/server/server-facts.ts` (cgroup and /proc), the content reads of that
+  too; `factLines` adds who used the processor, in how many periods the service used up its share, and memory from
+  `src/server/server-facts.ts` (the service's own cgroup, v2 or v1, and /proc), the content reads of that
   moment and `pg_stat_activity`, where the app, `polyra-content-load` and `polyra-voice` name their connections); `scripts/content/load.ts` and `scripts/audio/worker.ts` write `job` rows.
   `src/instrumentation-client.ts`, `src/lib/report-error.ts` (`reportError`, `reportProblem`) and `src/lib/watch-browser.ts` (files that did
   not load, 500 answers, slow calls and pages, console errors) send browser problems to `/api/errors`; the player

@@ -41,6 +41,9 @@ export class PiperVoiceProcess {
   private waiting: { resolve: (file: string) => void; reject: (error: Error) => void; timer: NodeJS.Timeout } | null = null;
   private log: string[] = [];
   private exited = false;
+  /** Time held (SIGSTOP) so far, and since when it is held now. */
+  private heldTotal = 0;
+  private heldSince: number | null = null;
 
   private constructor(
     readonly voice: MachineVoice,
@@ -61,6 +64,25 @@ export class PiperVoiceProcess {
 
   get alive() {
     return !this.exited;
+  }
+
+  /** Holds the process (SIGSTOP) or lets it go on (SIGCONT); held time does not count towards a line's time limit. */
+  hold(on: boolean) {
+    if (this.exited || on === (this.heldSince !== null)) return;
+    try {
+      this.child.kill(on ? "SIGSTOP" : "SIGCONT");
+    } catch {
+      return;
+    }
+    if (on) this.heldSince = Date.now();
+    else {
+      this.heldTotal += Date.now() - this.heldSince!;
+      this.heldSince = null;
+    }
+  }
+
+  private heldMs() {
+    return this.heldTotal + (this.heldSince === null ? 0 : Date.now() - this.heldSince);
   }
 
   private heard(line: string) {
@@ -90,12 +112,20 @@ export class PiperVoiceProcess {
     if (this.waiting) throw new Error("Piper is already speaking");
     if (/[\r\n]/.test(line)) throw new Error("One line at a time");
     const file = await new Promise<string>((resolve, reject) => {
-      const timer = setTimeout(() => {
+      const started = Date.now();
+      const heldBefore = this.heldMs();
+      const expire = () => {
+        // Only the time Piper could run counts.
+        const ran = Date.now() - started - (this.heldMs() - heldBefore);
+        if (ran < LINE_TIMEOUT_MS && this.waiting) {
+          this.waiting.timer = setTimeout(expire, LINE_TIMEOUT_MS - ran);
+          return;
+        }
         this.waiting = null;
         reject(new Error(`Piper took longer than ${LINE_TIMEOUT_MS / 1000} s`));
         this.close();
-      }, LINE_TIMEOUT_MS);
-      this.waiting = { resolve, reject, timer };
+      };
+      this.waiting = { resolve, reject, timer: setTimeout(expire, LINE_TIMEOUT_MS) };
       this.child.stdin!.write(`${line}\n`);
     });
     const full = path.isAbsolute(file) ? file : path.join(this.dir, path.basename(file));
@@ -108,6 +138,7 @@ export class PiperVoiceProcess {
 
   close() {
     if (!this.exited) {
+      this.hold(false);
       this.child.stdin!.end();
       const child = this.child;
       setTimeout(() => child.exitCode === null && child.kill("SIGKILL"), 3000).unref();
@@ -123,12 +154,20 @@ export class PiperVoiceProcess {
  */
 export class VoicePool {
   private current: PiperVoiceProcess | null = null;
+  private held = false;
 
   async get(voice: MachineVoice) {
     if (this.current?.alive && this.current.voice.id === voice.id) return this.current;
     this.close();
     this.current = await PiperVoiceProcess.start(voice);
+    this.current.hold(this.held);
     return this.current;
+  }
+
+  /** Holds Piper while the app is busy, or lets it go on (src/server/app-busy.ts `nextHold`). */
+  hold(on: boolean) {
+    this.held = on;
+    this.current?.hold(on);
   }
 
   close() {
