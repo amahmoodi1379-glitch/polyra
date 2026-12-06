@@ -1,0 +1,48 @@
+code: fr-u17-l04
+title: پلیس، پرستار
+can_do: چند شغل را نام ببری و بگویی برای زن چه شکلی دارند.
+
+scene: در راهروی دانشگاه یک پوستر بزرگ «نمایشگاه کار» زده‌اند. اما و سارا جلویش ایستاده‌اند و شغل‌ها را می‌خوانند.
+image: A bright university corridor. A big colourful poster on the wall shows small drawings of different jobs: a police officer, a nurse, a bus driver, an actress on a stage, all without any words. Emma points at the poster with excitement; Sara stands beside her, hand on her heart, looking dreamily at the actress.
+Emma: Regarde, Sara ! Policier, infirmière, chauffeur, actrice... | نگاه کن، سارا! پلیس، پرستار، راننده، بازیگر...
+Sara: Actrice ? Oh là là ! Je voudrais être actrice ! | بازیگر؟ وای! دلم می‌خواهد بازیگر بشوم!
+- Acteur ? Oh là là ! Je voudrais être acteur ! | بازیگر؟ وای! دلم می‌خواهد بازیگر بشوم!
+- Actrice ? Non, merci ! Je voudrais être actrice ! | بازیگر؟ نه، ممنون! دلم می‌خواهد بازیگر بشوم!
+why: سارا دختر است، پس دربارهٔ خودش actrice می‌گوید، نه acteur. «نه، ممنون» هم با «دلم می‌خواهد» جور نیست.
+Emma: Et chanteuse ? Tu aimes chanter ! | خواننده چی؟ تو آواز خواندن را دوست داری!
+Sara: Non, non ! Je ne chante pas bien ! | نه، نه! خوب آواز نمی‌خوانم!
+- Oui ! Je suis un chanteur ! | آره! من خواننده هستم!
+- Non, non ! Je suis une chanteur ! | نه، نه! من خواننده هستم!
+why: سارا خواننده نیست و می‌گوید خوب نمی‌خواند. برای یک زن هم chanteuse می‌گوییم، نه chanteur.
+Emma: Alors, actrice ! Bonne idée ! | پس بازیگر! فکر خوبی است!
+role: Sara
+
+new:
+policier | Le policier est dans la rue. | پلیس توی خیابان است. | use: policier یعنی «پلیس» یا «مأمور پلیس»: یک آدم، نه خودِ اداره. برای یک زن policière می‌گویند. | tip: o کوتاه است و c مثل «س». ier آخر مثل «یه» است و r خوانده نمی‌شود.
+infirmier | Mon cousin est infirmier. | پسرعمویم پرستار است. | use: infirmier یعنی «پرستار»، کسی که در بیمارستان از بیمارها مراقبت می‌کند. برای مرد infirmier و برای زن infirmière. | tip: in اول صدای بینی است. ier آخر مثل «یه» است و r خوانده نمی‌شود.
+chauffeur | Le chauffeur de bus est gentil. | رانندهٔ اتوبوس مهربان است. | use: chauffeur یعنی «راننده»، کسی که کارش رانندگی است: chauffeur de bus، chauffeur de taxi. «شوفر» فارسی همین کلمه است! | tip: ch مثل «ش» و au مثل «اُ». ff یک f است و eu آخر گرد.
+acteur | C'est un bon acteur ! | بازیگر خوبی است! | use: acteur یعنی «بازیگر»، در فیلم یا تئاتر. برای یک زن actrice می‌گوییم. | tip: c پیش از t خوانده می‌شود، مثل «ک». eu آخر گرد است و r از ته گلو.
+
+pattern: شغل برای زن: infirmière، actrice
+ask: بشنو: un infirmier و une infirmière. برای زن چه چیزی عوض شد؟
+see: Il est infirmier. | پرستار است.
+see: Elle est infirmière. | پرستار است.
+see: Sara: Je voudrais être actrice ! | دلم می‌خواهد بازیگر بشوم!
+note: در فارسی «پرستار» برای زن و مرد یکی است. در فرانسوی خیلی از شغل‌ها برای زن شکل دیگری دارند.
+note: ier می‌شود ière و آخرش صدای «اِر» می‌گیرد: infirmier، infirmière.
+note: eur بیشتر وقت‌ها می‌شود euse: chanteur، chanteuse. ولی teur در acteur می‌شود trice: actrice.
+note: بعضی شغل‌ها هیچ فرقی نمی‌کنند، مثل secrétaire.
+row: un | infirmier | une | infirmière | پرستار
+row: un | acteur | une | actrice | بازیگر
+row: un | chanteur | une | chanteuse | خواننده
+row: un | serveur | une | serveuse | گارسون
+
+practice:
+Elle est infirmière. | پرستار است.
+Je voudrais être actrice ! | دلم می‌خواهد بازیگر بشوم!
+Le chauffeur de bus est gentil. | رانندهٔ اتوبوس مهربان است.
+C'est un bon acteur ! | بازیگر خوبی است!
+La chanteuse chante une chanson iranienne. | خواننده یک آهنگ ایرانی می‌خواند.
+Mon cousin est infirmier. | پسرعمویم پرستار است.
+Le policier est dans la rue. | پلیس توی خیابان است.
+Emma est serveuse dans un café. | اما در یک کافه گارسون است.

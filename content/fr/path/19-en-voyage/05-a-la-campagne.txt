@@ -1,0 +1,37 @@
+code: fr-u19-l05
+title: بیرون شهر
+can_do: از بیرون شهر، روستا، جاده و کوه حرف بزنی.
+
+scene: سارا، رضا و اما با دوچرخه از شهر بیرون رفته‌اند. جاده از میان مزرعه‌ها می‌گذرد و دور، کوه‌ها پیدا هستند.
+image: A quiet country road winding through green spring fields outside Lyon. Sara, Reza and Emma have stopped their bikes at the top of a small hill; Reza leans on his handlebars, out of breath, while Emma points at a little stone village with a church tower below. Snowy mountains far away on the horizon.
+Emma: Regarde, Sara ! La campagne ! | نگاه کن، سارا! بیرون شهر!
+Sara: C'est beau ! Et il y a un petit village là-bas. | چه قشنگ! آنجا هم یک روستای کوچک هست.
+- C'est sale ! Et il y a un petit village là-bas. | چه کثیف! آنجا هم یک روستای کوچک هست.
+- C'est beau ! Et il y a un grand métro là-bas. | چه قشنگ! آنجا هم یک مترو بزرگ هست.
+why: سارا از منظره خوشش آمده. بیرون شهر هم مترو نیست!
+Reza: La route est difficile... Je suis fatigué ! | جاده سخت است... خسته‌ام!
+Sara: Regarde, Reza ! La montagne est là-bas ! | نگاه کن، رضا! کوه آنجاست!
+- Regarde, Reza ! Le métro est là-bas ! | نگاه کن، رضا! مترو آنجاست!
+- Bonne nuit, Reza ! | شب بخیر، رضا!
+why: سارا می‌خواهد حال رضا را خوب کند و کوه را نشانش می‌دهد. وسط روز هم که شب بخیر نمی‌گویند!
+Emma: On va à la montagne cet été ? | این تابستان به کوه برویم؟
+Sara: Oui ! Bonne idée ! | آره! فکر خوبی است!
+- Non ! Bonne idée ! | نه! فکر خوبی است!
+- Oui ! Bon anniversaire ! | آره! تولدت مبارک!
+why: سارا موافق است و از فکر اما خوشش آمده. تولد هم نیست!
+role: Sara
+
+new:
+campagne | J'aime la campagne. | بیرون شهر را دوست دارم. | use: campagne یعنی «بیرون شهر»: مزرعه‌ها، درخت‌ها و روستاها. à la campagne یعنی «بیرون شهر» یا «در ییلاق». | tip: am صدای بینی است. gn صدایی نزدیک «نی» تند دارد و e آخر خوانده نمی‌شود.
+village | Ma grand-mère habite dans un petit village. | مادربزرگم در یک روستای کوچک زندگی می‌کند. | use: village یعنی «روستا» یا «ده»، جایی کوچک‌تر از شهر. | tip: ll اینجا مثل یک l ساده است. g پیش از e مثل «ژ» است و e آخر خوانده نمی‌شود.
+route | Il y a une voiture sur la route. | یک ماشین روی جاده هست. | use: route یعنی «جاده»، راهی که شهرها و روستاها را به هم وصل می‌کند. خیابانِ توی شهر را rue می‌گوییم. | tip: ou مثل «او» است. t شنیده می‌شود و e آخر خوانده نمی‌شود.
+montagne | On va à la montagne ? | به کوه برویم؟ | use: montagne یعنی «کوه». à la montagne یعنی «به کوه» یا «در کوه»، مثلاً برای اسکی یا پیاده‌روی. | tip: on صدای بینی است. gn مثل campagne است و e آخر خوانده نمی‌شود.
+
+practice:
+J'aime la campagne. | بیرون شهر را دوست دارم.
+Il y a un petit village là-bas. | آنجا یک روستای کوچک هست.
+La montagne est là-bas. | کوه آنجاست.
+On va à la montagne cet été ? | این تابستان به کوه برویم؟
+La route est difficile. | جاده سخت است.
+Ma grand-mère habite à la campagne. | مادربزرگم بیرون شهر زندگی می‌کند.
+Il y a une voiture sur la route. | یک ماشین روی جاده هست.

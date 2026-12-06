@@ -1,0 +1,48 @@
+code: fr-u20-l02
+title: هنوز نه!
+can_do: بگویی کاری را نکرده‌ای یا هنوز نکرده‌ای، و بپرسی کسی کاری را کرده یا نه.
+
+scene: ساعت هشت شب. کار سارا در کافه تمام شده و لئو بیرون کافه منتظرش است تا با هم شام بخورند.
+image: Evening outside the small café by the river where Sara works, warm light coming from the windows. Léo waits by the door with his hands in his pockets; Sara, just out of work and still wearing her black apron, suddenly puts a hand on her forehead. Behind them the Serveur steps out of the café holding up her small brown backpack.
+Léo: Salut, Sara ! Tu as déjà mangé ? | سلام، سارا! غذا خورده‌ای؟
+Sara: Non, je n'ai pas encore mangé. J'ai faim ! | نه، هنوز غذا نخورده‌ام. گرسنه‌ام!
+- Oui, j'ai déjà mangé. J'ai faim ! | آره، غذا خورده‌ام. گرسنه‌ام!
+- Non, je n'ai pas encore mangé. Bonne nuit ! | نه، هنوز غذا نخورده‌ام. شب بخیر!
+why: سارا گرسنه است، پس هنوز غذا نخورده. لئو هم برای شام آمده؛ وقت خداحافظی نیست.
+Léo: Alors, on va au restaurant ? | پس برویم رستوران؟
+Sara: Oui ! Oh non... j'ai oublié mon sac au café ! | آره! وای نه... کیفم را در کافه جا گذاشتم!
+- Oui ! Oh non... j'ai rencontré mon sac au café ! | آره! وای نه... در کافه با کیفم آشنا شدم!
+- Non, merci. Au revoir ! | نه، ممنون. خداحافظ!
+why: سارا گرسنه است و می‌خواهد برود، ولی کیفش را جا گذاشته. rencontrer برای آدم‌هاست، نه کیف!
+Serveur: Sara ! Voilà ton sac ! | سارا! این هم کیفت!
+role: Sara
+
+new:
+déjà | J'ai déjà mangé, merci. | ممنون، قبلاً غذا خورده‌ام. | use: déjà یعنی «قبلاً» یا «دیگر». در سؤال می‌پرسد «... کرده‌ای؟»: Tu as déjà mangé ? یعنی «غذا خورده‌ای؟». | tip: é اول روشن است، j مثل «ژ» و à آخر یک «آ» کوتاه.
+rencontrer | Je voudrais rencontrer tes amis. | دلم می‌خواهد با دوست‌هایت آشنا شوم. | use: rencontrer یعنی «با کسی آشنا شدن» یا «کسی را دیدن»، به‌خصوص اولین بار یا اتفاقی. فقط برای آدم‌ها می‌گوییم، نه برای چیزها. | tip: r اول از ته گلوست. en و on دو صدای بینی‌اند و er آخر مثل é است.
+
+pattern: «نکردم» و «کردی؟» در گذشته
+ask: سارا گفت je n'ai pas encore mangé. بشنو: ne ... pas دور کدام کلمه آمده؟
+see: Je n'ai pas mangé. | غذا نخوردم.
+see: Je n'ai pas encore mangé. | هنوز غذا نخورده‌ام.
+see: Tu as déjà mangé ? | غذا خورده‌ای؟
+note: منفی را بلدی: ne ... pas دور فعل می‌آید: je ne mange pas.
+note: در گذشته، ne ... pas دور avoir می‌آید، نه دور فعل دوم: je n'ai pas mangé یعنی «غذا نخوردم».
+note: encore بعد از pas یعنی «هنوز»: je n'ai pas encore mangé یعنی «هنوز غذا نخورده‌ام».
+note: déjà هم همان‌جا می‌نشیند، بین avoir و فعل دوم: tu as déjà mangé ?
+note: سؤال مثل قبل است: صدایت را آخر جمله بالا ببر، یا est-ce que را اول جمله بگذار.
+row: je | n'{ne} | ai | *pas* | mangé | من غذا نخوردم
+row: je | n'{ne} | ai | pas | *encore* | mangé | من هنوز غذا نخورده‌ام
+row: tu | as | *déjà* | mangé | تو غذا خورده‌ای
+row: tu | n'{ne} | as | pas | rencontré | تو ندیدی، تو آشنا نشدی
+row: est-ce | que | tu | as | oublié | آیا فراموش کردی؟
+
+practice:
+Tu as déjà mangé ? | غذا خورده‌ای؟
+Non, pas encore ! | نه، هنوز نه!
+Je n'ai pas encore mangé. | هنوز غذا نخورده‌ام.
+J'ai oublié mon sac ! | کیفم را جا گذاشتم!
+Est-ce que tu as oublié ta clé ? | کلیدت را جا گذاشته‌ای؟
+J'ai rencontré Chloé dans la rue. | کلوئه را در خیابان دیدم.
+Je n'ai pas regardé le film. | فیلم را تماشا نکردم.
+Tu as déjà rencontré madame Roux ? | خانم رو را دیده‌ای؟

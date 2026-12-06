@@ -1,0 +1,47 @@
+code: fr-u17-l06
+title: متأسفم!
+can_do: عذرخواهی کنی، بگویی ناراحتی و به کسی «موفق باشی» بگویی.
+
+scene: شنبه، اولین روز کار سارا در کافه. صبح شلوغ است و سارا کمی هول کرده. شب، در خانه، کلوئه حالش را می‌پرسد.
+image: The small café by the river on a busy Saturday morning. Sara, in a black apron, stands frozen beside a table with her hands over her mouth; a broken coffee cup lies on the floor at her feet. The Serveur behind the counter smiles kindly and raises a calming hand. A customer at the table looks up, surprised.
+Serveur: Sara, un café pour la table 4, s'il te plaît ! | سارا، یک قهوه برای میز ۴، لطفاً!
+Sara: Oh non ! Je suis désolée{désolé} ! | ای وای! متأسفم!
+- Oh non ! Il est désolé ! | ای وای! او متأسف است!
+- Oh non ! Bonne chance ! | ای وای! موفق باشی!
+why: فنجان از دست سارا افتاده و خودش عذرخواهی می‌کند: je suis désolée.
+Serveur: Pas de problème, Sara ! | مشکلی نیست، سارا!
+Chloé: Sara, tu es triste ? | سارا، ناراحتی؟
+Sara: Oui, un peu... Demain, je travaille encore. | آره، یک کم... فردا هم کار می‌کنم.
+- Non, je suis triste. | نه، ناراحتم.
+- Oui, très bien, merci ! | آره، خیلی خوب، ممنون!
+why: سارا هنوز کمی ناراحت است؛ «نه، ناراحتم» و «خیلی خوب» با «ناراحتی؟» جور درنمی‌آیند.
+Chloé: Bonne chance, Sara ! Tu es super ! | موفق باشی، سارا! تو فوق‌العاده‌ای!
+role: Sara
+
+new:
+désolé | Léo: Je suis désolé ! | متأسفم! | use: désolé یعنی «متأسف». Je suis désolé یعنی «متأسفم» یا «ببخشید»: وقتی کار بدی کرده‌ای یا خبر بدی را می‌شنوی. از pardon جدی‌تر است. | tip: é ها روشن‌اند و s وسط صدای «ز» می‌دهد.
+triste | Tu es triste ? | ناراحتی؟ | use: triste یعنی «غمگین» یا «ناراحت». وقتی حالت خوب نیست و دلت گرفته. | tip: tr با r از ته گلوست. s و t آخر خوانده می‌شوند و e آخر نه.
+chance | Tu as de la chance ! | خوش‌شانسی! | use: chance یعنی «شانس». Tu as de la chance یعنی «خوش‌شانسی»؛ کلمه‌به‌کلمه «شانس داری». | tip: ch مثل «ش» است و an صدای بینی. ce آخر مثل «س».
+bonne chance | Bonne chance ! | موفق باشی! | use: یعنی «موفق باشی»؛ کلمه‌به‌کلمه «شانس خوب». پیش از امتحان، کار تازه یا هر کار سختی به کسی می‌گویی. | tip: nn در bonne خوانده می‌شود. دو کلمه را مثل یکی بگو.
+
+pattern: désolé و désolée
+ask: لئو می‌گوید désolé و سارا désolée. بشنو: فرقی می‌شنوی؟
+see: Léo: Je suis désolé ! | متأسفم!
+see: Sara: Je suis désolée{désolé} ! | متأسفم!
+see: Elle est triste. | ناراحت است.
+note: نه، صدا یکی است، درست مثل enchanté و enchantée.
+note: وقتی دربارهٔ یک زن است، در نوشتن یک e اضافه می‌شود: désolée.
+note: triste از اول با e تمام می‌شود، پس برای زن و مرد هیچ فرقی نمی‌کند.
+row: il | est | désolé | او متأسف است
+row: elle | est | désolée{désolé} | او متأسف است
+row: il | est | triste | او ناراحت است
+row: elle | est | triste | او ناراحت است
+
+practice:
+Je suis désolée{désolé} ! | متأسفم!
+Pas de problème, Chloé ! | مشکلی نیست، کلوئه!
+Bonne chance, Sara ! | موفق باشی، سارا!
+Tu es triste ? | ناراحتی؟
+Léo est désolé. | لئو متأسف است.
+Tu as de la chance ! | خوش‌شانسی!
+Sara est un peu triste. | سارا کمی ناراحت است.

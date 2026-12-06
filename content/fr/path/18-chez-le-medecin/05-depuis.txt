@@ -1,0 +1,47 @@
+code: fr-u18-l05
+title: از کی؟
+can_do: بگویی از کی مریضی و دستور دارو و استراحتِ دکتر را بفهمی.
+
+scene: آخر معاینه. خانم دکتر می‌پرسد سارا از کی مریض است و بعد برایش دارو می‌نویسد.
+image: The doctor's office at the end of the visit. The Médecin sits at her desk handing Sara a small white box of medicine with a friendly, reassuring smile; Sara, still in her scarf, takes it with both hands, looking relieved. A wall calendar with blank squares, a glass of water on the desk.
+Médecin: Vous êtes malade depuis quand ? | از کی مریض هستید؟
+Sara: Depuis lundi. J'ai mal à la tête depuis trois jours. | از دوشنبه. سه روز است که سرم درد می‌کند.
+- Depuis la pharmacie. J'ai mal à la tête. | از داروخانه. سرم درد می‌کند.
+- Je vais à l'hôpital lundi. | دوشنبه به بیمارستان می‌روم.
+why: دکتر پرسید «از کی؟»؛ جواب یک زمان است، مثل lundi، نه یک جا.
+Médecin: Voilà un médicament. Prenez ce médicament le matin et le soir. | این یک دارو. این دارو را صبح و شب بخورید.
+Sara: Merci, madame. Je dois aller à l'hôpital ? | ممنون، خانم دکتر. باید به بیمارستان بروم؟
+- Merci, madame. Je dois aller à le hôpital ? | ممنون، خانم دکتر. باید به بیمارستان بروم؟
+- Merci, madame. Je dois aller au cinéma ? | ممنون، خانم دکتر. باید به سینما بروم؟
+why: hôpital با صدادار شروع می‌شود، پس l'hôpital: à l'hôpital، نه à le hôpital. سینما هم جای آدم مریض نیست!
+Médecin: Non, non ! Vous devez dormir et boire beaucoup d'eau. | نه، نه! باید بخوابید و زیاد آب بخورید.
+role: Sara
+
+new:
+médicament | Je prends un médicament. | دارو می‌خورم. | use: médicament یعنی «دارو». فارسی دارو را «می‌خورد»، ولی فرانسوی آن را «می‌گیرد»: je prends un médicament. | tip: é اول روشن است. ent آخر صدای بینی دارد و t خوانده نمی‌شود.
+hôpital | Il va à l'hôpital. | او به بیمارستان می‌رود. | use: hôpital یعنی «بیمارستان». با صدادار شروع می‌شود، پس l'hôpital و à l'hôpital. | tip: h خوانده نمی‌شود؛ کلمه با «اُ» شروع می‌شود. l آخر خوانده می‌شود.
+depuis | Je suis malade depuis lundi. | از دوشنبه مریضم. | use: depuis یعنی «از ... تا حالا»: برای چیزی که شروع شده و هنوز ادامه دارد. Depuis quand ? یعنی «از کی؟». | tip: e اول خیلی کوتاه است. ui را تند و با هم بگو، مثل puis. s آخر خوانده نمی‌شود.
+
+pattern: depuis: از ... تا حالا
+ask: دکتر می‌پرسد depuis quand ? و سارا می‌گوید depuis lundi. بشنو: فعلِ جملهٔ سارا گذشته است یا حال؟
+see: Je suis malade depuis lundi. | از دوشنبه مریضم.
+see: J'ai mal à la tête depuis trois jours. | سه روز است که سرم درد می‌کند.
+see: Vous êtes malade depuis quand ? | از کی مریض هستید؟
+note: در فارسی می‌گوییم «از دوشنبه مریضم» یا «سه روز است که سرم درد می‌کند».
+note: فرانسوی برای هر دو یک کلمه دارد: depuis. پیش از یک روز می‌آید، و پیش از یک مدت هم.
+note: فعل در زمان حال می‌ماند، چون درد هنوز هست: je suis malade depuis lundi.
+note: برای پرسیدن، فقط بگو: depuis quand ? یعنی «از کی؟».
+row: depuis | lundi | از دوشنبه
+row: depuis | deux | jours | دو روز است که
+row: depuis | une | semaine | یک هفته است که
+row: depuis | quand | از کی؟
+
+practice:
+Je suis malade depuis lundi. | از دوشنبه مریضم.
+Tu es malade depuis quand ? | از کی مریضی؟
+J'ai mal à la tête depuis deux jours. | دو روز است که سرم درد می‌کند.
+Prenez ce médicament le matin et le soir. | این دارو را صبح و شب بخورید.
+L'hôpital est loin ? | بیمارستان دور است؟
+J'apprends le français depuis septembre. | از سپتامبر فرانسوی یاد می‌گیرم.
+Léo a mal au dos depuis une semaine. | یک هفته است که لئو کمردرد دارد.
+Je prends un médicament. | دارو می‌خورم.

@@ -1,0 +1,52 @@
+code: fr-u19-l01
+title: در ایستگاه قطار
+can_do: بلیت قطار بخری و بپرسی و بگویی قطار کی حرکت می‌کند و کی می‌رسد.
+
+scene: تعطیلات بهار رسیده. سارا و اما صبح زود به ایستگاه قطار لیون آمده‌اند تا به پاریس بروند.
+image: The big hall of Lyon's main train station on a bright spring morning. Sara holds up a train ticket with a proud smile; Emma, with a small backpack and a takeaway coffee, points at the large departures board above them. A long silver train waits at the platform behind the glass.
+Emma: Sara ! Tu as ton billet ? | سارا! بلیتت را داری؟
+Sara: Oui, voilà mon billet ! | آره، این هم بلیتم!
+- Oui, voilà ma clé ! | آره، این هم کلیدم!
+- Non, j'ai le temps ! | نه، وقت دارم!
+why: اما بلیت را می‌خواهد و سارا بلیت در دست دارد، نه کلید.
+Emma: Le train pour Paris part à quelle heure ? | قطار پاریس ساعت چند حرکت می‌کند؟
+Sara: Il part à 10 heures et il arrive à midi. | ساعت ۱۰ حرکت می‌کند و ظهر می‌رسد.
+- Il part à midi et il arrive à 10 heures. | ظهر حرکت می‌کند و ساعت ۱۰ می‌رسد.
+- Elle part à 10 heures et elle arrive à midi. | ساعت ۱۰ حرکت می‌کند و ظهر می‌رسد.
+why: قطار نمی‌تواند پیش از حرکت برسد! و train با le می‌آید، پس دربارهٔ آن il می‌گوییم، نه elle.
+Emma: Super ! On va être à Paris pour le déjeuner ! | عالی! برای ناهار پاریس هستیم!
+role: Sara
+
+new:
+gare | Je suis à la gare. | در ایستگاه قطارم. | use: gare یعنی «ایستگاه قطار»، جایی که سوار قطار می‌شوی یا از آن پیاده می‌شوی. با la می‌آید: la gare. | tip: g پیش از a مثل «گ» است. r آخر از ته گلوست و e آخر خوانده نمی‌شود.
+train | Je vais à Paris en train. | با قطار به پاریس می‌روم. | use: train یعنی «قطار». مثل en bus، می‌گوییم en train: «با قطار». | tip: tr با هم و r از ته گلو. ain آخر یک صدای بینی است و n خوانده نمی‌شود.
+billet | Un billet pour Paris, s'il vous plaît. | یک بلیت برای پاریس، لطفاً. | use: billet یعنی «بلیت»، برای قطار، هواپیما یا سینما. بلیت کوچک اتوبوس و مترو را ticket گفتیم. | tip: ll اینجا صدای «ی» می‌دهد. et آخر مثل «ـِ» است و t خوانده نمی‌شود.
+partir | On va partir à 9 heures. | ساعت ۹ راه می‌افتیم. | use: partir یعنی «راه افتادن» یا «رفتن از جایی». هم برای آدم‌ها می‌گوییم، هم برای قطار و هواپیما. | tip: هر دو r از ته گلوست و r آخر خوانده می‌شود.
+arriver | Le train va arriver à midi. | قطار ظهر می‌رسد. | use: arriver یعنی «رسیدن»، برعکسِ partir. وقتی به جایی می‌رسی، از arriver استفاده می‌کنی. | tip: rr از ته گلوست. er آخر مثل é است.
+
+teaches:
+arrive | می‌رسد، می‌رسم | Il arrive à midi. | ظهر می‌رسد. | note: arrive شکل arriver با je و il است، مثل parle: j'arrive، il arrive. e آخر خوانده نمی‌شود.
+
+pattern: partir: راه می‌افتم
+ask: بشنو: je pars، il part، nous partons. شبیه کدام فعلی است که بلدی؟
+see: Je pars à 9 heures. | ساعت ۹ راه می‌افتم.
+see: Le train part à midi. | قطار ظهر حرکت می‌کند.
+see: Nous partons demain matin. | ما فردا صبح راه می‌افتیم.
+note: partir درست مثل sortir است: sors، sort، sortons.
+note: با je، tu و il، t وسطش می‌افتد: pars، part. صدای هر سه یکی است، چون s و t آخر خوانده نمی‌شوند.
+note: با nous و ils، t برمی‌گردد: partons، partent. ent آخرِ partent خوانده نمی‌شود.
+row: je | pars | من راه می‌افتم
+row: tu | pars | تو راه می‌افتی
+row: il | part | او راه می‌افتد
+row: nous | partons | ما راه می‌افتیم
+row: ils | partent | آن‌ها راه می‌افتند
+
+practice:
+Le train pour Paris part à quelle heure ? | قطار پاریس ساعت چند حرکت می‌کند؟
+Il part à 10 heures et il arrive à midi. | ساعت ۱۰ حرکت می‌کند و ظهر می‌رسد.
+Un billet pour Paris, s'il vous plaît. | یک بلیت برای پاریس، لطفاً.
+Je pars demain matin. | فردا صبح راه می‌افتم.
+Tu pars à quelle heure ? | ساعت چند راه می‌افتی؟
+Emma arrive à la gare. | اما به ایستگاه قطار می‌رسد.
+Léo et Hugo partent ce soir. | لئو و هوگو امشب راه می‌افتند.
+Nous partons en train. | ما با قطار می‌رویم.

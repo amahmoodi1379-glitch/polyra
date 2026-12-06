@@ -1,0 +1,52 @@
+code: fr-u20-l05
+title: چه کار کردی؟
+can_do: تعریف کنی روز تعطیلت را چطور گذراندی: خرید، روزنامه، قهوه و نامه.
+
+scene: صبح دوشنبه در کافه. سارا سر کار است و خانم رو، همسایهٔ قدیمی‌اش، مثل هر هفته برای قهوه آمده.
+image: Monday morning in the small café by the river. Sara, in her black apron, brings a small cup of coffee to a table by the window; Madame Roux sits there with her small dog at her feet and holds out a folded newspaper to Sara with a warm smile. Morning light on the wooden tables.
+Madame Roux: Bonjour, Sara ! Vous avez passé un bon dimanche ? | سلام، سارا! یکشنبهٔ خوبی داشتید؟
+Sara: Oui, merci ! J'ai fait les courses et j'ai écrit à ma mère. | بله، ممنون! خرید کردم و برای مادرم نوشتم.
+- Oui, merci ! Je vais faire les courses et écrire à ma mère. | بله، ممنون! می‌خواهم خرید کنم و برای مادرم بنویسم.
+- Non, merci ! J'ai fait les courses et j'ai écrit à ma mère. | نه، ممنون! خرید کردم و برای مادرم نوشتم.
+why: خانم رو دربارهٔ دیروز می‌پرسد، پس سارا از گذشته می‌گوید. «نه، ممنون» هم برای رد کردن یک تعارف است، نه جواب این سؤال.
+Madame Roux: Et vous avez lu le journal ? Il y a une photo du marché ! | روزنامه را خواندید؟ یک عکس از بازار در آن هست!
+Sara: Non, je n'ai pas lu le journal. Je n'ai pas eu le temps ! | نه، روزنامه را نخواندم. وقت نکردم!
+- Oui, je n'ai pas lu le journal. Je n'ai pas eu le temps ! | آره، روزنامه را نخواندم. وقت نکردم!
+- Non, je n'ai pas mis le journal. Je n'ai pas eu le temps ! | نه، روزنامه را نگذاشتم. وقت نکردم!
+why: سارا روزنامه را نخوانده، پس جوابش non است. mis از mettre است و یعنی «گذاشتم»؛ روزنامه را می‌خوانیم: lu.
+Madame Roux: Voilà ! Je vous donne mon journal. | بفرمایید! روزنامه‌ام را به شما می‌دهم.
+Sara: Merci, madame ! Vous êtes très gentille ! | ممنون، خانم! شما خیلی مهربانید!
+- Pardon, madame ! Vous êtes très gentille ! | ببخشید، خانم! شما خیلی مهربانید!
+- Merci, madame ! Vous êtes très triste ! | ممنون، خانم! شما خیلی غمگینید!
+why: خانم رو چیزی به سارا داده؛ وقت تشکر است، نه عذرخواهی. و او مهربان است، نه غمگین!
+role: Sara
+
+new:
+journal | Je lis le journal au café. | در کافه روزنامه می‌خوانم. | use: journal یعنی «روزنامه». حواست باشد: «ژورنال» در فارسی مجلهٔ مد است، ولی journal فرانسوی روزنامه است. جمعش را دیده‌ای: des journaux. | tip: j مثل «ژ» است و ou مثل «او». l آخر شنیده می‌شود.
+
+pattern: شکل‌های خاص: fait، pris، mis، dit، écrit
+ask: سارا گفت J'ai fait les courses. بشنو: fait از کدام فعل است؟
+see: Hier, j'ai fait les courses. | دیروز خرید کردم.
+see: J'ai pris un café. | یک قهوه خوردم.
+see: J'ai écrit à ma mère. | برای مادرم نوشتم.
+note: این فعل‌ها هم در گذشته شکل خودشان را دارند: faire می‌شود fait.
+note: prendre می‌شود pris، و comprendre و apprendre هم همین‌طورند: compris، appris.
+note: t یا s آخرِ این شکل‌ها خوانده نمی‌شود: fait، pris، mis، dit، écrit.
+note: Je n'ai pas compris یعنی «نفهمیدم». سر کلاس خیلی به کارت می‌آید!
+row: faire | fait | انجام دادن ← انجام داد
+row: prendre | pris | برداشتن ← برداشت
+row: comprendre | compris | فهمیدن ← فهمید
+row: apprendre | appris | یاد گرفتن ← یاد گرفت
+row: mettre | mis | گذاشتن ← گذاشت
+row: dire | dit | گفتن ← گفت
+row: écrire | écrit | نوشتن ← نوشت
+
+practice:
+Hier, j'ai fait les courses. | دیروز خرید کردم.
+J'ai lu le journal. | روزنامه را خواندم.
+Tu as pris un café ? | قهوه خوردی؟
+Je n'ai pas compris. | نفهمیدم.
+J'ai appris le français à Lyon. | فرانسوی را در لیون یاد گرفتم.
+J'ai mis le journal sur la table. | روزنامه را روی میز گذاشتم.
+Il a dit merci. | او گفت ممنون.
+Qu'est-ce que tu as fait dimanche ? | یکشنبه چه کار کردی؟

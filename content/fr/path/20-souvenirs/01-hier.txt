@@ -1,0 +1,48 @@
+code: fr-u20-l01
+title: دیروز چه کار کردی؟
+can_do: بگویی دیروز و آخر هفتهٔ گذشته چه کار کردی.
+
+scene: ژوئن است، آخرین هفته‌های سال اول سارا در لیون. صبح دوشنبه، پیش از کلاس، هوگو و سارا در کافهٔ دانشگاه همدیگر را می‌بینند.
+image: Monday morning in the bright university café in June, sunlight through big windows. Hugo, holding a coffee, leans on a small table and grins; Sara, sitting with her backpack beside her, tells him something with lively hands, a happy, slightly tired face after the weekend.
+Hugo: Salut, Sara ! Tu as passé un bon week-end ? | سلام، سارا! آخر هفتهٔ خوبی داشتی؟
+Sara: Oui ! Samedi dernier, j'ai dansé chez Inès. | آره! شنبهٔ گذشته خانهٔ اینس رقصیدم.
+- Oui ! Samedi prochain, j'ai dansé chez Inès. | آره! شنبهٔ آینده خانهٔ اینس رقصیدم.
+- Oui ! Samedi dernier, je vais danser chez Inès. | آره! شنبهٔ گذشته خانهٔ اینس می‌خواهم برقصم.
+why: هوگو دربارهٔ آخر هفته‌ای می‌پرسد که گذشته. پس سارا می‌گوید samedi dernier («شنبهٔ گذشته») و j'ai dansé («رقصیدم»)، نه prochain و نه je vais danser.
+Hugo: Et dimanche ? | یکشنبه چه؟
+Sara: Hier, j'ai parlé avec ma mère au téléphone. | دیروز با مادرم تلفنی حرف زدم.
+- Demain, j'ai parlé avec ma mère au téléphone. | فردا با مادرم تلفنی حرف زدم.
+- Hier, je parle avec ma mère au téléphone. | دیروز دارم با مادرم تلفنی حرف می‌زنم.
+why: یکشنبه دیروز بود، نه فردا. و برای دیروز شکل گذشته را می‌گوییم: j'ai parlé.
+Hugo: Moi, j'ai regardé un match de football ! | من یک مسابقهٔ فوتبال تماشا کردم!
+role: Sara
+
+new:
+hier | Hier, j'ai mangé chez Inès. | دیروز خانهٔ اینس غذا خوردم. | use: hier یعنی «دیروز». جمله‌ای که دربارهٔ دیروز است، فعلش را هم در گذشته می‌گوید: hier, j'ai mangé یعنی «دیروز غذا خوردم». | tip: h خوانده نمی‌شود. ie با هم و تند گفته می‌شود و r آخر از ته گلو شنیده می‌شود.
+dernier | Samedi dernier, j'ai dansé. | شنبهٔ گذشته رقصیدم. | use: dernier یعنی «گذشته» یا «آخر». بعد از روز و هفته می‌آید و برعکسِ prochain است: samedi dernier یعنی «شنبهٔ گذشته» و samedi prochain یعنی «شنبهٔ آینده». | tip: r اول از ته گلوست. ier آخر مثل é خوانده می‌شود و r آخر شنیده نمی‌شود.
+passer | On va passer le week-end à Annecy. | قرار است آخر هفته را در انسی بگذرانیم. | use: passer یعنی «گذراندن» وقت: یک روز، آخر هفته یا تعطیلات. Tu as passé un bon week-end ? یعنی «آخر هفتهٔ خوبی داشتی؟» و دوشنبه‌ها زیاد می‌شنوی‌اش. | tip: ss صدای «س» می‌دهد. er آخر مثل é است.
+
+pattern: گذشته با avoir: j'ai + فعل
+ask: هوگو پرسید Tu as passé un bon week-end ? و سارا گفت j'ai dansé. بشنو: «رقصیدم» از چند تکه ساخته شده؟
+see: J'ai dansé. | رقصیدم.
+see: Tu as mangé ? | غذا خوردی؟
+see: Nous avons regardé un film. | ما یک فیلم تماشا کردیم.
+note: برای کاری که تمام شده، فرانسوی دو تکه می‌گوید: avoir و خود فعل. j'ai dansé یعنی «رقصیدم».
+note: تکهٔ اول همان avoir است که بلدی: j'ai، tu as، il a... این تکه می‌گوید چه کسی آن کار را کرد.
+note: تکهٔ دوم از شکل اصلی فعل می‌آید: er آخرش می‌شود é. danser می‌شود dansé و صدایش هیچ فرقی نمی‌کند!
+note: پس اینجا j'ai یعنی «داشتم» نیست؛ j'ai mangé فقط یعنی «غذا خوردم».
+row: j'{je} | ai | parlé | من حرف زدم
+row: tu | as | mangé | تو غذا خوردی
+row: il | a | regardé | او تماشا کرد
+row: nous | avons | dansé | ما رقصیدیم
+row: vous | avez | passé | شما گذراندید
+row: ils | ont | chanté | آن‌ها آواز خواندند
+
+practice:
+Tu as passé un bon week-end ? | آخر هفتهٔ خوبی داشتی؟
+Hier, j'ai mangé chez Inès. | دیروز خانهٔ اینس غذا خوردم.
+Samedi dernier, nous avons dansé. | شنبهٔ گذشته رقصیدیم.
+Hugo a regardé un match de football. | هوگو یک مسابقهٔ فوتبال تماشا کرد.
+Hier, j'ai parlé avec ma mère. | دیروز با مادرم حرف زدم.
+Ils ont chanté au café. | آن‌ها در کافه آواز خواندند.
+Vous avez passé un bon week-end ? | آخر هفتهٔ خوبی داشتید؟

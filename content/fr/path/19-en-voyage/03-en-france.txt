@@ -1,0 +1,50 @@
+code: fr-u19-l03
+title: به فرانسه، به ایران
+can_do: بگویی به کدام شهر و کشور سفر می‌کنی و برای کسی سفر بخیر بگویی.
+
+scene: در قطار پاریس. بیرون پنجره مزرعه‌ها رد می‌شوند و اما و سارا از سفرهای آینده‌شان حرف می‌زنند.
+image: Inside a French train carriage, Sara and Emma sit face to face at a little table by the window, green fields rushing past outside. Emma excitedly shows a page of her sticker notebook with a hand-drawn world map; Sara leans in, laughing. Two paper coffee cups on the table.
+Emma: J'adore voyager ! L'été prochain, je vais en Italie et au Canada. Et toi ? | من عاشق سفرم! تابستان آینده به ایتالیا و کانادا می‌روم. تو چی؟
+Sara: Moi, je voudrais voyager en Iran avec toi ! | من دلم می‌خواهد با تو به ایران سفر کنم!
+- Moi, je voudrais voyager au Iran avec toi ! | من دلم می‌خواهد با تو به ایران سفر کنم!
+- Moi, je n'aime pas voyager. Au revoir ! | من سفر را دوست ندارم. خداحافظ!
+why: ایران با l' می‌آید (l'Iran)، پس en Iran می‌گوییم، نه au Iran. و سارا که وسط قطار خداحافظی نمی‌کند!
+Emma: En Iran ? Super ! On va visiter Téhéran et Ispahan ! | به ایران؟ عالی! تهران و اصفهان را می‌بینیم!
+Sara: Oui ! Tu vas être une touriste en Iran ! | آره! تو در ایران یک گردشگر می‌شوی!
+- Non ! Tu vas être une touriste à Paris ! | نه! تو در پاریس یک گردشگر می‌شوی!
+- Oui ! Bon voyage, Emma ! | آره! سفر بخیر، اما!
+why: حرف از سفر به ایران است، نه پاریس. bon voyage را هم وقتی می‌گوییم که کسی دارد می‌رود، و اما الان کنار ساراست.
+role: Sara
+
+new:
+voyage | Le voyage en train est long. | سفر با قطار طولانی است. | use: voyage یعنی «سفر». با un می‌آید: un voyage. | tip: oy صدای «وای» می‌دهد و g پیش از e مثل «ژ» است. e آخر خوانده نمی‌شود.
+voyager | J'adore voyager ! | من عاشق سفرم! | use: voyager یعنی «سفر کردن». مثل بقیهٔ فعل‌های er است: je voyage، nous voyageons. | tip: مثل voyage است، با er آخر که مثل é است.
+bon voyage | Bon voyage, Reza ! | سفر بخیر، رضا! | use: یعنی «سفر بخیر». به کسی می‌گویی که دارد به سفر می‌رود، مثلاً در ایستگاه یا فرودگاه موقع خداحافظی. | tip: n آخرِ bon خوانده نمی‌شود و صدا از بینی است.
+touriste | Je ne suis pas une touriste, j'habite ici ! | من گردشگر نیستم، اینجا زندگی می‌کنم! | use: touriste یعنی «گردشگر» یا «توریست»، کسی که برای دیدن جایی سفر کرده. برای مرد un touriste و برای زن une touriste. | tip: ou مثل «او» است. s و t هر دو شنیده می‌شوند و e آخر خوانده نمی‌شود.
+visiter | Je voudrais visiter le musée. | دلم می‌خواهد از موزه بازدید کنم. | use: visiter یعنی «بازدید کردن» یا «دیدنِ» یک جا، مثل یک شهر یا موزه. برای دیدن یک آدم visiter نمی‌گوییم. | tip: s بین دو صدادار صدای «ز» می‌دهد. er آخر مثل é است.
+
+pattern: به شهر، به کشور: à Paris، en France، au Canada
+ask: اما گفت je vais en Italie et au Canada. بشنو: «به» چند شکل دارد؟
+see: Je vais à Paris. | من به پاریس می‌روم.
+see: Je vais en France. | به فرانسه می‌روم.
+see: Je vais au Canada. | به کانادا می‌روم.
+note: در فارسی برای شهر و کشور فرقی نمی‌گذاریم: «به پاریس»، «به فرانسه».
+note: فرانسوی برای شهر à می‌گوید: à Paris، à Téhéran.
+note: برای بیشتر کشورها en می‌گوید: en France، en Iran، en Italie.
+note: چند کشور با le می‌آیند، مثل le Canada و le Japon؛ برای آن‌ها au می‌گوییم، مثل au musée.
+note: همین‌ها «در» هم هستند: J'habite en France یعنی «در فرانسه زندگی می‌کنم».
+row: *à* | Paris | به پاریس، در پاریس
+row: *en* | France | به فرانسه، در فرانسه
+row: *en* | Iran | به ایران، در ایران
+row: *au* | Canada | به کانادا، در کانادا
+row: *au* | Japon | به ژاپن، در ژاپن
+
+practice:
+J'adore voyager ! | من عاشق سفرم!
+Je vais en Italie. | به ایتالیا می‌روم.
+Paul travaille au Canada. | پل در کانادا کار می‌کند.
+J'habite à Lyon, en France. | در لیون، در فرانسه زندگی می‌کنم.
+Bon voyage, Emma ! | سفر بخیر، اما!
+Je voudrais visiter le Japon. | دلم می‌خواهد ژاپن را ببینم.
+Emma va au Canada en avion. | اما با هواپیما به کانادا می‌رود.
+Tu vas voyager en train ? | با قطار سفر می‌کنی؟

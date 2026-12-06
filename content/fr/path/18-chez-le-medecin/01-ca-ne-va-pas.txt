@@ -1,0 +1,48 @@
+code: fr-u18-l01
+title: حالم خوب نیست
+can_do: بگویی حالت خوب نیست یا مریضی، و حال کسی را مؤدبانه بپرسی.
+
+scene: یک صبح سرد زمستان در آپارتمان تازه. سارا هنوز زیر پتوست و دماغش قرمز شده. کلوئه با یک لیوان چای در اتاق را باز می‌کند.
+image: A cold winter morning in Sara and Chloé's new Lyon flat. Sara lies in bed under a thick duvet, pale with a red nose, a box of tissues beside her; Chloé stands in the doorway holding a steaming mug, looking worried. Frost on the window, grey sky over the rooftops.
+Chloé: Salut, Sara ! Ça va ? | سلام، سارا! خوبی؟
+Sara: Non, ça va mal. Je ne vais pas bien. | نه، حالم بد است. خوب نیستم.
+- Oui, ça va très bien ! Et toi ? | آره، خیلی خوبم! تو چی؟
+- Non, je vais à la banque. | نه، دارم به بانک می‌روم.
+why: سارا با دماغ قرمز زیر پتوست؛ حالش خوب نیست. Je vais à la banque هم یعنی «به بانک می‌روم» و ربطی به حال ندارد.
+Chloé: Oh là là ! Tu es malade ? | ای وای! مریضی؟
+Sara: Oui, je suis malade. J'ai froid. | آره، مریضم. سردم است.
+- Oui, je suis médecin. | آره، من دکترم.
+- Non, je vais très bien ! | نه، خیلی خوبم!
+why: سارا دکتر نیست، مریض است! همین الان هم گفت حالش خوب نیست.
+Chloé: Il faut aller chez le médecin ! | باید بروی پیش دکتر!
+role: Sara
+
+new:
+aller bien | Tu vas bien, Sara ? | حالت خوب است، سارا؟ | use: aller bien یعنی «حال کسی خوب بودن». aller همان «رفتن» است؛ فرانسوی کلمه‌به‌کلمه می‌گوید «خوب می‌روی؟»، مثل ça va. | tip: vas و bien را پشت هم و بی‌مکث بگو. s آخرِ vas خوانده نمی‌شود و bien صدای بینی دارد.
+mal | Ça va mal. | حالم بد است. | use: mal یعنی «بد»، برای حال و برای کاری که خوب پیش نمی‌رود. درست برعکسِ bien است: ça va bien و ça va mal. | tip: a باز و روشن است، مثل «آ» کوتاه. l آخر خوانده می‌شود.
+malade | Je suis malade. | مریضم. | use: malade یعنی «مریض» یا «بیمار». با être می‌آید، مثل فارسی: je suis malade یعنی «مریض هستم». برای زن و مرد یکی است. | tip: دو a کوتاه‌اند و e آخر خوانده نمی‌شود؛ d را واضح بگو.
+médecin | Il faut aller chez le médecin. | باید پیش پزشک رفت. | use: médecin یعنی «پزشک» یا «دکتر». «پیش دکتر رفتن» را با chez می‌گویند: aller chez le médecin، درست مثل chez moi. | tip: é اول روشن است. e وسط تقریباً شنیده نمی‌شود. in آخر صدای بینی است و n خوانده نمی‌شود.
+
+pattern: حال با aller: je vais bien
+ask: کلوئه می‌پرسد Ça va ? و سارا می‌گوید Je ne vais pas bien. بشنو: کدام فعل اینجا از «حال» می‌گوید؟
+see: Ça va mal. | حالم بد است.
+see: Je ne vais pas bien. | حالم خوب نیست.
+see: Comment allez-vous ? | حالتان چطور است؟
+note: حال را با ça va بلدی. راه دیگرش aller است، همان فعلِ «رفتن».
+note: فرانسوی می‌گوید «خوب می‌روم»: je vais bien یعنی «حالم خوب است».
+note: برای «خوب نیستم»، ne ... pas دورِ vais می‌آید: je ne vais pas bien.
+note: با کسی که «شما» صدایش می‌کنی، مثل دکتر یا خانم رو، مؤدبانه می‌پرسی: Comment allez-vous ? اینجا vous بعد از فعل آمده، با یک خط کوچک.
+row: je | *vais* | bien | من خوبم
+row: je | ne | *vais* | pas | bien | من خوب نیستم
+row: tu | *vas* | bien | تو خوبی
+row: vous | *allez* | bien | شما خوبید
+row: comment | *allez-vous* | حالتان چطور است؟
+
+practice:
+Je ne vais pas bien. | حالم خوب نیست.
+Hugo, tu vas bien ? | هوگو، حالت خوب است؟
+Ça va mal, je suis malade. | حالم بد است، مریضم.
+Bonjour, madame ! Comment allez-vous ? | سلام، خانم! حالتان چطور است؟
+Il faut aller chez le médecin. | باید پیش پزشک رفت.
+Léo est malade aujourd'hui. | لئو امروز مریض است.
+Je vais bien, merci. Et vous ? | خوبم، ممنون. شما چی؟

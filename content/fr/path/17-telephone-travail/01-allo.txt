@@ -1,0 +1,53 @@
+code: fr-u17-l01
+title: الو؟
+can_do: تلفن را جواب بدهی، پشت تلفن بگویی کی هستی و به کسی زنگ بزنی.
+
+scene: سارا پول کم دارد و دنبال یک کار پاره‌وقت است. تلفنش زنگ می‌زند: خانم رو، همسایهٔ قدیمی‌اش، خبر خوبی دارد.
+image: The sunny living room of Chloé's old Lyon flat. Sara sits on the sofa with her phone at her ear, eyes wide with happy surprise; a notebook and a pen on her knees. Through the window, Lyon rooftops in winter light.
+Madame Roux: Allô, Sara ? C'est madame Roux. | الو، سارا؟ خانم رو هستم.
+Sara: Allô ? Oui, c'est Sara. Bonjour, madame ! | الو؟ بله، سارا هستم. سلام، خانم!
+- Allô ? Oui, c'est madame Roux. Bonjour ! | الو؟ بله، خانم رو هستم. سلام!
+- Allô ? Non, c'est Sara. Bonne nuit, madame ! | الو؟ نه، سارا هستم. شب بخیر، خانم!
+why: سارا خودش را معرفی می‌کند، نه خانم رو را. و تازه سلام می‌کنند؛ bonne nuit برای وقت خواب است.
+Madame Roux: Il y a un travail au café, à côté de la boulangerie ! | در کافهٔ کنار نانوایی یک کار هست!
+Sara: Super ! Merci, madame ! J'appelle le café ! | عالی! ممنون، خانم! به کافه زنگ می‌زنم!
+- Pardon ! Je n'aime pas le travail ! | ببخشید! کار را دوست ندارم!
+- Super ! Merci, madame ! Je mange le café ! | عالی! ممنون، خانم! کافه را می‌خورم!
+why: سارا دنبال کار است و خوشحال می‌شود؛ تشکر می‌کند و زود به کافه زنگ می‌زند.
+Serveur: Allô, oui, j'écoute ! | الو، بله، بفرمایید!
+Sara: Bonjour, monsieur ! Je m'appelle Sara. Je téléphone pour le travail. | سلام، آقا! اسم من سارا است. برای کار زنگ می‌زنم.
+- Bonjour, monsieur ! Je m'appelle Sara. Je téléphone pour un café. | سلام، آقا! اسم من سارا است. برای یک قهوه زنگ می‌زنم.
+- Bonne nuit, monsieur ! Je suis le café. | شب بخیر، آقا! من کافه هستم.
+why: سارا برای کار زنگ زده، نه برای قهوه. اول سلام می‌کند و خودش را معرفی می‌کند.
+role: Sara
+
+new:
+allô | Allô ? C'est Sara. | الو؟ سارا هستم. | use: allô یعنی «الو». فقط پشت تلفن می‌گویی: وقتی گوشی را برمی‌داری، یا وقتی صدای طرف را خوب نمی‌شنوی. | tip: تقریباً مثل «الو» فارسی است. l یکی است و ô آخر یک «اُ» گرد و کمی کشیده است.
+appeler | Je vais appeler le café. | می‌خواهم به کافه زنگ بزنم. | use: appeler یعنی «زنگ زدن» به کسی، و همین‌طور «صدا زدن». در فرانسوی بعدش «به» نمی‌آید: appeler le café، appeler Léo. | tip: pp یک p است. e وسط تقریباً شنیده نمی‌شود و er آخر مثل «ـِ» روشن است.
+téléphoner | Tu peux téléphoner à Léo ? | می‌توانی به لئو زنگ بزنی؟ | use: téléphoner یعنی «تلفن زدن». معنی‌اش مثل appeler است، ولی بعدش à می‌آید، مثل «به» در فارسی: téléphoner à Léo. | tip: ph مثل «ف» است و é ها روشن‌اند. er آخر هم مثل é است.
+moment | Un moment, s'il vous plaît. | یک لحظه، لطفاً. | use: moment یعنی «لحظه». Un moment, s'il vous plaît یعنی «یک لحظه، لطفاً»: پشت تلفن یا هر جا که می‌خواهی کسی کمی صبر کند. | tip: o کوتاه است. ent آخر صدای بینی است و t خوانده نمی‌شود.
+
+pattern: appeler: یک l یا دو l؟
+ask: بشنو: j'appelle و nous appelons. صدای وسط کلمه یکی است؟
+see: J'appelle le café. | به کافه زنگ می‌زنم.
+see: Nous appelons Léo. | به لئو زنگ می‌زنیم.
+see: Vous appelez qui ? | به کی زنگ می‌زنید؟
+note: appeler را از درس اول می‌شناسی: je m'appelle یعنی «خودم را ... صدا می‌زنم».
+note: با je، tu و il دو l می‌نویسیم و e پیش از آن باز است، مثل «اِ» در «دل»: j'appelle، tu appelles، il appelle.
+note: آخرِ appelle و appelles خوانده نمی‌شود، پس این سه صدای یکسان دارند.
+note: با nous و vous فقط یک l می‌آید و e تقریباً شنیده نمی‌شود: nous appelons، vous appelez.
+row: j'{je} | appelle | من زنگ می‌زنم
+row: tu | appelles | تو زنگ می‌زنی
+row: il | appelle | او زنگ می‌زند
+row: nous | appelons | ما زنگ می‌زنیم
+row: vous | appelez | شما زنگ می‌زنید
+
+practice:
+J'appelle le café. | به کافه زنگ می‌زنم.
+Allô ? Oui, c'est Sara. | الو؟ بله، سارا هستم.
+Un moment, s'il vous plaît. | یک لحظه، لطفاً.
+Tu appelles qui ? | به کی زنگ می‌زنی؟
+Le soir, j'appelle ma mère à Téhéran. | شب‌ها به مادرم در تهران زنگ می‌زنم.
+Chloé appelle Hugo. | کلوئه به هوگو زنگ می‌زند.
+Nous appelons madame Roux. | ما به خانم رو زنگ می‌زنیم.
+Il faut téléphoner au café. | باید به کافه زنگ زد.

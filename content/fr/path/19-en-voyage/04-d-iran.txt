@@ -1,0 +1,49 @@
+code: fr-u19-l04
+title: از ایران آمده
+can_do: بگویی کسی از کدام کشور آمده و از دوچرخه، موتور و کشتی حرف بزنی.
+
+scene: کنار رود رون در لیون. سارا، رضا و اما دوچرخه کرایه کرده‌اند. خانم رو با سگ کوچکش از آنجا رد می‌شود.
+image: A sunny spring afternoon on the riverbank of the Rhône in Lyon. Sara, Reza and Emma stand beside three rental bikes; Madame Roux, with her small dog on a leash, has stopped to greet them and smiles at Reza. A small boat glides on the river behind them.
+Madame Roux: Bonjour, Sara ! Ça va ? | سلام، سارا! خوبی؟
+Sara: Très bien, merci ! Madame Roux, voici Reza, mon frère. | خیلی خوب، ممنون! خانم رو، این رضاست، برادرم.
+- Très bien, merci ! Madame Roux, voici Reza, ma sœur. | خیلی خوب، ممنون! خانم رو، این رضاست، خواهرم.
+- Bonne nuit ! Madame Roux, voici Reza, mon frère. | شب بخیر! خانم رو، این رضاست، برادرم.
+why: رضا برادر ساراست، نه خواهرش. روز هم هست، پس bonne nuit نه.
+Madame Roux: Enchantée{enchanté} ! Vous venez d'où, Reza ? | خوشوقتم! شما اهل کجایید، رضا؟
+Reza: Je viens d'Iran, de Téhéran. | اهل ایرانم، از تهران.
+Madame Roux: Et vous allez faire du vélo ? | و می‌خواهید دوچرخه‌سواری کنید؟
+Sara: Oui ! On va faire du vélo au parc. | آره! می‌خواهیم در پارک دوچرخه‌سواری کنیم.
+- Non ! On va faire du vélo au parc. | نه! می‌خواهیم در پارک دوچرخه‌سواری کنیم.
+- Oui ! Je viens d'Iran. | آره! من اهل ایرانم.
+why: خانم رو پرسید دوچرخه‌سواری می‌کنند یا نه؛ جواب «آره» است. اهل کجا بودن را رضا گفته بود.
+role: Sara
+
+new:
+bateau | Je vais en Angleterre en bateau. | با کشتی به انگلستان می‌روم. | use: bateau یعنی «قایق» یا «کشتی»، هر چیزی که روی آب می‌رود. مثل en train، می‌گوییم en bateau. | tip: eau مثل «اُ» است. t وسط مثل «ت» شنیده می‌شود.
+moto | Hugo a une moto. | هوگو یک موتور دارد. | use: moto یعنی «موتورسیکلت»؛ در فارسی هم کوتاه می‌گوییم «موتور». با une می‌آید: une moto. | tip: هر دو o مثل «اُ» هستند و t مثل «ت».
+vélo | Je vais à l'université à vélo. | با دوچرخه به دانشگاه می‌روم. | use: vélo یعنی «دوچرخه». برای «با دوچرخه» بیشتر à vélo می‌گوییم. | tip: é روشن است و o آخر مثل «اُ».
+faire du vélo | On va faire du vélo ? | برویم دوچرخه‌سواری؟ | use: یعنی «دوچرخه‌سواری کردن»، برای تفریح یا ورزش. مثل faire du sport است: je fais du vélo. | tip: du را به vélo بچسبان. u در du را با لب‌های گرد بگو.
+
+pattern: از کشور: de France، du Canada، d'Iran
+ask: رضا گفت Je viens d'Iran. بشنو: «از» برای هر کشور چه شکلی دارد؟
+see: Je viens de France. | اهل فرانسه‌ام.
+see: Je viens d'Iran. | اهل ایرانم.
+see: Je viens du Canada. | اهل کانادا هستم.
+note: «از» برای شهر و کشور de است؛ از کلاس اول می‌دانی: de Téhéran، d'Iran.
+note: برای کشورهایی که با en می‌آیند (en France، en Iran) فقط de می‌گوییم، و پیش از صدادار d': de France، d'Iran.
+note: برای کشورهایی که با au می‌آیند (au Canada، au Japon) du می‌گوییم: du Canada، du Japon.
+note: پس: en France و de France؛ au Canada و du Canada.
+row: *de* | France | از فرانسه
+row: *d'{de}* | Iran | از ایران
+row: *du* | Canada | از کانادا
+row: *du* | Japon | از ژاپن
+
+practice:
+Je viens d'Iran, de Téhéran. | اهل ایرانم، از تهران.
+Emma vient d'Angleterre. | اما اهل انگلستان است.
+Paul vient du Canada. | پل اهل کاناداست.
+Je viens de France. | اهل فرانسه‌ام.
+Hugo a une moto rouge. | هوگو یک موتور قرمز دارد.
+On va faire du vélo ? | برویم دوچرخه‌سواری؟
+Je vais à l'université à vélo. | با دوچرخه به دانشگاه می‌روم.
+Le bateau part à 10 heures. | کشتی ساعت ۱۰ حرکت می‌کند.

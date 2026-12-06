@@ -1,0 +1,49 @@
+code: fr-u17-l07
+title: رادیو
+can_do: بگویی چه می‌شنوی و از رادیو و نامه حرف بزنی.
+
+scene: یک بعدازظهر آرام و بارانی در کافه. رادیو روشن است و یک آقای پیر سر میز کنار پنجره نامه می‌خواند. یک‌دفعه سارا آهنگی آشنا می‌شنود.
+image: A quiet rainy afternoon in the small café by the river. An old radio on a shelf behind the counter; Sara in her black apron leans towards it, listening with a surprised, moved face; the Serveur dries a glass and looks at her. At a table by the window an old man with a white moustache reads a handwritten letter, smiling.
+Sara: Monsieur, vous entendez ? | آقا، می‌شنوید؟
+- Monsieur, vous comprenez ? | آقا، می‌فهمید؟
+- Monsieur, vous écrivez ? | آقا، می‌نویسید؟
+why: سارا صدای رادیو را می‌شنود و می‌خواهد گارسون هم آن را بشنود. هنوز چیزی نگفته که بپرسد «می‌فهمید؟»، و گارسون هم چیزی نمی‌نویسد.
+Serveur: La radio ? Oui, c'est une chanson... | رادیو؟ آره، یک آهنگ است...
+Sara: C'est une chanson iranienne ! | یک آهنگ ایرانی است!
+- C'est une chanson iranien ! | یک آهنگ ایرانی است!
+- C'est une lettre iranienne ! | یک نامهٔ ایرانی است!
+why: از رادیو آهنگ پخش می‌شود، نه نامه. chanson با une می‌آید، پس iranienne.
+Serveur: Le monsieur, là, il n'entend pas. Il lit une lettre. | آن آقا آنجا نمی‌شنود. دارد نامه می‌خواند.
+Sara: Une lettre de sa fille, peut-être ! | شاید یک نامه از دخترش!
+- Une radio de sa fille, peut-être ! | شاید یک رادیو از دخترش!
+- Une lettre de son fille, peut-être ! | شاید یک نامه از دخترش!
+why: آقا نامه می‌خواند، نه رادیو. fille با une می‌آید، پس sa fille.
+role: Sara
+
+new:
+radio | J'écoute la radio. | به رادیو گوش می‌دهم. | use: radio یعنی «رادیو»، همان کلمهٔ فارسی. با une می‌آید: une radio. | tip: r اول از ته گلوست و o آخر گرد و کوتاه.
+lettre | J'écris une lettre. | یک نامه می‌نویسم. | use: lettre یعنی «نامه»: نامه‌ای که روی کاغذ می‌نویسی و با پست می‌فرستی. | tip: tt یک t است و e آخر خوانده نمی‌شود. tr آخر را کوتاه و با هم بگو.
+entendre | Tu peux entendre la musique ? | می‌توانی موسیقی را بشنوی؟ | use: entendre یعنی «شنیدن»: صدایی که به گوشت می‌رسد. écouter یعنی «گوش دادن»، وقتی خودت با دقت گوش می‌کنی. | tip: هر دو en صدای بینی‌اند. re آخر خیلی کوتاه است.
+
+pattern: entendre مثل attendre
+ask: attendre را بلدی: j'attends. حالا بشنو: j'entends، il entend، vous entendez.
+see: J'entends une chanson. | یک آهنگ می‌شنوم.
+see: Il n'entend pas. | نمی‌شنود.
+see: Vous entendez ? | می‌شنوید؟
+note: entendre درست مثل attendre عوض می‌شود: j'attends، j'entends.
+note: با je و tu، آخرش ds است: entends. با il فقط d: entend. d و s خوانده نمی‌شوند، پس صدا یکی است.
+note: با vous، d شنیده می‌شود: vous entendez.
+note: حواست باشد: attendre یعنی «منتظر ماندن» و entendre یعنی «شنیدن». فقط اولشان فرق دارد!
+row: j'{je} | entends | من می‌شنوم
+row: tu | entends | تو می‌شنوی
+row: il | entend | او می‌شنود
+row: vous | entendez | شما می‌شنوید
+
+practice:
+Vous entendez ? | می‌شنوید؟
+J'entends une chanson iranienne. | یک آهنگ ایرانی می‌شنوم.
+Il lit une lettre. | دارد نامه می‌خواند.
+J'écoute la radio le matin. | صبح‌ها به رادیو گوش می‌دهم.
+Tu entends la radio ? | صدای رادیو را می‌شنوی؟
+Le monsieur n'entend pas. | آن آقا نمی‌شنود.
+J'écris une lettre à ma mère. | برای مادرم نامه می‌نویسم.

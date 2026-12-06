@@ -1,0 +1,41 @@
+code: fr-u18-l03
+title: بدن
+can_do: دست، پا، انگشت و بدن را نام ببری و حرف دکتر را بفهمی.
+
+scene: خانم دکتر سارا را معاینه می‌کند. روی دیوار مطب یک پوستر بزرگ از بدن آدم است.
+image: Inside the calm doctor's office. The Médecin gently holds Sara's raised arm by the wrist, checking it; Sara sits on the examination table, arm lifted, looking a bit nervous. On the wall behind them, a large simple poster of a human body outline with no writing. Soft winter light.
+Médecin: Levez le bras, s'il vous plaît. | لطفاً دستتان را بالا ببرید.
+Sara: Le bras ? Comme ça ? | دستم را؟ این‌طوری؟
+- La jambe ? Comme ça ? | پایم را؟ این‌طوری؟
+- Le bras ? Au revoir ! | دستم را؟ خداحافظ!
+why: دکتر گفت bras، یعنی دست، نه jambe که پاست. هنوز هم وقت رفتن نیست!
+Médecin: Oui, très bien. Et maintenant, la jambe. | بله، خیلی خوب. حالا پا.
+Sara: Oh là là ! J'ai mal à la jambe ! | ای وای! پایم درد می‌کند!
+- Oh là là ! J'ai mal au jambe ! | ای وای! پایم درد می‌کند!
+- Merci, madame ! Bonne nuit ! | ممنون، خانم! شب بخیر!
+why: jambe با une می‌آید، پس à la jambe؛ au برای اسم‌هایی است که با un می‌آیند. حالا هم وقت خداحافظی نیست.
+Médecin: Et la main ? Ça va ? | دستتان چطور؟ خوب است؟
+Sara: Oui, la main, ça va ! | آره، دستم خوب است!
+- Oui, le ventre, ça va ! | آره، شکمم خوب است!
+- Oui, je m'appelle Sara ! | آره، اسمم ساراست!
+why: دکتر از main پرسید، یعنی دست؛ سارا هم دربارهٔ دستش جواب می‌دهد.
+role: Sara
+
+new:
+corps | Le sport, c'est bon pour le corps. | ورزش برای بدن خوب است. | use: corps یعنی «بدن» یا «تن»: همهٔ تو، از سر تا پا. | tip: فقط «کُر» شنیده می‌شود: p و s آخر هر دو خوانده نمی‌شوند. r از ته گلوست.
+bras | J'ai mal au bras. | دستم درد می‌کند. | use: bras یعنی «بازو»: دست از شانه تا مچ. فارسی معمولاً هر دو را «دست» می‌گوید، ولی فرانسوی بازو را bras و کفِ دست و انگشت‌ها را main می‌گوید. | tip: r بعد از b از ته گلوست. a باز است و s آخر خوانده نمی‌شود.
+jambe | J'ai mal à la jambe. | پایم درد می‌کند. | use: jambe یعنی «پا»، از ران تا مچ. pied را بلدی: آن از مچ به پایین است. | tip: j مثل «ژ» است و am صدای بینی دارد. e آخر خوانده نمی‌شود و b آخر واضح است.
+main | Il a une clé dans la main. | یک کلید در دستش است. | use: main یعنی «دست»، از مچ به پایین: همان‌جایی که با آن چیزی را می‌گیری. | tip: ain صدای بینی است، نزدیک «اَن» بدون n. n آخر خوانده نمی‌شود.
+doigt | J'ai mal au doigt. | انگشتم درد می‌کند. | use: doigt یعنی «انگشت». هر main پنج doigt دارد. | tip: oi صدای «وا» دارد. g و t آخر هیچ‌کدام خوانده نمی‌شوند.
+
+teaches:
+levez | بالا ببرید | Levez le bras, s'il vous plaît. | لطفاً دستتان را بالا ببرید. | note: levez دستور با vous است و یعنی «بالا ببرید». با se lever («بلند شدن») هم‌خانواده است: آنجا خودت بلند می‌شوی، اینجا دستت را بالا می‌بری. استاد سر کلاس هم می‌گوید: Levez la main !
+
+practice:
+Levez le bras, s'il vous plaît. | لطفاً دستتان را بالا ببرید.
+J'ai mal à la jambe. | پایم درد می‌کند.
+Levez la main ! | دستتان را بالا ببرید!
+Le sport, c'est bon pour le corps. | ورزش برای بدن خوب است.
+Hugo a mal au bras. | دست هوگو درد می‌کند.
+Il a une clé dans la main. | یک کلید در دستش است.
+J'ai mal au doigt. | انگشتم درد می‌کند.

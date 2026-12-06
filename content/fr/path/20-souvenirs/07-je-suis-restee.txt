@@ -1,0 +1,47 @@
+code: fr-u20-l07
+title: ماندم و برگشتم
+can_do: بگویی خانه ماندی یا بیرون رفتی و کی برگشتی.
+
+scene: صبح دوشنبه، جلوی در دانشگاه. هوگو سارا را می‌بیند و می‌خواهد بداند شنبه شب کجا بوده.
+image: In front of the old stone university building on a sunny June morning. Hugo, with his football under one arm, asks Sara something with a curious grin; Sara laughs and shakes her head, holding a book against her chest. Students with backpacks pass by in the background.
+Hugo: Salut, Sara ! Tu es sortie samedi soir ? | سلام، سارا! شنبه شب بیرون رفتی؟
+Sara: Non, je suis restée à la maison. J'ai lu un livre. | نه، خانه ماندم. یک کتاب خواندم.
+- Oui, je suis restée à la maison. J'ai lu un livre. | آره، خانه ماندم. یک کتاب خواندم.
+- Non, je vais rester à la maison. J'ai lu un livre. | نه، قرار است خانه بمانم. یک کتاب خواندم.
+why: سارا بیرون نرفته، پس جوابش non است. شنبه هم گذشته، پس je suis restée («ماندم») می‌گوید.
+Hugo: Et Chloé ? | و کلوئه؟
+Sara: Elle est sortie avec Emma. Elle est rentrée à deux heures ! | با اما بیرون رفت. ساعت دو برگشت!
+- Elle a sortie avec Emma. Elle est rentrée à deux heures ! | با اما بیرون رفت. ساعت دو برگشت!
+- Elle est restée à la maison. Elle est rentrée à deux heures ! | خانه ماند. ساعت دو برگشت!
+why: sortir در گذشته با être می‌آید: elle est sortie. و کسی که خانه مانده، دیر به خانه برنمی‌گردد!
+Hugo: À deux heures ? Oh là là ! | ساعت دو؟ اوه اوه!
+role: Sara
+
+new:
+rester | Je vais rester à la maison. | قرار است خانه بمانم. | use: rester یعنی «ماندن»: جایی ماندن و نرفتن. شبیه rest انگلیسی است، ولی معنی‌اش «استراحت کردن» نیست. | tip: r اول از ته گلوست. s و t هر دو شنیده می‌شوند و er آخر مثل é است.
+rentrer | Je vais rentrer à la maison. | می‌خواهم به خانه برگردم. | use: rentrer یعنی «برگشتن»، بیشتر به خانه: rentrer à la maison. مثل partir و arriver، در گذشته با être می‌آید. | tip: en صدای بینی است و n خوانده نمی‌شود. هر دو r از ته گلوست.
+
+pattern: فعل‌های دیگر با être
+ask: سارا گفت je suis restée و elle est rentrée. بشنو: این فعل‌ها با avoir آمدند یا با être؟
+see: Je suis restée à la maison. | خانه ماندم.
+see: Chloé est rentrée tard. | کلوئه دیر برگشت.
+see: Hugo est monté. | هوگو بالا رفت.
+note: این فعل‌ها هم با être می‌آیند. همه‌شان دربارهٔ رفتن، آمدن یا ماندن در جایی‌اند.
+note: جفت‌جفت یادشان بگیر: entrer و sortir، monter و descendre، rester و rentrer.
+note: مثل allée، برای زن یک e و برای چند نفر یک s می‌گیرند: elle est sortie.
+note: descendre مثل attendre است و در گذشته u می‌گیرد: il est descendu.
+row: je | suis | restée | من ماندم
+row: elle | est | rentrée | او برگشت
+row: il | est | monté | او بالا رفت
+row: il | est | descendu | او پایین آمد
+row: elle | est | entrée | او وارد شد
+row: elle | est | sortie | او بیرون رفت
+
+practice:
+Je suis restée à la maison. | خانه ماندم.
+Chloé est rentrée tard. | کلوئه دیر برگشت.
+Tu es sortie samedi soir ? | شنبه شب بیرون رفتی؟
+Elle est entrée dans le café. | او وارد کافه شد.
+Il est monté au deuxième étage. | او به طبقهٔ دوم بالا رفت.
+Il est descendu à la cuisine. | او به آشپزخانه پایین آمد.
+Je vais rentrer à la maison. | می‌خواهم به خانه برگردم.

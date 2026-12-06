@@ -1,0 +1,48 @@
+code: fr-u20-l09
+title: یک سال در لیون
+can_do: از سالی که گذشت بگویی: چه کردی، کجا رفتی و با چه کسانی آشنا شدی.
+
+scene: ۲۱ ژوئن، شب جشن موسیقی. همه‌جای شهر موسیقی است. دوست‌ها در آپارتمان سارا و کلوئه جمع شده‌اند تا پایان سال را جشن بگیرند.
+image: A warm June evening in Sara and Chloé's flat, the window wide open onto a lively street where people play music. Léo, Hugo, Inès, Chloé, Emma and Sara sit together on the old sofa and the floor; Inès holds her guitar, Hugo raises a glass of juice, Sara in the middle laughs with shining eyes. Paper garlands and a cake on the low table.
+Chloé: Ce soir, c'est la fête de la musique ! | امشب جشن موسیقی است!
+Léo: Sara, une année à Lyon ! Tu es heureuse ? | سارا، یک سال در لیون! خوشحالی؟
+Sara: Oui ! J'ai appris le français et j'ai rencontré des amis ! | آره! فرانسوی یاد گرفتم و دوست پیدا کردم!
+- Oui ! J'ai appris le français et je suis rencontré des amis ! | آره! فرانسوی یاد گرفتم و دوست پیدا کردم!
+- Non ! J'ai appris le français et j'ai rencontré des amis ! | نه! فرانسوی یاد گرفتم و دوست پیدا کردم!
+why: rencontrer با avoir می‌آید: j'ai rencontré. سارا هم خوشحال است، پس جوابش oui است.
+Inès: Et maintenant ? Tu vas rester à Lyon ? | حالا چی؟ در لیون می‌مانی؟
+Sara: Oui, je vais rester ! Merci pour tout ! | آره، می‌مانم! برای همه چیز ممنون!
+- Oui, je vais partir ! Merci pour tout ! | آره، می‌روم! برای همه چیز ممنون!
+- Non, je vais rester ! Merci pour tout ! | نه، می‌مانم! برای همه چیز ممنون!
+why: اینس پرسید در لیون می‌مانی؟ اگر سارا می‌ماند، جوابش «آره، می‌مانم» است، نه «آره، می‌روم» یا «نه، می‌مانم».
+Inès: Alors... une chanson pour Sara ! | پس... یک آهنگ برای سارا!
+role: Sara
+
+new:
+année | J'ai passé une année à Lyon. | یک سال در لیون گذراندم. | use: année یعنی «سال». an را برای شمردن بلدی: vingt ans. année را بیشتر وقتی می‌گوییم که از خودِ سال و آنچه در آن گذشت حرف می‌زنیم. | tip: an اینجا صدای بینی نیست: a و n جدا گفته می‌شوند. é روشن است و e آخر خوانده نمی‌شود.
+fête | Ce soir, c'est la fête de la musique ! | امشب جشن موسیقی است! | use: fête یعنی «جشن» یا «مهمانی». la fête de la musique هر سال ۲۱ ژوئن است: آن شب در همهٔ فرانسه، در خیابان‌ها و کافه‌ها، موسیقی می‌زنند. | tip: ê مثل یک «اِ» باز است. t شنیده می‌شود و e آخر خوانده نمی‌شود.
+
+pattern: جمع‌بندی: avoir یا être؟
+ask: سارا گفت j'ai rencontré و je suis allée. بشنو: کی avoir آمد و کی être؟
+see: J'ai rencontré des amis. | دوست پیدا کردم.
+see: Je suis allée à Paris. | به پاریس رفتم.
+see: Je me suis promenée. | قدم زدم.
+note: بیشتر فعل‌ها در گذشته با avoir می‌آیند: j'ai mangé، j'ai vu.
+note: فعل‌های رفتن و آمدن و ماندن با être می‌آیند: je suis allée، je suis restée.
+note: فعل‌هایی که me و se دارند هم با être می‌آیند: je me suis promenée.
+note: فقط با être برای زن یک e اضافه می‌شود: سارا می‌نویسد je suis allée، ولی j'ai mangé.
+row: j'{je} | *ai* | mangé | من غذا خوردم
+row: j'{je} | *ai* | rencontré | من آشنا شدم
+row: j'{je} | *ai* | vu | من دیدم
+row: je | *suis* | allée | من رفتم (یک زن)
+row: je | me | *suis* | promenée | من قدم زدم
+
+practice:
+J'ai appris le français. | فرانسوی یاد گرفتم.
+J'ai rencontré des amis. | دوست پیدا کردم.
+Je suis allée à Paris avec Emma. | با اما به پاریس رفتم.
+J'ai vu la mer et la montagne. | دریا و کوه را دیدم.
+Merci pour tout ! | برای همه چیز ممنون!
+C'est la fin de l'année. | آخر سال است.
+Une année à Lyon ! | یک سال در لیون!
+On va faire la fête ! | بیایید جشن بگیریم!

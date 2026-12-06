@@ -1,0 +1,47 @@
+code: fr-u20-l06
+title: رفتم و آمدم
+can_do: بگویی کجا رفتی، کی رسیدی و کی راه افتادی.
+
+scene: رضا به تهران برگشته. یکشنبه شب، تماس تصویری با مریم. مادر و دختر مثل همیشه چند جمله را به فرانسوی می‌گویند و مریم می‌خواهد همه‌چیز را دربارهٔ سفر رضا بداند.
+image: Sunday evening video call. Sara sits at the kitchen table of her flat with her laptop, smiling and showing a printed photo of a blue mountain lake towards the camera; on the laptop screen Maryam, in her living room in Tehran, leans closer with her reading glasses on. A lamp and a cup of tea beside Sara.
+Maryam: Alors, Sara ? Vous êtes allés où avec Reza ? | خب، سارا؟ با رضا کجا رفتید؟
+Sara: Nous sommes allés au lac d'Annecy ! | به دریاچهٔ انسی رفتیم!
+- Nous avons allé au lac d'Annecy ! | به دریاچهٔ انسی رفتیم!
+- Nous allons au lac d'Annecy ! | به دریاچهٔ انسی می‌رویم!
+why: aller در گذشته با être می‌آید، نه avoir: nous sommes allés. سفر هم تمام شده، پس nous allons نه.
+Maryam: Le lac ? C'est loin ? | دریاچه؟ دور است؟
+Sara: Non, c'est près. Et après, nous sommes allés dans la forêt. | نه، نزدیک است. بعد هم به جنگل رفتیم.
+- Oui, c'est près. Et après, nous sommes allés dans la forêt. | آره، نزدیک است. بعد هم به جنگل رفتیم.
+- Non, c'est près. Et après, nous sommes allés dans la mer. | نه، نزدیک است. بعد هم به داخل دریا رفتیم.
+why: «دور نیست» یعنی جواب non است. انسی هم کنار دریا نیست؛ دریاچه و جنگل دارد.
+Maryam: Reza est arrivé à Téhéran ce matin. Il est très content ! | رضا امروز صبح به تهران رسید. خیلی خوشحال است!
+role: Sara
+
+new:
+lac | Nous sommes allés au lac. | به دریاچه رفتیم. | use: lac یعنی «دریاچه». au lac یعنی «به دریاچه» یا «کنار دریاچه». | tip: a مثل «آ» است و c آخر شنیده می‌شود، مثل «ک».
+forêt | Il y a une forêt près du village. | نزدیک روستا یک جنگل هست. | use: forêt یعنی «جنگل». dans la forêt یعنی «در جنگل». | tip: r از ته گلوست. ê مثل یک «اِ» باز است و t آخر خوانده نمی‌شود.
+
+pattern: گذشته با être برای رفتن و آمدن
+ask: سارا گفت nous sommes allés. بشنو: این بار با avoir آمد یا با être؟
+see: Nous sommes allés au lac. | به دریاچه رفتیم.
+see: Reza est arrivé lundi. | رضا دوشنبه رسید.
+see: Je suis allée dans la forêt. | به جنگل رفتم.
+note: تا حالا گذشته را با avoir ساختی: j'ai mangé. ولی چند فعل رفتن و آمدن با être می‌آیند: je suis allé یعنی «رفتم».
+note: aller، arriver و partir از این فعل‌ها هستند: il est arrivé، il est parti.
+note: با être، آخر فعل دوم مثل petit و petite عوض می‌شود: برای زن یک e و برای چند نفر یک s: allée، allés.
+note: صدا عوض نمی‌شود: allé، allée و allés یک‌جور خوانده می‌شوند. فقط نوشتن فرق دارد.
+row: je | suis | allé | من رفتم (یک مرد)
+row: je | suis | allée | من رفتم (یک زن)
+row: il | est | arrivé | او رسید
+row: nous | sommes | allés | ما رفتیم
+row: il | est | parti | او راه افتاد
+row: ils | sont | partis | آن‌ها راه افتادند
+
+practice:
+Nous sommes allés au lac. | به دریاچه رفتیم.
+Reza est arrivé lundi. | رضا دوشنبه رسید.
+Il est parti vendredi. | جمعه راه افتاد.
+Je suis allée dans la forêt avec Reza. | با رضا به جنگل رفتم.
+Emma est allée à Paris. | اما به پاریس رفت.
+Léo et Hugo sont partis ce matin. | لئو و هوگو امروز صبح راه افتادند.
+Tu es allé au lac ? | به دریاچه رفتی؟

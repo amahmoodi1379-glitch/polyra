@@ -1,0 +1,49 @@
+code: fr-u17-l03
+title: شغلت چیه؟
+can_do: شغل کسی را بپرسی و بگویی پدر و مادرت چه کاره‌اند.
+
+scene: بعد از کلاس، سارا، اما و اینس در کافه نشسته‌اند. اما دفترچهٔ برچسب‌دارش را باز کرده و از کارِ پدر و مادرها می‌پرسد.
+image: A small table in a busy student café after class. Emma, notebook full of stickers open in front of her, asks a question with a curious smile; Inès answers, counting on her fingers; Sara listens with her chin on her hand. Three cups of coffee on the table.
+Emma: Inès, quel est le métier de ton père ? | اینس، شغل پدرت چیست؟
+Inès: Il est ingénieur. Ma mère est secrétaire dans un bureau. | مهندس است. مادرم در یک اداره منشی است.
+Emma: Et toi, Sara ? Ton père est ingénieur aussi ? | تو چی سارا؟ پدرت هم مهندس است؟
+Sara: Non, il est professeur. Et ma mère est secrétaire ! | نه، معلم است. مادرم هم منشی است!
+- Non, il est un professeur. Et ma mère est secrétaire ! | نه، معلم است. مادرم هم منشی است!
+- Non, il est ingénieur. Et ma mère est professeur ! | نه، مهندس است. مادرم هم معلم است!
+why: بعد از il est، شغل را بدون un می‌گوییم: il est professeur. «نه، مهندس است» هم جور نیست: اما پرسید «مهندس است؟» و سارا گفت نه!
+Emma: Comme la mère d'Inès ! | مثل مادرِ اینس!
+Sara: Oui ! C'est une secrétaire très sympathique. | آره! منشی خیلی خوش‌اخلاقی است.
+- Oui ! Elle est une secrétaire très sympathique. | آره! منشی خیلی خوش‌اخلاقی است.
+- Oui ! C'est un ingénieur très sympathique. | آره! مهندس خیلی خوش‌اخلاقی است.
+why: با c'est، un یا une می‌آید: c'est une secrétaire. elle est une نمی‌گوییم. و مادر سارا منشی است، نه مهندس.
+role: Sara
+
+new:
+métier | Quel est ton métier ? | شغلت چیست؟ | use: métier یعنی «شغل» یا «حرفه»: کاری که کسی هر روز انجام می‌دهد و با آن پول درمی‌آورد. | tip: é روشن است و ier آخر مثل «یه» گفته می‌شود؛ r آخر خوانده نمی‌شود.
+bureau | Ma mère travaille dans un bureau. | مادرم در یک اداره کار می‌کند. | use: bureau یعنی «دفتر کار» یا «اداره»: جایی که آدم‌ها پشت میز کار می‌کنند. «بوروکراسی» فارسی هم از همین کلمه آمده! | tip: u اول را با لب‌های گرد بگو و eau آخر فقط یک «اُ» است.
+ingénieur | Il est ingénieur. | مهندس است. | use: ingénieur یعنی «مهندس». کسی که چیزها را طراحی می‌کند و می‌سازد: ماشین، ساختمان، کامپیوتر. | tip: in اول صدای بینی است و g پیش از é مثل «ژ». eu آخر گرد است.
+secrétaire | Elle est secrétaire. | منشی است. | use: secrétaire یعنی «منشی». برای مرد و زن یکی است: un secrétaire و une secrétaire. | tip: é روشن است و ai مثل «اِ» باز. e آخر خوانده نمی‌شود.
+
+pattern: شغل بدون un
+ask: بشنو: Il est ingénieur و C'est un ingénieur. کجا un آمد؟
+see: Il est ingénieur. | مهندس است.
+see: C'est un ingénieur. | او یک مهندس است.
+see: Elle est secrétaire. | منشی است.
+note: در فارسی می‌گوییم «مهندس است»، بدون «یک».
+note: فرانسوی هم بعد از il est و elle est همین‌طور است: il est ingénieur، بدون un.
+note: ولی بعد از c'est، un یا une لازم است: c'est un ingénieur، c'est une secrétaire.
+note: معنی هر دو یکی است. وقتی چیزی دربارهٔ آن آدم اضافه می‌کنی، مثل sympathique، بیشتر c'est un می‌گویند.
+row: il | est | ingénieur | مهندس است
+row: elle | est | secrétaire | منشی است
+row: c'est | *un* | ingénieur | یک مهندس است
+row: c'est | *une* | secrétaire | یک منشی است
+
+practice:
+Quel est le métier de ton père ? | شغل پدرت چیست؟
+Il est ingénieur. | مهندس است.
+Ma mère est secrétaire dans un bureau. | مادرم در یک اداره منشی است.
+C'est un ingénieur français{français}. | یک مهندس فرانسوی است.
+Monsieur Dubois est professeur. | آقای دوبوا استاد است.
+Le bureau est au deuxième étage. | دفتر در طبقهٔ دوم است.
+Tu aimes ton métier ? | شغلت را دوست داری؟
+C'est une secrétaire très gentille. | منشی خیلی مهربانی است.

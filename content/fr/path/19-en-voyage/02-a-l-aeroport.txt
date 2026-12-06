@@ -1,0 +1,50 @@
+code: fr-u19-l02
+title: در فرودگاه
+can_do: بگویی کسی همین الان رسیده و از چمدان و پاسپورت بپرسی.
+
+scene: رضا، برادر سارا، برای تعطیلات از تهران به لیون می‌آید. سارا و اما در فرودگاه منتظرش هستند.
+image: The arrivals hall of Lyon airport. Sara stands on tiptoe, waving excitedly; Emma beside her holds a small hand-made welcome sign with only a drawn heart on it. Reza walks out through the sliding doors pulling a big suitcase, a passport sticking out of the bag on his shoulder. Planes visible through the big windows.
+Emma: Sara, ton frère arrive à quelle heure ? | سارا، برادرت ساعت چند می‌رسد؟
+Sara: Regarde ! L'avion de Téhéran vient d'arriver ! | نگاه کن! هواپیمای تهران همین الان رسید!
+- Regarde ! L'avion de Téhéran va partir ! | نگاه کن! هواپیمای تهران دارد راه می‌افتد!
+- Regarde ! Le train de Téhéran vient d'arriver ! | نگاه کن! قطار تهران همین الان رسید!
+why: رضا با هواپیما می‌آید، نه با قطار. هواپیما هم دارد می‌رسد، نه این‌که راه بیفتد.
+Reza: Sara ! Salut ! Ça va ? | سارا! سلام! خوبی؟
+Sara: Reza ! Bienvenue à Lyon ! Tu as ta valise ? | رضا! به لیون خوش آمدی! چمدانت را داری؟
+- Reza ! Au revoir ! Tu as ta valise ? | رضا! خداحافظ! چمدانت را داری؟
+- Reza ! Bienvenue à Lyon ! Tu as ton avion ? | رضا! به لیون خوش آمدی! هواپیمایت را داری؟
+why: رضا تازه رسیده، پس وقت خوش‌آمد گفتن است، نه خداحافظی. هواپیما را هم که کسی با خودش نمی‌آورد!
+Reza: Oui, voilà ma valise. Et mon passeport... il est où ? | آره، این هم چمدانم. و پاسپورتم... کجاست؟
+Sara: Il est dans ton sac ! | توی کیفت است!
+- Elle est dans ton sac ! | توی کیفت است!
+- Il est à Téhéran ! | تهران است!
+why: پاسپورت از کیف رضا پیداست. passeport با un می‌آید، پس دربارهٔ آن il می‌گوییم، نه elle.
+role: Sara
+
+new:
+aéroport | Je vais à l'aéroport en taxi. | با تاکسی به فرودگاه می‌روم. | use: aéroport یعنی «فرودگاه»، جایی که هواپیماها می‌نشینند و بلند می‌شوند. با l' می‌آید: l'aéroport. | tip: a و é دو صدای جدا هستند؛ آن‌ها را پشت سر هم بگو. t آخر خوانده نمی‌شود.
+avion | Je vais à Téhéran en avion. | با هواپیما به تهران می‌روم. | use: avion یعنی «هواپیما». مثل en train، می‌گوییم en avion: «با هواپیما». | tip: on آخر صدای بینی است و n خوانده نمی‌شود. در en avion، n به avion می‌چسبد.
+valise | Ma valise est grande. | چمدانم بزرگ است. | use: valise یعنی «چمدان». در فارسی قدیم هم به چمدان «والیز» می‌گفتند. | tip: s بین دو صدادار صدای «ز» می‌دهد. e آخر خوانده نمی‌شود.
+passeport | Voilà mon passeport. | این هم پاسپورتم. | use: passeport یعنی «پاسپورت» یا «گذرنامه»، همان کلمه‌ای که در فارسی هم داریم. در فرودگاه همیشه لازمش داری. | tip: ss صدای «س» می‌دهد. t آخر خوانده نمی‌شود، ولی r پیش از آن از ته گلو شنیده می‌شود.
+
+pattern: venir de: «همین الان ...»
+ask: سارا گفت L'avion vient d'arriver. هواپیما دارد می‌آید یا همین الان رسیده؟
+see: L'avion vient d'arriver ! | هواپیما همین الان رسید!
+see: Je viens de manger. | تازه غذا خورده‌ام.
+see: Nous venons de partir. | ما تازه راه افتاده‌ایم.
+note: venir de را می‌شناسی: Je viens d'Iran یعنی «اهل ایرانم».
+note: ولی اگر بعد از de یک فعل بیاید، معنی عوض می‌شود: «همین الان ... کردم» یا «تازه ... کردم».
+note: فعل دوم شکل اصلی‌اش را دارد و عوض نمی‌شود، مثل je vais manger: je viens de manger.
+note: پیش از صدادار، de می‌شود d': il vient d'arriver.
+row: je | viens | *de* | manger | من تازه غذا خورده‌ام
+row: il | vient | *d'{de}* | arriver | او تازه رسیده
+row: nous | venons | *de* | partir | ما تازه راه افتاده‌ایم
+
+practice:
+L'avion vient d'arriver. | هواپیما همین الان رسید.
+Reza vient d'arriver. | رضا تازه رسیده.
+Je viens de manger. | تازه غذا خورده‌ام.
+Tu as ton passeport ? | پاسپورتت را داری؟
+Ma valise est dans le taxi. | چمدانم توی تاکسی است.
+On va à l'aéroport en bus. | با اتوبوس به فرودگاه می‌رویم.
+Nous venons de partir. | ما تازه راه افتاده‌ایم.

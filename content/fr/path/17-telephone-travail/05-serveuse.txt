@@ -1,0 +1,49 @@
+code: fr-u17-l05
+title: کار در کافه
+can_do: بگویی به چه چیزی نیاز داری و برای یک کار ساده درخواست بدهی.
+
+scene: سارا به همان کافهٔ کوچک کنار رودخانه رفته، همان کافهٔ اولین صبحش در لیون. گارسون حالا دنبال یک همکار است.
+image: The small café by the river in Lyon, quiet in the early afternoon. The Serveur leans on the wooden counter, talking seriously but kindly; Sara stands in front of him, holding her backpack straps, hopeful and a little nervous. A small chalkboard with a drawing of a coffee cup on the counter, no words.
+Serveur: Bonjour, Sara ! Alors, j'ai besoin d'une serveuse. | سلام، سارا! خب، من به یک پیشخدمتِ خانم نیاز دارم.
+Sara: Je suis étudiante, mais j'ai besoin de travail ! | دانشجو هستم، ولی به کار نیاز دارم!
+- Je suis étudiante, mais j'ai besoin travail ! | دانشجو هستم، ولی به کار نیاز دارم!
+- Je suis étudiante, mais j'ai besoin d'un café ! | دانشجو هستم، ولی به یک قهوه نیاز دارم!
+why: بعد از besoin، de می‌آید: j'ai besoin de travail. و سارا برای کار آمده، نه برای قهوه!
+Serveur: Vous travaillez le samedi ? | شنبه‌ها کار می‌کنید؟
+Sara: Oui ! Et le dimanche aussi. | بله! یکشنبه‌ها هم.
+- Non, je travaille le samedi. | نه، شنبه‌ها کار می‌کنم.
+- Oui ! Et le vendeur aussi. | بله! فروشنده هم.
+why: سارا می‌خواهد این کار را بگیرد، پس می‌گوید شنبه و یکشنبه هم می‌تواند کار کند.
+Serveur: Super ! Samedi, vous êtes serveuse ! | عالی! شنبه شما پیشخدمت هستید!
+Sara: Merci, monsieur ! À samedi ! | ممنون، آقا! تا شنبه!
+- Merci, monsieur ! Je n'ai pas besoin de travail ! | ممنون، آقا! به کار نیاز ندارم!
+- Pardon, monsieur ! Bonne nuit ! | ببخشید، آقا! شب بخیر!
+why: سارا کار را گرفته و خوشحال است: تشکر می‌کند و می‌گوید شنبه می‌بیندش.
+role: Sara
+
+new:
+vendeur | Le vendeur est très gentil. | فروشنده خیلی مهربان است. | use: vendeur یعنی «فروشنده»، کسی که در مغازه یا بازار چیزی می‌فروشد. از vendre («فروختن») می‌آید و برای یک زن vendeuse می‌گویند. | tip: en اول صدای بینی است. eu آخر گرد است و r از ته گلو.
+besoin | Un sac ? Non, merci, pas besoin ! | کیسه؟ نه، ممنون، لازم نیست! | use: besoin یعنی «نیاز» یا «احتیاج». بیشتر با avoir می‌آید: avoir besoin de. pas besoin یعنی «لازم نیست». | tip: oin صدای «وَن» بینی دارد و n خوانده نمی‌شود. s وسط مثل «ز» است.
+avoir besoin de | J'ai besoin de travail. | به کار نیاز دارم. | use: یعنی «نیاز داشتن به» یا «لازم داشتن». مثل فارسی «دارد»: j'ai besoin یعنی «نیاز دارم» و بعدش با de می‌گویی به چه چیزی. | tip: j'ai، besoin و de را پشت هم و بی‌مکث بگو. e در de خیلی کوتاه است.
+
+pattern: avoir besoin de
+ask: بشنو: j'ai besoin de travail و j'ai besoin d'argent. کلمهٔ بعد از besoin چه شکلی دارد؟
+see: J'ai besoin de travail. | به کار نیاز دارم.
+see: J'ai besoin d'argent. | به پول نیاز دارم.
+see: Tu as besoin de quelque chose ? | چیزی لازم داری؟
+note: در فارسی می‌گوییم «به کار نیاز دارم». فرانسوی هم «دارد»: j'ai besoin یعنی «نیاز دارم».
+note: جای «به»، de می‌آید: j'ai besoin de travail.
+note: پیش از صدادار، de می‌شود d': j'ai besoin d'argent.
+note: با کسِ دیگر، avoir عوض می‌شود: tu as besoin، il a besoin.
+row: j'ai | besoin | *de* | travail | من به کار نیاز دارم
+row: j'ai | besoin | *d'{de}* | argent | من به پول نیاز دارم
+row: tu | as | besoin | *de* | quelque chose | تو به چیزی نیاز داری
+
+practice:
+J'ai besoin de travail. | به کار نیاز دارم.
+J'ai besoin d'une serveuse. | به یک پیشخدمتِ خانم نیاز دارم.
+Tu as besoin de quelque chose ? | چیزی لازم داری؟
+Sara a besoin d'argent. | سارا به پول نیاز دارد.
+Le vendeur est très gentil. | فروشنده خیلی مهربان است.
+Vous travaillez le samedi ? | شنبه‌ها کار می‌کنید؟
+J'ai besoin d'un ordinateur. | یک کامپیوتر لازم دارم.

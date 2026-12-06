@@ -1,0 +1,47 @@
+code: fr-u18-l06
+title: استراحت کن!
+can_do: به دوستِ مریضت بگویی استراحت کند و دراز بکشد، و از کسی که مراقبت است تشکر کنی.
+
+scene: سارا با داروهایش به خانه برگشته. کلوئه او را به تخت می‌فرستد و کمی بعد خانم رو، همسایهٔ قدیمی، با یک کاسه سوپ داغ می‌آید.
+image: Sara's bedroom in the new flat. Chloé tucks Sara into bed, pulling the duvet up with a firm but caring look; Sara holds her small medicine box. In the open doorway Madame Roux, in her navy coat with her small dog at her feet, carries a steaming bowl of soup on a tray. Warm lamp light, snow falling outside the window.
+Chloé: Sara, couche-toi ! Repose-toi ! | سارا، برو بخواب! استراحت کن!
+Sara: Mais j'ai un cours aujourd'hui ! | ولی امروز کلاس دارم!
+- Oui ! Je vais jouer au football ! | آره! می‌روم فوتبال بازی کنم!
+- Mais je suis le médecin ! | ولی من دکترم!
+why: سارا مریض است و نمی‌تواند فوتبال بازی کند؛ دکتر هم نیست! فقط نگرانِ کلاسش است.
+Chloé: Non, non ! Ne te lève pas ! Toute la journée au lit ! | نه، نه! بلند نشو! تمام روز در تخت!
+Madame Roux: Bonjour, Sara ! Voilà une soupe. Reposez-vous ! | سلام، سارا! این هم یک سوپ. استراحت کنید!
+Sara: Merci, madame ! Vous êtes très gentille ! | ممنون، خانم! شما خیلی مهربانید!
+- Merci, madame ! Tu es très gentille ! | ممنون، خانم! تو خیلی مهربانی!
+- Merci, madame ! Repose-toi ! | ممنون، خانم! استراحت کن!
+why: با خانم رو مؤدبانه حرف می‌زنیم و vous می‌گوییم، نه tu. مریض هم خودِ ساراست، نه خانم رو.
+Madame Roux: Bonne journée, Sara ! | روز خوبی داشته باشی، سارا!
+role: Sara
+
+new:
+journée | Je dors toute la journée. | تمام روز می‌خوابم. | use: journée یعنی «روز»، از صبح تا شب. bonne journée را از اول بلدی. jour یک روز در تقویم است؛ journée خودِ آن روز است، با همهٔ کارهایش. | tip: j مثل «ژ» است و ou مثل «او». née آخر مثل «نِ» روشن است.
+rapide | Le métro est rapide. | مترو سریع است. | use: rapide یعنی «سریع» یا «تند». برای چیزی که زود می‌رسد یا زود تمام می‌شود: un déjeuner rapide یعنی «یک ناهار سریع». | tip: r اول از ته گلوست. i کوتاه است و e آخر خوانده نمی‌شود؛ d واضح است.
+
+pattern: دستور با «خود»: repose-toi
+ask: کلوئه به سارا می‌گوید Repose-toi ! و خانم رو می‌گوید Reposez-vous ! بشنو: «خود» (te و vous) کجا رفت؟
+see: Repose-toi, Sara ! | استراحت کن، سارا!
+see: Reposez-vous, madame. | استراحت کنید، خانم.
+see: Ne te lève pas ! | بلند نشو!
+note: دستور به tu را بلدی: tu continues می‌شود Continue !
+note: در فعل‌هایی که «خود» دارند، «خود» بعد از فعل می‌رود و te می‌شود toi، با یک خط کوچک: tu te reposes می‌شود Repose-toi !
+note: با vous هم همین‌طور است: vous vous reposez می‌شود Reposez-vous !
+note: ولی در «... نکن» همه چیز سر جای خودش می‌ماند: Ne te lève pas ! یعنی «بلند نشو!».
+row: tu | te | reposes | *repose-toi* | استراحت کن!
+row: tu | te | couches | *couche-toi* | برو بخواب!
+row: vous | vous | reposez | *reposez-vous* | استراحت کنید!
+row: ne | *te* | lève | pas | بلند نشو!
+
+practice:
+Repose-toi, Sara ! | استراحت کن، سارا!
+Couche-toi, il est tard ! | برو بخواب، دیر است!
+Ne te lève pas ! | بلند نشو!
+Reposez-vous, madame. | استراحت کنید، خانم.
+Je dors toute la journée. | تمام روز می‌خوابم.
+Tu as mal à la tête ? Couche-toi ! | سرت درد می‌کند؟ برو دراز بکش!
+Le métro est rapide. | مترو سریع است.
+Bonne journée, et repose-toi ! | روز خوبی داشته باشی، و استراحت کن!

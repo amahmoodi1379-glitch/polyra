@@ -1,0 +1,53 @@
+code: fr-u17-l02
+title: یک پیام
+can_do: بگویی پیام یا ایمیل می‌فرستی و از کامپیوتر و اینترنت حرف بزنی.
+
+scene: شب، در آشپزخانهٔ آپارتمان. سارا پشت کامپیوترش برای کافه ایمیل می‌نویسد و کلوئه چای درست می‌کند.
+image: The kitchen of Chloé's flat in the evening. Sara sits at the table in front of an open laptop, hands raised in frustration at the screen; Chloé stands by the kettle with two mugs, amused. Sara's phone lies on the table beside the laptop, its screen lit with a new message.
+Chloé: Sara, tu fais quoi ? | سارا، چه کار می‌کنی؟
+Sara: J'envoie un e-mail au café. | دارم به کافه ایمیل می‌فرستم.
+- J'envoie une e-mail au café. | دارم به کافه ایمیل می‌فرستم.
+- Je regarde un film. | دارم فیلم می‌بینم.
+why: سارا پشت کامپیوتر برای کافه ایمیل می‌نویسد. e-mail هم با un می‌آید، نه une.
+Chloé: Super ! Et alors ? | عالی! خب؟
+Sara: Oh là là ! Il n'y a pas d'internet ! | ای وای! اینترنت نیست!
+- Oh là là ! Il n'y a pas d'ordinateur ! | ای وای! کامپیوتر نیست!
+- Merci ! Il y a internet ! | ممنون! اینترنت هست!
+why: کامپیوتر جلوی سارا است، ولی ایمیل نمی‌رود: اینترنت قطع است!
+Chloé: Regarde ton portable : un message ! | گوشی‌ات را نگاه کن: یک پیام!
+Sara: C'est un message de Léo. Il est au cinéma ! | پیامی از لئو است. در سینماست!
+- C'est un ordinateur de Léo. Il est au cinéma ! | این کامپیوترِ لئو است. در سینماست!
+- C'est un message de Léo. Je suis au cinéma ! | پیامی از لئو است. من در سینما هستم!
+why: روی گوشی یک پیام آمده، نه یک کامپیوتر. و سارا در آشپزخانه است؛ لئو است که در سینماست.
+role: Sara
+
+new:
+message | J'ai un message de Léo. | یک پیام از لئو دارم. | use: message یعنی «پیام»: پیامی که روی گوشی می‌آید، یا حرفی که برای کسی می‌گذاری. در فارسی هم «مسیج» می‌گوییم. | tip: ss مثل «س» است و g پیش از e مثل «ژ». e آخر خوانده نمی‌شود.
+e-mail | C'est un e-mail de monsieur Dubois. | یک ایمیل از آقای دوبوا است. | use: e-mail یعنی «ایمیل»، همان که در فارسی داریم. با un می‌آید: un e-mail. | tip: تقریباً مثل «ایمیل» فارسی گفته می‌شود، فقط e اول کمی کوتاه‌تر است.
+internet | Il n'y a pas d'internet. | اینترنت نیست. | use: internet یعنی «اینترنت»، همان کلمهٔ فارسی. فرانسوی‌ها معمولاً بدون un می‌گویند: sur internet یعنی «در اینترنت». | tip: in اول صدای بینی است، نزدیک «اَن» بدون ن. t آخر خوانده می‌شود.
+ordinateur | C'est mon ordinateur. | این کامپیوتر من است. | use: ordinateur یعنی «کامپیوتر» یا «رایانه». فرانسوی‌ها به کامپیوتر نمی‌گویند computer؛ می‌گویند ordinateur. | tip: کلمهٔ بلندی است: or-di-na-teur. eu آخر گرد است و r آخر از ته گلو.
+envoyer | Je vais envoyer un message. | می‌خواهم یک پیام بفرستم. | use: envoyer یعنی «فرستادن»: پیام، ایمیل، عکس یا نامه. | tip: en اول صدای بینی است. oy مثل «وای» است و er آخر مثل é.
+
+pattern: envoyer: j'envoie
+ask: بشنو: envoyer، j'envoie، nous envoyons. y کجا رفت؟
+see: J'envoie un e-mail. | یک ایمیل می‌فرستم.
+see: Tu envoies un message ? | پیام می‌فرستی؟
+see: Nous envoyons une photo. | ما یک عکس می‌فرستیم.
+note: envoyer مثل parler عوض می‌شود: آخرش با je و il e است، با tu es و با nous ons.
+note: فقط y وسطش فرق دارد. وقتی آخرش خوانده نمی‌شود، y می‌شود i: j'envoie، tu envoies، il envoie.
+note: این سه شکل یک صدا دارند و oie آخرشان مثل «وا» است.
+note: با nous، y می‌ماند و صدای «ی» می‌دهد: nous envoyons.
+row: j'{je} | envoie | من می‌فرستم
+row: tu | envoies | تو می‌فرستی
+row: il | envoie | او می‌فرستد
+row: nous | envoyons | ما می‌فرستیم
+
+practice:
+J'envoie un e-mail au café. | دارم به کافه ایمیل می‌فرستم.
+Il n'y a pas d'internet ! | اینترنت نیست!
+Tu envoies un message à Léo ? | به لئو پیام می‌فرستی؟
+Nous envoyons une photo à ma mère. | ما برای مادرم یک عکس می‌فرستیم.
+Chloé envoie un message à Sara. | کلوئه برای سارا پیام می‌فرستد.
+J'ai un message de Léo. | یک پیام از لئو دارم.
+L'ordinateur est sur la table. | کامپیوتر روی میز است.
+C'est un e-mail de monsieur Dubois. | یک ایمیل از آقای دوبوا است.

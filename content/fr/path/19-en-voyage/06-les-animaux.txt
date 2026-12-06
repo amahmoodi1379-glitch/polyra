@@ -1,0 +1,44 @@
+code: fr-u19-l06
+title: حیوان‌ها
+can_do: حیوان‌های بیرون شهر را نام ببری و بگویی یکی است یا چندتا.
+
+scene: سارا، رضا و اما در جادهٔ کنار یک مزرعه دوچرخه‌سواری می‌کنند. ناگهان رضا ترمز می‌کند.
+image: A farm road in the spring countryside, a low wooden fence beside it. Reza, still on his bike, points at a brown-and-white cow behind the fence; a little bird sits on the cow's back. Further away two horses graze in the field. Sara laughs, Emma takes out her notebook to draw.
+Reza: Regarde, Sara ! Une vache ! | نگاه کن، سارا! یک گاو!
+Sara: Oui ! Et là-bas, il y a des chevaux ! | آره! آنجا هم چند اسب هست!
+- Non ! Et là-bas, il y a des chevaux ! | نه! آنجا هم چند اسب هست!
+- Oui ! Et là-bas, il y a un métro ! | آره! آنجا هم یک مترو هست!
+why: رضا درست می‌گوید، پس سارا «آره» می‌گوید. در مزرعه هم که مترو نیست!
+Emma: Et un oiseau sur la vache ! | و یک پرنده روی گاو!
+Sara: J'adore les animaux ! | من عاشق حیوان‌هام!
+- J'adore le métro ! | من عاشق متروام!
+- Je déteste la campagne ! | من از بیرون شهر بدم می‌آید!
+why: سارا از دیدن گاو و اسب و پرنده ذوق کرده. او بیرون شهر را دوست دارد!
+Reza: Moi aussi ! Mais le cheval est très grand... | من هم! ولی اسب خیلی بزرگ است...
+role: Sara
+
+new:
+animal | Tu as un animal ? Oui, un chat. | حیوان داری؟ آره، یک گربه. | use: animal یعنی «حیوان»، هر حیوانی، از گربه و سگ تا گاو و اسب. | tip: an صدای بینی نیست، چون بعدش i می‌آید: a و n جدا. l آخر شنیده می‌شود.
+cheval | Il y a un cheval sur la route ! | یک اسب روی جاده است! | use: cheval یعنی «اسب». بیرون شهر و در مزرعه‌ها زیاد می‌بینی‌اش. | tip: ch مثل «ش» است و e اول خیلی کوتاه، تقریباً شنیده نمی‌شود. l آخر شنیده می‌شود.
+vache | La vache mange. | گاو دارد می‌خورد. | use: vache یعنی «گاو»، همان که شیر و پنیر از آن است. با une می‌آید: une vache. | tip: ch مثل «ش» است و e آخر خوانده نمی‌شود.
+
+pattern: یک اسب، چند اسب: al ← aux
+ask: سارا گفت un cheval و des chevaux. بشنو: چه چیزی عوض شد؟
+see: Un cheval ! | یک اسب!
+see: Des chevaux ! | چند اسب!
+see: J'adore les animaux ! | من عاشق حیوان‌هام!
+note: جمع را بلدی: یک s اضافه می‌شود که خوانده نمی‌شود: des livres.
+note: ولی اسم‌هایی که با al تمام می‌شوند فرق دارند: در جمع al می‌شود aux: un cheval، des chevaux، نه chevals.
+note: این بار صدا هم عوض می‌شود: aux مثل «اُ» است و x آخرش خوانده نمی‌شود. پس جمع را می‌شنوی!
+row: un | animal | des | animaux | یک حیوان، چند حیوان
+row: un | cheval | des | chevaux | یک اسب، چند اسب
+row: un | journal | des | journaux | یک روزنامه، چند روزنامه
+
+practice:
+Regarde ! Une vache ! | نگاه کن! یک گاو!
+Il y a des chevaux dans le village. | در روستا چند اسب هست.
+J'adore les animaux. | من عاشق حیوان‌هام.
+Tu as un animal ? Oui, un chat. | حیوان داری؟ آره، یک گربه.
+Léo lit des journaux au café. | لئو در کافه روزنامه می‌خواند.
+Le cheval est très grand. | اسب خیلی بزرگ است.
+Il y a un oiseau sur la vache. | یک پرنده روی گاو هست.

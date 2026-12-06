@@ -1,0 +1,55 @@
+code: fr-u20-l04
+title: دریا را دیدم!
+can_do: بگویی در سفر چه دیدی، چه خوردی و چه خواستی یا نتوانستی بکنی.
+
+scene: شب، در آپارتمان. سارا عکس‌های سفرش با اما به کنار دریا را روی تلفنش به کلوئه نشان می‌دهد.
+image: Evening in the small flat Sara shares with Chloé, both sitting close on the old sofa. Sara holds up her phone, smiling proudly; Chloé, paint on her fingers, leans in to look. On the phone screen, a tiny picture of a windy grey-blue sea and a beach. A cup of tea on the low table.
+Chloé: Oh, c'est la mer ? | اوه، این دریاست؟
+Sara: Oui ! J'ai vu la mer avec Emma ! | آره! با اما دریا را دیدم!
+- Oui ! J'ai vu la montagne avec Emma ! | آره! با اما کوه را دیدم!
+- Non ! J'ai vu la mer avec Emma ! | نه! با اما دریا را دیدم!
+why: عکس دریاست، نه کوه. کلوئه درست حدس زده، پس سارا می‌گوید oui.
+Chloé: Vous avez pu nager ? | توانستید شنا کنید؟
+Sara: Non, j'ai eu froid ! Mais on a bu un chocolat sur la plage. | نه، سردم شد! ولی روی ساحل شکلات داغ خوردیم.
+- Non, j'ai eu froid ! Mais on a lu un chocolat sur la plage. | نه، سردم شد! ولی روی ساحل شکلات خواندیم.
+- Oui, j'ai eu froid ! Mais on a bu la mer. | آره، سردم شد! ولی دریا را نوشیدیم.
+why: شکلات داغ را می‌نوشیم: bu از boire است. lu از lire است، یعنی «خواندیم»! دریا را هم که نمی‌شود نوشید.
+Chloé: Et tu as lu ton livre sur la plage ? | کتابت را روی ساحل خواندی؟
+Sara: Non, je n'ai pas voulu. J'ai regardé la mer ! | نه، نخواستم. دریا را تماشا کردم!
+- Non, je n'ai pas voulu. J'ai bu la mer ! | نه، نخواستم. دریا را نوشیدم!
+- Oui, je n'ai pas voulu. J'ai regardé la mer ! | آره، نخواستم. دریا را تماشا کردم!
+why: سارا کتاب نخوانده، پس جوابش non است. دریا را هم تماشا می‌کنند، نه این‌که بنوشند!
+role: Sara
+
+new:
+mer | J'ai vu la mer ! | دریا را دیدم! | use: mer یعنی «دریا». à la mer یعنی «به دریا» یا «کنار دریا». صدایش درست مثل mère («مادر») است؛ از جمله می‌فهمی کدام است. | tip: e مثل یک «اِ» باز است و r آخر از ته گلو شنیده می‌شود.
+plage | On va à la plage ? | برویم ساحل؟ | use: plage یعنی «ساحل»، همان «پلاژ» که در فارسی هم می‌گوییم. sur la plage یعنی «روی ساحل». | tip: p و l با هم گفته می‌شوند. g پیش از e مثل «ژ» است و e آخر خوانده نمی‌شود.
+
+pattern: شکل‌های خاص: vu، lu، bu، eu
+ask: سارا گفت J'ai vu la mer. بشنو: vu از کدام فعل است؟
+see: J'ai vu la mer ! | دریا را دیدم!
+see: On a bu un chocolat. | شکلات داغ خوردیم.
+see: Je n'ai pas voulu. | نخواستم.
+note: بعضی فعل‌ها در گذشته شکل خودشان را دارند و باید آن‌ها را جدا یاد بگیری.
+note: خیلی‌هایشان با u تمام می‌شوند: vu از voir، lu از lire، bu از boire و voulu از vouloir.
+note: eu از avoir است و مثل یک u تنها خوانده می‌شود: j'ai eu froid یعنی «سردم شد».
+note: été از être است، همان کلمه‌ای که «تابستان» هم هست: j'ai été یعنی «بوده‌ام».
+note: dû از devoir یک کلاه کوچک دارد تا با du فرق کند: j'ai dû یعنی «مجبور شدم».
+row: voir | vu | دیدن ← دید
+row: lire | lu | خواندن ← خواند
+row: boire | bu | نوشیدن ← نوشید
+row: avoir | eu | داشتن ← داشت
+row: être | été | بودن ← بود
+row: vouloir | voulu | خواستن ← خواست
+row: pouvoir | pu | توانستن ← توانست
+row: devoir | dû | مجبور بودن ← مجبور شد
+
+practice:
+J'ai vu la mer ! | دریا را دیدم!
+On a bu un chocolat sur la plage. | روی ساحل شکلات داغ خوردیم.
+J'ai eu froid. | سردم شد.
+Tu as lu le livre ? | کتاب را خواندی؟
+Je n'ai pas pu venir. | نتوانستم بیایم.
+Nous avons dû partir. | مجبور شدیم راه بیفتیم.
+Tu as vu Reza ? | رضا را دیدی؟
+Il a voulu aller à la plage. | او خواست به ساحل برود.

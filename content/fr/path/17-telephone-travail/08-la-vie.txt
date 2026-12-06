@@ -1,0 +1,50 @@
+code: fr-u17-l08
+title: زندگی در لیون
+can_do: بگویی دربارهٔ چیزی چه فکر می‌کنی و از زندگی‌ات در یک شهر تازه بگویی.
+
+scene: بعد از کار، سارا و لئو کنار رودخانه قدم می‌زنند. چراغ‌های شهر تازه روشن شده‌اند.
+image: Early evening on the bank of the Saône in Lyon. Sara, her black apron folded on top of her backpack, walks beside Léo along the river; she laughs while he gestures towards the old city. Pastel houses on the other bank and the first lights shining on the water.
+Léo: Alors, le travail au café ? | خب، کار در کافه چطور است؟
+Sara: C'est difficile, mais j'aime beaucoup ! | سخت است، ولی خیلی دوستش دارم!
+- C'est un ordinateur, mais j'aime beaucoup ! | یک کامپیوتر است، ولی خیلی دوستش دارم!
+- C'est difficile, mais je suis désolée{désolé} ! | سخت است، ولی متأسفم!
+why: لئو دربارهٔ کار می‌پرسد. کار کمی سخت است، ولی سارا آن را دوست دارد.
+Léo: Et tu aimes la vie ici, à Lyon ? | زندگی اینجا، در لیون، را دوست داری؟
+Sara: Oui ! Je crois que tout le monde est gentil ici. | آره! فکر می‌کنم اینجا همه مهربان‌اند.
+- Oui ! Je crois tout le monde est gentil ici. | آره! فکر می‌کنم اینجا همه مهربان‌اند.
+- Oui ! Je crois que tout le monde est triste ici. | آره! فکر می‌کنم اینجا همه ناراحت‌اند.
+why: بعد از je crois، que لازم است. و سارا زندگی در لیون را دوست دارد، پس آدم‌ها را مهربان می‌بیند.
+Léo: Et une chanson iranienne au café ! | یک آهنگ ایرانی هم در کافه!
+Sara: Oui ! Lyon, Téhéran... le monde est petit ! | آره! لیون، تهران... دنیا کوچک است!
+- Oui ! Lyon, Téhéran... la monde est petit ! | آره! لیون، تهران... دنیا کوچک است!
+- Oui ! Lyon, Téhéran... la vie est un café ! | آره! لیون، تهران... زندگی یک کافه است!
+why: monde با un می‌آید، پس le monde. «دنیا کوچک است» را وقتی می‌گوییم که چیزی آشنا را جای دوری پیدا می‌کنیم.
+role: Sara
+
+new:
+vie | J'aime la vie à Lyon. | زندگی در لیون را دوست دارم. | use: vie یعنی «زندگی». C'est la vie یعنی «زندگی همین است»: وقتی چیزی کمی بد است و کاری نمی‌شود کرد. | tip: کوتاه است: v و «ای». e آخر خوانده نمی‌شود.
+monde | Le monde est petit ! | دنیا کوچک است! | use: monde یعنی «دنیا» یا «جهان». tout le monde را بلدی: «همه»، کلمه‌به‌کلمه «همهٔ دنیا». | tip: on صدای بینی است و d خوانده می‌شود. e آخر نه.
+croire | Je ne peux pas croire ça ! | باورم نمی‌شود! | use: croire یعنی «باور کردن»، و همین‌طور «فکر کردن» وقتی نظرت را می‌گویی: je crois que یعنی «فکر می‌کنم که». | tip: cr با r از ته گلوست و oi مثل «وا». re آخر خیلی کوتاه است.
+
+pattern: croire: فکر می‌کنم که ...
+ask: بشنو: سارا نظرش را چطور می‌گوید؟ بعد از je crois چه کلمه‌ای می‌آید؟
+see: Je crois que tout le monde est gentil. | فکر می‌کنم همه مهربان‌اند.
+see: Tu crois ? | این‌طور فکر می‌کنی؟
+see: Il croit que c'est facile. | فکر می‌کند آسان است.
+note: در فارسی می‌گوییم «فکر می‌کنم که ...». فرانسوی‌ها اینجا croire می‌گویند: je crois que.
+note: que همان «که» است. در فارسی گاهی «که» را نمی‌گوییم، ولی در فرانسوی que همیشه لازم است.
+note: با je و tu: crois. با il: croit. s و t آخر خوانده نمی‌شوند و هر سه یک صدا دارند.
+row: je | crois | من فکر می‌کنم
+row: tu | crois | تو فکر می‌کنی
+row: il | croit | او فکر می‌کند
+row: je | crois | que | من فکر می‌کنم که
+
+practice:
+Je crois que tout le monde est gentil ici. | فکر می‌کنم اینجا همه مهربان‌اند.
+Le monde est petit ! | دنیا کوچک است!
+Tu aimes la vie à Lyon ? | زندگی در لیون را دوست داری؟
+Tu crois ? | این‌طور فکر می‌کنی؟
+Il croit que c'est facile. | فکر می‌کند آسان است.
+C'est la vie ! | زندگی همین است!
+Je crois que Léo est au café. | فکر می‌کنم لئو در کافه است.
+Je ne peux pas croire ça ! | باورم نمی‌شود!

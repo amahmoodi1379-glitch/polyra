@@ -1,0 +1,44 @@
+code: fr-u20-l08
+title: قدم زدم
+can_do: بگویی کی بلند شدی، کی خوابیدی و کجا قدم زدی.
+
+scene: صبح یکشنبه کنار رودخانه. سارا از ساعت هفت بیرون است. اما با چشم‌های پف‌کرده از راه می‌رسد؛ قرار گذاشته‌اند با هم قهوه بخورند.
+image: A calm Sunday morning on the riverbank in Lyon, early sun on the water and old stone houses on the other side. Sara, fresh and cheerful in her mustard scarf, waves; Emma arrives with messy curly hair, puffy eyes and a big yawn, holding her green coat closed. A few joggers in the distance.
+Emma: Sara ! Tu es déjà là ? | سارا! این‌قدر زود اینجایی؟
+Sara: Oui ! Je me suis levée tôt et je me suis promenée. | آره! زود بلند شدم و قدم زدم.
+- Oui ! Je m'ai levée tôt et je m'ai promenée. | آره! زود بلند شدم و قدم زدم.
+- Oui ! Je me suis levée à midi et je me suis promenée. | آره! ظهر بلند شدم و قدم زدم.
+why: فعل‌هایی که me دارند در گذشته با être می‌آیند: je me suis levée. ظهر هم نیست؛ صبح زود است!
+Emma: Moi, je me suis couchée à trois heures ! | من ساعت سه خوابیدم!
+Sara: Oh là là ! Tu es fatiguée ? | اوه اوه! خسته‌ای؟
+- Bonne nuit, Emma ! | شب بخیر، اما!
+- Super ! Tu t'es levée à trois heures ! | عالی! ساعت سه بلند شدی!
+why: صبح است، پس شب بخیر نه. اما ساعت سه خوابیده، نه این‌که بلند شده باشد؛ پس حتماً خسته است.
+Emma: Oui... On va se promener ensemble ? Et après, un café ! | آره... با هم قدم بزنیم؟ بعدش یک قهوه!
+role: Sara
+
+new:
+se promener | On va se promener au parc ? | برویم در پارک قدم بزنیم؟ | use: se promener یعنی «قدم زدن» یا «گردش کردن»، برای لذت، نه برای رسیدن به جایی. مثل se lever است و me، te و se دارد. | tip: pr با هم و r از ته گلو. o مثل «اُ» است و er آخر مثل é.
+
+pattern: فعل‌های با me و se در گذشته: با être
+ask: سارا گفت je me suis levée. بشنو: با avoir آمد یا با être؟ و me کجا نشسته؟
+see: Je me suis levée tôt. | زود بلند شدم.
+see: Je me suis promenée. | قدم زدم.
+see: Emma s'est couchée à trois heures. | اما ساعت سه خوابید.
+note: فعل‌هایی را که me و se دارند بلدی، مثل se lever و se coucher: je me lève.
+note: در گذشته، این فعل‌ها همیشه با être می‌آیند: je me suis levée یعنی «بلند شدم».
+note: me و se مثل زمان حال پیش از فعل می‌نشینند، این بار پیش از être: je me suis، elle s'est.
+note: مثل allée، برای زن یک e و برای چند نفر یک s می‌گیرند: nous nous sommes promenés.
+row: je | me | suis | levée | من بلند شدم
+row: je | me | suis | promenée | من قدم زدم
+row: elle | s'{se} | est | couchée | او خوابید
+row: nous | nous | sommes | promenés | ما قدم زدیم
+
+practice:
+Je me suis levée tôt. | زود بلند شدم.
+Je me suis promenée au parc. | در پارک قدم زدم.
+Emma s'est couchée tard. | اما دیر خوابید.
+Nous nous sommes promenés dans la forêt. | ما در جنگل قدم زدیم.
+On va se promener ? | برویم قدم بزنیم؟
+Elle s'est couchée à onze heures. | او ساعت یازده خوابید.
+Je me suis levée à sept heures. | ساعت هفت بلند شدم.

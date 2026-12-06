@@ -1,0 +1,48 @@
+code: fr-u18-l02
+title: سرم درد می‌کند
+can_do: به دکتر بگویی کجایت درد می‌کند.
+
+scene: مطبِ دکترِ نزدیک خانه. سارا با شال و کاپشن روی صندلی نشسته. خانم دکتر مهربان است و آرام می‌پرسد.
+image: A small, calm doctor's office near Sara's home in Lyon. Sara sits on a chair wrapped in her mustard-yellow scarf and coat, one hand on her forehead and the other on her stomach; the Médecin sits at her desk facing her with a notebook and a kind, attentive look. A plant on the windowsill, winter light.
+Médecin: Bonjour, Sara. Vous avez mal où ? | سلام، سارا. کجایتان درد می‌کند؟
+Sara: J'ai mal à la tête et au ventre. | سرم و شکمم درد می‌کند.
+- J'ai mal au tête et à la ventre. | سرم و شکمم درد می‌کند.
+- Je vais bien, merci ! | خوبم، ممنون!
+why: tête با une می‌آید، پس à la tête؛ ventre با un، پس au ventre. و سارا که خوب نیست؛ پیش دکتر آمده!
+Médecin: Et le dos ? Vous avez mal au dos ? | کمرتان چطور؟ کمرتان درد می‌کند؟
+Sara: Non, je n'ai pas mal au dos. | نه، کمرم درد نمی‌کند.
+- Non, je n'ai pas mal aux dents. | نه، دندان‌هایم درد نمی‌کند.
+- Oui, je suis malade au dos. | آره، کمرم مریض است.
+why: دکتر از کمر پرسید، نه از دندان. درد را هم با avoir mal می‌گوییم: j'ai mal au dos.
+role: Sara
+
+new:
+avoir mal | J'ai mal ici. | اینجایم درد می‌کند. | use: avoir mal یعنی «درد داشتن». فرانسوی نمی‌گوید «سرم درد می‌کند»؛ می‌گوید «درد دارم»: j'ai mal. با دستت جایش را نشان بده و بگو: J'ai mal ici. | tip: j'ai مثل یک کلمه است. a در mal باز است و l آخر خوانده می‌شود.
+tête | J'ai mal à la tête ce matin. | امروز صبح سرم درد می‌کند. | use: tête یعنی «سر». J'ai mal à la tête یعنی «سرم درد می‌کند»، یکی از پرکاربردترین جمله‌ها پیش دکتر. | tip: ê مثل «اِ»ی باز است. t آخر خوانده می‌شود، چون e بعدش آمده.
+ventre | Tu as mal au ventre ? | شکمت درد می‌کند؟ | use: ventre یعنی «شکم». برای «دل‌درد» هم فرانسوی همین را می‌گوید: j'ai mal au ventre. | tip: en اول صدای بینی است. tre آخر کوتاه است و e تقریباً شنیده نمی‌شود.
+dos | Hugo a mal au dos. | کمر هوگو درد می‌کند. | use: dos یعنی «کمر» یا «پشت». بعد از ورزش یا یک روز پشت میز، می‌گویی j'ai mal au dos. | tip: o بسته است، مثل «اُ»ی کشیده. s آخر خوانده نمی‌شود.
+dent | J'ai mal aux dents. | دندان‌هایم درد می‌کند. | use: dent یعنی «دندان»، و با «دندان» فارسی هم‌ریشه است. دندان‌درد را می‌گویی: j'ai mal aux dents. | tip: en صدای بینی است. t آخر خوانده نمی‌شود، پس dent درست مثل dans شنیده می‌شود.
+
+pattern: درد: à la، au، aux
+ask: سارا می‌گوید à la tête ولی au ventre. بشنو: چرا یک‌جا à la آمد و جای دیگر au؟
+see: J'ai mal à la tête ce matin. | امروز صبح سرم درد می‌کند.
+see: J'ai mal au ventre. | شکمم درد می‌کند.
+see: J'ai mal aux dents. | دندان‌هایم درد می‌کند.
+note: در فارسی می‌گوییم «سرم درد می‌کند». فرانسوی می‌گوید «درد دارم به سر»: j'ai mal à la tête.
+note: این همان à است که برای رفتن به جایی بلدی: à la banque، au marché.
+note: با la چیزی عوض نمی‌شود: à la tête. ولی à و le با هم می‌شوند au: au ventre، au dos. و à و les می‌شوند aux: aux dents.
+note: فرانسوی برای جای درد «سرم» و «کمرم» نمی‌گوید؛ همان la و le کافی است.
+row: j'ai | mal | *à* | la | tête | سرم درد می‌کند
+row: j'ai | mal | *au* | ventre | شکمم درد می‌کند
+row: j'ai | mal | *au* | dos | کمرم درد می‌کند
+row: j'ai | mal | *aux* | dents | دندان‌هایم درد می‌کند
+
+practice:
+Oh là là, j'ai mal à la tête ! | ای وای، سرم درد می‌کند!
+Tu as mal au ventre ? | شکمت درد می‌کند؟
+Vous avez mal où ? | کجایتان درد می‌کند؟
+Je n'ai pas mal au dos. | کمرم درد نمی‌کند.
+Léo a mal aux dents. | لئو دندان‌درد دارد.
+Hugo a mal au dos après le match. | هوگو بعد از مسابقه کمردرد دارد.
+Elle a mal à la tête et au ventre. | سرش و شکمش درد می‌کند.
+J'ai mal ici. | اینجایم درد می‌کند.

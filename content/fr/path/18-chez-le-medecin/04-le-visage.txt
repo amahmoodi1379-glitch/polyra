@@ -1,0 +1,38 @@
+code: fr-u18-l04
+title: صورت
+can_do: اجزای صورت را نام ببری و بگویی گوشت یا دماغت چه شده.
+
+scene: عصر، هوگو به دیدن سارا آمده. برای این‌که او را بخنداند، صورتِ مریضش را روی یک کاغذ کشیده.
+image: Sara's cosy bedroom in the new flat, late afternoon. Sara sits up in bed with a blanket around her shoulders and a red nose, laughing; Hugo sits on a chair beside the bed and proudly holds up a sheet of paper with a funny childlike drawing of her face: a huge red nose, a big smile, only one ear, and a small heart beside it. No writing on the paper.
+Hugo: Regarde, Sara ! C'est ton visage ! | ببین، سارا! این صورت توست!
+Sara: Mon visage ? Le nez est très rouge ! | صورتِ من؟ دماغش خیلی قرمز است!
+- Ton visage ? Le nez est très rouge ! | صورتِ تو؟ دماغش خیلی قرمز است!
+- Mon visage ? Le nez est très bleu ! | صورتِ من؟ دماغش خیلی آبی است!
+why: هوگو صورتِ سارا را کشیده، پس سارا می‌گوید mon visage. دماغش هم از سرماخوردگی قرمز است، نه آبی!
+Hugo: Oui, tu es malade ! Et voilà la bouche et une oreille. | آره، مریضی دیگر! این هم دهان و یک گوش.
+Sara: Une{un-num} oreille ? Et l'autre oreille ? | یک گوش؟ پس آن یکی گوشم کو؟
+- Une{un-num} oreille ? Et l'autre nez ? | یک گوش؟ پس آن یکی دماغم کو؟
+- Une{un-num} oreille ? Et l'autre bouche ? | یک گوش؟ پس آن یکی دهانم کو؟
+why: آدم یک دماغ و یک دهان دارد، ولی دو گوش! سارا دنبال گوش دومش است.
+Hugo: Et voilà le cœur. Pour toi ! | و این هم قلب. برای تو!
+Sara: Merci, Hugo ! Tu es gentil ! | ممنون، هوگو! تو مهربانی!
+- Merci, Hugo ! Tu es malade ! | ممنون، هوگو! تو مریضی!
+- Pardon, madame ! | ببخشید خانم!
+why: هوگو برای سارا یک قلب کشیده؛ سارا تشکر می‌کند. مریض هم خودِ ساراست، نه هوگو!
+role: Sara
+
+new:
+visage | Il a un joli visage. | صورت قشنگی دارد. | use: visage یعنی «صورت» یا «چهره». | tip: s بین دو صدادار مثل «ز» است. ge آخر مثل «ژ» است و e خوانده نمی‌شود.
+bouche | Ouvrez la bouche, s'il vous plaît. | لطفاً دهانتان را باز کنید. | use: bouche یعنی «دهان». دکتر و دندان‌پزشک زیاد می‌گویند: Ouvrez la bouche ! | tip: ou مثل «او» است و ch مثل «ش». e آخر خوانده نمی‌شود.
+nez | J'ai le nez rouge. | دماغم قرمز است. | use: nez یعنی «بینی» یا «دماغ». وقتی سرما می‌خوری، فرانسوی می‌گوید j'ai le nez rouge. | tip: فقط «نِ» شنیده می‌شود: z آخر خوانده نمی‌شود و e مثل é روشن است.
+oreille | J'ai mal à l'oreille. | گوشم درد می‌کند. | use: oreille یعنی «گوش». پیش از آن la نمی‌آید، l' می‌آید، چون با صدادار شروع می‌شود: l'oreille. | tip: ill آخر صدای «ی» می‌دهد و e آخر خوانده نمی‌شود. r وسط از ته گلوست.
+cœur | Le cœur est à gauche. | قلب در سمت چپ است. | use: cœur یعنی «قلب» یا «دل». همان قلبی است که در نقاشی‌ها می‌کشیم. | tip: œu صدای گردی است: لب‌ها را گرد کن و «اِ» بگو. r آخر از ته گلوست.
+
+practice:
+Ouvrez la bouche, s'il vous plaît. | لطفاً دهانتان را باز کنید.
+J'ai mal à l'oreille. | گوشم درد می‌کند.
+Sara a le nez rouge. | دماغ سارا قرمز است.
+Il a un joli visage. | صورت قشنگی دارد.
+Le cœur est à gauche. | قلب در سمت چپ است.
+Regarde, c'est ton visage ! | ببین، این صورت توست!
+Tu as mal à l'oreille ? | گوشت درد می‌کند؟

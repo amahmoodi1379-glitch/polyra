@@ -1,0 +1,47 @@
+code: fr-u20-l03
+title: تمام کردم!
+can_do: بگویی کاری را تمام کردی، جواب دادی، منتظر ماندی یا خوابیدی.
+
+scene: آخرین کلاس سال. آقای دوبوا یک داستان بلند خوانده و بعد چند سؤال روی برگه داده. اما برگه‌اش را تمام کرده و به سارا نگاه می‌کند.
+image: The French classroom on the last day of the year, warm June light. Emma has put down her pen and leans towards Sara with a satisfied smile; Sara, yawning, rubs her eyes over her answer sheet. At the front, Monsieur Dubois holds up an open storybook and raises his eyebrows at Sara with a kind, amused look.
+Emma: Sara, tu as fini ? | سارا، تمام کردی؟
+Sara: Oui, j'ai fini ! Et toi ? | آره، تمام کردم! تو چی؟
+- Non, j'ai fini ! Et toi ? | نه، تمام کردم! تو چی؟
+- Oui, j'ai dormi ! Et toi ? | آره، خوابیدم! تو چی؟
+why: اما پرسید تمام کردی یا نه. سارا تمام کرده، پس می‌گوید oui، و j'ai fini یعنی «تمام کردم».
+Emma: Moi aussi. Mais je n'ai pas entendu la fin de l'histoire... | من هم. ولی آخر داستان را نشنیدم...
+Sara: Moi, j'ai dormi pendant l'histoire ! | من وسط داستان خوابیدم!
+- Moi, je dors pendant l'histoire ! | من وسط داستان می‌خوابم!
+- Moi, j'ai dormi pendant le dîner ! | من وسط شام خوابیدم!
+why: داستان تمام شده، پس سارا از گذشته می‌گوید: j'ai dormi. شامی هم در کار نبود؛ حرف از داستان کلاس است.
+Monsieur Dubois: Sara ! La fin de l'histoire est dans le livre ! | سارا! آخر داستان در کتاب است!
+role: Sara
+
+new:
+histoire | Monsieur Dubois lit une histoire. | آقای دوبوا یک داستان می‌خواند. | use: histoire یعنی «داستان» یا «قصه». با une می‌آید و پیش از آن l' می‌گوییم: l'histoire. | tip: h خوانده نمی‌شود. oi مثل «وا» است، r از ته گلو و e آخر خوانده نمی‌شود.
+fin | C'est la fin du film. | آخر فیلم است. | use: fin یعنی «پایان» یا «آخر». la fin de یعنی «آخرِ ...»: la fin de l'histoire یعنی «آخر داستان». | tip: in یک صدای بینی است و n خوانده نمی‌شود. صدایش درست مثل faim («گرسنگی») است!
+
+pattern: ir ← i و re ← u
+ask: اما گفت j'ai fini و سارا گفت j'ai dormi. بشنو: آخر این‌ها هم é است؟
+see: J'ai fini ! | تمام کردم!
+see: J'ai dormi. | خوابیدم.
+see: J'ai attendu. | منتظر ماندم.
+note: فعل‌هایی که با er تمام می‌شوند، در گذشته é می‌گیرند: mangé. ولی همهٔ فعل‌ها er نیستند.
+note: فعل‌هایی که با ir تمام می‌شوند، r آخر را می‌اندازند: finir می‌شود fini و dormir می‌شود dormi.
+note: فعل‌هایی که با re تمام می‌شوند، u می‌گیرند: attendre می‌شود attendu و répondre می‌شود répondu.
+note: avoir پیش از آن‌ها مثل قبل است: j'ai fini، tu as répondu.
+row: finir | fini | تمام کردن ← تمام کرد
+row: choisir | choisi | انتخاب کردن ← انتخاب کرد
+row: dormir | dormi | خوابیدن ← خوابید
+row: attendre | attendu | منتظر ماندن ← منتظر ماند
+row: répondre | répondu | جواب دادن ← جواب داد
+row: entendre | entendu | شنیدن ← شنید
+
+practice:
+J'ai fini ! | تمام کردم!
+Tu as fini ? | تمام کردی؟
+J'ai choisi la réponse. | جواب را انتخاب کردم.
+Nous avons attendu le bus. | منتظر اتوبوس ماندیم.
+Emma a répondu à la question. | اما به سؤال جواب داد.
+Tu as entendu la fin de l'histoire ? | آخر داستان را شنیدی؟
+J'ai dormi pendant le film. | وسط فیلم خوابیدم.
