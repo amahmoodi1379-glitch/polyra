@@ -2,18 +2,18 @@ code: de-u07-l06
 title: اینجا سوپرمارکت هست؟
 can_do: بپرسی در محله چه چیزهایی هست و جواب را بفهمی.
 
-scene: یخچال وندا خالی است. جلوی در خوابگاه خانم بکر را با سگ کوچکش می‌بیند و از او می‌پرسد این دور و بر سوپرمارکت هست یا نه.
+scene: یخچال وندا خالی است. جلوی در خوابگاه خانم بکر را با سگ کوچکش می‌بیند و از او می‌پرسد این دور و بر سوپرمارکت هست یا نه. وندا ورزش را دوست دارد و دنبال استخر هم می‌گردد.
 image: In front of the student residence on a quiet Kreuzberg street. Frau Becker, holding her dachshund on a leash, points down the street to the right; Wanda, holding an empty shopping bag, listens and nods. In the distance: a small supermarket with fruit crates outside, the round blue roof of a swimming pool, and a police car parked at the corner. Late afternoon light.
 Wanda: Entschuldigung, Frau Becker, gibt es hier einen Supermarkt? | ببخشید، خانم بکر، اینجا سوپرمارکت هست؟
 - Entschuldigung, Frau Becker, gibt es hier ein Supermarkt? | ببخشید، خانم بکر، اینجا سوپرمارکت هست؟
 - Entschuldigung, Frau Becker, gibt es hier einen Krankenhaus? | ببخشید، خانم بکر، اینجا بیمارستان هست؟
 why: Supermarkt با der می‌آید؛ بعد از es gibt می‌شود einen Supermarkt، مثل Ich möchte einen Tee. وندا خرید دارد، بیمارستان نمی‌خواهد!
-Frau Becker: Ja, dort, rechts! Und dort gibt es ein Schwimmbad und ein Krankenhaus. | بله، آنجا، سمت راست! آنجا یک استخر و یک بیمارستان هم هست.
-Wanda: Gibt es hier auch ein Hotel? | اینجا هتل هم هست؟
-- Gibt es hier auch einen Hotel? | اینجا هتل هم هست؟
-- Gibt es hier auch eine Hotel? | اینجا هتل هم هست؟
-why: Hotel با das می‌آید، پس ein Hotel. einen برای اسم‌های der است و eine برای die.
-Frau Becker: Ja, das Hotel ist nah. Und die Polizei ist da. | بله، هتل نزدیک است. پلیس هم آنجاست.
+Frau Becker: Ja, dort, rechts! Und dort gibt es ein Hotel und ein Krankenhaus. | بله، آنجا، سمت راست! آنجا یک هتل و یک بیمارستان هم هست.
+Wanda: Gibt es hier auch ein Schwimmbad? | اینجا استخر هم هست؟
+- Gibt es hier auch einen Schwimmbad? | اینجا استخر هم هست؟
+- Gibt es hier auch eine Schwimmbad? | اینجا استخر هم هست؟
+why: Schwimmbad با das می‌آید، پس ein Schwimmbad. einen برای اسم‌های der است و eine برای die.
+Frau Becker: Ja, das Schwimmbad ist nah. Und die Polizei ist da. | بله، استخر نزدیک است. پلیس هم آنجاست.
 role: Wanda
 
 new:

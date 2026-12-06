@@ -18,7 +18,7 @@ Lukas: Tanzen? Ja, ich kann sehr gut tanzen! | رقص؟ آره، خیلی خوب
 role: Wanda
 
 new:
-können | Ich kann schwimmen. | من شنا بلدم. | use: können یعنی «توانستن». با آن می‌گویی چه کاری بلدی یا از دستت برمی‌آید: Ich kann schwimmen یعنی «شنا بلدم» یا «می‌توانم شنا کنم». | tip: ö را این‌طور بگو: لب‌ها را برای «او» گرد کن و «اِ» بگو: «کُونن». در kann، a کوتاه است: «کان».
+können | Ich kann schwimmen. | من شنا بلدم. | use: können یعنی «توانستن». با آن می‌گویی چه کاری بلدی یا از دستت برمی‌آید: Ich kann schwimmen یعنی «شنا بلدم» یا «می‌توانم شنا کنم». | tip: ö را این‌طور بگو: لب‌ها را برای «او» گرد کن و «اِ» بگو: «کُنِن». در kann، a کوتاه است: «کان».
 schwimmen | Kannst du schwimmen? | شنا بلدی؟ | use: schwimmen یعنی «شنا کردن»؛ در استخر، دریا یا دریاچه. | tip: sch مثل «ش» است و w مثل «و»: «شویمن».
 schwimmen gehen | Am Sonntag können wir schwimmen gehen. | یکشنبه می‌توانیم برویم شنا. | use: یعنی «به شنا رفتن»، مثل «رفتن شنا» در فارسی. gehen دوم جمله می‌آید و schwimmen آخر جمله. | tip: دو کلمه را پشت هم و آرام بگو: «گِیئن ... شویمن».
 tanzen | Kannst du tanzen? | رقص بلدی؟ | use: tanzen یعنی «رقصیدن». در مهمانی یا کنسرت می‌شنوی‌اش. | tip: z آلمانی مثل «تس» است: «تانتسن».
@@ -28,7 +28,7 @@ ask: بشنو: وندا و لوکاس می‌گویند چه کاری بلدند
 see: Ich kann schwimmen. | من شنا بلدم.
 see: Kannst du tanzen? | رقص بلدی؟
 note: können یعنی «توانستن» و مثل «توانستن» در فارسی با هر کس عوض می‌شود: ich kann، du kannst، wir können.
-note: با ich و er یک شکل دارد: kann. آخرش هیچ e‌ای نمی‌آید.
+note: با ich و er یک شکل دارد: kann. آخرش چیزی اضافه نمی‌شود.
 note: کارِ اصلی (schwimmen، tanzen) عوض نمی‌شود و می‌رود آخر جمله: Ich kann gut schwimmen.
 note: برای سؤال، kannst اول جمله می‌آید: Kannst du schwimmen?
 row: ich | *kann* | من می‌توانم

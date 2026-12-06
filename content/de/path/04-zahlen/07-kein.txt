@@ -14,15 +14,15 @@ Wanda: Nein, ich habe keine Katze. Und kein Auto! | نه، گربه ندارم. 
 - Nein, ich habe kein Katze. Und keine Auto! | نه، گربه ندارم. ماشین هم ندارم!
 - Nein, ich habe eine Katze. Und ein Auto! | نه، یک گربه دارم. یک ماشین هم دارم!
 why: Katze از اسم‌های die است، پس keine Katze؛ Auto از das است، پس kein Auto. و وقتی نداری، kein می‌گویی، نه ein.
-Frau Becker: Kein Auto? Kein Problem! Es gibt das Taxi! | ماشین نداری؟ مشکلی نیست! تاکسی هست!
+Frau Becker: Kein Auto? Kein Problem, Wanda! | ماشین ندارید؟ مشکلی نیست، وندا!
 role: Wanda
 
 new:
 Hund | Der Hund ist alt. | سگ پیر است. | use: Hund یعنی «سگ»: der Hund. | tip: u کوتاه است و d آخر مثل «ت»: «هونت».
 Katze | Ich habe keine Katze. | من گربه ندارم. | use: Katze یعنی «گربه»: die Katze. | tip: tz مثل «تس» است و e آخر نرم: «کاتسه».
 Auto | Das Auto ist neu. | ماشین نو است. | use: Auto یعنی «ماشین» یا «خودرو»: das Auto. همان «اتو»ی «اتومبیل» است! | tip: au مثل «آئو» است: «آئوتو».
-Problem | Das ist ein Problem! | این یک مشکل است! | use: Problem یعنی «مشکل»: das Problem. «پروبلم» را در فارسی هم شنیده‌ای! | tip: تأکید روی آخرش است و e آن کشیده: «پروبلیم».
-kein Problem | Kein Problem! | مشکلی نیست! | use: یعنی «مشکلی نیست» یا «اشکالی ندارد». وقتی کسی عذرخواهی یا تشکر می‌کند هم می‌گویی Kein Problem!. | tip: «کاین پروبلیم»؛ ei مثل «آی».
+Problem | Das ist ein Problem! | این یک مشکل است! | use: Problem یعنی «مشکل»: das Problem. «پروبلم» را در فارسی هم شنیده‌ای! | tip: تأکید روی آخرش است و e آن یک «اِ»ی کشیده: «پروبلِم».
+kein Problem | Kein Problem! | مشکلی نیست! | use: یعنی «مشکلی نیست» یا «اشکالی ندارد». وقتی کسی عذرخواهی یا تشکر می‌کند هم می‌گویی Kein Problem!. | tip: «کاین پروبلِم»؛ ei مثل «آی».
 
 teaches:
 kein | هیچ، نه (برای der و das) | Ich habe kein Handy. | من موبایل ندارم. | note: kein یعنی «هیچ ... نه». وقتی چیزی را نداری یا چیزی نیست، به‌جای ein می‌گویی kein: ein Handy، kein Handy. فارسی به‌جایش فعل را منفی می‌کند: «ندارم».

@@ -24,7 +24,7 @@ Post | Die Post ist nah. | اداره پست نزدیک است. | use: Post یع
 Apotheke | Wo ist die Apotheke? | داروخانه کجاست؟ | use: Apotheke یعنی «داروخانه». در آلمان داروخانه‌ها یک A بزرگِ قرمز بالای در دارند. | tip: th مثل «ت» ساده است و تکیه روی te: «آپوتِیکه».
 
 teaches:
-zur | به | Ich gehe zur Post. | به اداره پست می‌روم. | note: zur یعنی «به»، برای جاهایی که اسمشان با die می‌آید: die Bank، پس zur Bank. پیش از جاهای die همیشه zur بگو. u کشیده است: «تسور».
+zur | به | Ich gehe zur Post. | به اداره پست می‌روم. | note: zur یعنی «به»، برای جاهایی که اسمشان با die می‌آید: die Bank، پس zur Bank. فعلاً پیش از جاهای die همین zur را بگو. u کشیده است: «تسور».
 
 pattern: gehen: می‌روم، می‌روی
 ask: لوکاس و وندا از رفتن حرف می‌زنند. بشنو: با ich و du چه می‌گویند؟

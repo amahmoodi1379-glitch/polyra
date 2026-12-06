@@ -19,7 +19,7 @@ role: Wanda
 
 new:
 eine Frage haben | Ich habe eine Frage. | یک سؤال دارم. | use: eine Frage haben یعنی «سؤال داشتن». در کلاس دستت را بالا می‌بری و می‌گویی Ich habe eine Frage. | tip: «آینه فراگه هابن»؛ a در Frage کشیده است.
-wissen | Ich weiß es nicht. | نمی‌دانم. | use: wissen یعنی «دانستن»: یک خبر، یک جواب یا یک چیز را دانستن. آدم و جا را kennen می‌کنی، ولی جواب را wissen. | tip: i کوتاه است و ss مثل «س»: «ویسن».
+wissen | Ich weiß es nicht. | نمی‌دانم. | use: wissen یعنی «دانستن»: یک خبر، یک جواب یا یک چیز را دانستن. آدم و جا را «می‌شناسی» (kennen)، ولی جواب را «می‌دانی» (wissen). | tip: i کوتاه است و ss مثل «س»: «ویسن».
 sagen | Wie sagt man das? | این را چطور می‌گویند؟ | use: sagen یعنی «گفتن». Wie sagt man das? یعنی «این را چطور می‌گویند؟». | tip: a کشیده است و s اول مثل «ز»: «زاگن».
 auf Deutsch | Was ist das auf Deutsch? | این به آلمانی چیست؟ | use: auf Deutsch یعنی «به آلمانی». برای هر زبانی همین‌طور: auf Persisch یعنی «به فارسی». | tip: au مثل «آئو» است و eu در Deutsch مثل «اُی»: «آئوف دُیچ».
 Sprache | Eine Sprache lernen ist nicht leicht. | یاد گرفتن یک زبان آسان نیست. | use: Sprache یعنی «زبان»، مثل آلمانی یا فارسی. از sprechen می‌آید. | tip: sp اول «شپ» است و ch بعد از a از ته گلو: «شپراخه».

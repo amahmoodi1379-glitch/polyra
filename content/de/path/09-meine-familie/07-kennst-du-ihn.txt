@@ -2,18 +2,18 @@ code: de-u09-l07
 title: او را می‌شناسی؟
 can_do: بگویی کسی را می‌شناسی و آدم‌ها را با چند صفت ساده توصیف کنی.
 
-scene: وندا یک عکس از کلاس آلمانی‌اش نشان می‌دهد. لنا هیچ‌کدام از آدم‌های کلاس را نمی‌شناسد و کنجکاو است.
+scene: وندا یک عکس از کلاس آلمانی‌اش نشان می‌دهد. لنا هیچ‌کدام از آدم‌های کلاس را نمی‌شناسد و کنجکاو است. آخرش شوخی‌اش می‌گیرد.
 image: Close-up of Wanda's phone showing a class photo in front of the language school: Paolo making a funny face with his hands in the air, and Frau Neumann smiling calmly in her colourful scarf, other students around them. Lena, beside Wanda on the bed, points at Paolo and giggles.
-Lena: Und der Mann hier? Kennst du ihn? | این آقا اینجا چی؟ او را می‌شناسی؟
-Wanda: Ja, ich kenne ihn. Das ist Paolo. Er ist sehr lustig! | آره، او را می‌شناسم. این پائولو است. خیلی بامزه است!
-- Ja, ich kenne sie. Das ist Paolo. Er ist sehr lustig! | آره، او را می‌شناسم. این پائولو است. خیلی بامزه است!
-- Ja, ich kenne er. Das ist Paolo. Er ist sehr lustig! | آره، او را می‌شناسم. این پائولو است. خیلی بامزه است!
+Lena: Und der Mann hier? Wer ist das? | این آقا اینجا چی؟ کیست؟
+Wanda: Das ist Paolo. Er ist sehr lustig! Kennst du ihn? | این پائولو است. خیلی بامزه است! او را می‌شناسی؟
+- Das ist Paolo. Er ist sehr lustig! Kennst du sie? | این پائولو است. خیلی بامزه است! او را می‌شناسی؟
+- Das ist Paolo. Er ist sehr lustig! Kennst du er? | این پائولو است. خیلی بامزه است! او را می‌شناسی؟
 why: پائولو مرد است؛ «او را» برای مرد می‌شود ihn. er برای وقتی است که خودِ او کاری می‌کند: Er ist lustig.
-Lena: Und die Frau? Kennst du sie? | آن خانم چی؟ او را می‌شناسی؟
-Wanda: Ja! Das ist Frau Neumann. Sie ist ruhig und freundlich. | آره! این خانم نویمان است. آرام و خوش‌رو است.
-- Ja! Das ist Frau Neumann. Er ist ruhig und freundlich. | آره! این خانم نویمان است. آرام و خوش‌رو است.
-- Nein! Das ist Frau Neumann. Sie ist ruhig und freundlich. | نه! این خانم نویمان است. آرام و خوش‌رو است.
-why: خانم نویمان زن است، پس sie. و وندا معلمش را خوب می‌شناسد؛ «نه» درست نیست.
+Lena: Nein, ich kenne ihn nicht. Und die Frau hier? | نه، او را نمی‌شناسم. این خانم چی؟
+Wanda: Das ist Frau Neumann. Sie ist ruhig und freundlich. | این خانم نویمان است. آرام و خوش‌رو است.
+- Das ist Frau Neumann. Er ist ruhig und freundlich. | این خانم نویمان است. آرام و خوش‌رو است.
+- Das ist Paolo. Sie ist ruhig und freundlich. | این پائولو است. آرام و خوش‌رو است.
+why: خانم نویمان زن است، پس sie، نه er. پائولو را هم که همین الان دیدند؛ این خانم معلم است.
 Lena: Und ich? Kennst du mich? | و من؟ من را می‌شناسی؟
 Wanda: Natürlich kenne ich dich! | البته که تو را می‌شناسم!
 - Natürlich kenne ich mich! | البته که خودم را می‌شناسم!
@@ -28,8 +28,8 @@ ruhig | Sie ist ruhig. | او آرام است. | use: ruhig یعنی «آرام�
 freundlich | Frau Neumann ist freundlich. | خانم نویمان خوش‌رو است. | use: freundlich یعنی «خوش‌رو» یا «مهربان»: کسی که با لبخند و با حوصله با تو حرف می‌زند. Freund را می‌شناسی؛ freundlich یعنی «دوستانه». | tip: eu مثل «اُی»: «فرُیندلیش».
 
 pattern: او را، تو را، من را: ihn، sie، dich، mich
-ask: بشنو: وندا گفت ich kenne ihn و لنا پرسید kennst du mich. «او را» و «من را» چه شدند؟
-see: Ja, ich kenne ihn. | آره، او را می‌شناسم.
+ask: بشنو: وندا پرسید Kennst du ihn? و لنا پرسید Kennst du mich?. «او را» و «من را» چه شدند؟
+see: Das ist Paolo. Kennst du ihn? | این پائولو است. او را می‌شناسی؟
 see: Kennst du mich? | من را می‌شناسی؟
 note: فارسی «را» را بعد از کلمه می‌آورد: «او را»، «من را». آلمانی خودِ کلمه را عوض می‌کند.
 note: er می‌شود ihn؛ sie همان sie می‌ماند.

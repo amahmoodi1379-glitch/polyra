@@ -24,7 +24,7 @@ alt | Der Schrank ist alt. | کمد کهنه است. | use: alt برای چیز�
 neu | Die Lampe ist neu. | چراغ نو است. | use: neu یعنی «نو» یا «تازه». با «نو»ی فارسی هم‌ریشه است! | tip: eu مثل «اُی» است: «نُی».
 aber | Klein, aber gut! | کوچک، اما خوب! | use: aber یعنی «اما» یا «ولی». دو چیز را کنار هم می‌گذارد که با هم فرق دارند. | tip: a اول کشیده است و er آخر نرم: «آبا».
 
-pattern: بعد از ist عوض نمی‌شود
+pattern: groß بعد از ist عوض نمی‌شود
 ask: بشنو: der Tisch، die Lampe و das Bett. groß بعد از ist عوض شد؟
 see: Der Tisch ist groß. | میز بزرگ است.
 see: Die Lampe ist groß. | چراغ بزرگ است.

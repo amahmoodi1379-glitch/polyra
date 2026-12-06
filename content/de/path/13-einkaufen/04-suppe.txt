@@ -26,7 +26,7 @@ pattern: جمعِ Nudel و Suppe
 ask: بشنو: die Nudel و die Nudeln. آخر کلمه چه آمد؟
 see: Die Nudel ist lang. | رشته دراز است.
 see: Die Nudeln sind lecker. | ماکارونی خوشمزه است.
-note: خیلی از اسم‌هایی که آخرشان el یا e است با n جمع می‌شوند: Nudel، Nudeln؛ Suppe، Suppen؛ مثل Tomate، Tomaten.
+note: خیلی از اسم‌های die که آخرشان e یا el است با n جمع می‌شوند: Nudel، Nudeln؛ Suppe، Suppen؛ مثل Tomate، Tomaten. (اسم‌های der مثل Vogel این‌طور نیستند: die Vögel.)
 note: ماکارونی را معمولاً جمع می‌گوییم، چون همیشه چندتاست.
 row: die | Nudel | die | *Nudeln* | ماکارونی، ماکارونی‌ها
 row: die | Suppe | die | *Suppen* | سوپ، سوپ‌ها

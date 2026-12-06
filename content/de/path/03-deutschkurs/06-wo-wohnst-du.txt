@@ -19,7 +19,7 @@ role: Wanda
 
 new:
 wohnen | Ich wohne in Berlin. | من در برلین زندگی می‌کنم. | use: wohnen یعنی «زندگی کردن» به معنی ساکن بودن: جایی که خانه‌ات آنجاست. | tip: w مثل «و» است، h خوانده نمی‌شود و o کشیده است: «وونِن».
-in | Lena wohnt in Hamburg. | لنا در هامبورگ زندگی می‌کند. | use: in یعنی «در» یا «توی»: in Berlin یعنی «در برلین». | tip: مثل «این» فارسی، ولی کوتاه: «این».
+in | Paolo wohnt in Kreuzberg. | پائولو در کرویتسبرگ زندگی می‌کند. | use: in یعنی «در» یا «توی»: in Berlin یعنی «در برلین». | tip: مثل «این» فارسی، ولی کوتاه: «این».
 Stadt | Berlin ist eine Stadt. | برلین یک شهر است. | use: Stadt یعنی «شهر»: die Stadt. | tip: St اول «شت» است و dt آخر یک «ت»: «شتات».
 Land | Iran ist ein Land. | ایران یک کشور است. | use: Land یعنی «کشور»: das Land. | tip: a کوتاه است و d آخر مثل «ت»: «لانت».
 jetzt | Ich wohne jetzt in Berlin. | الان در برلین زندگی می‌کنم. | use: jetzt یعنی «الان» یا «حالا». | tip: j مثل «ی» است و tzt آخر یک «تست» کوتاه: «یِتست».

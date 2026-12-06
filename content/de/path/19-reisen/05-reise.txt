@@ -19,7 +19,7 @@ role: Wanda
 
 new:
 Reise | Die Reise ist toll! | این سفر عالی است! | use: Reise یعنی «سفر». اسمی از die است: die Reise. | tip: ei مثل «آی» است و s وسط مثل «ز»: «رایزه».
-eine Reise machen | Im Sommer mache ich eine Reise. | تابستان به سفر می‌روم. | use: یعنی «سفر رفتن». آلمانی کلمه‌به‌کلمه می‌گوید «یک سفر می‌سازم»، با همان machen. | tip: همه را با هم و نرم بگو: «آینه رایزه ماخِن».
+eine Reise machen | Im Sommer mache ich eine Reise. | تابستان به سفر می‌روم. | use: یعنی «سفر رفتن» یا «سفر کردن». آلمانی هم مثل فارسی با «کردن» می‌گوید: machen، کلمه‌به‌کلمه «یک سفر می‌کنم». | tip: همه را با هم و نرم بگو: «آینه رایزه ماخِن».
 reisen | Reist du gern? | سفر کردن را دوست داری؟ | use: reisen یعنی «سفر کردن». با gern می‌گویی سفر را دوست داری: Ich reise gern. | tip: s وسط مثل «ز» است: «رایزِن».
 
 pattern: reisen

@@ -2,9 +2,9 @@ code: de-u10-l06
 title: قدم زدن
 can_do: بگویی دوست داری قدم بزنی، بدوی، موسیقی گوش بدهی یا آواز بخوانی.
 
-scene: یکشنبه، کنار رود اشپره. لنا وندا را برای قدم زدن صدا کرده؛ فلیکس هم با هدفون پشت سرشان می‌آید و آرام چیزی زمزمه می‌کند.
-image: A sunny Sunday afternoon on a path along the river Spree in Berlin, golden autumn trees, people walking. Lena, in her yellow sweater and a light coat, walks next to Wanda and chats; a few steps behind, Felix with headphones on his ears hums with his eyes half closed. Ducks on the water, a bridge in the distance.
-Lena: Am Sonntag gehen wir spazieren. Kommst du mit? | یکشنبه می‌رویم قدم بزنیم. تو هم می‌آیی؟
+scene: صبح یکشنبه. لنا در اتاق وندا را می‌زند: می‌خواهد کنار رود اشپره قدم بزند. فلیکس هم با هدفون پشت سرش ایستاده و آرام چیزی زمزمه می‌کند.
+image: Sunday morning at the open door of Wanda's room in the student residence. Lena, in her yellow sweater and a light coat, invites Wanda for a walk and points to the sunny autumn day outside the corridor window; just behind her Felix, headphones on his ears, hums with his eyes half closed. Wanda, in a cosy sweater, smiles in the doorway.
+Lena: Heute gehen wir spazieren. Kommst du mit? | امروز می‌رویم قدم بزنیم. تو هم می‌آیی؟
 Wanda: Ja, gern! Ich laufe gern. | آره، با کمال میل! پیاده‌روی را دوست دارم.
 - Ja, gern! Ich läuft gern. | آره، با کمال میل! پیاده‌روی را دوست دارم.
 - Leider! Ich laufe gern. | متأسفانه! پیاده‌روی را دوست دارم.
@@ -14,7 +14,7 @@ Wanda: Felix singt? Toll, ich will das hören! | فلیکس آواز می‌خو
 - Felix singt? Toll, ich will das essen! | فلیکس آواز می‌خواند؟ معرکه، می‌خواهم بخورمش!
 - Felix singt? Leider, ich will das hören! | فلیکس آواز می‌خواند؟ متأسفانه، می‌خواهم بشنوم!
 why: آواز را می‌شنویم، نمی‌خوریم! و leider اینجا جا ندارد؛ وندا خوشحال است.
-Lena: Am Sonntag um zehn! | یکشنبه ساعت ده!
+Lena: Gut! Wir gehen jetzt! | خوب! همین الان می‌رویم!
 role: Wanda
 
 new:
@@ -31,9 +31,9 @@ note: laufen مثل fahren است: با du و er صدای وسطش عوض می�
 note: au می‌شود äu و صدایش «اُی» است: du läufst، er läuft.
 note: hören و singen عوض نمی‌شوند؛ با er فقط یک t آخرشان می‌آید: er hört، er singt.
 note: spazieren gehen هم دو تکه است: gehen دوم جمله و spazieren آخر جمله: Wir gehen spazieren.
-row: ich | *laufe* | من می‌دوم
-row: du | *läufst* | تو می‌دوی
-row: er | *läuft* | او می‌دود
+row: ich | *laufe* | من پیاده‌روی می‌کنم
+row: du | *läufst* | تو پیاده‌روی می‌کنی
+row: er | *läuft* | او پیاده‌روی می‌کند
 row: er | *hört* | او می‌شنود
 row: er | *singt* | او آواز می‌خواند
 row: wir | gehen | *spazieren* | ما قدم می‌زنیم

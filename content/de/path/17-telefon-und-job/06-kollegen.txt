@@ -10,7 +10,7 @@ Wanda: Freut mich! Ich bin Wanda. | خوشوقتم! من وندا هستم.
 - Guten Abend, Herr Tim! | عصر بخیر، آقای تیم!
 why: تازه آشنا شده‌اند، پس وقت خداحافظی نیست. صبح است، نه عصر، و Herr را پیش از اسم خانوادگی می‌گویند، نه پیش از اسم کوچک یک همکار جوان.
 Tim: Hallo, Wanda! Wir verkaufen hier Bücher und Hefte. | سلام، وندا! ما اینجا کتاب و دفتر می‌فروشیم.
-Lisa: Die Kasse ist dort. Heute bist du da! | صندوق آنجاست. امروز تو آنجایی!
+Lisa: Die Kasse ist dort. Heute arbeitest du dort! | صندوق آنجاست. امروز تو آنجا کار می‌کنی!
 Wanda: Die Kasse? Oh ... okay! | صندوق؟ اوه... باشه!
 - Die Kasse? Guten Appetit! | صندوق؟ نوش جان!
 - Die Kasse? Gute Nacht! | صندوق؟ شب بخیر!
@@ -28,7 +28,7 @@ pattern: verkaufen
 ask: تیم گفت Wir verkaufen Bücher. اگر از خودش یا از رئیس بگوید چه می‌شود؟ بشنو.
 see: Wir verkaufen Bücher. | ما کتاب می‌فروشیم.
 see: Der Chef verkauft Bücher. | رئیس کتاب می‌فروشد.
-note: verkaufen مثل kaufen صرف می‌شود: ich verkaufe، er verkauft، wir verkaufen.
+note: شکل‌های verkaufen مثل kaufen است: ich verkaufe، er verkauft، wir verkaufen.
 note: ver هیچ‌وقت جدا نمی‌شود و به فعل چسبیده می‌ماند؛ برعکسِ an در anrufen.
 note: Verkäufer یعنی «کسی که می‌فروشد»؛ از همین verkaufen آمده.
 row: wir | *verkaufen* | ما می‌فروشیم

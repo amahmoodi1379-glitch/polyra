@@ -25,7 +25,7 @@ warten | Ich warte schon zwanzig Minuten! | بیست دقیقه است منتظ�
 schon | Ich bin schon da! | من رسیده‌ام! | use: schon یعنی «دیگر» یا «از قبل»: یعنی کاری زودتر از آنچه فکر می‌کنی شده است. Ich warte schon zwanzig Minuten یعنی «الان بیست دقیقه است منتظرم». | tip: sch مثل «ش» و o کشیده: «شون».
 
 pattern: warten: یک e برای راحتی
-ask: میا گفت ich warte. اگر از وندا بپرسد «منتظری؟» چه می‌گوید؟ بشنو.
+ask: میا گفت Ich warte. وقتی از دوستش می‌پرسد «منتظری؟» چه می‌گوید؟ بشنو.
 see: Ich warte schon zwanzig Minuten! | بیست دقیقه است منتظرم!
 see: Wartest du? | منتظری؟
 note: warten مثل arbeiten است: خودش با t تمام می‌شود.

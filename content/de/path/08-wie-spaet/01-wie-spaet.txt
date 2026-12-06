@@ -2,23 +2,23 @@ code: de-u08-l01
 title: ساعت چند است؟
 can_do: ساعت را بپرسی و بگویی: ساعت کامل، نیم و ربع.
 
-scene: صبح دوشنبه. کلاس وندا ساعت نه شروع می‌شود و راهِ اتوبوس بیست دقیقه است. باتری موبایلش تمام شده و ساعت ندارد. از آقایی در ایستگاه اتوبوس ساعت را می‌پرسد.
+scene: صبح دوشنبه. کلاس وندا ساعت نه شروع می‌شود و راهِ اتوبوس نیم ساعت است. باتری موبایلش تمام شده و ساعت ندارد. از آقایی در ایستگاه اتوبوس ساعت را می‌پرسد.
 image: A Berlin bus stop on a cold Monday morning, with a digital arrival board showing only symbols and a yellow bus far down the street. Wanda, holding her phone with a dead black screen, asks the Passant in a rain jacket, who checks his wristwatch. Her breath shows in the cold air; Wanda looks worried.
 Wanda: Entschuldigung, wie spät ist es? | ببخشید، ساعت چند است؟
 - Entschuldigung, wie alt ist es? | ببخشید، چند سالش است؟
 - Entschuldigung, wie viel kostet das? | ببخشید، این چند است؟
 why: وندا ساعت را می‌خواهد: Wie spät ist es?. wie alt برای سن است و Wie viel kostet das? برای قیمت.
 Passant: Es ist halb neun. | ساعت هشت و نیم است.
-Wanda: Halb neun? Oh nein! Der Bus kommt in zehn Minuten! | هشت و نیم؟ اوه نه! اتوبوس ده دقیقهٔ دیگر می‌آید!
+Wanda: Halb neun? Oh nein! Wo ist der Bus? | هشت و نیم؟ اوه نه! اتوبوس کجاست؟
 - Halb neun? Super, ich habe Zeit! | هشت و نیم؟ عالی، وقت دارم!
-- Halb neun? Oh nein! Der Bus kommt in zehn Uhr! | هشت و نیم؟ اوه نه! اتوبوس در ساعت ده می‌آید!
-why: کلاس ساعت نه است و راه بیست دقیقه؛ وندا وقت ندارد! برای «ده دقیقهٔ دیگر» می‌گوییم in zehn Minuten، نه zehn Uhr.
+- Halb neun? Gute Nacht! | هشت و نیم؟ شب بخیر!
+why: کلاس ساعت نه است و راه نیم ساعت؛ وندا اصلاً وقت ندارد! و صبح است، نه وقت خواب.
 Passant: Der Bus? Dort, er kommt! | اتوبوس؟ آنجا، دارد می‌آید!
 role: Wanda
 
 new:
 Wie spät ist es? | Wie spät ist es? | ساعت چند است؟ | use: یعنی «ساعت چند است؟». کلمه‌به‌کلمه «چقدر دیر است؟». جوابش با Es ist ... شروع می‌شود. | tip: Sp اول مثل «اِشپ» است و ä مثل «اِ»ی کشیده: «وی اِشپِت ایست اِس».
-Uhr | Es ist drei Uhr. | ساعت سه است. | use: Uhr یعنی «ساعت»: هم ساعتِ مچی و دیواری، هم وقتی ساعت را می‌گویی: drei Uhr یعنی «ساعت سه». Uhr فقط بعد از عدد می‌آید. | tip: h خوانده نمی‌شود و r آخر نرم است: «اوآ».
+Uhr | Es ist drei Uhr. | ساعت سه است. | use: Uhr یعنی «ساعت»: هم ساعتِ مچی و دیواری، هم وقتی ساعت را می‌گویی: drei Uhr یعنی «ساعت سه». وقتی ساعت را می‌گویی، Uhr بعد از عدد می‌آید. | tip: h خوانده نمی‌شود و r آخر نرم است: «اوآ».
 halb | Es ist halb vier. | ساعت سه و نیم است. | use: halb یعنی «نیم». حواست باشد: halb vier یعنی «نیم ساعت مانده به چهار»، یعنی سه و نیم، نه چهار و نیم! | tip: l و b را با هم بگو و b آخر مثل «پ»: «هالپ».
 Viertel | Es ist Viertel nach drei. | ساعت سه و ربع است. | use: Viertel یعنی «ربع». Viertel nach drei یعنی «ربع گذشته از سه». | tip: V آلمانی مثل «ف» است: «فیرتل».
 Minute | Eine Minute, bitte! | یک دقیقه، لطفاً! | use: Minute یعنی «دقیقه». برای چند دقیقه می‌گویی Minuten: zehn Minuten. | tip: تکیه روی nu است: «مینوته».
@@ -43,6 +43,6 @@ Es ist halb neun. | ساعت هشت و نیم است.
 Es ist Viertel nach acht. | ساعت هشت و ربع است.
 Es ist Viertel vor zwölf. | یک ربع به دوازده است.
 Es ist zehn Uhr. | ساعت ده است.
-Der Bus kommt in zehn Minuten. | اتوبوس ده دقیقهٔ دیگر می‌آید.
+Zehn Minuten? Kein Problem! | ده دقیقه؟ مشکلی نیست!
 Eine Minute, bitte! | یک دقیقه، لطفاً!
 Die Uhr ist neu. | ساعت نو است.

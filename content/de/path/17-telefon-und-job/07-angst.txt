@@ -20,7 +20,7 @@ role: Wanda
 new:
 Angst | Keine Angst! | نترس! | use: Angst یعنی «ترس». Keine Angst! یعنی «نترس!» یا «نگران نباش!»: وقتی می‌خواهی به کسی دل‌گرمی بدهی. | tip: a کوتاه است و ng مثل «نگ» در «رنگ»، بی صدای گ واضح: «آنگست».
 Angst haben | Ich habe Angst. | می‌ترسم. | use: Angst haben یعنی «ترسیدن». آلمانی کلمه‌به‌کلمه می‌گوید «ترس دارم»، مثل Hunger haben و Zeit haben. | tip: habe و Angst را به هم بچسبان: «هابه آنگست».
-traurig | Bist du traurig? | ناراحتی؟ | use: traurig یعنی «غمگین» یا «ناراحت». وقتی دلت گرفته، می‌گویی ich bin traurig. | tip: au مثل «آئو» است و ig آخر مثل «ایش»: «تراوریش».
+traurig | Bist du traurig? | ناراحتی؟ | use: traurig یعنی «غمگین» یا «ناراحت». وقتی دلت گرفته، می‌گویی ich bin traurig. | tip: au مثل «آئو» است و ig آخر مثل «ایش»: «ترائوریش».
 geben | Ich gebe dir das Buch. | کتاب را به تو می‌دهم. | use: geben یعنی «دادن». چیزی را به دست کسی می‌دهی، یا مثل رئیس به کسی وقت می‌دهی. | tip: e اول کشیده است، مثل «ای»ِ بلند: «گِیبِن».
 
 pattern: geben: e در «تو» و «او» i می‌شود

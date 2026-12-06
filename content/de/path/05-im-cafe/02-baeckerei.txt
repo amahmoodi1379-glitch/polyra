@@ -20,7 +20,7 @@ role: Wanda
 new:
 Bäckerei | Die Bäckerei ist hier. | نانوایی اینجاست. | use: Bäckerei یعنی «نانوایی»: die Bäckerei. در آلمان سرِ هر کوچه یکی هست، با صدها جور نان و کیک. | tip: ä مثل «اِ» است و ei مثل «آی»؛ تأکید روی آخر: «بِکِرای».
 Brot | Ein Brot, bitte. | یک نان، لطفاً. | use: Brot یعنی «نان»، نانِ بزرگ: das Brot. | tip: o کشیده است و t آخر واضح: «بروت».
-Brötchen | Drei Brötchen, bitte! | سه تا نان کوچک، لطفاً! | use: Brötchen یعنی «نانِ گردِ کوچک»، صبحانهٔ هر روزِ آلمانی‌ها: das Brötchen. chen آخر یعنی «کوچک»: Brot، Brötchen. | tip: ö را مثل schön بگو و ch نرم است: «برُوتشِن».
+Brötchen | Drei Brötchen, bitte! | سه تا نان کوچک، لطفاً! | use: Brötchen یعنی «نانِ گردِ کوچک»، صبحانهٔ هر روزِ آلمانی‌ها: das Brötchen. chen آخر یعنی «کوچک»: Brot، Brötchen. | tip: ö را مثل schön بگو و t و ch را جدا بگو (Bröt-chen)؛ ch نرم است: «برُوت-شِن».
 Kuchen | Der Kuchen ist sehr gut! | کیک خیلی خوب است! | use: Kuchen یعنی «کیک»: der Kuchen. | tip: u کشیده است و ch بعد از u از ته گلو، مثل «خ»: «کوخِن».
 
 pattern: جمعِ اسم‌های chen عوض نمی‌شود

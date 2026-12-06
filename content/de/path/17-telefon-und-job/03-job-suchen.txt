@@ -2,7 +2,7 @@ code: de-u17-l03
 title: دنبال کار
 can_do: بگویی دنبال چه می‌گردی و چه پیدا می‌کنی.
 
-scene: بعد از کلاس، وندا و پائولو در کافهٔ نزدیک مدرسهٔ زبان نشسته‌اند. وندا به پول بیشتری نیاز دارد و دنبال کار است. پائولو گوشی‌اش را درمی‌آورد: او همیشه کار را در اینترنت پیدا می‌کند.
+scene: بعد از کلاس، وندا در کافهٔ نزدیک مدرسهٔ زبان نشسته؛ به پول بیشتری نیاز دارد و دنبال کار است. پائولو وارد می‌شود، کنارش می‌نشیند و گوشی‌اش را درمی‌آورد: او همیشه کار را در اینترنت پیدا می‌کند.
 image: A small café near the language school after class. Wanda and Paolo sit at a round table with two coffees; Paolo, talking with his hands, shows Wanda a list of job adverts on his phone screen (shown only as coloured blocks, no readable text). Wanda frowns thoughtfully, her notebook open.
 Paolo: Hallo, Wanda! Was machst du hier? | سلام، وندا! اینجا چه کار می‌کنی؟
 Wanda: Ich suche einen Job. Ich brauche Geld. | دنبال یک کار می‌گردم. پول لازم دارم.
@@ -21,13 +21,13 @@ new:
 suchen | Ich suche einen Job. | دنبال کار می‌گردم. | use: suchen یعنی «دنبال چیزی گشتن». فارسی می‌گوید «دنبالِ ... می‌گردم»، ولی آلمانی فقط می‌گوید ich suche و بعد خودِ آن چیز. | tip: s اول مثل «ز» است و ch بعد از u از ته گلو، مثل «خ»: «زوخِن».
 finden | Ich finde den Schlüssel nicht. | کلید را پیدا نمی‌کنم. | use: finden یعنی «پیدا کردن». اول suchen (می‌گردی)، بعد finden (پیدا می‌کنی)! | tip: i کوتاه است و d مثل «د» واضح: «فیندِن».
 Firma | Die Firma ist in Berlin. | شرکت در برلین است. | use: Firma یعنی «شرکت»، جایی که آدم‌ها در آن کار می‌کنند. اسمی از die است: die Firma. | tip: مثل «فیرما» در فارسی. r نرم است.
-Büro | Das Büro ist klein. | دفتر کوچک است. | use: Büro یعنی «دفتر کار» یا «اداره»: اتاقی با میز و کامپیوتر. اسمی از das است: das Büro. | tip: ü را با لب‌های گرد برای «او» و صدای «ای» بگو. تکیه روی آخر است: «بورو».
+Büro | Das Büro ist klein. | دفتر کوچک است. | use: Büro یعنی «دفتر کار» یا «اداره»: اتاقی با میز و کامپیوتر. اسمی از das است: das Büro. | tip: برای ü، لب‌ها را مثل «او» گرد کن و «ای» بگو. تکیه روی آخر است: «بورو».
 
 pattern: suchen و finden
 ask: پائولو گفت Ich finde Jobs و Eine Firma sucht. بشنو: آخرِ finde و sucht چه فرقی دارد؟
 see: Ich suche einen Job. | دنبال کار می‌گردم.
 see: Eine Firma sucht eine Studentin. | یک شرکت دنبال یک دانشجو است.
-note: suchen و finden هر دو مثل wohnen صرف می‌شوند: با ich آخرشان e و با er و sie آخرشان t.
+note: شکل‌های suchen و finden مثل wohnen است: با ich آخرشان e و با er و sie آخرشان t.
 note: Ich finde den Text gut را از قبل می‌شناسی؛ یعنی «به نظرم متن خوب است». ولی معنی اصلیِ finden «پیدا کردن» است.
 note: جمعِ Job فقط یک s می‌گیرد، مثل die Fotos: die Jobs.
 row: ich | *suche* | من دنبال ... می‌گردم

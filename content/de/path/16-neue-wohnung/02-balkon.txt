@@ -22,13 +22,13 @@ role: Wanda
 
 new:
 gefallen | Die Wohnung gefällt mir! | از آپارتمان خوشم می‌آید! | use: gefallen یعنی «خوش آمدن» یا «پسندیدن». آلمانی می‌گوید «آپارتمان به من خوش می‌آید»: Die Wohnung gefällt mir. | tip: در gefällt، ä کوتاه است، مثل «اِ»: «گه‌فِلت». e اول خیلی کوتاه است.
-Balkon | Der Balkon ist toll. | بالکن عالی است. | use: Balkon یعنی «بالکن»؛ فارسی هم همین کلمه را دارد. اسمی از der است: der Balkon. | tip: تکیه روی kon است: «بال‌کُن». در جنوب آلمان «بالکونگ» هم می‌گویند.
+Balkon | Der Balkon ist toll. | بالکن عالی است. | use: Balkon یعنی «بالکن»؛ فارسی هم همین کلمه را دارد. اسمی از der است: der Balkon. | tip: تکیه روی kon است: «بال‌کُن». خیلی‌ها آخرش را کمی تودماغی می‌گویند: «بال‌کونگ»؛ هر دو درست است.
 Garten | Es gibt auch einen Garten. | یک باغچه هم هست. | use: Garten یعنی «باغ» یا «باغچه». اسمی از der است، پس einen Garten. | tip: a کشیده است و r نرم: «گارتن».
 lieben | Ich liebe Blumen! | من عاشق گلم! | use: lieben یعنی «خیلی دوست داشتن» یا «عاشق بودن»، قوی‌تر از mögen. برای آدم‌ها و چیزها هر دو. | tip: ie کشیده است: «لیبن».
 
 teaches:
 liebe | دوست دارم، عاشقم | Ich liebe Gärten! | من عاشق باغچه‌ام! | note: liebe همان lieben است با ich، مثل ich wohne: آخرش e. Ich liebe ... یعنی «عاشق ... هستم».
-Gärten | باغچه‌ها | Ich liebe Gärten! | من عاشق باغچه‌ام! | note: Gärten یعنی «باغچه‌ها»، چندتا Garten. a آن ä می‌شود، مثل Glas و Gläser: der Garten، die Gärten.
+Gärten | باغچه‌ها | Ich liebe Gärten! | من عاشق باغچه‌ام! | note: Gärten یعنی «باغچه‌ها»، چندتا Garten. در جمع، a آن ä می‌شود: der Garten، die Gärten.
 
 pattern: gefallen: «خوشم می‌آید»
 ask: وندا گفت Die Wohnung gefällt mir! و میا پرسید Gefällt dir die Küche?. بشنو: «من» و «تو» کجا آمدند؟

@@ -28,8 +28,8 @@ ask: بشنو: وندا می‌گوید einen Bruder و keinen Sohn. اگر خو
 see: Ich habe einen Bruder. | یک برادر دارم.
 see: Ich habe keinen Sohn! | پسر ندارم!
 note: einen را از کافه می‌شناسی: Ich möchte einen Tee.
-note: اسم‌های der وقتی آن‌ها را داری، می‌خواهی یا برمی‌داری عوض می‌شوند: ein می‌شود einen، kein می‌شود keinen و der می‌شود den.
-note: اسم‌های die و das عوض نمی‌شوند: eine Schwester، ein Kind.
+note: وقتی چیزی از اسم‌های der را داری، می‌خواهی یا برمی‌داری، کلمهٔ پیش از اسم عوض می‌شود: ein می‌شود einen، kein می‌شود keinen و der می‌شود den.
+note: پیش از اسم‌های die و das چیزی عوض نمی‌شود: eine Schwester، ein Kind.
 row: der | Bruder | ich | habe | *einen* | Bruder | یک برادر دارم
 row: der | Bruder | ich | habe | *keinen* | Bruder | برادر ندارم
 row: der | Apfel | ich | nehme | *den* | Apfel | سیب را برمی‌دارم
