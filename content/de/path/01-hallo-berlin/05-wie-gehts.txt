@@ -1,0 +1,43 @@
+code: de-u01-l05
+title: حالت چطوره؟
+can_do: صبح سلام کنی، حال دوستت را بپرسی و بگویی حالت خوب است.
+
+scene: صبح، وندا با موهای ژولیده از اتاقش بیرون می‌آید. یوناس در راهرو است، با دو لیوان قهوه.
+image: Early morning in the residence corridor. Wanda, still sleepy with messy hair and holding a toothbrush, meets Jonas who is already dressed and cheerful, holding two mugs of coffee. Soft morning light through a tall window.
+Jonas: Guten Morgen, Wanda! Wie geht's? | صبح بخیر، وندا! حالت چطوره؟
+Wanda: Guten Morgen! Gut, danke. Und dir? | صبح بخیر! خوبم، ممنون. تو چطوری؟
+- Ich heiße Wanda. | اسم من وندا است.
+- Kaffee, bitte. | قهوه، لطفاً.
+why: یوناس حالش را پرسید؛ وندا جواب می‌دهد و حال او را هم می‌پرسد.
+Jonas: Sehr gut, danke! Kaffee? | خیلی خوب، ممنون! قهوه؟
+Wanda: Ja, bitte! | آره، لطفاً!
+- Nein, ich bin Wanda. | نه، من وندا هستم.
+- Wie heißt du? | اسمت چیست؟
+why: یوناس به او قهوه تعارف می‌کند. وندا اسم یوناس را هم می‌داند!
+role: Wanda
+
+new:
+guten Morgen | Guten Morgen! | صبح بخیر! | use: یعنی «صبح بخیر». صبح‌ها، تا حدود ساعت ده یا یازده، به جای hallo می‌گویی؛ به همه، دوست یا غریبه. | tip: g آلمانی همیشه «گ» است. r در Morgen خیلی نرم است، نزدیک «غ»ِ سبک: «گوتن مُرگن».
+Wie geht's? | Wie geht's? | حالت چطوره؟ | use: یعنی «حالت چطوره؟». خودمانی است و به دوست‌ها و آشناها می‌گویی، معمولاً درست بعد از سلام. | tip: ' و s آخر یعنی es که کوتاه شده؛ geht's را یک کلمه بگو: «گِیتس».
+gut | Gut, danke. | خوبم، ممنون. | use: gut یعنی «خوب». جواب Wie geht's? همین است: Gut! یعنی «خوبم!». | tip: u مثل «او» کشیده است و t آخر واضح: «گوت».
+sehr | Sehr gut! | خیلی خوب! | use: sehr یعنی «خیلی». پیش از gut می‌آید: sehr gut یعنی «خیلی خوب». | tip: eh یک «ای»ِ کشیده است و r آخر تقریباً شنیده نمی‌شود: «زیا». s اول مثل «ز» است.
+
+teaches:
+dir | (به) تو | Gut, danke. Und dir? | خوبم، ممنون. تو چطوری؟ | note: dir هم یعنی «تو»، ولی بعد از Wie geht's? جوابِ کوتاه این است: Und dir? یعنی «و حال تو چطور؟». پس بعد از اسم پرسیدن می‌گویی Und du? و بعد از حال پرسیدن Und dir?.
+
+pattern: Und du? یا Und dir?
+ask: وندا یک بار گفت Und du? و یک بار Und dir?. بشنو: هر کدام بعد از چه سؤالی آمد؟
+see: Ich heiße Wanda. Und du? | اسم من وندا است. تو چی؟
+see: Gut, danke. Und dir? | خوبم، ممنون. تو چطوری؟
+note: هر دو یعنی «تو چی؟»: جواب دادی و همان سؤال را برمی‌گردانی.
+note: بعد از Wie heißt du? می‌گویی Und du?.
+note: بعد از Wie geht's? می‌گویی Und dir?؛ آلمانی برای حال پرسیدن dir می‌خواهد. فعلاً همین دو را مثل دو تکه حفظ کن.
+
+practice:
+Guten Morgen, Jonas! | صبح بخیر، یوناس!
+Wie geht's? | حالت چطوره؟
+Gut, danke. Und dir? | خوبم، ممنون. تو چطوری؟
+Sehr gut! | خیلی خوب!
+Lena: Guten Morgen, Wanda! Wie geht's? | صبح بخیر، وندا! حالت چطوره؟
+Ja, sehr gut, danke! | آره، خیلی خوبم، ممنون!
+Kaffee? Ja, bitte! | قهوه؟ آره، لطفاً!

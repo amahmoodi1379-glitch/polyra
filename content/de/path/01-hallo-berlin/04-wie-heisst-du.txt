@@ -1,0 +1,43 @@
+code: de-u01-l04
+title: اسمت چیه؟
+can_do: اسم کسی را بپرسی و اسم خودت را بگویی.
+
+scene: آشپزخانهٔ مشترکِ خوابگاه. دختری دارد چای درست می‌کند. بعد یک پسر هم وارد می‌شود.
+image: The shared kitchen of the student residence, a bit messy and cheerful, with a big fridge covered in notes. Lena pours tea from a kettle and greets Wanda; Felix comes in through the door shyly, headphones round his neck, raising a hand. A window with Berlin rooftops behind.
+Lena: Hallo! Ich heiße Lena. | سلام! اسم من لنا است.
+Wanda: Hallo, Lena! Ich heiße Wanda. | سلام، لنا! اسم من وندا است.
+- Tschüss, Lena! | خداحافظ، لنا!
+- Nein, danke! | نه، ممنون!
+why: لنا تازه سلام کرده و اسمش را گفته؛ وندا هم سلام می‌کند و اسمش را می‌گوید.
+Felix: Hallo! | سلام!
+Wanda: Hallo! Wie heißt du? | سلام! اسمت چیست؟
+- Du bist Lena? | تو لنا هستی؟
+- Danke! Tschüss! | ممنون! خداحافظ!
+why: لنا آن دختر است، نه این پسر. وندا اسم او را نمی‌داند، پس می‌پرسد.
+Felix: Ich heiße Felix. Und du? | اسم من فلیکس است. تو چی؟
+role: Wanda
+
+new:
+heißen | Ich heiße Wanda. | اسم من وندا است. | use: heißen یعنی «نام داشتن». با Ich heiße اسمت را می‌گویی: Ich heiße Wanda یعنی «اسم من وندا است». کلمه‌به‌کلمه می‌شود «من وندا نام دارم». | tip: ei مثل «آی» است و ß مثل «س»: «هایسن».
+wie | Wie heißt du? | اسمت چیست؟ | use: wie یعنی «چطور». آلمانی برای پرسیدن اسم می‌گوید Wie heißt du?، کلمه‌به‌کلمه «چطور نام داری؟». | tip: w آلمانی مثل «و» فارسی است و ie یک «ای» کشیده: «وی».
+
+teaches:
+und | و | Ich heiße Felix. Und du? | اسم من فلیکس است. تو چی؟ | note: und یعنی «و». Und du? یعنی «و تو؟»، یعنی «تو چی؟»: جواب دادی و حالا همان را از خودش می‌پرسی. d آخر مثل «ت» گفته می‌شود: «اونت».
+
+pattern: اسمم ... است، اسمت ... است
+ask: لنا و وندا اسمشان را می‌گویند و وندا اسم فلیکس را می‌پرسد. بشنو: heiße و heißt چه فرقی دارند؟
+see: Ich heiße Wanda. | اسم من وندا است.
+see: Wie heißt du? | اسمت چیست؟
+note: در فارسی هم آخر کلمه با «من» و «تو» عوض می‌شود: «دارم» و «داری».
+note: آلمانی هم همین کار را می‌کند: با ich آخرش e می‌آید (heiße) و با du آخرش t (heißt).
+note: Ich bin Wanda و Ich heiße Wanda هر دو برای معرفی خوب‌اند.
+row: ich | heiße | اسم من ... است
+row: du | heißt | اسم تو ... است
+
+practice:
+Ich heiße Lena. | اسم من لنا است.
+Wie heißt du? | اسمت چیست؟
+Felix: Ich heiße Felix. Und du? | اسم من فلیکس است. تو چی؟
+Lukas: Hallo! Ich heiße Lukas. | سلام! اسم من لوکاس است.
+Ich bin Wanda. Und du? | من وندا هستم. تو چی؟
+Hallo! Wie heißt du? | سلام! اسمت چیست؟

@@ -105,8 +105,8 @@ export function chunkForms(word: { lemma: string; pos: Pos | string; gender: Gen
   if (word.pos !== "noun" || !word.gender) return { forms, needs: [] };
   if (word.number === "pl_only") return { forms, needs: [language === "fr" ? "les" : "die"] };
   if (word.number === "sg_only" && language === "fr") return { forms, needs: [formKey(massArticle(word.lemma, word.gender))] };
-  // The article the card shows (`displayFor` in the engine): French «un»/«une», German der/die/das.
-  const article = language === "fr" ? (word.gender === "f" ? "une" : "un") : word.gender === "f" ? "die" : word.gender === "n" ? "das" : "der";
+  // The article the card shows (`displayFor` in the engine): French «un»/«une», German der/die/das (the list's gender cell is the article).
+  const article = language === "fr" ? (word.gender === "f" ? "une" : "un") : word.gender === "die" || word.gender === "f" ? "die" : word.gender === "das" || word.gender === "n" ? "das" : "der";
   return { forms, needs: [article] };
 }
 

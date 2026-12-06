@@ -1,0 +1,50 @@
+code: de-u01-l06
+title: تو یا شما؟
+can_do: با آدم بزرگ‌تر یا غریبه مؤدبانه سلام کنی، خودت را معرفی کنی و خداحافظی کنی.
+
+scene: وندا در راه‌پلهٔ خوابگاه به خانم مسنی برمی‌خورد که با سگ کوچکش از پله‌ها بالا می‌آید. همسایهٔ طبقهٔ وندا است.
+image: A wide old staircase with a worn wooden banister in a Berlin building. Wanda, coming down, stops and smiles politely at Frau Becker, who is coming up with her small dachshund on a leash and looks at her with friendly curiosity. Light from a tall stairwell window.
+Wanda: Guten Tag! | روز بخیر!
+- Hallo! Wie geht's? | سلام! حالت چطوره؟
+- Tschüss! | خداحافظ!
+why: این خانم غریبه و بزرگ‌تر است؛ «Wie geht's?» برای او زیادی خودمانی است. tschüss هم برای رفتن است، نه رسیدن.
+Frau Becker: Guten Tag! Sie sind ...? | روز بخیر! شما ...؟
+Wanda: Ich heiße Wanda. Und Sie? | اسم من وندا است. شما چی؟
+- Ich heiße Wanda. Und du? | اسم من وندا است. تو چی؟
+- Wie heißt du? | اسمت چیست؟
+why: با کسی که «شما» صدایش می‌کنی، du نمی‌گویی؛ Sie می‌گویی.
+Frau Becker: Ich bin Frau Becker. Guten Tag, Wanda! | من خانم بکر هستم. روز بخیر، وندا!
+Wanda: Auf Wiedersehen, Frau Becker! | خداحافظ، خانم بکر!
+- Guten Tag, Frau Becker! | روز بخیر، خانم بکر!
+- Danke, Jonas! | ممنون، یوناس!
+why: وندا دارد می‌رود؛ guten Tag برای رسیدن است و موقع رفتن auf Wiedersehen می‌گوییم. این خانم هم یوناس نیست!
+role: Wanda
+
+new:
+guten Tag | Guten Tag! | روز بخیر! | use: guten Tag یعنی «روز بخیر» و همان «سلام»ِ مؤدبانهٔ آلمانی است. به آدم بزرگ‌تر، غریبه، فروشنده یا معلم می‌گویی، از حدود ظهر تا عصر. | tip: g هر دو بار «گ» است و a در Tag کشیده: «گوتن تاک». g آخرِ Tag مثل «ک» شنیده می‌شود.
+auf Wiedersehen | Auf Wiedersehen! | خداحافظ! | use: یعنی «خداحافظ»، مؤدبانه. کلمه‌به‌کلمه یعنی «تا دیدار دوباره». به غریبه‌ها و آدم‌های بزرگ‌تر می‌گویی؛ به دوست‌ها tschüss. | tip: au مثل «آئو» است. ie یک «ای» کشیده و h خوانده نمی‌شود: «آئوف ویدِرزِین».
+
+teaches:
+Sie | شما | Sie sind Frau Becker? | شما خانم بکر هستید؟ | note: Sie با S بزرگ یعنی «شما»ی مؤدبانه. با آدم بزرگ‌تر یا غریبه Sie می‌گویی، نه du؛ درست مثل «شما» و «تو» در فارسی.
+Frau | خانم | Guten Tag, Frau Becker! | روز بخیر، خانم بکر! | note: Frau یعنی «خانم». پیش از اسم خانوادگی یک زن می‌آید: Frau Becker یعنی «خانم بکر». au مثل «آئو» است: «فرائو».
+Herr | آقا | Guten Tag, Herr Weber! | روز بخیر، آقای وبر! | note: Herr یعنی «آقا» و همان Frau است برای مردها: Herr Weber یعنی «آقای وبر». r آخر نرم است: «هِر».
+
+pattern: تو و شما
+ask: وندا به لوکاس و به خانم بکر چه گفت؟ بشنو و فرق را پیدا کن.
+see: Du bist Lukas? | تو لوکاس هستی؟
+see: Sie sind Frau Becker? | شما خانم بکر هستید؟
+note: درست مثل فارسی: به دوست می‌گوییم «تو» و به آدم بزرگ‌تر یا غریبه «شما».
+note: آلمانی هم دو کلمه دارد: du یعنی «تو» و Sie یعنی «شما».
+note: کلمهٔ بعدش هم عوض می‌شود، مثل «هستی» و «هستید»: du bist و Sie sind.
+note: پس با خانم بکر Sie می‌گویی، و به‌جای Und du? هم Und Sie?.
+row: du | bist | تو ... هستی
+row: Sie | sind | شما ... هستید
+
+practice:
+Guten Tag, Frau Becker! | روز بخیر، خانم بکر!
+Sie sind Frau Becker? | شما خانم بکر هستید؟
+Danke, Herr Weber! Auf Wiedersehen! | ممنون، آقای وبر! خداحافظ!
+Ich bin Wanda. Und Sie? | من وندا هستم. شما چی؟
+Guten Tag! Sie sind Herr Schmidt? | روز بخیر! شما آقای اشمیت هستید؟
+Ja, ich bin Frau Becker. | بله، من خانم بکر هستم.
+Guten Tag. Ich heiße Wanda. | روز بخیر. اسم من وندا است.

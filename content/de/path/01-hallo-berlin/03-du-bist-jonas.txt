@@ -1,0 +1,45 @@
+code: de-u01-l03
+title: تو یوناس هستی؟
+can_do: بپرسی «تو ... هستی؟» و با بله و نه جواب بدهی.
+
+scene: کسی در اتاق وندا را می‌زند. وندا فکر می‌کند یوناس است...
+image: A long corridor of the student residence with numbered doors. Wanda opens her door with a puzzled face; Lukas stands outside grinning and waving, holding a small potted cactus as a welcome gift. Warm afternoon light.
+Lukas: Hallo! Du bist Wanda? | سلام! تو وندا هستی؟
+Wanda: Ja. Du bist Jonas? | آره. تو یوناس هستی؟
+- Nein, danke. | نه، ممنون.
+- Tschüss, Jonas! | خداحافظ، یوناس!
+why: لوکاس پرسید «تو وندا هستی؟». وندا جواب می‌دهد «آره» و بعد می‌پرسد او کیست.
+Lukas: Nein, nein! Ich bin Lukas. | نه، نه! من لوکاس هستم.
+Wanda: Oh, hallo, Lukas! | اوه، سلام لوکاس!
+- Ja, ich bin Lukas. | آره، من لوکاس هستم.
+- Danke, Jonas! | ممنون، یوناس!
+why: وندا که لوکاس نیست! و این پسر یوناس نیست، لوکاس است؛ وندا فقط سلام می‌کند.
+role: Wanda
+
+new:
+ja | Ja! | آره! | use: ja یعنی «آره» یا «بله». جواب مثبت به هر سؤالی است، با دوست یا غریبه. | tip: j آلمانی مثل «ی» فارسی است: «یا».
+nein | Nein! | نه! | use: nein یعنی «نه». اگر با danke بیاید مؤدبانه‌تر است: Nein, danke یعنی «نه، ممنون». | tip: ei در آلمانی همیشه «ای» نیست، «آی» است: «نایْن».
+
+teaches:
+du | تو | Du bist Wanda? | تو وندا هستی؟ | note: du یعنی «تو». با دوست‌ها، هم‌سن‌ها و بچه‌ها du می‌گویی، درست مثل «تو» در فارسی. حتی صدایش هم شبیه «تو»ست!
+oh | اوه | Oh, hallo, Lukas! | اوه، سلام لوکاس! | note: oh مثل «اوه» در فارسی است. وقتی یک‌دفعه چیزی را می‌فهمی یا تعجب می‌کنی، می‌گویی oh.
+
+pattern: من هستم، تو هستی
+ask: این دو را بشنو. کدام «من» است و کدام «تو»؟
+see: Ich bin Wanda. | من وندا هستم.
+see: Du bist Wanda? | تو وندا هستی؟
+note: در فارسی «هستم» با «من» می‌آید و «هستی» با «تو».
+note: آلمانی هم همین‌طور است: با ich می‌گوییم bin و با du می‌گوییم bist.
+note: bin و bist درست بعد از ich و du می‌آیند و اسم آخر جمله است.
+note: سؤال کردن اینجا مثل فارسی است: همان جمله را بگو و صدایت را آخرش بالا ببر. Du bist Wanda? یعنی «تو وندا هستی؟».
+row: ich | bin | من ... هستم
+row: du | bist | تو ... هستی
+
+practice:
+Du bist Lukas? | تو لوکاس هستی؟
+Lukas: Ja, ich bin Lukas. | آره، من لوکاس هستم.
+Jonas: Nein, ich bin Jonas. | نه، من یوناس هستم.
+Hallo! Du bist Jonas? | سلام! تو یوناس هستی؟
+Du bist Wanda? Ja! | تو وندا هستی؟ آره!
+Nein, danke. | نه، ممنون.
+Ja, danke! | آره، ممنون!

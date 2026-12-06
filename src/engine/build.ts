@@ -93,7 +93,9 @@ export function wordView(word: WordC, content: Content): WordView {
 export const massArticle = (lemma: string, gender: string | null) => (/^[aeiouyhâàäéèêëîïôöûùü]/iu.test(lemma) ? "l'" : gender === "f" ? "la" : "le");
 
 export function displayFor(lang: Lang, path: boolean): (word: WordC) => string {
-  if (!path || lang !== "fr") return (word) => displayWord(word, lang);
+  if (!path) return (word) => displayWord(word, lang);
+  // German path: «die Eltern», without the «(Pl.)» a beginner was never taught (owner's plan, 6 Dec 2026).
+  if (lang !== "fr") return (word) => (word.pos === "noun" && word.number === "pl_only" ? `die ${word.lemma}` : displayWord(word, lang));
   return (word) => {
     if (word.pos !== "noun" || !word.gender) return word.lemma;
     if (word.number === "pl_only") return `les ${word.lemma}`;

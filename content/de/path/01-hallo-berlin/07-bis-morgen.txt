@@ -1,0 +1,45 @@
+code: de-u01-l07
+title: تا فردا!
+can_do: در هر ساعتی از روز درست سلام و خداحافظی کنی.
+
+scene: یک روز کامل وندا: عصر بعد از کلاس با لوکاس، شب دمِ در با خانم بکر، و آخر شب در راهرو با یوناس.
+image: Three small panels in one picture, left to right: afternoon, Wanda and Lukas wave goodbye outside a language school with backpacks; evening, Wanda greets Frau Becker and her dachshund at the building door under a street lamp; night, Wanda in pyjamas says good night to Jonas in the corridor, a moon in the window.
+Lukas: Tschüss, Wanda! Bis morgen! | خداحافظ، وندا! تا فردا!
+Wanda: Tschüss, Lukas! Bis morgen! | خداحافظ، لوکاس! تا فردا!
+- Guten Morgen, Lukas! | صبح بخیر، لوکاس!
+- Guten Tag, Lukas! | روز بخیر، لوکاس!
+why: لوکاس دارد می‌رود؛ guten Morgen و guten Tag برای رسیدن‌اند، نه رفتن.
+Frau Becker: Guten Abend, Wanda! | عصر بخیر، وندا!
+Wanda: Guten Abend, Frau Becker! | عصر بخیر، خانم بکر!
+- Gute Nacht, Frau Becker! | شب بخیر، خانم بکر!
+- Guten Morgen, Frau Becker! | صبح بخیر، خانم بکر!
+why: هنوز وقت خواب نیست و صبح هم نیست؛ خانم بکر تازه رسیده و سلام کرده.
+Jonas: Gute Nacht, Wanda! | شب بخیر، وندا!
+Wanda: Gute Nacht, Jonas! | شب بخیر، یوناس!
+- Guten Abend, Jonas! | عصر بخیر، یوناس!
+- Ich heiße Wanda. | اسم من وندا است.
+why: آخر شب است و وقت خواب؛ پس gute Nacht.
+role: Wanda
+
+new:
+bis morgen | Bis morgen! | تا فردا! | use: یعنی «تا فردا». bis یعنی «تا» و morgen یعنی «فردا». موقع رفتن به کسی می‌گویی که فردا دوباره می‌بینی‌اش، مثل یک هم‌کلاسی. | tip: s در bis مثل «س» است. r در morgen نرم است: «بیس مُرگن».
+guten Abend | Guten Abend! | عصر بخیر! | use: یعنی «عصر بخیر» یا «شب بخیر»ِ رسیدن. عصرها و سرِ شب وقتی به کسی می‌رسی می‌گویی، به جای guten Tag. | tip: A اول کشیده است و d آخر مثل «ت»: «گوتن آبنت».
+gute Nacht | Gute Nacht! | شب بخیر! | use: یعنی «شب بخیر»ِ خواب. فقط آخر شب، وقتی برای خواب از هم جدا می‌شوید، می‌گویی؛ برای سلام کردن نیست. | tip: ch بعد از a از ته گلوست، مثل «خ» فارسی: «گوته ناخت».
+
+pattern: guten Abend یا gute Nacht؟
+ask: خانم بکر و یوناس هر دو شب حرف زدند. بشنو: کدام سلام بود و کدام خداحافظی؟
+see: Frau Becker: Guten Abend, Wanda! | عصر بخیر، وندا!
+see: Jonas: Gute Nacht, Wanda! | شب بخیر، وندا!
+note: در فارسی «شب بخیر» را هم برای رسیدن می‌گوییم هم برای خواب. آلمانی این دو را جدا می‌کند.
+note: guten Abend برای رسیدن است: عصر یا شب کسی را می‌بینی و سلام می‌کنی.
+note: gute Nacht فقط برای رفتن و خواب است.
+note: صبح guten Morgen، روز guten Tag، عصر guten Abend؛ و موقع خواب gute Nacht.
+
+practice:
+Bis morgen, Jonas! | تا فردا، یوناس!
+Gute Nacht, Wanda! | شب بخیر، وندا!
+Guten Abend, Frau Becker! | عصر بخیر، خانم بکر!
+Tschüss! Bis morgen! | خداحافظ! تا فردا!
+Guten Abend! Wie geht's? | عصر بخیر! حالت چطوره؟
+Gute Nacht! Bis morgen! | شب بخیر! تا فردا!
+Auf Wiedersehen, Herr Weber! Bis morgen! | خداحافظ، آقای وبر! تا فردا!

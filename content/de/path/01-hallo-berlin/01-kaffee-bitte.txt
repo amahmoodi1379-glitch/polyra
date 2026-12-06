@@ -1,0 +1,36 @@
+code: de-u01-l01
+title: یک قهوه، لطفاً!
+can_do: سلام کنی، تشکر کنی و یک قهوه سفارش بدهی.
+
+known:
+Kaffee | قهوه
+Taxi | تاکسی
+Hotel | هتل
+Pizza | پیتزا
+
+scene: اولین صبح وندا در برلین. وندا دیشب از تهران رسیده و حالا به یک کافهٔ کوچک سرِ کوچه می‌رود.
+image: Morning inside a small cosy corner café in Berlin, with old wooden tables and big windows onto a street with bicycles. Wanda stands at the counter, smiling a little nervously; the Kellner behind the counter greets her warmly and is about to hand her a cup of coffee. Pretzels and cakes in a glass case, soft autumn light.
+Kellner: Hallo! | سلام!
+Wanda: Hallo! Kaffee, bitte. | سلام! قهوه، لطفاً.
+- Hallo! Taxi, bitte. | سلام! تاکسی، لطفاً.
+- Danke! Hotel, bitte. | ممنون! هتل، لطفاً.
+why: وندا در کافه است و قهوه می‌خواهد، نه تاکسی یا هتل!
+Kellner: Kaffee? Bitte! | قهوه؟ بفرمایید!
+Wanda: Danke! | ممنون!
+- Hallo! | سلام!
+- Pizza, bitte! | پیتزا، لطفاً!
+why: گارسون قهوه را داده؛ حالا وقت تشکر است.
+role: Wanda
+
+new:
+hallo | Hallo! | سلام! | use: hallo یعنی «سلام». هر وقت به جایی می‌رسی یا کسی را می‌بینی، می‌گویی hallo؛ به گارسون، فروشنده یا هم‌کلاسی. در آلمان همه زیاد می‌گویندش. | tip: h اول را واضح بگو، درست مثل «ه» فارسی. a کوتاه است: «هالو».
+bitte | Kaffee, bitte. | قهوه، لطفاً. | use: bitte یعنی «لطفاً». وقتی چیزی می‌خواهی، آخر حرفت می‌گویی bitte. وقتی هم چیزی به کسی می‌دهی، همین bitte یعنی «بفرمایید»: گارسون قهوه را می‌دهد و می‌گوید Bitte! | tip: i کوتاه است و e آخر یک «ـه» نرم و کوتاه: «بیته».
+danke | Danke! | ممنون! | use: danke یعنی «ممنون». وقتی کسی چیزی به تو می‌دهد یا کاری برایت می‌کند، می‌گویی danke؛ هم به دوست، هم به غریبه. | tip: a کوتاه است و e آخر نرم: «دانکه».
+
+practice:
+Hallo! Kaffee, bitte. | سلام! قهوه، لطفاً.
+Taxi, bitte! | تاکسی، لطفاً!
+Pizza, bitte. | پیتزا، لطفاً.
+Kaffee? Danke! | قهوه؟ ممنون!
+Hotel, bitte. | هتل، لطفاً.
+Hallo! Pizza? Danke! | سلام! پیتزا؟ ممنون!

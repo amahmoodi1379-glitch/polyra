@@ -1,0 +1,46 @@
+code: de-u01-l08
+title: یک دوست تازه
+can_do: با کسی آشنا شوی: سلام، اسم، «خوشوقتم» و حال‌واحوال.
+
+scene: وندا دوباره به همان کافهٔ سرِ کوچه رفته. دختری با موهای صورتی سرِ میز کناری نشسته و به او لبخند می‌زند.
+image: The same small Berlin corner café from the first morning, now on a rainy afternoon. Wanda sits at a small round table by the window; Mia, at the next table with her sketchbook, leans over with a friendly smile. Two cups of coffee, raindrops on the glass.
+Mia: Hallo! Du bist Wanda, ja? | سلام! تو وندا هستی، نه؟
+Wanda: Ja! Wie heißt du? | آره! اسمت چیست؟
+- Nein, danke! | نه، ممنون!
+- Gute Nacht! | شب بخیر!
+why: میا اسم وندا را درست گفته. وندا جواب مثبت می‌دهد و اسم او را می‌پرسد.
+Mia: Ich heiße Mia. Freut mich! | اسم من میا است. خوشوقتم!
+Wanda: Freut mich auch, Mia! Wie geht's? | من هم خوشوقتم، میا! حالت چطوره؟
+- Tschüss, Mia! | خداحافظ، میا!
+- Sie sind Frau Becker? | شما خانم بکر هستید؟
+why: تازه آشنا شده‌اند؛ وقت خداحافظی نیست. و میا خانم بکر نیست!
+Mia: Sehr gut! Kaffee? | خیلی خوب! قهوه؟
+Wanda: Ja, danke! | آره، ممنون!
+- Ich bin Kaffee! | من قهوه هستم!
+- Auf Wiedersehen! | خداحافظ!
+why: میا قهوه تعارف می‌کند؛ وندا قبول می‌کند و تشکر می‌کند.
+role: Wanda
+
+new:
+freut mich | Freut mich! | خوشوقتم! | use: یعنی «خوشوقتم» یا «از آشنایی‌ات خوشحالم». وقتی تازه با کسی آشنا می‌شوی، بعد از گفتن اسم‌ها می‌گویی؛ هم به دوست، هم به غریبه. | tip: eu در آلمانی مثل «اُی» است: «فروْیت میش». ch در mich نرم است، مثل ich.
+auch | Freut mich auch! | من هم خوشوقتم! | use: auch یعنی «هم». Freut mich auch یعنی «من هم خوشوقتم». | tip: au مثل «آئو» است و ch بعد از آن از ته گلو، مثل «خ»: «آئوخ».
+bis bald | Tschüss! Bis bald! | خداحافظ! به‌زودی می‌بینمت! | use: یعنی «به‌زودی می‌بینمت». bis یعنی «تا» و bald یعنی «به‌زودی». موقع خداحافظی با دوستی می‌گویی که نمی‌دانی دقیقاً کی، ولی زود دوباره می‌بینی‌اش. | tip: d آخرِ bald مثل «ت» است: «بیس بالت».
+
+pattern: heißt یا heißen؟
+ask: وندا اسم میا را پرسید. اگر از خانم بکر بپرسد چه می‌گوید؟ بشنو.
+see: Wie heißt du? | اسمت چیست؟
+see: Wie heißen Sie? | اسم شما چیست؟
+note: با du می‌گوییم heißt، مثل du bist.
+note: با Sie آخرش en می‌آید: Sie heißen، مثل Sie sind.
+note: پس از میا می‌پرسی Wie heißt du? و از خانم بکر Wie heißen Sie?.
+row: du | heißt | اسم تو ... است
+row: Sie | heißen | اسم شما ... است
+
+practice:
+Freut mich! | خوشوقتم!
+Ich heiße Mia. Freut mich! | اسم من میا است. خوشوقتم!
+Freut mich auch, Wanda! | من هم خوشوقتم، وندا!
+Wie heißen Sie? | اسم شما چیست؟
+Tschüss, Mia! Bis bald! | خداحافظ، میا! به‌زودی می‌بینمت!
+Freut mich, Frau Becker! | خوشوقتم، خانم بکر!
+Guten Tag! Wie heißen Sie? | روز بخیر! اسم شما چیست؟

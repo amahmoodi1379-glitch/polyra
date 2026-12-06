@@ -230,3 +230,11 @@ describe("a noun with no plural on the A1 path (owner, 6 Dec 2026)", () => {
     expect(show(word(904, "café", "قهوه", { gender: "m" }))).toBe("un café");
   });
 });
+
+describe("a German plural-only noun on the A1 path", () => {
+  it("is shown with die and no «(Pl.)»; off the path it keeps «(Pl.)»", () => {
+    const eltern = word(905, "Eltern", "پدر و مادر", { gender: "die", number: "pl_only" });
+    expect(displayFor("de", true)(eltern)).toBe("die Eltern");
+    expect(displayFor("de", false)(eltern)).toBe("die Eltern (Pl.)");
+  });
+});

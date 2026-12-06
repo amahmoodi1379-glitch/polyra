@@ -1,0 +1,33 @@
+code: de-u01-l02
+title: من وندا هستم
+can_do: خودت را با اسمت معرفی کنی و خداحافظی کنی.
+
+scene: وندا با چمدانش به خوابگاه دانشجویی‌اش در برلین می‌رسد. پسری بلندقد دمِ در منتظر است و کلید اتاق دست اوست.
+image: The entrance of a tall old student residence in Berlin, with a courtyard full of parked bicycles. Jonas holds the heavy door open and hands Wanda a key on a blue key ring; Wanda has a big suitcase and her tote bag, looking relieved and happy. Late morning, autumn leaves on the ground.
+Jonas: Hallo! | سلام!
+Wanda: Hallo! Ich bin Wanda. | سلام! من وندا هستم.
+- Hallo! Kaffee, bitte. | سلام! قهوه، لطفاً.
+- Danke! Taxi, bitte! | ممنون! تاکسی، لطفاً!
+why: اینجا کافه نیست؛ وندا باید خودش را معرفی کند.
+Jonas: Ich bin Jonas. Bitte! | من یوناس هستم. بفرما!
+Wanda: Danke, Jonas! Tschüss! | ممنون، یوناس! خداحافظ!
+- Ich bin Kaffee! | من قهوه هستم!
+- Hallo, Jonas! Taxi! | سلام، یوناس! تاکسی!
+why: یوناس کلید را داده؛ وندا تشکر و خداحافظی می‌کند. (و وندا قهوه نیست!)
+Jonas: Tschüss, Wanda! | خداحافظ، وندا!
+role: Wanda
+
+new:
+tschüss | Tschüss! | خداحافظ! | use: tschüss یعنی «خداحافظ». خودمانی و گرم است: به دوست‌ها و هم‌سن‌ها می‌گویی، و در برلین حتی به فروشنده و گارسون. | tip: tsch مثل «چ» است. ü را این‌طور بگو: لب‌ها را برای «او» گرد کن و «ای» بگو. ss آخر یک «س» کوتاه است: «چوس».
+
+teaches:
+ich | من | Ich bin Wanda. | من وندا هستم. | note: ich یعنی «من». هر وقت از خودت حرف می‌زنی، جمله را با ich شروع می‌کنی. ch اینجا نرم است: نوک زبان پایین و هوا از جلوی دهان، چیزی بین «ش» و «خ»ِ خیلی نازک.
+bin | هستم | Ich bin Jonas. | من یوناس هستم. | note: bin یعنی «هستم» و فقط با ich می‌آید: ich bin یعنی «من هستم». فقط جایش با فارسی فرق دارد: bin درست بعد از ich می‌آید و اسمت آخر جمله: Ich bin Wanda.
+
+practice:
+Ich bin Wanda. | من وندا هستم.
+Jonas: Hallo! Ich bin Jonas. | سلام! من یوناس هستم.
+Danke! Tschüss! | ممنون! خداحافظ!
+Tschüss, Jonas! | خداحافظ، یوناس!
+Lukas: Hallo, ich bin Lukas. | سلام، من لوکاس هستم.
+Kaffee? Danke! Tschüss! | قهوه؟ ممنون! خداحافظ!
