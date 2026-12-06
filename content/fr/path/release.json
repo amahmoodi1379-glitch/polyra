@@ -1,4 +1,5 @@
 {
   "testers": true,
-  "live": false
+  "live": true,
+  "complete": true
 }
