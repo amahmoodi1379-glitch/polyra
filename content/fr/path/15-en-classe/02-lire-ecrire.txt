@@ -1,0 +1,52 @@
+code: fr-u15-l02
+title: بخوان و بنویس
+can_do: بگویی چه می‌خوانی و چه می‌نویسی، و «بخوانید» و «بنویسید» را سر کلاس بفهمی.
+
+scene: تمرین خواندن و نوشتن. آقای دوبوا جمله‌ای روی تخته نوشته و یک کلمه‌اش را خالی گذاشته.
+image: The French classroom during a reading exercise. On the blackboard, a line of chalk scribbles with one empty gap (no readable letters). Sara reads aloud from her book with confidence; Emma, beside her, frowns at her notebook and holds her pen in the air, unsure. Monsieur Dubois listens with his arms crossed and a kind smile.
+Monsieur Dubois: Lisez la phrase. Et écrivez le mot ! | جمله را بخوانید. و کلمه را بنویسید!
+Emma: Sara, tu lis la phrase ? | سارا، تو جمله را می‌خوانی؟
+Sara: Oui, je lis. Et toi, tu écris le mot ? | آره، می‌خوانم. تو چی، کلمه را می‌نویسی؟
+- Oui, je lisez. Et toi, tu écris le mot ? | آره، می‌خوانم. تو چی، کلمه را می‌نویسی؟
+- Non, je chante ! Et toi, tu écris le mot ? | نه، دارم آواز می‌خوانم! تو چی، کلمه را می‌نویسی؟
+why: با je می‌گوییم lis؛ lisez برای vous است. و سر کلاس آواز نمی‌خوانیم؛ «خواندنِ» کتاب lire است، نه chanter!
+Emma: J'écris... mais je n'écris pas bien ! | می‌نویسم... ولی خوب نمی‌نویسم!
+Sara: Mais non, regarde, c'est très bien ! | نه بابا، نگاه کن، خیلی خوب است!
+- Mais non, regardez, c'est très bien ! | نه بابا، نگاه کنید، خیلی خوب است!
+- Oui ! Tu n'écris pas bien ! | آره! خوب نمی‌نویسی!
+why: اما ناراحت است و سارا دلداری‌اش می‌دهد، نه اینکه حرفش را تأیید کند! با یک دوست هم regarde می‌گوییم، نه regardez.
+role: Sara
+
+new:
+lire | J'aime lire. | من کتاب خواندن را دوست دارم. | use: lire یعنی «خواندن» با چشم: کتاب، جمله، پیام. حواست باشد: «آواز خواندن» chanter است، نه lire. | tip: i مثل «ای» است و r آخر از ته گلو. e آخر خوانده نمی‌شود.
+écrire | Je vais écrire le mot. | می‌خواهم کلمه را بنویسم. | use: écrire یعنی «نوشتن»: با خودکار در دفتر، یا روی تخته. | tip: é اول روشن است و cr با هم گفته می‌شود. r آخر از ته گلوست و e خوانده نمی‌شود.
+mot | C'est un mot français. | این یک کلمهٔ فرانسوی است. | use: mot یعنی «کلمه». با un می‌آید: un mot، le mot. | tip: t آخر خوانده نمی‌شود؛ o کوتاه و بسته است.
+phrase | Lisez la phrase, s'il vous plaît. | لطفاً جمله را بخوانید. | use: phrase در فرانسوی یعنی «جمله»، یک جملهٔ کامل. با une می‌آید: une phrase، la phrase. | tip: ph مثل «ف» است و a باز. s اینجا صدای «ز» می‌دهد و e آخر خوانده نمی‌شود.
+
+pattern: lire و écrire
+ask: بشنو: je lis و vous lisez. در lisez چه صدای تازه‌ای آمد؟
+see: Je lis la phrase. | جمله را می‌خوانم.
+see: Lisez la phrase ! | جمله را بخوانید!
+see: Tu écris le mot ? | کلمه را می‌نویسی؟
+see: Écrivez le mot ! | کلمه را بنویسید!
+note: در فارسی هم «خواندن» و «نوشتن» با هر کس عوض می‌شوند: می‌خوانم، می‌خوانید.
+note: با je و tu فرانسوی می‌گوید lis و écris. s آخر خوانده نمی‌شود.
+note: با vous یک صدای تازه وسط می‌آید: در lisez صدای «ز» و در écrivez صدای «و».
+note: دستور مثل درس قبل است: vous را بردار. Lisez ! یعنی «بخوانید!» و Écrivez ! یعنی «بنویسید!».
+note: پیش از écris، je می‌شود j'، مثل j'habite.
+row: je | lis | من می‌خوانم
+row: tu | lis | تو می‌خوانی
+row: vous | lisez | شما می‌خوانید
+row: j'{je} | écris | من می‌نویسم
+row: tu | écris | تو می‌نویسی
+row: vous | écrivez | شما می‌نویسید
+
+practice:
+Je lis un livre. | من کتاب می‌خوانم.
+Lisez la phrase, s'il vous plaît. | لطفاً جمله را بخوانید.
+Écrivez le mot dans le cahier. | کلمه را در دفتر بنویسید.
+Tu écris très bien ! | خیلی خوب می‌نویسی!
+J'aime lire. | من کتاب خواندن را دوست دارم.
+C'est un mot français ? | این یک کلمهٔ فرانسوی است؟
+Vous lisez en français ? | به فرانسوی می‌خوانید؟
+Je n'écris pas bien. | خوب نمی‌نویسم.

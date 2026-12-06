@@ -1,0 +1,57 @@
+code: fr-u15-l04
+title: تمام کردی؟
+can_do: بگویی کارت را کی تمام می‌کنی، چیزی را انتخاب کنی و مثال بخواهی یا مثال بزنی.
+
+scene: روز امتحان کوچک کلاس. اما برگه‌اش را تمام کرده و منتظر سارا است؛ سارا هنوز روی یک سؤال مانده.
+image: A quiet test in the French classroom. Emma, finished, sits back with her pen down and looks at Sara; Sara bends over her test paper, pen hovering between two boxes, thinking hard. Monsieur Dubois walks between the desks, looking at his watch. A wall clock above the blackboard.
+Emma: Sara, tu finis bientôt ? | سارا، زود تمامش می‌کنی؟
+Sara: Pas encore... Je choisis la réponse. | هنوز نه... دارم جواب را انتخاب می‌کنم.
+- Pas encore... Je mange la réponse. | هنوز نه... دارم جواب را می‌خورم.
+- Oui ! Bonne nuit ! | آره! شب بخیر!
+why: سارا هنوز تمام نکرده و دارد بین جواب‌ها یکی را انتخاب می‌کند. جواب را که نمی‌خورند! و سر امتحان «شب بخیر» جایی ندارد.
+Monsieur Dubois: Vous finissez à dix heures, s'il vous plaît. | لطفاً ساعت ده تمام کنید.
+Sara: Monsieur, j'ai une question. Vous avez un exemple ? | آقا، یک سؤال دارم. یک مثال دارید؟
+- Monsieur, j'ai une question. Vous avez un café ? | آقا، یک سؤال دارم. یک قهوه دارید؟
+- Monsieur, j'ai une réponse. Vous avez un exemple ? | آقا، یک جواب دارم. یک مثال دارید؟
+why: سارا سؤال امتحان را خوب نمی‌فهمد، پس یک سؤال دارد و مثال می‌خواهد. سر امتحان که قهوه نمی‌دهند!
+Monsieur Dubois: Oui. Par exemple : je finis, tu finis, il finit... | بله. مثلاً: من تمام می‌کنم، تو تمام می‌کنی، او تمام می‌کند...
+Sara: Ah, je comprends ! Voilà, je finis ! | آها، فهمیدم! خب، دارم تمامش می‌کنم!
+- Ah, je comprends ! Voilà, je finissez ! | آها، فهمیدم! خب، دارم تمامش می‌کنم!
+- Ah, je ne comprends pas ! Au revoir ! | آه، نمی‌فهمم! خداحافظ!
+why: مثال کمک کرد و سارا فهمید؛ حالا امتحانش را تمام می‌کند. با je می‌گوییم finis؛ finissez برای vous است.
+role: Sara
+
+new:
+finir | Le cours va finir à midi. | کلاس ظهر تمام می‌شود. | use: finir یعنی «تمام کردن» یا «تمام شدن»: هم کاری که تو تمام می‌کنی، هم کلاس یا فیلمی که تمام می‌شود. | tip: i مثل «ای» است و r آخر از ته گلو، نرم.
+choisir | Tu vas choisir quoi ? | چی می‌خواهی انتخاب کنی؟ | use: choisir یعنی «انتخاب کردن»: از چند چیز یکی را برداشتن، مثل یک جواب، یک غذا یا یک رنگ. | tip: ch مثل «ش» است و oi مثل «وا». s وسط صدای «ز» می‌دهد.
+exemple | Voilà un exemple. | این هم یک مثال. | use: exemple یعنی «مثال» یا «نمونه». با un می‌آید: un exemple. | tip: x اینجا هم مثل exercice صدای «گز» می‌دهد. em صدای بینی است و e آخر خوانده نمی‌شود.
+par exemple | J'aime le sport, par exemple le tennis. | ورزش دوست دارم، مثلاً تنیس. | use: یعنی «مثلاً» یا «برای مثال». وقتی می‌خواهی حرفت را با یک نمونه روشن کنی، می‌گویی par exemple. | tip: r آخرِ par به exemple می‌چسبد. همه را با هم، مثل یک کلمه بگو.
+
+teaches:
+choisis | انتخاب می‌کنم، انتخاب می‌کنی | Je choisis la réponse. | جواب را انتخاب می‌کنم. | note: choisis شکلی از choisir است، برای je و tu: je choisis یعنی «انتخاب می‌کنم» و tu choisis یعنی «انتخاب می‌کنی». s آخرش خوانده نمی‌شود. در نکتهٔ همین درس می‌بینی که finir هم همین‌طور است.
+
+pattern: finir و choisir: nous finissons
+ask: بشنو: je finis و nous finissons. در finissons چه چیزی اضافه شد؟
+see: Je finis l'exercice. | تمرین را تمام می‌کنم.
+see: Nous finissons à midi. | ما ظهر تمام می‌کنیم.
+see: Vous finissez à dix heures. | شما ساعت ده تمام می‌کنید.
+note: finir و choisir هر دو با ir تمام می‌شوند و یک‌جور عوض می‌شوند.
+note: با je، tu و il صدا یکی است: finis، finis، finit. s و t آخر خوانده نمی‌شوند.
+note: با nous، vous و ils یک ss وسط می‌آید و صدای «س» می‌دهد: finissons، finissez، finissent.
+note: ent آخرِ finissent مثل همیشه خوانده نمی‌شود.
+row: je | finis | من تمام می‌کنم
+row: tu | finis | تو تمام می‌کنی
+row: il | finit | او تمام می‌کند
+row: nous | finissons | ما تمام می‌کنیم
+row: vous | finissez | شما تمام می‌کنید
+row: ils | finissent | آن‌ها تمام می‌کنند
+
+practice:
+Tu finis bientôt ? | زود تمامش می‌کنی؟
+Je choisis la réponse. | جواب را انتخاب می‌کنم.
+Nous finissons à midi. | ما ظهر تمام می‌کنیم.
+Voilà un exemple. | این هم یک مثال.
+J'aime le sport, par exemple le tennis. | ورزش دوست دارم، مثلاً تنیس.
+Le cours finit à dix heures. | کلاس ساعت ده تمام می‌شود.
+Ils finissent l'exercice ensemble. | آن‌ها تمرین را با هم تمام می‌کنند.
+Tu choisis quoi ? | چه چیزی انتخاب می‌کنی؟

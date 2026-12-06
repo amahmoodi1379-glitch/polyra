@@ -1,0 +1,48 @@
+code: fr-u15-l01
+title: درس امروز
+can_do: دستورهای سادهٔ کلاس را بفهمی و خودت به یک دوست بگویی «گوش کن!» و «نگاه کن!».
+
+scene: ترم دوم کلاس فرانسه شروع شده. آقای دوبوا با یک کتاب تازه وارد کلاس می‌شود؛ سارا و اما مثل همیشه کنار هم نشسته‌اند.
+image: A bright university classroom on a winter morning. Monsieur Dubois stands at the blackboard with an open book in one hand, pointing at the board with a piece of chalk; Sara and Emma sit side by side at a desk with open books and notebooks. Emma leans over to whisper to Sara, Sara puts a finger to her lips. Pale winter light through tall windows.
+Monsieur Dubois: Bonjour ! La leçon d'aujourd'hui, c'est la page dix. | سلام! درس امروز صفحهٔ ده است.
+Sara: Pardon, monsieur ? La page dix ? | ببخشید، آقا؟ صفحهٔ ده؟
+- Pardon, monsieur ? Le page dix ? | ببخشید، آقا؟ صفحهٔ ده؟
+- Merci, monsieur ! Bonne nuit ! | ممنون، آقا! شب بخیر!
+why: سارا خوب نشنید و مؤدبانه دوباره می‌پرسد. page با une می‌آید، پس la page. و صبحِ اول کلاس که «شب بخیر» نمی‌گویند!
+Monsieur Dubois: Oui, la page dix. Regardez le tableau, et écoutez ! | بله، صفحهٔ ده. به تخته نگاه کنید، و گوش کنید!
+Emma: Sara, regarde ! Un exercice ! | سارا، نگاه کن! یک تمرین!
+Sara: Emma, écoute ! | اما، گوش کن!
+- Emma, écoutez ! | اما، گوش کنید!
+- Emma, au revoir ! | اما، خداحافظ!
+why: اما دوست و هم‌کلاسی سارا است، پس با «تو»: écoute، نه écoutez. کلاس هم تازه شروع شده؛ وقت خداحافظی نیست!
+role: Sara
+
+new:
+leçon | C'est une leçon de français. | این یک درس فرانسوی است. | use: leçon یعنی «درس»: یک بخش از کتاب یا کلاس که یک چیز تازه یاد می‌دهد. با une می‌آید: une leçon، la leçon. | tip: ç با آن دُم کوچک صدای «س» دارد، مثل ça. on آخر صدای بینی است و n شنیده نمی‌شود.
+page | C'est à la page dix. | در صفحهٔ ده است. | use: page یعنی «صفحه»ی کتاب یا دفتر. با une می‌آید. عدد بعد از page می‌آید: la page dix یعنی «صفحهٔ ده». | tip: a باز است و g پیش از e مثل «ژ». e آخر خوانده نمی‌شود.
+exercice | Voilà un exercice pour demain. | این هم یک تمرین برای فردا. | use: exercice یعنی «تمرین»؛ تمرین کتاب و کلاس، و تمرین ورزشی هم. با un می‌آید. | tip: x اینجا صدای «گز» می‌دهد. ce آخر مثل «س» است و e آخر خوانده نمی‌شود.
+tableau | Regardez le tableau ! | به تخته نگاه کنید! | use: tableau سر کلاس یعنی «تخته»، جایی که استاد رویش می‌نویسد. حواست باشد: «تابلو»ی فارسی نیست. با un می‌آید. | tip: eau آخر فقط یک «اُ» است، مثل beau.
+
+pattern: دستور دادن: écoute (به تو)، écoutez (به شما)
+ask: آقای دوبوا به کلاس چه گفت و سارا به اما چه گفت؟ بشنو: کدام برای «تو» است و کدام برای «شما»؟
+see: Monsieur Dubois: Écoutez ! | گوش کنید!
+see: Sara: Emma, écoute ! | اما، گوش کن!
+see: Regardez le tableau ! | به تخته نگاه کنید!
+note: در فارسی برای دستور دادن «می» را برمی‌داریم: «گوش می‌دهی» می‌شود «گوش کن!».
+note: فرانسوی هم چیزی برمی‌دارد: خودِ tu را. tu écoutes می‌شود Écoute !
+note: با tu، s آخر هم می‌افتد: écoute، نه écoutes. صدایش فرقی ندارد؛ فقط در نوشتن است.
+note: با vous فقط vous می‌رود و بقیه همان است: vous écoutez می‌شود Écoutez !
+note: پس به یک دوست بگو Écoute ! و به استاد یا به چند نفر Écoutez !
+row: tu | écoutes | écoute | تو گوش می‌دهی، گوش کن!
+row: vous | écoutez | écoutez | شما گوش می‌دهید، گوش کنید!
+row: tu | regardes | regarde | تو نگاه می‌کنی، نگاه کن!
+row: vous | regardez | regardez | شما نگاه می‌کنید، نگاه کنید!
+
+practice:
+Écoutez, s'il vous plaît ! | لطفاً گوش کنید!
+Regarde, Emma ! C'est la page dix. | نگاه کن، اما! صفحهٔ ده است.
+Regardez le tableau ! | به تخته نگاه کنید!
+C'est une leçon de français. | این یک درس فرانسوی است.
+Voilà un exercice pour demain. | این هم یک تمرین برای فردا.
+Écoute ! Monsieur Dubois parle. | گوش کن! آقای دوبوا دارد حرف می‌زند.
+Il y a un exercice à la page dix. | در صفحهٔ ده یک تمرین هست.

@@ -1,0 +1,50 @@
+code: fr-u14-l05
+title: باید بروم
+can_do: صورت‌حساب بخواهی و بگویی چه کاری باید بکنی.
+
+scene: آخر شب در رستوران. غذا تمام شده، دیر است و وقت حساب کردن است.
+image: Late evening in the small restaurant, most tables now empty. Emma yawns and looks at her watch; Sara raises her hand towards the Serveur, who brings a small plate with the bill; Chloé searches her empty purse with an embarrassed face.
+Emma: Il est tard ! Demain, je dois étudier. | دیر است! فردا باید درس بخوانم.
+Sara: Moi aussi ! Pardon, monsieur ! L'addition, s'il vous plaît ! | من هم! ببخشید، آقا! صورت‌حساب، لطفاً!
+- Moi aussi ! Pardon, monsieur ! Le menu, s'il vous plaît ! | من هم! ببخشید، آقا! منو، لطفاً!
+- Moi aussi ! Pardon, monsieur ! L'argent, s'il vous plaît ! | من هم! ببخشید، آقا! پول، لطفاً!
+why: غذا تمام شده و می‌خواهند بروند، پس سارا صورت‌حساب می‌خواهد: l'addition. پول را هم آن‌ها باید بدهند، نه گارسون!
+Serveur: Voilà l'addition. Soixante euros. | این هم صورت‌حساب. شصت یورو.
+Chloé: Ah non ! Je n'ai pas d'argent... | ای وای! پول ندارم...
+Sara: Pas de problème ! Je peux payer avec la carte. | مشکلی نیست! می‌توانم با کارت حساب کنم.
+- Pas de problème ! Tu dois payer avec la carte. | مشکلی نیست! تو باید با کارت حساب کنی.
+- Pas de problème ! Je peux payer avec le menu. | مشکلی نیست! می‌توانم با منو حساب کنم.
+why: کلوئه پول ندارد، پس سارا خودش حساب می‌کند: je peux payer. با منو هم که نمی‌شود پول داد!
+Emma: Merci, Sara ! Allez, il faut dormir ! | ممنون، سارا! خب دیگر، باید خوابید!
+role: Sara
+
+new:
+devoir | Je dois travailler demain. | فردا باید کار کنم. | use: devoir یعنی «باید» یا «مجبور بودن». این شکل اصلی فعل است؛ با je می‌شود je dois: «من باید». | tip: oi مثل «وا» است و r آخر از ته گلو. در dois، s آخر خوانده نمی‌شود.
+falloir | Il faut dormir ! | باید خوابید! | use: falloir یعنی «لازم بودن». تقریباً همیشه فقط یک شکل دارد: il faut، یعنی «باید» برای همه، بی آن‌که بگوید چه کسی. | tip: در faut، au مثل «اُ» است و t آخر خوانده نمی‌شود.
+addition | L'addition, s'il vous plaît ! | صورت‌حساب، لطفاً! | use: addition در رستوران یعنی «صورت‌حساب». با une می‌آید و آخر غذا می‌گویی: L'addition, s'il vous plaît ! | tip: dd مثل یک «د» است. t در tion صدای «س» می‌دهد و on آخر صدای بینی است؛ n خوانده نمی‌شود.
+argent | Je n'ai pas d'argent. | پول ندارم. | use: argent یعنی «پول». پول را نمی‌شمریم، پس می‌گوییم l'argent، نه un argent. «نقره» هم همین کلمه است. | tip: a باز است و g پیش از e مثل «ژ». ent آخر صدای بینی است و t خوانده نمی‌شود.
+
+pattern: باید: je dois، il faut
+ask: این سه جمله را بشنو. «باید» در هر کدام چطور گفته شد؟ همه یک‌جورند؟
+see: Je dois étudier demain. | فردا باید درس بخوانم.
+see: Vous devez réserver une table. | باید یک میز رزرو کنید.
+see: Il faut dormir ! | باید خوابید!
+note: در فارسی «باید» عوض نمی‌شود: من باید، تو باید.
+note: در فرانسوی «باید» یک فعل است، devoir، و با هر کس شکلش عوض می‌شود: je dois، tu dois، il doit، vous devez.
+note: بعدش فعل دوم شکل اصلی‌اش را دارد، مثل je peux commander: je dois travailler.
+note: il faut هم یعنی «باید»، ولی برای همه، بی آن‌که بگوید چه کسی. il اینجا «او» نیست و faut عوض نمی‌شود.
+row: je | dois | من باید
+row: tu | dois | تو باید
+row: il | doit | او باید
+row: vous | devez | شما باید
+row: il | faut | باید (برای همه)
+
+practice:
+Je dois travailler demain. | فردا باید کار کنم.
+L'addition, s'il vous plaît ! | صورت‌حساب، لطفاً!
+Je n'ai pas d'argent... | پول ندارم...
+Il faut payer avec la carte ? | باید با کارت حساب کرد؟
+Tu dois venir à huit heures. | باید ساعت هشت بیایی.
+Vous devez réserver une table. | باید یک میز رزرو کنید.
+Léo est fatigué. Il doit dormir. | لئو خسته است. باید بخوابد.
+Il faut réserver pour samedi. | برای شنبه باید رزرو کرد.

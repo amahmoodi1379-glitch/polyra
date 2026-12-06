@@ -1,0 +1,52 @@
+code: fr-u15-l05
+title: یاد می‌گیرم
+can_do: بگویی چه کسی چه چیزی یاد می‌گیرد و چقدر می‌فهمد، و به دوستت بگویی «بگو!».
+
+scene: یک شاگرد تازه به کلاس آمده. آقای دوبوا او را معرفی می‌کند و اما آرام از سارا می‌پرسد چه کند.
+image: The French classroom. Monsieur Dubois stands at the front beside Nadia, a new young woman student with a shy smile, long dark braid and a yellow notebook held to her chest. Sara and Emma, at their desk, wave at her in welcome; Emma leans towards Sara to whisper.
+Monsieur Dubois: Voici Nadia. Elle apprend le français avec nous. | این نادیاست. با ما فرانسوی یاد می‌گیرد.
+Emma: Sara, je dis bonjour ? | سارا، سلام کنم؟
+Sara: Oui, dis bonjour ! | آره، سلام کن!
+- Oui, dis au revoir ! | آره، خداحافظی کن!
+- Non, je ne comprends pas ! | نه، نمی‌فهمم!
+why: نادیا تازه رسیده؛ وقت سلام است، نه خداحافظی. اما فقط پرسید سلام کند یا نه، و سارا حرفش را فهمیده.
+Emma: Bonjour, Nadia ! Tu comprends le français ? | سلام، نادیا! فرانسوی می‌فهمی؟
+Monsieur Dubois: Elle comprend un peu. Elle apprend vite ! | کمی می‌فهمد. زود یاد می‌گیرد!
+Sara: Bienvenue, Nadia ! Nous apprenons ensemble ! | خوش آمدی، نادیا! با هم یاد می‌گیریم!
+- Bienvenue, Nadia ! Nous apprennent ensemble ! | خوش آمدی، نادیا! با هم یاد می‌گیریم!
+- Au revoir, Nadia ! À demain ! | خداحافظ، نادیا! تا فردا!
+why: با nous می‌گوییم apprenons؛ apprennent برای ils است. نادیا تازه آمده و سارا به او خوشامد می‌گوید، نه خداحافظ!
+role: Sara
+
+new:
+apprendre | J'apprends le français. | فرانسوی یاد می‌گیرم. | use: apprendre یعنی «یاد گرفتن». J'apprends le français یعنی «فرانسوی یاد می‌گیرم»؛ همان کاری که خودت الان داری می‌کنی! | tip: a اول باز است و en صدای بینی. در apprends، d و s خوانده نمی‌شوند.
+élève | Nadia est une élève de monsieur Dubois. | نادیا شاگرد آقای دوبوا است. | use: élève یعنی «شاگرد» یا «دانش‌آموز»: کسی که در مدرسه یا در یک کلاس درس می‌خواند. برای پسر un élève و برای دختر une élève؛ خودِ کلمه عوض نمی‌شود. | tip: é اول بسته و روشن است، è دوم بازتر. e آخر خوانده نمی‌شود.
+dire | Tu vas dire bonjour ? | می‌خواهی سلام کنی؟ | use: dire یعنی «گفتن». dire bonjour یعنی «سلام کردن»؛ کلمه‌به‌کلمه «سلام گفتن». | tip: i مثل «ای» است و r آخر از ته گلو. e آخر خوانده نمی‌شود.
+
+teaches:
+dis | می‌گویم، بگو | Oui, dis bonjour ! | آره، سلام کن! | note: dis شکلی از dire است. با je و tu می‌آید: je dis یعنی «می‌گویم». بدون tu دستور است، مثل écoute: Dis bonjour ! یعنی «سلام کن!». s آخرش خوانده نمی‌شود.
+
+pattern: prendre، comprendre، apprendre: یک خانواده
+ask: prendre را بلدی: je prends، nous prenons. حالا بشنو: apprendre و comprendre چطور عوض می‌شوند؟
+see: Je prends un café. | یک قهوه می‌خورم.
+see: J'apprends le français. | فرانسوی یاد می‌گیرم.
+see: Elle comprend un peu. | کمی می‌فهمد.
+note: در دلِ comprendre و apprendre همان prendre است.
+note: پس درست مثل prendre عوض می‌شوند: je prends، j'apprends، je comprends.
+note: با il و elle فقط d می‌ماند: il apprend، elle comprend. d خوانده نمی‌شود.
+note: با nous یک n می‌آید: apprenons. با ils دو n، و n شنیده می‌شود: apprennent.
+row: j'{je} | apprends | من یاد می‌گیرم
+row: il | apprend | او یاد می‌گیرد
+row: nous | apprenons | ما یاد می‌گیریم
+row: ils | apprennent | آن‌ها یاد می‌گیرند
+row: elle | comprend | او می‌فهمد
+
+practice:
+J'apprends le français. | فرانسوی یاد می‌گیرم.
+Nadia apprend vite ! | نادیا زود یاد می‌گیرد!
+Elle comprend un peu. | کمی می‌فهمد.
+Nous apprenons ensemble. | ما با هم یاد می‌گیریم.
+Dis bonjour, Emma ! | سلام کن، اما!
+Je dis merci à monsieur Dubois. | از آقای دوبوا تشکر می‌کنم.
+Léo et Hugo apprennent l'anglais. | لئو و هوگو انگلیسی یاد می‌گیرند.
+Tu vas dire bonjour ? | می‌خواهی سلام کنی؟

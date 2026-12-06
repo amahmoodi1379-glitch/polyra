@@ -1,0 +1,50 @@
+code: fr-u15-l06
+title: می‌دانم یا می‌شناسم؟
+can_do: بگویی چه چیزی را می‌دانی و چه کسی یا چه جایی را می‌شناسی.
+
+scene: بعد از کلاس، اما می‌خواهد برای مادرش در لندن یک بسته بفرستد و دنبال کسی در پست‌خانه است.
+image: The corridor outside the classroom after the lesson. Emma holds a small brown parcel tied with string and looks hopeful; Sara, with her backpack on one shoulder, answers proudly at first, then scratches her head, a little embarrassed. A window behind them shows the Lyon rooftops.
+Emma: Sara, tu connais quelqu'un à la poste ? | سارا، کسی را در پست‌خانه می‌شناسی؟
+Sara: Oui, je connais Léo ! Il travaille à la poste. | آره، لئو را می‌شناسم! در پست‌خانه کار می‌کند.
+- Oui, je sais Léo ! Il travaille à la poste. | آره، لئو را می‌شناسم! در پست‌خانه کار می‌کند.
+- Non, je ne connais pas Léo ! Il travaille à la poste. | نه، لئو را نمی‌شناسم! در پست‌خانه کار می‌کند.
+why: آدم را با connaître می‌شناسیم: je connais Léo. و معلوم است سارا لئو را می‌شناسد؛ همسایه‌اش در خوابگاه است!
+Emma: Super ! Et tu sais où est la poste ? | عالی! می‌دانی پست‌خانه کجاست؟
+Sara: Ah... Non, je ne sais pas ! | آه... نه، نمی‌دانم!
+- Ah... Non, je ne connais pas ! | آه... نه، نمی‌شناسم!
+- Ah... Oui, c'est Léo ! | آه... آره، لئوست!
+why: «می‌دانی کجاست؟» با savoir است، پس جواب je ne sais pas است. connaître همیشه یک آدم یا جا بعدش می‌خواهد. و لئو که پست‌خانه نیست!
+Emma: Tu connais Léo, mais tu ne sais pas où est la poste ? Alors je demande l'adresse à Léo ! | لئو را می‌شناسی، ولی نمی‌دانی پست‌خانه کجاست؟ پس آدرس را از لئو می‌پرسم!
+role: Sara
+
+new:
+savoir | Je ne sais pas. | نمی‌دانم. | use: savoir یعنی «دانستن» یا «بلد بودن». Je ne sais pas یعنی «نمی‌دانم»، یکی از پرکاربردترین جمله‌های فرانسوی! | tip: s اول مثل «س» است و oi مثل «وا». در sais، ai مثل «اِ» است و s آخر خوانده نمی‌شود.
+connaître | Tu connais Léo ? | لئو را می‌شناسی؟ | use: connaître یعنی «شناختن» یا «آشنا بودن با». برای آدم‌ها و جاها می‌آید: Tu connais Léo ? یعنی «لئو را می‌شناسی؟». | tip: co اول کوتاه است و nn مثل یک «ن». aî مثل «اِ» باز است و tre آخر کوتاه. در connais، s آخر خوانده نمی‌شود.
+quelqu'un | Je connais quelqu'un à la poste. | کسی را در پست‌خانه می‌شناسم. | use: quelqu'un یعنی «کسی» یا «یک نفر»، وقتی نمی‌دانی یا نمی‌گویی آن آدم کیست. | tip: qu مثل «ک» است. l به un می‌چسبد و un آخر صدای بینی است.
+adresse | C'est quoi, ton adresse ? | آدرست چیه؟ | use: adresse یعنی «نشانی»، همان «آدرس» فارسی، مثل آدرس خانه یا پست‌خانه. با une می‌آید: une adresse، l'adresse. | tip: a اول باز است و r از ته گلو. ss صدای «س» می‌دهد و e آخر خوانده نمی‌شود.
+
+pattern: savoir و connaître
+ask: سارا می‌گوید «Je ne sais pas» و «Je connais Léo». در فارسی هم دو فعل داریم. حدس بزن کدام «دانستن» است و کدام «شناختن».
+see: Tu sais où est la poste ? | می‌دانی پست‌خانه کجاست؟
+see: Je connais Léo. | لئو را می‌شناسم.
+see: Il connaît Lyon. | لیون را می‌شناسد.
+note: فارسی دو فعل دارد: «دانستن» و «شناختن». فرانسوی هم همین‌طور.
+note: savoir یعنی «دانستن»: می‌دانی کجاست؟ می‌دانی ساعت چند است؟ Je ne sais pas.
+note: connaître یعنی «شناختن»، برای آدم و جا: je connais Léo، je connais Lyon.
+note: با je و tu آخرشان s است و خوانده نمی‌شود: sais، connais. با il آخرشان t است: sait، connaît.
+row: je | sais | من می‌دانم
+row: tu | sais | تو می‌دانی
+row: il | sait | او می‌داند
+row: je | connais | من می‌شناسم
+row: tu | connais | تو می‌شناسی
+row: il | connaît | او می‌شناسد
+
+practice:
+Je ne sais pas. | نمی‌دانم.
+Tu connais Léo ? | لئو را می‌شناسی؟
+Tu sais où est la poste ? | می‌دانی پست‌خانه کجاست؟
+Il connaît Lyon. | لیون را می‌شناسد.
+Je connais quelqu'un à la poste. | کسی را در پست‌خانه می‌شناسم.
+C'est quoi, ton adresse ? | آدرست چیه؟
+Emma sait où est la banque. | اما می‌داند بانک کجاست.
+Tu sais quelle heure il est ? | می‌دانی ساعت چند است؟

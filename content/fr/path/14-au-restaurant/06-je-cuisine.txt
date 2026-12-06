@@ -1,0 +1,54 @@
+code: fr-u14-l06
+title: غذای ایرانی می‌پزم
+can_do: بگویی چه غذایی می‌پزی، چیزی را کجا می‌گذاری و چیزی را به کسی بدهی.
+
+scene: یک هفته بعد، آشپزخانهٔ خوابگاه. سارا برای دوستانش شام ایرانی می‌پزد: پلو، با ته‌دیگ!
+image: Evening in the shared kitchen of the student residence. Sara stands at the stove with a big pot of rice, steam rising, a wooden spoon in her hand; Hugo stands next to her holding out a salt shaker; Léo leans on the counter, curious and hungry, looking into the pot. A small table behind them is being laid with plates.
+Léo: Qu'est-ce que tu fais, Sara ? | چه کار می‌کنی، سارا؟
+Sara: Je cuisine{cuisiner} un dîner iranien pour vous ! | برای شما یک شام ایرانی می‌پزم!
+- Je dors dans la cuisine pour vous ! | برای شما در آشپزخانه می‌خوابم!
+- Je suis un dîner iranien pour vous ! | من برای شما یک شام ایرانی هستم!
+why: سارا دارد غذا می‌پزد: je cuisine. خوابیدن در آشپزخانه یا «شام بودن» معنی ندارد!
+Léo: Super ! Qu'est-ce que tu mets dans l'eau ? | عالی! توی آب چه می‌ریزی؟
+Sara: Le riz ! Hugo, tu me donnes le sel, s'il te plaît ? | برنج! هوگو، نمک را به من می‌دهی، لطفاً؟
+- Le riz ! Hugo, je te donne le sel, s'il te plaît ? | برنج! هوگو، من نمک را به تو می‌دهم، لطفاً؟
+- Le chocolat ! Hugo, tu me donnes le sel, s'il te plaît ? | شکلات! هوگو، نمک را به من می‌دهی، لطفاً؟
+why: سارا نمک می‌خواهد، پس از هوگو می‌پرسد: tu me donnes. و برای پلو برنج را در آب می‌ریزند، نه شکلات!
+Hugo: Voilà ! Et je mets un peu de sel... | بفرما! من هم کمی نمک می‌ریزم...
+Léo: Hugo, tu es cuisinier maintenant ? | هوگو، حالا آشپز شده‌ای؟
+role: Sara
+
+new:
+cuisiner | J'aime cuisiner pour mes amis. | دوست دارم برای دوستانم آشپزی کنم. | use: cuisiner یعنی «آشپزی کردن» یا «غذا پختن». مثل cuisine است که بلدی، و با je هم همان cuisine می‌شود: je cuisine. | tip: ui تند و با هم گفته می‌شود. s وسط صدای «ز» می‌دهد و er آخر مثل é است.
+cuisinier | Hugo est un bon cuisinier ! | هوگو آشپز خوبی است! | use: cuisinier یعنی «آشپز»، کسی که غذا می‌پزد، در خانه یا در رستوران. با un می‌آید: un cuisinier. | tip: ui تند است و s صدای «ز» می‌دهد. ier آخر مثل é است با یک «ی» کوتاه پیشش؛ r خوانده نمی‌شود.
+mettre | Je vais mettre le riz dans l'eau. | می‌خواهم برنج را در آب بریزم. | use: mettre یعنی «گذاشتن». فرانسوی برای «ریختن» چیزی در غذا هم mettre می‌گوید: mettre du sel، «نمک ریختن». | tip: e یک «اِ»ی باز است و tt مثل یک «ت». re آخر کوتاه است و e خوانده نمی‌شود.
+donner | Tu peux donner le sel à Léo ? | می‌توانی نمک را به لئو بدهی؟ | use: donner یعنی «دادن». چیزی را به کسی می‌دهی: donner le sel à Léo. | tip: o کوتاه و بسته است و nn مثل یک «ن». er آخر مثل é است.
+
+teaches:
+donne | می‌دهم، می‌دهد | Je donne le sel à Léo. | نمک را به لئو می‌دهم. | note: donne شکلِ donner با je است، مثل je parle. با il و elle هم همین است: Hugo donne le sel. e آخرش خوانده نمی‌شود.
+donnes | می‌دهی | Tu me donnes le sel ? | نمک را به من می‌دهی؟ | note: donnes شکلِ donner با tu است، مثل tu parles؛ صدایش درست مثل donne است. tu me donnes یعنی «به من می‌دهی»: me اینجا یعنی «به من».
+
+pattern: mettre: می‌گذارم، می‌گذاری
+ask: سارا و هوگو چیزی در قابلمه می‌ریزند. بشنو: در mets و mettons، صدای t شنیده می‌شود؟
+see: Je mets le riz dans l'eau. | برنج را در آب می‌ریزم.
+see: Qu'est-ce que tu mets dans l'eau ? | توی آب چه می‌ریزی؟
+see: Nous mettons la table. | ما میز را می‌چینیم.
+note: mettre یعنی «گذاشتن» یا «ریختن» و با هر کس شکلش عوض می‌شود.
+note: je mets، tu mets و il met یک‌جور شنیده می‌شوند: t و s آخر خوانده نمی‌شوند.
+note: با nous و vous، tt شنیده می‌شود: nous mettons، vous mettez.
+note: mettre la table یعنی «میز را چیدن»: گذاشتن بشقاب و قاشق و چنگال روی میز.
+row: je | mets | من می‌گذارم
+row: tu | mets | تو می‌گذاری
+row: il | met | او می‌گذارد
+row: nous | mettons | ما می‌گذاریم
+row: vous | mettez | شما می‌گذارید
+
+practice:
+Je mets le riz dans l'eau. | برنج را در آب می‌ریزم.
+J'aime cuisiner pour mes amis. | دوست دارم برای دوستانم آشپزی کنم.
+Tu me donnes le sel, s'il te plaît ? | نمک را به من می‌دهی، لطفاً؟
+Nous mettons la table. | ما میز را می‌چینیم.
+Il met un peu de sel. | کمی نمک می‌ریزد.
+Hugo est un bon cuisinier ! | هوگو آشپز خوبی است!
+Je donne une assiette à Inès. | یک بشقاب به اینس می‌دهم.
+Vous mettez du sucre dans le thé ? | در چای شکر می‌ریزید؟

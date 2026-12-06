@@ -1,0 +1,52 @@
+code: fr-u15-l08
+title: کمکم کن!
+can_do: از دوستت کمک بخواهی، دلگرمی‌اش بدهی و بگویی «بیا ... کنیم» و «... نکن».
+
+scene: شب پیش از امتحان آخر ترم، در کتابخانه. اما سرش را روی کتابش گذاشته و دیگر نمی‌خواهد ادامه بدهد.
+image: Evening in the university library before the end-of-term exam. Emma rests her forehead on an open book in despair, her stickered notebook beside her; Sara sits down next to her with a warm encouraging smile and pulls her own book closer. Green desk lamps, tall shelves, a window with the evening lights of Lyon.
+Emma: Sara, je ne comprends pas la leçon ! C'est difficile ! | سارا، درس را نمی‌فهمم! سخت است!
+Sara: Mais non, continue ! Tu apprends vite ! | نه بابا، ادامه بده! تو زود یاد می‌گیری!
+- Oui, c'est difficile. Au revoir ! | آره، سخت است. خداحافظ!
+- Mais non, continue ! Tu ne comprends pas ! | نه بابا، ادامه بده! تو نمی‌فهمی!
+why: اما ناامید شده و سارا دلگرمی‌اش می‌دهد. رفتن یا گفتنِ «تو نمی‌فهمی!» دلداری نیست!
+Emma: Aide-moi, s'il te plaît ! | لطفاً کمکم کن!
+Sara: D'accord ! On travaille ensemble. N'oublie pas ton cahier ! | باشه! با هم کار می‌کنیم. دفترت یادت نرود!
+- D'accord ! On chante ensemble. N'oublie pas ta guitare ! | باشه! با هم آواز می‌خوانیم. گیتارت یادت نرود!
+- D'accord ! On travaille demain... ou jamais ! | باشه! فردا کار می‌کنیم... یا هیچ‌وقت!
+why: امتحان نزدیک است و اما کمک خواسته؛ سارا قبول می‌کند و همین الان با هم درس می‌خوانند. الان وقت آواز و «بعداً» نیست!
+Emma: Merci, Sara ! Tu es gentille ! | ممنون، سارا! تو خیلی مهربانی!
+role: Sara
+
+new:
+aider | Je vais aider Emma. | می‌خواهم به اما کمک کنم. | use: aider یعنی «کمک کردن». در فارسی «به» کسی کمک می‌کنیم، ولی فرانسوی à نمی‌خواهد: aider Emma یعنی «به اما کمک کردن». | tip: ai اول مثل «اِ» است و er آخر مثل é.
+oublier | Je ne vais pas oublier. | فراموش نمی‌کنم. | use: oublier یعنی «فراموش کردن». فارسی می‌گوید «یادم رفت»، ولی فرانسوی می‌گوید «فراموش کردم». | tip: ou مثل «او» است و bli با هم گفته می‌شود. er آخر مثل é.
+continuer | Tu vas continuer le français ? | می‌خواهی فرانسوی را ادامه بدهی؟ | use: continuer یعنی «ادامه دادن». Continue ! یعنی «ادامه بده!»، جملهٔ دلگرمی برای دوستی که خسته شده. | tip: con صدای بینی است. u را با لب‌های گرد بگو، مثل وقتی می‌خواهی «ای» بگویی و لب‌هایت را غنچه می‌کنی. er آخر مثل é.
+
+teaches:
+aide | کمک کن، کمک می‌کنم | Aide-moi, s'il te plaît ! | لطفاً کمکم کن! | note: aide شکلی از aider است. j'aide یعنی «کمک می‌کنم»، و بدون tu دستور است: Aide ! یعنی «کمک کن!». برای «کمکم کن» moi بعد از فعل می‌آید، با یک خط کوچک: Aide-moi !
+
+pattern: دستور با nous و دستور منفی
+ask: سارا می‌گوید Continue ! و N'oublie pas ! بشنو: «... نکن» را چطور می‌گویند؟
+see: Continue, Emma ! | ادامه بده، اما!
+see: Continuons ensemble ! | بیا با هم ادامه بدهیم!
+see: N'oublie pas ton cahier ! | دفترت یادت نرود!
+see: Sois gentil, Hugo ! | مهربان باش، هوگو!
+note: دستور به tu را بلدی: tu continues می‌شود Continue !
+note: با nous هم می‌شود دستور داد، مثل «بیا ... کنیم» در فارسی: nous continuons می‌شود Continuons !
+note: برای «... نکن»، ne ... pas مثل همیشه دور فعل می‌آید: N'oublie pas !
+note: être در دستور شکل خودش را دارد: sois برای tu و soyez برای vous. Sois gentil یعنی «مهربان باش».
+row: tu | continues | continue | ادامه بده!
+row: nous | continuons | continuons | بیا ادامه بدهیم!
+row: tu | n'oublies | pas | *n'oublie* | pas | فراموش نکن!
+row: tu | es | gentil | *sois* | gentil | مهربان باش!
+row: vous | êtes | gentils | *soyez* | gentils | مهربان باشید!
+
+practice:
+Aide-moi, s'il te plaît ! | لطفاً کمکم کن!
+Continue, Emma ! | ادامه بده، اما!
+Continuons ensemble ! | بیا با هم ادامه بدهیم!
+N'oublie pas ton cahier ! | دفترت یادت نرود!
+Sois gentil, Hugo ! | مهربان باش، هوگو!
+Soyez gentils, s'il vous plaît ! | لطفاً مهربان باشید!
+Je vais aider Emma. | می‌خواهم به اما کمک کنم.
+On travaille ensemble ? | با هم کار کنیم؟

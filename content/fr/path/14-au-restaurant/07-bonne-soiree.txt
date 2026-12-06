@@ -1,0 +1,48 @@
+code: fr-u14-l07
+title: شب خوبی بود
+can_do: از یک مهمانی تشکر کنی، بگویی «همه» و موقع رفتن در شب خداحافظی کنی.
+
+scene: آخر شام ایرانی. همه سیر و خوشحال‌اند، ته‌دیگ تمام شده و دوستان کم‌کم می‌روند.
+image: Late evening in the residence kitchen after the dinner. Empty plates and a big rice pot on the table; Léo is still scraping the last rice from the pot with a spoon; Hugo and Inès stand by the door with their jackets on, smiling and waving goodbye; Sara, happy and a little tired, waves back.
+Hugo: Tout est délicieux, Sara ! | همه چیز خوشمزه است، سارا!
+Sara: Merci ! Encore un peu de riz ? | ممنون! باز هم کمی برنج؟
+- Non, c'est trop cher ! | نه، خیلی گران است!
+- Merci ! Encore un peu de couteau ? | ممنون! باز هم کمی چاقو؟
+why: هوگو از غذا تعریف کرد؛ سارا تشکر می‌کند و باز هم برنج تعارف می‌کند. چاقو که خوردنی نیست!
+Léo: Oui ! Je mange tout le riz ! | آره! همهٔ برنج را می‌خورم!
+Inès: Il est tard... Merci pour tout, Sara ! | دیر است... برای همه چیز ممنون، سارا!
+Sara: De rien ! Bonne soirée ! | خواهش می‌کنم! شب خوبی داشته باشید!
+- De rien ! Bonjour ! | خواهش می‌کنم! سلام!
+- Pardon ! Je ne veux rien ! | ببخشید! هیچ چیز نمی‌خواهم!
+why: دوستان شب می‌روند، پس bonne soirée. bonjour برای رسیدن است، و je ne veux rien اینجا جوابی برای تشکر نیست.
+role: Sara
+
+new:
+tout | Merci pour tout ! | برای همه چیز ممنون! | use: tout یعنی «همه» یا «همه چیز». بعد از یک مهمانی خیلی می‌گویند: Merci pour tout ! یعنی «برای همه چیز ممنون!». | tip: ou مثل «او» است و t آخر خوانده نمی‌شود.
+soirée | C'est une belle soirée ! | شب قشنگی است! | use: soirée یعنی «شب»، از عصر تا وقت خواب، با هر چه در آن می‌گذرد؛ یک مهمانی شبانه هم soirée است. با une می‌آید. | tip: oi مثل «وا» است. é آخر روشن است و e بعدش خوانده نمی‌شود.
+bonne soirée | Bonne soirée, Madame Roux ! | شب خوبی داشته باشید، خانم رو! | use: bonne soirée یعنی «شب خوبی داشته باشی» یا «داشته باشید». شب، موقع خداحافظی می‌گویی، وقتی هنوز وقت خواب نیست. پیش از خواب می‌گویی bonne nuit. | tip: n در bonne روشن شنیده می‌شود. oi مثل «وا» است.
+peu | Le soir, je mange peu. | شب‌ها کم می‌خورم. | use: peu یعنی «کم». un peu را بلدی: «یک کم»؛ peu تنها یعنی «کم»، کمتر از آنچه باید. | tip: eu با لب‌های گرد است، صدایی بین «اِ» و «اُ».
+
+pattern: همه: tout، toute، tous، toutes
+ask: بشنو: «همهٔ برنج» و «تمام شب». tout در هر دو یک‌جور است؟
+see: Je mange tout le riz ! | همهٔ برنج را می‌خورم!
+see: On parle toute la soirée. | تمام شب حرف می‌زنیم.
+see: Tous les amis sont là. | همهٔ دوستان اینجا هستند.
+note: در فارسی «همه» عوض نمی‌شود: همهٔ برنج، همهٔ دوستان.
+note: در فرانسوی tout مثل رنگ‌ها با اسم جور می‌شود: با le می‌شود tout، با la می‌شود toute، و t آخرش شنیده می‌شود.
+note: برای چند تا، با les، می‌شود tous یا toutes: tous les amis، toutes les assiettes.
+note: tout تنها یعنی «همه چیز»: Tout est délicieux !
+row: *tout* | le | riz | همهٔ برنج
+row: *toute* | la | soirée | تمام شب
+row: *tous* | les | amis | همهٔ دوستان
+row: *toutes* | les | assiettes | همهٔ بشقاب‌ها
+
+practice:
+Merci pour tout ! | برای همه چیز ممنون!
+Bonne soirée, Madame Roux ! | شب خوبی داشته باشید، خانم رو!
+Tout est délicieux ! | همه چیز خوشمزه است!
+Léo mange tout le riz ! | لئو همهٔ برنج را می‌خورد!
+On parle toute la soirée. | تمام شب حرف می‌زنیم.
+Tous les amis sont là. | همهٔ دوستان اینجا هستند.
+Je lave toutes les assiettes. | همهٔ بشقاب‌ها را می‌شویم.
+Le soir, je mange peu. | شب‌ها کم می‌خورم.

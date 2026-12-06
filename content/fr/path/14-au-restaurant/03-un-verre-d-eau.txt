@@ -1,0 +1,49 @@
+code: fr-u14-l03
+title: یک لیوان آب
+can_do: یک لیوان، یک فنجان یا یک بطری از چیزی بخواهی.
+
+scene: همان شب در رستوران. غذاها رسیده و گارسون می‌پرسد چه می‌نوشند. اما خیلی تشنه است.
+image: The restaurant table in the evening: plates of roast chicken and pasta have just arrived. Emma, looking thirsty, holds up an empty glass; the Serveur stands by the table with a carafe on his tray; Sara, smiling, makes a small tea-cup gesture with her fingers. Chloé laughs.
+Serveur: Et comme boisson ? | نوشیدنی چه؟
+Emma: J'ai soif ! Une bouteille d'eau, s'il vous plaît. | تشنه‌ام! یک بطری آب، لطفاً.
+Serveur: Et pour vous, madame ? | و برای شما، خانم؟
+Sara: Une tasse de thé, s'il vous plaît. | یک فنجان چای، لطفاً.
+- Une tasse du thé, s'il vous plaît. | یک فنجان چای، لطفاً.
+- Une assiette de thé, s'il vous plaît. | یک بشقاب چای، لطفاً.
+why: بعد از tasse فقط de می‌آید، نه du. چای را هم در فنجان می‌خورند، نه در بشقاب!
+Emma: Du thé ? Avec le poulet ?! | چای؟ با مرغ؟!
+Sara: Oui ! En Iran, on boit beaucoup de thé ! | آره! در ایران خیلی چای می‌خوریم!
+- Oui ! En Iran, on boit beaucoup du thé ! | آره! در ایران خیلی چای می‌خوریم!
+- Non, merci. Je n'aime pas le thé. | نه، ممنون. چای دوست ندارم.
+why: بعد از beaucoup هم فقط de می‌آید. سارا که خودش چای خواسته، پس چای را دوست دارد!
+role: Sara
+
+new:
+verre | Un verre d'eau, s'il vous plaît. | یک لیوان آب، لطفاً. | use: verre یعنی «لیوان». با un می‌آید: un verre. در رستوران‌های فرانسه آبِ لوله‌کشی رایگان است و در لیوان می‌آورند. | tip: e یک «اِ»ی باز است و r آخر از ته گلو. e آخر خوانده نمی‌شود.
+tasse | Tu veux une tasse de thé ? | یک فنجان چای می‌خواهی؟ | use: tasse یعنی «فنجان». با une می‌آید: une tasse. جالب است: tasse از «تشت» فارسی آمده، از راه عربی. | tip: a باز است و ss مثل «س». e آخر خوانده نمی‌شود.
+bouteille | Il y a une bouteille de jus dans la cuisine. | در آشپزخانه یک بطری آبمیوه هست. | use: bouteille یعنی «بطری». با une می‌آید: une bouteille. | tip: ou مثل «او» است. eille آخر یک «اِ»ی باز است با یک «ی» کوتاه بعدش؛ ll اینجا «ل» نیست.
+assiette | L'assiette est sur la table. | بشقاب روی میز است. | use: assiette یعنی «بشقاب». با une می‌آید، و پیش از آن le و la می‌شوند l'. | tip: a اول باز است و ss مثل «س». i یک «ی» کوتاه است و e بعدش یک «اِ»ی باز؛ t شنیده می‌شود.
+
+pattern: ظرف + de + چیزی که در آن است
+ask: اما و سارا نوشیدنی می‌خواهند. بشنو: بین tasse و thé چه کلمهٔ کوچکی آمد؟
+see: Un verre d'eau, s'il vous plaît. | یک لیوان آب، لطفاً.
+see: Une tasse de thé, s'il vous plaît. | یک فنجان چای، لطفاً.
+see: Il y a une assiette de pâtes sur la table. | یک بشقاب ماکارونی روی میز هست.
+note: در فارسی می‌گوییم «یک لیوان آب»: بین ظرف و چیزی که در آن است، کلمه‌ای نمی‌آید.
+note: در فرانسوی، مثل un kilo de tomates، بعد از ظرف همیشه de می‌آید: une tasse de thé.
+note: این de ساده می‌ماند، نه du و نه de la: un verre de jus.
+note: پیش از صدادار، de می‌شود d': un verre d'eau.
+row: un | verre | *d'{de}* | eau | یک لیوان آب
+row: une | tasse | *de* | thé | یک فنجان چای
+row: une | bouteille | *de* | jus | یک بطری آبمیوه
+row: une | assiette | *de* | pâtes | یک بشقاب ماکارونی
+
+practice:
+Un verre d'eau, s'il vous plaît. | یک لیوان آب، لطفاً.
+Je voudrais une tasse de thé. | یک فنجان چای می‌خواستم.
+Une bouteille de jus, s'il vous plaît. | یک بطری آبمیوه، لطفاً.
+Il y a une assiette de pâtes sur la table. | یک بشقاب ماکارونی روی میز هست.
+Le matin, je bois une tasse de café. | صبح‌ها یک فنجان قهوه می‌نوشم.
+Emma veut un verre de jus d'orange. | اما یک لیوان آب پرتقال می‌خواهد.
+L'assiette est sur la table. | بشقاب روی میز است.
+J'ai soif ! Un verre d'eau ? | تشنه‌ام! یک لیوان آب؟

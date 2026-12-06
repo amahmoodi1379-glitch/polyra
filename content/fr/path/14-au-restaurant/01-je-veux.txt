@@ -1,0 +1,51 @@
+code: fr-u14-l01
+title: می‌خواهم...
+can_do: بگویی چه می‌خواهی و برای رستوران میز رزرو کنی.
+
+scene: ظهر یک روز وسط هفته. کلوئه، اما و سارا برای اولین بار به یک رستوران کوچک لیونی آمده‌اند، ولی رستوران پر است.
+image: Midday at the door of a small traditional Lyon restaurant with red-and-white checked tablecloths, every table full of people eating. Chloé, Emma and Sara stand just inside the door; the Serveur, holding a menu, spreads his hands apologetically; Sara, hopeful, points at a little calendar on the wall.
+Chloé: Bonjour ! Nous voulons une table pour trois, s'il vous plaît. | سلام! یک میز برای سه نفر می‌خواهیم، لطفاً.
+Serveur: Pardon, il n'y a pas de table aujourd'hui... | ببخشید، امروز میز خالی نداریم...
+Sara: Alors, nous voulons réserver pour samedi soir ! | پس می‌خواهیم برای شنبه شب رزرو کنیم!
+- Alors, je veux une table pour aujourd'hui ! | پس یک میز برای امروز می‌خواهم!
+- Alors, vous voulez réserver pour samedi soir ? | پس شما می‌خواهید برای شنبه شب رزرو کنید؟
+why: امروز میز نیست، پس سارا برای یک روز دیگر رزرو می‌کند. رزرو را هم خودشان می‌خواهند، نه گارسون: nous voulons، نه vous voulez.
+Serveur: Samedi soir, pour trois ? D'accord ! Et voilà le menu. | شنبه شب، برای سه نفر؟ باشه! این هم منو.
+Sara: Merci, monsieur ! Au revoir ! | ممنون، آقا! خداحافظ!
+- Merci, monsieur ! Bonjour ! | ممنون، آقا! سلام!
+- Bonne nuit, Chloé ! | شب بخیر، کلوئه!
+why: کار تمام شده و دارند می‌روند، پس au revoir. bonjour برای رسیدن است و bonne nuit برای وقت خواب.
+role: Sara
+
+new:
+vouloir | Tu veux un café ? | قهوه می‌خواهی؟ | use: vouloir یعنی «خواستن». این شکل اصلی فعل است؛ در جمله شکلش عوض می‌شود، مثل veux در «Tu veux un café ?». | tip: ou مثل «او» است و oi مثل «وا». r آخر از ته گلوست.
+restaurant | On mange au restaurant ce soir ? | امشب رستوران غذا بخوریم؟ | use: restaurant همان «رستوران» است و با un می‌آید: un restaurant. «رستوران» فارسی هم از همین کلمهٔ فرانسوی آمده! | tip: au مثل «اُ» است و an آخر صدای بینی. t آخر خوانده نمی‌شود.
+menu | Voilà le menu ! | این هم منو! | use: menu یعنی «منو»، همان کارت یا دفترچه‌ای که غذاها و قیمت‌ها را می‌گوید. با un می‌آید: un menu. | tip: en صدای بینی است. u آخر همان u گرد است: لب‌ها را گرد کن و «ای» بگو.
+réserver | Je voudrais réserver une table pour samedi. | می‌خواستم برای شنبه یک میز رزرو کنم. | use: réserver یعنی «رزرو کردن». در فرانسه برای رستوران‌های خوب، مخصوصاً آخر هفته، بهتر است از قبل میز رزرو کنی. | tip: é اول روشن است. s وسط بین دو صدادار صدای «ز» می‌دهد. er آخر مثل é است.
+
+pattern: vouloir: می‌خواهم، می‌خواهی
+ask: سارا و دوستانش چه می‌خواهند؟ بشنو: «می‌خواهم» و «می‌خواهیم» در فرانسوی چطور گفته می‌شوند؟
+see: Je veux un café. | یک قهوه می‌خواهم.
+see: Nous voulons une table pour trois. | یک میز برای سه نفر می‌خواهیم.
+see: Vous voulez le menu ? | منو را می‌خواهید؟
+note: vouloir یعنی «خواستن» و با هر کس شکلش عوض می‌شود، مثل «می‌خواهم» و «می‌خواهی».
+note: je veux، tu veux و il veut یک‌جور شنیده می‌شوند؛ x و s و t آخرشان خوانده نمی‌شود.
+note: nous voulons و vous voulez مثل فعل‌های دیگرند: ons و ez. با ils می‌شود veulent و ent آخرش خوانده نمی‌شود.
+note: بعد از آن، فعل دوم شکل اصلی‌اش را دارد، مثل je vais: je veux réserver یعنی «می‌خواهم رزرو کنم».
+note: یک نکتهٔ دوستانه: je veux کمی رک است. پیش گارسون مؤدبانه‌تر است بگویی je voudrais، که بلدی.
+row: je | veux | من می‌خواهم
+row: tu | veux | تو می‌خواهی
+row: il | veut | او می‌خواهد
+row: nous | voulons | ما می‌خواهیم
+row: vous | voulez | شما می‌خواهید
+row: ils | veulent | آن‌ها می‌خواهند
+
+practice:
+Je veux un café. | یک قهوه می‌خواهم.
+Tu veux manger au restaurant ? | می‌خواهی رستوران غذا بخوری؟
+Nous voulons une table pour trois. | یک میز برای سه نفر می‌خواهیم.
+Vous voulez le menu ? | منو را می‌خواهید؟
+Emma veut réserver pour samedi. | اما می‌خواهد برای شنبه رزرو کند.
+Il veut un restaurant près d'ici. | او یک رستوران همین نزدیکی می‌خواهد.
+Ils veulent voir le menu. | آن‌ها می‌خواهند منو را ببینند.
+Je voudrais réserver une table, s'il vous plaît. | می‌خواستم یک میز رزرو کنم، لطفاً.

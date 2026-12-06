@@ -1,0 +1,50 @@
+code: fr-u14-l04
+title: چیزی نمی‌خواهم
+can_do: بگویی چیزی کم است، چیزی بخواهی و بگویی «هیچ چیز نمی‌خواهم».
+
+scene: اما می‌خواهد مرغش را ببُرد، ولی کنار بشقابش چاقو نیست.
+image: The restaurant table in the evening. Emma looks down at her plate of chicken holding only a fork, puzzled, with no knife beside it; Sara turns and calls the Serveur politely; Chloé, already finished, leans back with her hands up, full and happy.
+Emma: Sara, il n'y a pas de couteau ! | سارا، چاقو نیست!
+Sara: Pardon, monsieur ! Il n'y a pas de couteau. | ببخشید، آقا! چاقو نیست.
+- Pardon, monsieur ! Il n'y a pas de cuillère. | ببخشید، آقا! قاشق نیست.
+- Pardon, monsieur ! Il n'y a rien de couteau. | ببخشید، آقا! هیچ چیزِ چاقو نیست.
+why: اما چاقو می‌خواهد، نه قاشق. برای «نیست» هم می‌گوییم il n'y a pas de، نه rien de.
+Serveur: Ah, pardon ! Voilà un couteau. Vous voulez quelque chose ? | آه، ببخشید! این هم چاقو. چیزی می‌خواهید؟
+Sara: Oui, une cuillère pour le thé, s'il vous plaît. | بله، یک قاشق برای چای، لطفاً.
+- Oui, je ne veux rien, merci. | بله، هیچ چیز نمی‌خواهم، ممنون.
+- Oui, un couteau pour le thé, s'il vous plaît. | بله، یک چاقو برای چای، لطفاً.
+why: سارا با oui می‌گوید چیزی می‌خواهد، پس نمی‌تواند بگوید «هیچ چیز». برای چای هم قاشق لازم است، نه چاقو!
+Chloé: Moi, je ne veux rien, merci ! | من هیچ چیز نمی‌خواهم، ممنون!
+role: Sara
+
+new:
+couteau | Il n'y a pas de couteau ! | چاقو نیست! | use: couteau یعنی «چاقو». با un می‌آید: un couteau. سر میز فرانسوی، چاقو سمت راست بشقاب است. | tip: ou مثل «او» است و eau آخر فقط یک «اُ».
+fourchette | La fourchette est à gauche de l'assiette. | چنگال سمت چپ بشقاب است. | use: fourchette یعنی «چنگال». با une می‌آید: une fourchette. سر میز، چنگال همیشه سمت چپ است. | tip: ou مثل «او» است و ch مثل «ش». t شنیده می‌شود و e آخر خوانده نمی‌شود.
+cuillère | Une cuillère pour le thé ? | یک قاشق برای چای؟ | use: cuillère یعنی «قاشق». با une می‌آید: une cuillère. | tip: u و i تند و با هم گفته می‌شوند. ll اینجا «ل» نیست و مثل «ی» است. r آخر از ته گلوست.
+quelque chose | Vous voulez quelque chose ? | چیزی می‌خواهید؟ | use: quelque chose یعنی «چیزی» یا «یک چیز». گارسون زیاد می‌پرسد: Vous voulez quelque chose ? | tip: دو کلمه مثل یکی گفته می‌شوند. e آخرِ quelque تقریباً شنیده نمی‌شود و ch مثل «ش» است.
+rien | Je ne veux rien, merci. | هیچ چیز نمی‌خواهم، ممنون. | use: rien یعنی «هیچ چیز». آن را در de rien هم دیده‌ای. با ne می‌آید: je ne veux rien یعنی «هیچ چیز نمی‌خواهم». | tip: r از ته گلوست. i یک «ی» کوتاه است و en بعدش صدای بینی؛ n خوانده نمی‌شود.
+
+pattern: هیچ چیز: ne ... rien
+ask: گارسون می‌پرسد «چیزی می‌خواهید؟» و کلوئه جواب می‌دهد. بشنو: به‌جای pas چه کلمه‌ای آمد؟
+see: Vous voulez quelque chose ? | چیزی می‌خواهید؟
+see: Moi, je ne veux rien, merci ! | من هیچ چیز نمی‌خواهم، ممنون!
+see: Il n'y a rien dans la cuisine ! | در آشپزخانه هیچ چیز نیست!
+note: در فارسی می‌گوییم «هیچ چیز نمی‌خواهم»: «هیچ» و «نـ» با هم می‌آیند.
+note: فرانسوی هم همین است: ne پیش از فعل می‌آید، و به‌جای pas، کلمهٔ rien بعد از فعل.
+note: پس je ne veux pas یعنی «نمی‌خواهم»، ولی je ne veux rien یعنی «هیچ چیز نمی‌خواهم».
+note: سؤالش با quelque chose است: Tu veux quelque chose ? جواب «نه»: Non, je ne veux rien.
+row: je | ne | veux | *rien* | من هیچ چیز نمی‌خواهم
+row: je | ne | mange | *rien* | من هیچ چیز نمی‌خورم
+row: il | n'{ne} | y | a | *rien* | هیچ چیز نیست
+row: je | ne | veux | *pas* | من نمی‌خواهم
+
+practice:
+Je ne veux rien, merci. | هیچ چیز نمی‌خواهم، ممنون.
+Tu veux quelque chose ? | چیزی می‌خواهی؟
+Il n'y a rien dans la cuisine ! | در آشپزخانه هیچ چیز نیست!
+Le matin, je ne mange rien. | صبح‌ها هیچ چیز نمی‌خورم.
+Il n'y a pas de couteau ! | چاقو نیست!
+Une cuillère pour le thé, s'il vous plaît. | یک قاشق برای چای، لطفاً.
+La fourchette est à gauche de l'assiette. | چنگال سمت چپ بشقاب است.
+Je voudrais quelque chose à boire. | یک چیزی برای نوشیدن می‌خواستم.
+Non, je ne veux pas de thé. | نه، چای نمی‌خواهم.

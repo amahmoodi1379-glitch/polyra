@@ -1,0 +1,53 @@
+code: fr-u14-l02
+title: می‌توانم...؟
+can_do: در رستوران اجازه بگیری، غذا سفارش بدهی و بگویی غذا خوشمزه است.
+
+scene: شنبه شب، همان رستوران کوچک. سه دوست پشت میزشان نشسته‌اند و سارا منو را خوانده و آماده است.
+image: Evening inside the small Lyon restaurant, warm lamplight, checked tablecloths. Chloé, Emma and Sara sit at a table by the window with open menus; Sara raises her hand politely to call the Serveur, who is coming towards them with a small notepad.
+Sara: Pardon, monsieur ! Je peux commander ? | ببخشید، آقا! می‌توانم سفارش بدهم؟
+- Salut ! Je peux commander ? | سلام! می‌توانم سفارش بدهم؟
+- Pardon, monsieur ! Vous pouvez commander ? | ببخشید، آقا! شما می‌توانید سفارش بدهید؟
+why: salut برای گارسون زیادی خودمانی است. سفارش را هم سارا می‌دهد، نه گارسون: je peux، نه vous pouvez.
+Serveur: Oui, bien sûr ! Qu'est-ce que vous voulez ? | بله، البته! چه می‌خواهید؟
+Sara: Je voudrais le poulet, s'il vous plaît. | مرغ را می‌خواستم، لطفاً.
+- Je voudrais le serveur, s'il vous plaît. | گارسون را می‌خواستم، لطفاً.
+- Je peux le poulet, s'il vous plaît. | مرغ را می‌توانم، لطفاً.
+why: سارا غذا سفارش می‌دهد، پس je voudrais و اسم غذا. je peux یعنی «می‌توانم» و تنها با اسم غذا معنی ندارد.
+Serveur: Alors, c'est bon ? | خب، خوب است؟
+Sara: Oui, c'est délicieux ! Merci ! | بله، خوشمزه است! ممنون!
+- Non, c'est délicieux ! Merci ! | نه، خوشمزه است! ممنون!
+- Oui, je suis délicieux ! Merci ! | بله، من خوشمزه‌ام! ممنون!
+why: غذا خوب است، پس اول oui. و خوشمزه غذاست، نه خود سارا: c'est délicieux.
+role: Sara
+
+new:
+pouvoir | Tu peux venir ce soir ? | امشب می‌توانی بیایی؟ | use: pouvoir یعنی «توانستن». این شکل اصلی فعل است؛ در جمله شکلش عوض می‌شود، مثل peux در «Tu peux venir ?». | tip: ou مثل «او» است و oi مثل «وا». r آخر از ته گلوست.
+commander | Je peux commander, s'il vous plaît ? | می‌توانم سفارش بدهم، لطفاً؟ | use: commander یعنی «سفارش دادن»، مثلاً غذا در رستوران. وقتی آماده‌ای، به گارسون می‌گویی: Je peux commander ? | tip: o اول کوتاه است و an صدای بینی. er آخر مثل é است.
+serveur | Le serveur est très gentil. | گارسون خیلی مهربان است. | use: serveur یعنی «گارسون»، کسی که در کافه یا رستوران غذا می‌آورد. با un می‌آید: un serveur. | tip: e اول خیلی کوتاه است. eu آخر با لب‌های گرد است و r آخر از ته گلو.
+délicieux | C'est délicieux ! | خوشمزه است! | use: délicieux یعنی «خوشمزه». بعد از غذا، به آشپز یا گارسون بگویی c'est délicieux، خیلی خوشحالش می‌کنی. | tip: é روشن است. ci مثل «سی» است و eux آخر با لب‌های گرد؛ x خوانده نمی‌شود.
+
+pattern: می‌توانم + فعل دوم
+ask: بشنو: بعد از je peux و vous pouvez، فعل دوم عوض شد یا نه؟
+see: Je peux commander ? | می‌توانم سفارش بدهم؟
+see: Vous pouvez répéter ? | می‌توانید تکرار کنید؟
+see: Tu peux venir ce soir ? | امشب می‌توانی بیایی؟
+note: pouvoir یعنی «توانستن». je peux، tu peux و il peut یک‌جور شنیده می‌شوند.
+note: با vous می‌شود vous pouvez، مثل vous voulez.
+note: فعل دوم همیشه شکل اصلی‌اش را دارد و عوض نمی‌شود، درست مثل je vais manger: je peux commander.
+note: Je peux ... ? راه ساده و مؤدبانهٔ اجازه گرفتن است: Je peux commander ? یعنی «می‌توانم سفارش بدهم؟».
+row: je | peux | من می‌توانم
+row: tu | peux | تو می‌توانی
+row: il | peut | او می‌تواند
+row: vous | pouvez | شما می‌توانید
+row: je | *peux* | commander | من می‌توانم سفارش بدهم
+row: vous | *pouvez* | répéter | شما می‌توانید تکرار کنید
+
+practice:
+Je peux commander ? | می‌توانم سفارش بدهم؟
+C'est délicieux ! | خوشمزه است!
+Tu peux venir ce soir ? | امشب می‌توانی بیایی؟
+Vous pouvez répéter, s'il vous plaît ? | می‌توانید تکرار کنید، لطفاً؟
+Le serveur est très gentil. | گارسون خیلی مهربان است.
+Emma ne peut pas venir samedi. | اما شنبه نمی‌تواند بیاید.
+Il peut commander pour nous. | او می‌تواند برای ما سفارش بدهد.
+Je voudrais le poulet, s'il vous plaît. | مرغ را می‌خواستم، لطفاً.

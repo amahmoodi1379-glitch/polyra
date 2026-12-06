@@ -1,0 +1,48 @@
+code: fr-u16-l04
+title: همسایه
+can_do: به همسایه‌ات سلام کنی و خودت را معرفی کنی، و بگویی جایی تمیز یا کثیف است.
+
+scene: کارتن‌ها خالی شده‌اند. سارا و کلوئه با سطل و دستمال از پله‌ها بالا می‌روند. در طبقهٔ اول، یک آقای مسنِ مهربان از خانه‌اش بیرون می‌آید و کلاهش را برمی‌دارد.
+image: The stone stairwell of the old Lyon building. Sara and Chloé carry a bucket, a mop and cleaning cloths up the stairs; on the first-floor landing, stepping out of his door, is an elderly French gentleman, about 75, white moustache, tweed cap in his hand, a baguette under his arm, smiling kindly. Sara greets him shyly; Chloé laughs.
+Chloé: Bonjour, monsieur ! Sara, voilà le voisin du premier étage. | سلام، آقا! سارا، این همسایهٔ طبقهٔ اول است.
+Sara: Bonjour, monsieur ! Je suis la nouvelle voisine. | سلام، آقا! من همسایهٔ تازه هستم.
+- Salut ! Je suis la nouvelle voisine. | سلام! من همسایهٔ تازه هستم.
+- Bonjour, monsieur ! Je suis le nouveau voisin. | سلام، آقا! من همسایهٔ تازه هستم.
+why: salut برای یک آقای مسنِ غریبه زیادی خودمانی است. سارا یک زن است، پس la nouvelle voisine.
+Chloé: Bon... Maintenant, l'appartement ! Il est sale ! | خب... حالا آپارتمان! کثیف است!
+Sara: Pas de problème ! Je lave la cuisine, tu laves la salle de bain ? | مشکلی نیست! من آشپزخانه را می‌شویم، تو حمام را می‌شویی؟
+- Pas de problème ! Je vais au cinéma. Au revoir ! | مشکلی نیست! من می‌روم سینما. خداحافظ!
+- Pas de problème ! Il est propre ! | مشکلی نیست! تمیز است!
+why: کلوئه همین الان گفت آپارتمان کثیف است، پس هنوز تمیز نیست. و سارا کمک می‌کند، فرار نمی‌کند!
+Chloé: D'accord ! Et après, tout est propre ! | باشه! بعدش همه‌جا تمیز است!
+role: Sara
+
+new:
+voisin | Le voisin est très gentil. | همسایه خیلی مهربان است. | use: voisin یعنی «همسایه»: کسی که کنار تو، بالا یا پایینت زندگی می‌کند. | tip: oi مثل «وا» است و s بین دو صدادار «ز» می‌شود. in آخر صدای بینی است.
+propre | La cuisine est propre. | آشپزخانه تمیز است. | use: propre یعنی «تمیز». برای un و une یکی است، چون خودش e دارد. | tip: pr دو بار، هر دو با r از ته گلو. e آخر خوانده نمی‌شود.
+sale | Le pull de Hugo est sale ! | پلیور هوگو کثیف است! | use: sale یعنی «کثیف»، برعکسِ propre. مواظب باش: با salle در salle de bain صدایش یکی است، ولی معنی‌اش نه! | tip: a باز است و l روشن. e آخر خوانده نمی‌شود.
+laver | Je vais laver mon pull. | می‌خواهم پلیورم را بشویم. | use: laver یعنی «شستن»: لباس، ظرف، پنجره یا هر چیزی با آب. se laver را بلدی، یعنی خودت را بشویی. | tip: er آخر مثل é است.
+
+pattern: همسایه (مرد)، همسایه (زن)
+ask: کلوئه گفت le voisin، سارا گفت la voisine. بشنو: فرقی می‌شنوی؟
+see: Voilà le voisin. | این همسایه است.
+see: Je suis la nouvelle voisine. | من همسایهٔ تازه هستم.
+see: Inès est une amie. | اینس یک دوست است.
+note: فارسی برای مرد و زن یک کلمه دارد: «همسایه»، «دوست». فرانسوی دو شکل دارد.
+note: برای زن یک e اضافه می‌شود: voisin، voisine. un هم می‌شود une.
+note: در voisine و cousine، صدای n برمی‌گردد و دیگر بینی نیست. در étudiante هم t شنیده می‌شود.
+note: ولی ami و amie صدایشان یکی است؛ فرق فقط در نوشتن است، مثل enchanté.
+row: un | voisin | une | voisine | یک همسایهٔ مرد، یک همسایهٔ زن
+row: un | ami | une | amie | یک دوست (مرد)، یک دوست (زن)
+row: un | cousin | une | cousine | یک پسرعمو، یک دخترعمو
+row: un | étudiant | une | étudiante | یک دانشجو (مرد)، یک دانشجو (زن)
+
+practice:
+Bonjour ! Je suis la nouvelle voisine. | سلام! من همسایهٔ تازه هستم.
+Madame Roux est une voisine très gentille. | خانم رو همسایهٔ خیلی مهربانی است.
+La cuisine est sale ! | آشپزخانه کثیف است!
+Je lave la fenêtre. | پنجره را می‌شویم.
+Tu laves la salle de bain ? | تو حمام را می‌شویی؟
+Voilà ! Tout est propre ! | بفرما! همه‌جا تمیز است!
+Chloé est une amie de Sara. | کلوئه یکی از دوست‌های سارا است.
+Ma cousine est étudiante à Téhéran. | دخترعمه‌ام در تهران دانشجوست.

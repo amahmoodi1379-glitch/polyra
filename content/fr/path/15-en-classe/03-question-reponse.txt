@@ -1,0 +1,54 @@
+code: fr-u15-l03
+title: سؤال و جواب
+can_do: سر کلاس سؤال کنی، جواب بدهی و بگویی منتظر چیزی هستی.
+
+scene: آقای دوبوا سؤالی می‌پرسد، ولی کلاس ساکت است. اما آرام به سارا نگاه می‌کند.
+image: The French classroom. Monsieur Dubois stands by the blackboard and taps his wristwatch with a questioning look; the class is silent. Emma nudges Sara with her elbow, and Sara raises her hand high with a confident smile.
+Monsieur Dubois: J'ai une question. Il est quelle heure ? | یک سؤال دارم. ساعت چند است؟
+Emma: Sara, il demande l'heure ! Tu réponds ? | سارا، ساعت را می‌پرسد! تو جواب می‌دهی؟
+Sara: Oui, je réponds ! | آره، من جواب می‌دهم!
+- Oui, tu réponds ! | آره، تو جواب می‌دهی!
+- Non, j'attends le bus ! | نه، منتظر اتوبوسم!
+why: اما پرسید «تو جواب می‌دهی؟». سارا جواب را بلد است، پس می‌گوید «من جواب می‌دهم». اتوبوس هم سر کلاس نیست!
+Monsieur Dubois: J'attends... Qui répond ? | منتظرم... کی جواب می‌دهد؟
+Sara: Moi ! La réponse, c'est dix heures ! | من! جوابش ساعت ده است!
+- Moi ! La question, c'est dix heures ! | من! سؤالش ساعت ده است!
+- Moi ! La réponse, c'est dix euros ! | من! جوابش ده یورو است!
+why: آقای دوبوا جواب را می‌خواهد، نه سؤال را. و او ساعت را پرسید، نه قیمت را!
+Monsieur Dubois: Très bien, Sara ! Vous répondez très bien. | خیلی خوب، سارا! خیلی خوب جواب می‌دهید.
+role: Sara
+
+new:
+question | J'ai une question. | یک سؤال دارم. | use: question یعنی «سؤال». سر کلاس وقتی چیزی را نمی‌دانی، دستت را بالا ببر و بگو J'ai une question ! با une می‌آید. | tip: qu مثل «ک» است. s و t هر دو شنیده می‌شوند و on آخر صدای بینی است.
+réponse | Voilà la réponse ! | این هم جواب! | use: réponse یعنی «جواب». با une می‌آید: une réponse، la réponse. | tip: é اول روشن است و on وسط صدای بینی. s مثل «س» است و e آخر خوانده نمی‌شود.
+demander | Je vais demander à monsieur Dubois. | می‌خواهم از آقای دوبوا بپرسم. | use: demander یعنی «پرسیدن» یا «خواستن» از کسی. در فارسی «از» کسی می‌پرسیم، ولی فرانسوی می‌گوید à: demander à Léo یعنی «از لئو پرسیدن». | tip: de اول خیلی کوتاه است و an صدای بینی. er آخر مثل é خوانده می‌شود.
+répondre | Qui va répondre ? | کی جواب می‌دهد؟ | use: répondre یعنی «جواب دادن». répondre à une question یعنی «به یک سؤال جواب دادن». | tip: é اول روشن است و on صدای بینی. dre آخر با هم و کوتاه گفته می‌شود.
+
+teaches:
+demande | می‌پرسم، می‌پرسد | Il demande l'heure. | ساعت را می‌پرسد. | note: demande شکلی از demander است، برای je و il و elle: je demande یعنی «می‌پرسم» و il demande یعنی «می‌پرسد». مثل parle و mange عوض می‌شود و e آخرش خوانده نمی‌شود.
+
+pattern: فعل‌های -re: je réponds، j'attends
+ask: بشنو: je réponds و il répond. فرقی در صدایشان می‌شنوی؟
+see: Je réponds ! | من جواب می‌دهم!
+see: Sara répond. | سارا جواب می‌دهد.
+see: Vous répondez très bien. | خیلی خوب جواب می‌دهید.
+note: répondre و attendre هر دو با re تمام می‌شوند و یک‌جور عوض می‌شوند.
+note: با je و tu آخرشان ds است: je réponds، j'attends. d و s خوانده نمی‌شوند.
+note: با il فقط d می‌ماند: il répond، il attend. صدا باز هم همان است.
+note: با vous آخرش ez است و حالا d شنیده می‌شود: vous répondez.
+row: je | réponds | من جواب می‌دهم
+row: tu | réponds | تو جواب می‌دهی
+row: il | répond | او جواب می‌دهد
+row: vous | répondez | شما جواب می‌دهید
+row: j'{je} | attends | من منتظرم
+row: il | attend | او منتظر است
+
+practice:
+J'ai une question. | یک سؤال دارم.
+Qui répond ? | کی جواب می‌دهد؟
+Voilà la réponse ! | این هم جواب!
+Léo demande l'heure. | لئو ساعت را می‌پرسد.
+Tu réponds à la question ? | به سؤال جواب می‌دهی؟
+J'attends la réponse. | منتظر جوابم.
+Inès attend le bus. | اینس منتظر اتوبوس است.
+Vous répondez très bien ! | خیلی خوب جواب می‌دهید!

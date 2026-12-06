@@ -1,0 +1,56 @@
+code: fr-u16-l07
+title: معرفی می‌کنم
+can_do: دوست‌هایت را به هم معرفی کنی، خانه‌ات را نشان بدهی و بگویی خوشحالی.
+
+scene: شنبه عصر. سارا و کلوئه یک مهمانی کوچک برای خانهٔ تازه گرفته‌اند. اما با یک جعبهٔ کادوپیچ‌شده از راه می‌رسد.
+image: The sunny living room of the new apartment, now tidy, with the big green sofa, plants and Chloé's paintings on the white walls; a small table with snacks and drinks. Sara, beaming, welcomes Emma at the door; Emma holds out a small gift box with a ribbon; Chloé stands beside Sara, smiling, ready to say hello.
+Sara: Emma, je te présente Chloé ! | اما، این کلوئه است!
+- Emma, tu t'appelles comment ? | اما، اسمت چیه؟
+- Emma, je suis Chloé ! | اما، من کلوئه هستم!
+why: سارا اسم اما را می‌داند و خودش هم کلوئه نیست! اما و کلوئه همدیگر را نمی‌شناسند، پس سارا آن‌ها را معرفی می‌کند.
+Emma: Enchantée{enchanté}, Chloé ! Voilà, c'est un cadeau pour vous ! | خوشوقتم، کلوئه! بفرمایید، این یک هدیه برای شماست!
+Chloé: Oh, merci, Emma ! C'est très gentil ! | اوه، ممنون، اما! خیلی لطف داری!
+Sara: Viens, je te montre l'appartement ! | بیا، آپارتمان را نشانت می‌دهم!
+- Au revoir, je te montre l'appartement ! | خداحافظ، آپارتمان را نشانت می‌دهم!
+- Viens, je montre te l'appartement ! | بیا، آپارتمان را نشانت می‌دهم!
+why: اما تازه رسیده؛ وقت خداحافظی نیست. te هم پیش از montre می‌آید: je te montre.
+Emma: C'est beau ! Tu es heureuse ici ? | قشنگ است! اینجا خوشحالی؟
+Sara: Oui, je suis très heureuse ! | آره، خیلی خوشحالم!
+- Oui, je suis très heureux ! | آره، خیلی خوشحالم!
+- Non, je suis très heureuse ! | نه، خیلی خوشحالم!
+why: سارا یک زن است، پس heureuse. و «نه» با «خیلی خوشحالم» جور نیست.
+role: Sara
+
+new:
+présenter | Je voudrais présenter Chloé à Emma. | می‌خواستم کلوئه را به اما معرفی کنم. | use: présenter یعنی «معرفی کردن»: وقتی دو نفر را با هم آشنا می‌کنی. | tip: é وسط روشن است و s بین دو صدادار «ز» می‌شود. en صدای بینی است و er آخر مثل é.
+montrer | Je vais montrer le jardin à Maryam. | می‌خواهم باغچه را به مریم نشان بدهم. | use: montrer یعنی «نشان دادن». چیزی را به کسی نشان می‌دهی: خانه‌ات، یک عکس، راه. | tip: on صدای بینی است. tr با هم و r از ته گلو. er آخر مثل é است.
+cadeau | C'est un cadeau pour toi ! | این یک هدیه برای توست! | use: cadeau یعنی «هدیه» یا «کادو». کلمهٔ «کادو» در فارسی از همین کلمه آمده! برای تولد، مهمانی یا خانهٔ تازه. | tip: eau آخر فقط یک «اُ» است. جمعش با x است: cadeaux.
+heureux | Léo est heureux. | لئو خوشحال است. | use: heureux یعنی «خوشحال» یا «خوشبخت»، کمی عمیق‌تر از content: خوشحالی از زندگی‌ات. | tip: eu گرد است، مثل deux، هر دو بار. h خوانده نمی‌شود و x آخر هم.
+
+teaches:
+heureuse{heureux} | خوشحال (برای زن) | Je suis très heureuse{heureux} ! | خیلی خوشحالم! | note: heureuse همان heureux است وقتی دربارهٔ یک زن است. این بار صدا هم عوض می‌شود: آخرش صدای «ز» شنیده می‌شود. پس سارا می‌گوید je suis heureuse.
+montre | نشان می‌دهم | Je te montre l'appartement. | آپارتمان را نشانت می‌دهم. | note: montre شکل montrer با je و il است، مثل parle: je montre، il montre. e آخر خوانده نمی‌شود.
+
+pattern: معرفی کردن: je te présente
+ask: سارا کلوئه را به اما معرفی می‌کند. بشنو: te و vous. کدام برای یک دوست است؟
+see: Emma, je te présente Chloé ! | اما، این کلوئه است!
+see: Madame, je vous présente Chloé. | خانم، ایشان کلوئه هستند.
+see: Voici Chloé ! | این کلوئه است!
+note: کلمه‌به‌کلمه یعنی «کلوئه را به تو معرفی می‌کنم». در فارسی ساده می‌گوییم «این کلوئه است».
+note: te یعنی «به تو»، برای یک دوست؛ مثل tu. vous یعنی «به شما»، برای چند نفر یا کسی که «شما» صدایش می‌کنی.
+note: te و vous پیش از présente می‌آیند، نه بعدش.
+note: ساده‌تر هم می‌شود گفت: voici Chloé، یا c'est Emma.
+row: je | *te* | présente | Chloé | این کلوئه است (به یک دوست)
+row: je | *vous* | présente | Chloé | ایشان کلوئه هستند (مؤدبانه)
+row: *voici* | Chloé | این کلوئه است
+row: *c'est* | Emma | این اما است
+
+practice:
+Emma, je te présente Chloé ! | اما، این کلوئه است!
+Madame Roux, je vous présente Emma. | خانم رو، ایشان اما هستند.
+Voici mon nouvel appartement ! | این هم آپارتمان تازه‌ام!
+Je te montre ma chambre ? | اتاقم را نشانت بدهم؟
+C'est un cadeau pour Chloé. | این یک هدیه برای کلوئه است.
+Je suis très heureuse{heureux} ici. | اینجا خیلی خوشحالم.
+Hugo est heureux : il a un nouveau portable. | هوگو خوشحال است: یک موبایل نو دارد.
+Je vais montrer la photo à Maryam. | می‌خواهم عکس را به مریم نشان بدهم.

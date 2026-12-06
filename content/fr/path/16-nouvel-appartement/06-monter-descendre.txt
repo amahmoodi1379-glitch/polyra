@@ -1,0 +1,56 @@
+code: fr-u16-l06
+title: بالا و پایین
+can_do: بگویی بالا می‌روی یا پایین می‌آیی، وارد می‌شوی یا بیرون می‌روی.
+
+scene: کاناپهٔ کهنهٔ لئو حالا مال سارا و کلوئه است. لئو و هوگو آن را آورده‌اند جلوی ساختمان و سارا در طبقهٔ دوم پشت پنجره است.
+image: In front of the old Lyon apartment building. Léo and Hugo stand on the pavement beside a big green sofa, looking up and calling; Sara leans out of a second-floor window above them, waving. The narrow stone staircase is visible through the open front door.
+Hugo: Sara ! Le canapé est là ! Tu descends ? | سارا! کاناپه اینجاست! می‌آیی پایین؟
+Sara: Oui, je descends ! | آره، دارم می‌آیم پایین!
+- Oui, je monte ! | آره، دارم می‌روم بالا!
+- Non, je dors ! | نه، خوابم!
+why: سارا در طبقهٔ دوم است و کاناپه پایین. پس پایین می‌آید تا کمک کند؛ خواب هم نیست، پشت پنجره است!
+Léo: Bon, on monte avec le canapé... Oh là là, il est gros ! | خب، با کاناپه می‌رویم بالا... ای وای، چقدر گنده است!
+Sara: Allez ! On va entrer dans le salon ! | یالا! داریم وارد نشیمن می‌شویم!
+- Allez ! On va sortir du salon ! | یالا! داریم از نشیمن بیرون می‌رویم!
+- Allez ! On va descendre au salon ! | یالا! داریم پایین می‌رویم به نشیمن!
+why: کاناپه را بالا آورده‌اند و حالا باید داخل نشیمن ببرند، نه بیرون. نشیمن هم بالاست، نه پایین.
+Hugo: Voilà ! Maintenant, on sort ? J'ai faim ! | تمام! حالا برویم بیرون؟ گرسنه‌ام!
+Sara: Oui ! On sort ! Il y a un café dans la rue. | آره! برویم بیرون! یک کافه توی خیابان هست.
+- Oui ! On entre ! Il y a un café dans la rue. | آره! برویم تو! یک کافه توی خیابان هست.
+- Non ! On sort ! Il y a un café dans la rue. | نه! برویم بیرون! یک کافه توی خیابان هست.
+why: کافه بیرون است، توی خیابان؛ پس بیرون می‌روند. و «نه» با «برویم بیرون» جور نیست.
+role: Sara
+
+new:
+monter | Je vais monter au deuxième étage. | می‌خواهم بروم طبقهٔ دوم. | use: monter یعنی «بالا رفتن»: از پله، به طبقهٔ بالا. سوار اتوبوس یا ماشین شدن هم monter است. | tip: on صدای بینی است و n خوانده نمی‌شود. er آخر مثل é است.
+descendre | Je vais descendre dans la rue. | می‌خواهم بروم پایین توی خیابان. | use: descendre یعنی «پایین آمدن» یا «پایین رفتن»، برعکسِ monter. پیاده شدن از اتوبوس هم descendre است. | tip: s اول خوانده نمی‌شود: de و بعد صدای «س». en صدای بینی است و dre آخر کوتاه.
+entrer | On va entrer dans le musée ? | برویم داخل موزه؟ | use: entrer یعنی «وارد شدن» یا «داخل رفتن». بعدش معمولاً dans می‌آید: entrer dans le salon. | tip: en صدای بینی است. tr با هم و r از ته گلو. er آخر مثل é است.
+sortir | Ce soir, je vais sortir avec Emma. | امشب می‌خواهم با اما بیرون بروم. | use: sortir یعنی «بیرون رفتن»، برعکسِ entrer. برای بیرون رفتن با دوست‌ها هم می‌گوییم: شب رفتن به کافه یا سینما. | tip: o باز است و هر دو r از ته گلو. r آخر خوانده می‌شود.
+
+teaches:
+descends | پایین می‌آیی | Tu descends ? | می‌آیی پایین؟ | note: descends شکل descendre با je و tu است: je descends، tu descends. d و s آخر خوانده نمی‌شوند، پس صدایش با en تمام می‌شود.
+monte | بالا می‌رود | On monte avec le canapé. | با کاناپه می‌رویم بالا. | note: monte شکل monter با je، il و on است، مثل parle: je monte، on monte. e آخر خوانده نمی‌شود.
+
+pattern: sortir: بیرون می‌روم
+ask: بشنو: je sors، il sort، nous sortons. شبیه کدام فعلی است که بلدی؟
+see: Je sors avec Emma. | با اما بیرون می‌روم.
+see: Il sort. | او بیرون می‌رود.
+see: Nous sortons ce soir. | ما امشب بیرون می‌رویم.
+note: sortir درست مثل dormir است: dors، dort، dormons.
+note: با je، tu و il، t وسطش می‌افتد: sors، sort. صدای هر سه یکی است.
+note: با nous و ils، t برمی‌گردد: sortons، sortent. ent آخرِ sortent خوانده نمی‌شود.
+row: je | sors | من بیرون می‌روم
+row: tu | sors | تو بیرون می‌روی
+row: il | sort | او بیرون می‌رود
+row: nous | sortons | ما بیرون می‌رویم
+row: ils | sortent | آن‌ها بیرون می‌روند
+
+practice:
+Tu descends ? Le canapé est là ! | می‌آیی پایین؟ کاناپه اینجاست!
+On monte avec le canapé. | با کاناپه می‌رویم بالا.
+Je sors avec Emma ce soir. | امشب با اما بیرون می‌روم.
+Nous sortons le samedi soir. | شنبه‌شب‌ها بیرون می‌رویم.
+Tu sors ? Il pleut ! | بیرون می‌روی؟ باران می‌آید!
+Léo et Hugo sortent du magasin. | لئو و هوگو از مغازه بیرون می‌آیند.
+Hugo sort de la cuisine. | هوگو از آشپزخانه بیرون می‌آید.
+Je descends au premier étage. | می‌روم پایین به طبقهٔ اول.

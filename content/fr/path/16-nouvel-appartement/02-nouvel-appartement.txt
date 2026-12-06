@@ -1,0 +1,54 @@
+code: fr-u16-l02
+title: خانهٔ نو
+can_do: بگویی چیزی تازه است و بپرسی دستشویی کجاست.
+
+scene: سارا با کلوئه در آپارتمان می‌چرخد. از پنجرهٔ آشپزخانه چیزی می‌بیند که خوابگاه هیچ‌وقت نداشت.
+image: The kitchen of Chloé's old Lyon apartment, sunny and a bit bohemian, with paintings and sketches pinned on the white walls. Sara leans at the open window, delighted, looking down at a small green courtyard garden with a tree and a bench; Chloé, beside her, smiles proudly with a mug in her hand.
+Sara: Pardon, Chloé, les toilettes sont où ? | ببخشید، کلوئه، دستشویی کجاست؟
+- Pardon, Chloé, le jardin est où ? | ببخشید، کلوئه، باغچه کجاست؟
+- Pardon, Chloé, les toilettes sont là ? | ببخشید، کلوئه، دستشویی آنجاست؟
+why: سارا دنبال دستشویی است و نمی‌داند کجاست، پس با où می‌پرسد.
+Chloé: Là, à côté de la salle de bain. | آنجا، کنار حمام.
+Sara: Oh ! Il y a un jardin ! | اوه! یک باغچه هست!
+- Oh ! Il y a un mur ! | اوه! یک دیوار هست!
+- Oh ! Il y a une jardin ! | اوه! یک باغچه هست!
+why: سارا از پنجره درخت و سبزه می‌بیند: یک باغچه! jardin هم با un می‌آید، نه une.
+Chloé: Oui, un petit jardin. Et sur le mur, c'est ma photo de Lyon. | آره، یک باغچهٔ کوچک. روی دیوار هم عکسِ من از لیون است.
+Sara: Elle est belle ! Mon nouvel appartement... J'adore ! | چه قشنگ است! آپارتمان تازه‌ام... عاشقش شدم!
+- Elle est belle ! Mon nouveau appartement... J'adore ! | چه قشنگ است! آپارتمان تازه‌ام... عاشقش شدم!
+- Elle est belle ! Ma nouvelle appartement... J'adore ! | چه قشنگ است! آپارتمان تازه‌ام... عاشقش شدم!
+why: appartement با un می‌آید و با صدادار شروع می‌شود، پس nouvel، و mon.
+role: Sara
+
+new:
+toilettes | Les toilettes sont où ? | دستشویی کجاست؟ | use: toilettes یعنی «دستشویی» یا «توالت». همیشه جمع است، حتی وقتی فقط یکی هست: les toilettes. | tip: oi مثل «وا» است. tt یک t است و es آخر خوانده نمی‌شود.
+jardin | Il y a un jardin ! | یک باغچه هست! | use: jardin یعنی «باغ» یا «باغچه»، کنار خانه یا وسط شهر. | tip: j مثل «ژ» است. in آخر صدای بینی است و n خوانده نمی‌شود.
+mur | Il y a une photo sur le mur. | روی دیوار یک عکس هست. | use: mur یعنی «دیوار»، دیوار اتاق یا دیوار بیرون. | tip: u فرانسوی را با لب‌های گرد، مثل «او»، ولی با زبانِ «ای» بگو. r آخر از ته گلوست.
+nouveau | C'est un nouveau lit. | یک تخت نو است. | use: nouveau یعنی «نو» یا «تازه». با «نو» فارسی هم‌ریشه است! پیش از اسم می‌آید، مثل beau: un nouveau lit. | tip: ou مثل «او» و eau آخر فقط یک «اُ» است.
+
+teaches:
+oh | اوه | Oh ! Il y a un jardin ! | اوه! یک باغچه هست! | note: oh مثل «اوه» در فارسی است: وقتی تعجب می‌کنی یا چیزی را یک‌دفعه می‌بینی. صدایش درست مثل eau («آب») است.
+
+pattern: nouveau، nouvelle، nouvel
+ask: یادت هست beau برای une چه شد؟ حالا nouveau را بشنو.
+see: Un nouveau lit. | یک تخت نو.
+see: Une nouvelle chaise. | یک صندلی نو.
+see: Un nouvel appartement. | یک آپارتمان نو.
+note: nouveau درست مثل beau است و پیش از اسم می‌آید.
+note: برای une می‌شود nouvelle، مثل belle.
+note: پیش از صدادار می‌شود nouvel، مثل bel: un nouvel appartement. صدایش مثل nouvelle است.
+note: برای جمع یک x می‌گیرد: nouveaux، که صدایش هیچ فرقی نمی‌کند.
+row: un | *nouveau* | lit | یک تخت نو
+row: une | *nouvelle* | chaise | یک صندلی نو
+row: un | *nouvel* | appartement | یک آپارتمان نو
+row: les | *nouveaux* | livres | کتاب‌های نو
+
+practice:
+Les toilettes sont où, s'il vous plaît ? | ببخشید، دستشویی کجاست؟
+Il y a un petit jardin. | یک باغچهٔ کوچک هست.
+J'ai une nouvelle chaise. | من یک صندلی نو دارم.
+Le mur est blanc. | دیوار سفید است.
+C'est mon nouvel appartement. | این آپارتمان تازهٔ من است.
+Le jardin est derrière l'immeuble. | باغچه پشت ساختمان است.
+Les nouveaux livres sont sur la table. | کتاب‌های نو روی میز است.
+Oh ! Un nouveau téléphone ? | اوه! یک تلفن نو؟

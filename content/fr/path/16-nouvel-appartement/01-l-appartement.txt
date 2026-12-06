@@ -1,0 +1,53 @@
+code: fr-u16-l01
+title: آپارتمان
+can_do: بگویی خانه‌ات در کدام طبقه است و چه اتاق‌هایی دارد.
+
+scene: کلوئه یک هم‌خانه می‌خواهد و سارا از خوابگاه خسته شده. امروز سارا برای دیدن آپارتمان کلوئه آمده.
+image: The stone stairwell of an old Lyon apartment building, on a bright winter afternoon. Chloé stands at an open apartment door with a big welcoming gesture; Sara, a little out of breath from the stairs, looks inside curiously. Through the door you can see a sunny living room with a sofa and plants.
+Chloé: Voilà l'appartement ! C'est au deuxième étage. | این هم آپارتمان! طبقهٔ دوم است.
+Sara: Oh là là, l'escalier ! C'est grand ? | اوه، این پله‌ها! بزرگ است؟
+- Oh là là, l'escalier ! C'est cher ? | اوه، این پله‌ها! گران است؟
+- Oh là là, l'escalier ! C'est au premier étage ? | اوه، این پله‌ها! طبقهٔ اول است؟
+why: سارا می‌خواهد بداند خانه چقدر جا دارد. کلوئه هم تازه گفت طبقهٔ دوم است، نه اول.
+Chloé: Oui ! Il y a un salon et une grande pièce. | آره! یک نشیمن هست و یک اتاق بزرگ.
+Sara: Et la chambre ? | اتاق‌خواب چی؟
+- Et le deuxième ? | دومی چی؟
+- Et la salon ? | نشیمن چی؟
+why: سارا جای خواب می‌خواهد، پس از chambre می‌پرسد. salon هم با un می‌آید، پس le salon، نه la salon؛ و کلوئه از نشیمن گفته بود.
+Chloé: La grande pièce, c'est ta chambre ! | اتاق بزرگ، اتاق‌خوابِ توست!
+Sara: Super ! J'adore ! | عالی! عاشقش شدم!
+- Pardon ! J'adore ! | ببخشید! عاشقش شدم!
+- Super ! Je déteste ! | عالی! ازش متنفرم!
+why: سارا خیلی خوشحال است: یک اتاق بزرگ برای خودش!
+role: Sara
+
+new:
+appartement | C'est un petit appartement. | آپارتمان کوچکی است. | use: appartement یعنی «آپارتمان»، همان کلمه‌ای که در فارسی هم داریم. در شهرهایی مثل لیون بیشتر مردم در آپارتمان زندگی می‌کنند. | tip: pp یک p است. ap اول با «آ» شروع می‌شود؛ ment آخر صدای بینی است و t خوانده نمی‌شود.
+salon | Le salon est grand. | نشیمن بزرگ است. | use: salon اتاق نشیمن است، جایی که مبل و تلویزیون هست و با مهمان‌ها می‌نشینی. در فارسی هم «سالن پذیرایی» می‌گوییم. | tip: s اول مثل «س» است. on آخر صدای بینی است و n خوانده نمی‌شود.
+pièce | Il y a une grande pièce. | یک اتاق بزرگ هست. | use: pièce یعنی «اتاق»، هر اتاقی در خانه: نشیمن، آشپزخانه یا اتاق‌خواب. chambre فقط اتاق‌خواب است. | tip: iè را با هم و تند بگو. c مثل «س» است و e آخر خوانده نمی‌شود.
+deuxième | C'est au deuxième étage. | طبقهٔ دوم است. | use: deuxième یعنی «دوم» یا «دومین»: le deuxième étage یعنی «طبقهٔ دوم». | tip: eu گرد است، مثل deux. x اینجا صدای «ز» می‌دهد و e آخر خوانده نمی‌شود.
+
+teaches:
+oh là là | ای وای، اوه | Oh là là, l'escalier ! | ای وای، این پله‌ها! | note: oh là là را وقتی می‌گویی که تعجب کرده‌ای یا چیزی برایت زیاد است، مثل «ای وای» یا «اوه» در فارسی. فرانسوی‌ها زیاد می‌گویندش.
+
+pattern: دوم: -ième
+ask: بشنو: deux و deuxième. چه چیزی به عدد اضافه شد؟
+see: Deux étages. | دو طبقه.
+see: Le deuxième étage. | طبقهٔ دوم.
+see: Le premier étage. | طبقهٔ اول.
+note: در فارسی به عدد «ـُم» اضافه می‌کنیم: دو، دوم.
+note: فرانسوی هم همین کار را می‌کند و ième اضافه می‌کند: deux، deuxième. بقیهٔ عددها هم همین‌طورند: سه می‌شود troisième.
+note: فقط «اول» فرق دارد: premier، که از تاریخ‌ها بلدی.
+row: deux | étages | دو طبقه
+row: le | *deuxième* | étage | طبقهٔ دوم
+row: le | *premier* | étage | طبقهٔ اول
+
+practice:
+C'est au deuxième étage. | طبقهٔ دوم است.
+L'appartement de Chloé est grand. | آپارتمان کلوئه بزرگ است.
+Il y a un canapé dans le salon. | در نشیمن یک مبل هست.
+Hugo habite au premier étage. | هوگو در طبقهٔ اول زندگی می‌کند.
+C'est une petite pièce. | اتاق کوچکی است.
+Le salon est à côté de la cuisine. | نشیمن کنار آشپزخانه است.
+C'est la deuxième fois ! | این بار دوم است!
+C'est mon premier appartement en France. | این اولین آپارتمانم در فرانسه است.

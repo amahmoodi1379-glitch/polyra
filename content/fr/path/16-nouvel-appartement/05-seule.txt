@@ -1,0 +1,50 @@
+code: fr-u16-l05
+title: تنها نیستم
+can_do: بگویی با چه کسی زندگی می‌کنی و تنها هستی یا نه.
+
+scene: شب اول در خانهٔ تازه. مریم از تهران زنگ تصویری زده و کمی نگران است.
+image: Sara's new bedroom in the apartment on her first evening there: still a few boxes on the floor, fairy lights on the wall, a big window with Lyon rooftops at dusk. Sara sits on her new bed holding up her phone; on the screen Maryam in her kitchen in Tehran looks a little worried. In the doorway behind Sara, Chloé waves at the phone with a paintbrush in her hand.
+Maryam: Alors, Sara ? Tu vis seule maintenant ? | خب، سارا؟ حالا تنها زندگی می‌کنی؟
+Sara: Non ! Je vis avec Chloé. | نه! با کلوئه زندگی می‌کنم.
+- Oui ! Je vis avec Chloé. | آره! با کلوئه زندگی می‌کنم.
+- Non ! Je vis seule. | نه! تنها زندگی می‌کنم.
+why: سارا با کلوئه زندگی می‌کند، پس تنها نیست و جوابش «نه» است.
+Maryam: Et ta chambre ? | اتاقت چی؟
+Sara: Elle est grande ! L'autre chambre est à Chloé. | بزرگ است! آن یکی اتاق مال کلوئه است.
+- Elle est grande ! L'autre chambre est à Maryam. | بزرگ است! آن یکی اتاق مال مریم است.
+- Il est grand ! L'autre chambre est à Chloé. | بزرگ است! آن یکی اتاق مال کلوئه است.
+why: مریم در تهران است! chambre هم با une می‌آید، پس elle est grande.
+Chloé: Enchantée{enchanté}, madame ! | خوشوقتم، خانم!
+Maryam: Enchantée{enchanté}, Chloé ! Bon, Sara, tu n'es pas seule. Très bien ! | خوشوقتم، کلوئه! خب سارا، تنها نیستی. خیلی خوب!
+role: Sara
+
+new:
+vivre | J'aime vivre à Lyon. | زندگی در لیون را دوست دارم. | use: vivre یعنی «زندگی کردن». مثل habiter است، ولی بیشتر از خودِ زندگی می‌گوید: با چه کسی و چطور زندگی می‌کنی. | tip: v مثل «و» در فارسی است، با لب پایین و دندان. vre آخر کوتاه است و e خوانده نمی‌شود.
+seul | Léo est seul dans la cuisine. | لئو تنها در آشپزخانه است. | use: seul یعنی «تنها»: بی کسی دیگر. | tip: eu گرد است، مثل deux، و l آخر شنیده می‌شود.
+autre | L'autre chambre est à Chloé. | آن یکی اتاق مال کلوئه است. | use: autre یعنی «دیگر». l'autre یعنی «آن یکی»، و un autre café یعنی «یک قهوهٔ دیگر». | tip: au یک «اُ» است. tre آخر کوتاه است و e خوانده نمی‌شود.
+
+teaches:
+seule{seul} | تنها (برای زن) | Tu vis seule{seul} ? | تنها زندگی می‌کنی؟ | note: seule همان seul است وقتی دربارهٔ یک زن است. صدایش هیچ فرقی ندارد؛ فقط در نوشتن یک e به آخرش اضافه می‌شود. پس مریم به سارا می‌گوید: tu vis seule.
+
+pattern: vivre: زندگی می‌کنم
+ask: بشنو: je vis، il vit، nous vivons. صدای v آخر کجا برمی‌گردد؟
+see: Je vis avec Chloé. | با کلوئه زندگی می‌کنم.
+see: Il vit à Lyon. | او در لیون زندگی می‌کند.
+see: Nous vivons ensemble. | ما با هم زندگی می‌کنیم.
+note: با je، tu و il، v آخر می‌افتد: vis، vit. صدای هر سه یکی است، چون s و t آخر خوانده نمی‌شوند.
+note: با nous، v برمی‌گردد: vivons، درست مثل dormir که m برمی‌گشت.
+note: habiter را برای جا می‌گوییم: j'habite à Lyon. vivre هم همین را می‌گوید، ولی با کسی زندگی کردن را بیشتر با vivre می‌گوییم: je vis avec Chloé.
+row: je | vis | من زندگی می‌کنم
+row: tu | vis | تو زندگی می‌کنی
+row: il | vit | او زندگی می‌کند
+row: nous | vivons | ما زندگی می‌کنیم
+
+practice:
+Je vis avec Chloé. | با کلوئه زندگی می‌کنم.
+Tu vis seule{seul} ? | تنها زندگی می‌کنی؟
+Madame Roux vit seule{seul} avec son chien. | خانم رو با سگش تنها زندگی می‌کند.
+Nous vivons au deuxième étage. | ما در طبقهٔ دوم زندگی می‌کنیم.
+Je voudrais un autre café, s'il vous plaît. | یک قهوهٔ دیگر می‌خواستم، لطفاً.
+L'autre chambre est petite. | آن یکی اتاق کوچک است.
+Hugo n'est pas seul. Il est avec Léo. | هوگو تنها نیست. با لئو است.
+Je vais vivre dans un nouvel appartement. | می‌خواهم در یک آپارتمان تازه زندگی کنم.

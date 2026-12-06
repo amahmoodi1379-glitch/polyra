@@ -1,0 +1,50 @@
+code: fr-u15-l07
+title: درست یا غلط؟
+can_do: بگویی چیزی درست یا غلط، آسان یا سخت و مهم است.
+
+scene: آقای دوبوا امتحان را با کلاس تصحیح می‌کند. سؤال‌ها «درست یا غلط» است و اما کمی نگران است.
+image: The French classroom while the test is corrected together. Monsieur Dubois holds up a test paper and asks the class; Sara answers with her hand up and a bright face; Emma, beside her, looks at her own paper with a worried frown and a pencil in her mouth. Red pen marks on the papers, no readable words.
+Monsieur Dubois: Question : Lyon est en France. Vrai ou faux ? | سؤال: لیون در فرانسه است. درست یا غلط؟
+Sara: Vrai ! C'est facile ! | درست! آسان است!
+- Faux ! C'est facile ! | غلط! آسان است!
+- Vrai ! C'est Paris ! | درست! پاریس است!
+why: سارا در لیون زندگی می‌کند و لیون در فرانسه است؛ پس «درست». و لیون پاریس نیست!
+Emma: Pour toi, c'est facile... Pour moi, c'est difficile ! | برای تو آسان است... برای من سخت است!
+Sara: Mais tu apprends vite ! Et le français, c'est important ! | ولی تو زود یاد می‌گیری! و فرانسوی مهم است!
+- Mais tu apprends vite ! Et le français, c'est importante ! | ولی تو زود یاد می‌گیری! و فرانسوی مهم است!
+- Mais tu apprends vite ! Et le français, c'est faux ! | ولی تو زود یاد می‌گیری! و فرانسوی غلط است!
+why: بعد از c'est صفت همیشه بی e می‌آید: c'est important. و فرانسوی که «غلط» نیست!
+Emma: C'est vrai ! Merci, Sara ! | راست می‌گویی! ممنون، سارا!
+role: Sara
+
+new:
+vrai | C'est vrai ! | راست است! | use: vrai یعنی «درست» یا «راست». C'est vrai یعنی «راست می‌گویی» یا «درست است»؛ و C'est vrai ? با سؤال یعنی «واقعاً؟». | tip: v مثل «و» فارسی است و r از ته گلو. ai آخر مثل «اِ» باز است.
+faux | C'est faux ! | غلط است! | use: faux یعنی «غلط» یا «نادرست»، برعکسِ vrai. سر امتحان زیاد می‌شنوی: Vrai ou faux ? یعنی «درست یا غلط؟». | tip: aux آخر فقط یک «اُ» است؛ x خوانده نمی‌شود.
+facile | C'est facile ! | آسان است! | use: facile یعنی «آسان» یا «ساده». برای «آسان نیست» می‌گویی Ce n'est pas facile. | tip: a باز است و i مثل «ای». l آخر شنیده می‌شود و e خوانده نمی‌شود.
+difficile | La leçon est difficile. | درس سخت است. | use: difficile یعنی «سخت» یا «دشوار»، برعکسِ facile. | tip: ff مثل یک «ف» است. مثل facile، l آخر شنیده می‌شود و e نه.
+important | C'est important ! | مهم است! | use: important یعنی «مهم»؛ برای چیزها، کارها و حرف‌ها، درست مثل «مهم» در فارسی. | tip: im و an هر دو صدای بینی‌اند و t آخر خوانده نمی‌شود.
+
+pattern: c'est + صفت (همیشه بی e)
+ask: سارا می‌گوید «le français, c'est important». درس را با une می‌گوییم: une leçon. بشنو: کجا t آخرِ important شنیده می‌شود؟
+see: C'est important ! | مهم است!
+see: La leçon est importante. | درس مهم است.
+see: La question ? C'est facile ! | سؤال؟ آسان است!
+note: یادت هست صفت برای اسمی که با une می‌آید یک e می‌گیرد: la chambre est petite.
+note: ولی بعد از c'est صفت همیشه بی e می‌ماند، حتی دربارهٔ la leçon یا la question: c'est important، c'est facile.
+note: با elle est یا la leçon est، e می‌آید: la leçon est importante. حالا t آخر شنیده می‌شود.
+note: facile و difficile از اول e دارند، پس هیچ‌وقت عوض نمی‌شوند.
+row: c'est | facile | آسان است
+row: c'est | difficile | سخت است
+row: c'est | vrai | درست است
+row: c'est | important | مهم است
+row: la | leçon | est | importante | درس مهم است
+
+practice:
+C'est vrai ! | راست است!
+Vrai ou faux ? | درست یا غلط؟
+C'est faux ! | غلط است!
+Pour moi, c'est difficile. | برای من سخت است.
+La question est facile. | سؤال آسان است.
+Le français, c'est important ! | فرانسوی مهم است!
+La leçon est importante. | درس مهم است.
+Ce n'est pas facile ! | آسان نیست!
