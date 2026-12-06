@@ -433,7 +433,7 @@ continuer	verb			ادامه دادن	ادامه دادن	actions
 appeler	verb			صدا زدن، زنگ زدن	صدا زدن	media
 # food and drink
 thé	noun	m		چای	چای	drink
-lait	noun	m		شیر (خوراکی)	شیر خوراکی	drink
+lait	noun	m		شیر (خوراکی)	شیر خوراکی	drink	number:sg_only
 jus	noun	m		آب‌میوه	آب‌میوه	drink	coll:un jus d'orange → یک آب پرتقال
 boisson	noun	f		نوشیدنی	نوشیدنی	drink
 bouteille	noun	f		بطری	بطری	drink
@@ -447,7 +447,7 @@ petit-déjeuner	noun	m	petits-déjeuners	صبحانه	صبحانه	food	checked:
 prendre le petit-déjeuner	phrase			صبحانه خوردن	صبحانه خوردن	food	parts:prendre petit-déjeuner
 déjeuner	noun	m		ناهار	ناهار	food
 dîner	noun	m		شام	شام	food
-viande	noun	f		گوشت	گوشت	food
+viande	noun	f		گوشت	گوشت	food	number:sg_only
 poisson	noun	m		ماهی	ماهی	food
 poulet	noun	m		مرغ، جوجه (گوشت)	مرغ	food
 œuf	noun	m		تخم‌مرغ	تخم‌مرغ	food	note:f آخرش در مفرد خوانده می‌شود ولی در جمع نه: un œuf «اُنُف»، des œufs «دِزُ».
@@ -462,9 +462,9 @@ tomate	noun	f		گوجه‌فرنگی	گوجه‌فرنگی	food
 pomme de terre	noun	f	pommes de terre	سیب‌زمینی	سیب‌زمینی	food
 salade	noun	f		سالاد، کاهو	سالاد	food
 fromage	noun	m		پنیر	پنیر	food
-beurre	noun	m		کره (خوراکی)	کره خوراکی	food
-sucre	noun	m		شکر، قند	شکر	food	note:از «شکر» فارسی آمده، از راه عربی.
-sel	noun	m		نمک	نمک	food
+beurre	noun	m		کره (خوراکی)	کره خوراکی	food	number:sg_only
+sucre	noun	m		شکر، قند	شکر	food	note:از «شکر» فارسی آمده، از راه عربی.	number:sg_only
+sel	noun	m		نمک	نمک	food	number:sg_only
 soupe	noun	f		سوپ	سوپ	food
 gâteau	noun	m	gâteaux	کیک، شیرینی	کیک	food
 chocolat	noun	m		شکلات	شکلات	food

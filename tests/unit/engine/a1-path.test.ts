@@ -3,6 +3,7 @@
  * only taught forms (the 100% rule, §8ج.1, §8ج.5), and that a lesson's end card finishes it.
  */
 import { describe, expect, it } from "vitest";
+import { displayFor } from "@/engine/build";
 import type { Content, PathLessonC, SentenceC, WordC } from "@/engine/content";
 import { formKey } from "@/engine/pathforms";
 import { seeded } from "@/engine/random";
@@ -217,5 +218,15 @@ describe("the A1 path (PRD §8ج)", () => {
       const second = playSession(content, first.learner, s, next, opts(), always(true), seeded("day1"));
       expect(second.learner.pathDone).toEqual([1, 2]);
     }
+  });
+});
+
+describe("a noun with no plural on the A1 path (owner, 6 Dec 2026)", () => {
+  it("is shown with le, la or l', never un or une", () => {
+    const show = displayFor("fr", true);
+    expect(show(word(901, "riz", "برنج", { gender: "m", number: "sg_only" }))).toBe("le riz");
+    expect(show(word(902, "viande", "گوشت", { gender: "f", number: "sg_only" }))).toBe("la viande");
+    expect(show(word(903, "argent", "پول", { gender: "m", number: "sg_only" }))).toBe("l'argent");
+    expect(show(word(904, "café", "قهوه", { gender: "m" }))).toBe("un café");
   });
 });

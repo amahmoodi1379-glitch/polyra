@@ -1,5 +1,6 @@
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
+import { massArticle } from "@/engine/build";
 import { hasCard, isCardRegister, type Gender, type Pos, type WordC } from "@/engine/content";
 import { containsForm, formKey, readableAt, readPieces, taughtForms, untaught } from "@/engine/pathforms";
 import { fold } from "@/engine/tokens";
@@ -102,6 +103,7 @@ export function chunkForms(word: { lemma: string; pos: Pos | string; gender: Gen
   const forms = [formKey(word.lemma)];
   if (word.pos !== "noun" || !word.gender) return { forms, needs: [] };
   if (word.number === "pl_only") return { forms, needs: [language === "fr" ? "les" : "die"] };
+  if (word.number === "sg_only" && language === "fr") return { forms, needs: [formKey(massArticle(word.lemma, word.gender))] };
   // The article the card shows (`displayFor` in the engine): French «un»/«une», German der/die/das.
   const article = language === "fr" ? (word.gender === "f" ? "une" : "un") : word.gender === "f" ? "die" : word.gender === "n" ? "das" : "der";
   return { forms, needs: [article] };

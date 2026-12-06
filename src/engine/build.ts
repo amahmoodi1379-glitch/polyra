@@ -89,11 +89,16 @@ export function wordView(word: WordC, content: Content): WordView {
  * How a word is shown. A learner of the A1 path sees a French noun with «un» or «une», the article its lessons teach first
  * (PRD §8ج.5); everyone else sees the dictionary form (`displayWord`).
  */
+/** The article a path card shows before a noun with no plural: «l'» before a vowel or h, else «le»/«la». */
+export const massArticle = (lemma: string, gender: string | null) => (/^[aeiouyhâàäéèêëîïôöûùü]/iu.test(lemma) ? "l'" : gender === "f" ? "la" : "le");
+
 export function displayFor(lang: Lang, path: boolean): (word: WordC) => string {
   if (!path || lang !== "fr") return (word) => displayWord(word, lang);
   return (word) => {
     if (word.pos !== "noun" || !word.gender) return word.lemma;
     if (word.number === "pl_only") return `les ${word.lemma}`;
+    // A noun with no plural in use is shown with «le/la/l'»: «un riz», «un argent» is not French (owner, 6 Dec 2026).
+    if (word.number === "sg_only") return massArticle(word.lemma, word.gender) === "l'" ? `l'${word.lemma}` : `${massArticle(word.lemma, word.gender)} ${word.lemma}`;
     return `${word.gender === "f" ? "une" : "un"} ${word.lemma}`;
   };
 }
