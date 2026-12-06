@@ -93,7 +93,9 @@ export function diskCheckText(check: DiskCheck): string | null {
       ? `The storage folder is ${check.folder}.`
       : check.mount === null
         ? `The storage folder ${check.folder} is inside the container, not on a disk of its own, so its files are lost at every deploy: give it a lasting disk (docs/deploy-runflare.md).`
-        : `The storage folder ${check.folder} is on its own disk (${check.mount}), so the files went missing some other way (a deploy that briefly ran two copies, or files taken out by hand).`;
+        : check.missing.length === check.checked
+          ? `The storage folder ${check.folder} is on its own disk (${check.mount}) and holds none of them: the disk is new or was emptied, so they are made again once.`
+          : `The storage folder ${check.folder} is on its own disk (${check.mount}), so the files went missing some other way (a deploy that briefly ran two copies, or files taken out by hand).`;
   const ids = check.missing.slice(0, 20).join(", ") + (check.missing.length > 20 ? ", …" : "");
   const recorded = check.recorded > 0 ? ` ${check.recorded} of them were a teacher's recordings, which only a teacher can give again.` : "";
   return `Machine voice: ${check.missing.length} of ${check.checked} sound files the database lists were not on the server's disk (sounds ${ids}). They are marked stale, so learners hear the phone's voice until the machine voice makes them again.${recorded} ${where}`;

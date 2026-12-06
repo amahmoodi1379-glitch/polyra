@@ -2,6 +2,17 @@
 # Start-up on the server: bring the database to the latest migration, refresh settings, then serve.
 # If a migration fails the app does not start, so it never runs against an old database shape.
 set -e
+# The host mounts the storage disk (sound files, scene pictures) as root's folder, and the app runs as `node`: started as
+# root, the start makes the folder and its folders the app's, then runs this script again as `node` (DECISIONS.md
+# 6 Dec 2026). Started as anyone else it goes straight on.
+if [ "$(id -u)" = "0" ]; then
+  storage="${STORAGE_DIR:-/app/storage}"
+  mkdir -p "$storage"
+  find "$storage" -maxdepth 2 -type d ! -user node -exec chown node:node {} + \
+    || echo "The storage folder $storage could not be given to the app; sound files cannot be saved."
+  export HOME=/home/node
+  exec setpriv --reuid=node --regid=node --init-groups "$0" "$@"
+fi
 node node_modules/prisma/build/index.js migrate deploy
 node node_modules/tsx/dist/cli.mjs scripts/seed/index.ts
 # DEMO_CONTENT=fr puts the French demo in for testers once; DEMO_CONTENT=remove takes it out (with testers'
