@@ -1,0 +1,50 @@
+code: fr-u12-l03
+title: دوش می‌گیرم
+can_do: بگویی دوش می‌گیری، خودت را می‌شویی و لباس می‌پوشی.
+
+scene: حمامِ مشترکِ طبقه در خوابگاه. سارا زیر دوش است. هوگو با حوله‌ای روی شانه پشت در منتظر است و حوصله‌اش سر رفته.
+image: The corridor outside the shared bathroom of the student residence. Hugo, with a towel over his shoulder and a toothbrush in his hand, knocks impatiently on the closed bathroom door; steam escapes from under the door. Morning light, a small window at the end of the corridor.
+Hugo: Sara ! Tu es dans la salle de bain ? | سارا! تو حمامی؟
+Sara: Oui ! Je prends une douche. | آره! دارم دوش می‌گیرم.
+- Oui ! Je mange une douche. | آره! دارم یک دوش می‌خورم.
+- Non ! Je suis dans la cuisine. | نه! من در آشپزخانه‌ام.
+why: دوش را «می‌گیریم»، درست مثل فارسی: prendre une douche. و سارا در حمام است، نه در آشپزخانه!
+Hugo: Et puis ? Il est huit heures ! | بعدش چی؟ ساعت هشت است!
+Sara: Je me lave, puis je m'habille ! | خودم را می‌شویم، بعد لباس می‌پوشم!
+- Je me lave, puis je me habille ! | خودم را می‌شویم، بعد لباس می‌پوشم!
+- Tu te laves, puis tu t'habilles ! | خودت را می‌شویی، بعد لباس می‌پوشی!
+why: habille با صدادار شروع می‌شود، پس me می‌شود m': je m'habille. و سارا از خودش می‌گوید، نه از هوگو.
+Hugo: Bon... J'attends ! | خب... منتظر می‌مانم!
+role: Sara
+
+new:
+salle de bain | La salle de bain est là. | حمام آنجاست. | use: salle de bain یعنی «حمام»: اتاقی که در آن دوش می‌گیری و دست‌وصورتت را می‌شویی. در خوابگاهِ سارا، حمام مشترک است. | tip: سه کلمه را با هم بگو. ain در bain صدای بینی است و n خوانده نمی‌شود.
+douche | Il y a une douche ici. | اینجا یک دوش هست. | use: douche یعنی «دوش». کلمهٔ «دوش» در فارسی هم از همین کلمهٔ فرانسوی آمده! | tip: ou مثل «او» و ch مثل «ش» است. e آخر خوانده نمی‌شود.
+prendre une douche | Je prends une douche le matin. | صبح‌ها دوش می‌گیرم. | use: یعنی «دوش گرفتن». درست مثل فارسی، فرانسوی هم دوش را «می‌گیرد»: prendre یعنی «گرفتن». | tip: une و douche را به هم بچسبان. در prends، d و s خوانده نمی‌شوند.
+se laver | Je me lave. | خودم را می‌شویم. | use: se laver یعنی «خود را شستن»: دست و صورت یا همهٔ بدن. این هم مثل se lever «خود» دارد. | tip: a کوتاه است و er آخرِ laver مثل é. در lave، e آخر خوانده نمی‌شود. با lève اشتباهش نکن: a و è فرق دارند.
+s'habiller | Tu t'habilles ? | لباس می‌پوشی؟ | use: s'habiller یعنی «لباس پوشیدن». کلمه‌به‌کلمه یعنی «خود را لباس پوشاندن». | tip: h خوانده نمی‌شود، پس habiller با «آ» شروع می‌شود. ill صدای «ی» دارد.
+
+pattern: me، te، se پیش از صدادار
+ask: بشنو: je me lave و je m'habille. چرا یکی me است و یکی m'؟
+see: Je me lave. | خودم را می‌شویم.
+see: Je m'habille. | لباس می‌پوشم.
+see: Il s'habille. | او لباس می‌پوشد.
+note: این را از قبل دیده‌ای: je m'appelle و tu t'appelles!
+note: وقتی فعل با صدادار (a، e، i، o، u) یا با h شروع می‌شود، e آخرِ me، te و se می‌افتد.
+note: به‌جایش یک ' می‌گذاریم و دو کلمه به هم می‌چسبند: m'habille، t'habilles، s'habille.
+note: درست مثل je که پیش از ai می‌شود j': j'ai.
+row: je | *me* | lave | من خودم را می‌شویم
+row: tu | *te* | laves | تو خودت را می‌شویی
+row: je | *m'{me}* | habille | من لباس می‌پوشم
+row: tu | *t'{te}* | habilles | تو لباس می‌پوشی
+row: il | *s'{se}* | habille | او لباس می‌پوشد
+
+practice:
+Je prends une douche et je m'habille. | دوش می‌گیرم و لباس می‌پوشم.
+Tu es dans la salle de bain ? | تو حمامی؟
+Je me lave, puis je m'habille. | خودم را می‌شویم، بعد لباس می‌پوشم.
+Hugo s'habille vite. | هوگو تند لباس می‌پوشد.
+D'abord, je me lève. Puis je prends une douche. | اول بلند می‌شوم. بعد دوش می‌گیرم.
+La douche est petite. | دوش کوچک است.
+Tu te laves ? Vite ! | داری خودت را می‌شویی؟ زود باش!
+Il y a une douche dans la chambre ? | در اتاق دوش هست؟

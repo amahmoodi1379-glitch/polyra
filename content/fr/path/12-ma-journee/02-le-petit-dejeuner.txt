@@ -1,0 +1,50 @@
+code: fr-u12-l02
+title: صبحانه
+can_do: بگویی صبحانه چه می‌خوری و بپرسی دیگران چه می‌خورند.
+
+scene: ساعت هفت و نیم، آشپزخانهٔ خوابگاه. لئو دارد قهوه درست می‌کند و سارا خواب‌آلود وارد می‌شود.
+image: The shared kitchen of the student residence at half past seven in the morning. Léo stands by the stove pouring coffee from a small moka pot into two cups; Sara comes in, still a little sleepy, carrying a baguette. On the table: a plate with butter, a boiled egg in an egg cup, and a jar of jam. Soft morning sun through the window.
+Léo: Salut, Sara ! Tu prends un café ? | سلام، سارا! قهوه می‌خوری؟
+Sara: Oui, merci ! Je prends le petit-déjeuner avec toi. | آره، ممنون! با تو صبحانه می‌خورم.
+- Oui, merci ! Je prenons le petit-déjeuner avec toi. | آره، ممنون! با تو صبحانه می‌خورم.
+- Oui, merci ! Je mange un café. | آره، ممنون! یک قهوه می‌خورم.
+why: با je می‌گوییم prends؛ prenons برای nous است. قهوه را هم manger نمی‌کنیم؛ برای خوردن و نوشیدن، فرانسوی prendre می‌گوید.
+Léo: Qu'est-ce que tu manges le matin ? | صبح‌ها چه می‌خوری؟
+Sara: Du pain, du beurre et un œuf. | نان، کره و یک تخم‌مرغ.
+- Du pain, de la beurre et un œuf. | نان، کره و یک تخم‌مرغ.
+- Du pain, du beurre et un lit. | نان، کره و یک تخت.
+why: beurre مذکر است، پس du beurre، مثل du pain. و تخت را که نمی‌خورند!
+Léo: Un œuf ? Moi aussi ! Nous prenons le petit-déjeuner ensemble ! | یک تخم‌مرغ؟ من هم! با هم صبحانه می‌خوریم!
+role: Sara
+
+new:
+prendre | Tu prends un café ? | قهوه می‌خوری؟ | use: prendre یعنی «گرفتن» یا «برداشتن». ولی فرانسوی‌ها برای خوردن و نوشیدن هم زیاد prendre می‌گویند: Tu prends un café ? یعنی «قهوه می‌خوری؟». | tip: en صدای بینی است و n شنیده نمی‌شود. dre آخر کوتاه است. در prends، d و s خوانده نمی‌شوند.
+petit-déjeuner | C'est un bon petit-déjeuner ! | صبحانهٔ خوبی است! | use: petit-déjeuner یعنی «صبحانه». صبحانهٔ فرانسوی معمولاً سبک است: نان، کره، مربا و یک قهوه. | tip: e در petit خیلی کوتاه است و t آخرش خوانده نمی‌شود. eu در déjeuner صدایی بین «اِ» و «اُ» است، با لب‌های گرد.
+prendre le petit-déjeuner | Je prends le petit-déjeuner à sept heures. | ساعت هفت صبحانه می‌خورم. | use: یعنی «صبحانه خوردن». فرانسوی برای صبحانه manger نمی‌گوید؛ می‌گوید prendre le petit-déjeuner. | tip: le را خیلی کوتاه بگو و همه را با هم، مثل یک تکه.
+œuf | Je mange un œuf. | یک تخم‌مرغ می‌خورم. | use: œuf یعنی «تخم‌مرغ». صبحانهٔ خیلی از فرانسوی‌ها فقط نان و قهوه است، ولی سارا تخم‌مرغ را دوست دارد! | tip: œ صدایی بین «اِ» و «اُ» است، با لب‌های گرد. f آخر خوانده می‌شود و un به œuf می‌چسبد.
+beurre | Du pain avec du beurre, s'il te plaît. | نان با کره، لطفاً. | use: beurre یعنی «کره»ی خوراکی. کره را نمی‌شمریم، پس می‌گوییم le beurre یا du beurre. | tip: eu مثل œuf است و rr از ته گلو. e آخر خوانده نمی‌شود.
+
+pattern: prendre: می‌گیرم، می‌گیری
+ask: این‌ها را بشنو: prends، prend و prenons. کدام‌ها صدایشان یکی است؟
+see: Je prends un café. | یک قهوه می‌خورم.
+see: Il prend un œuf. | او یک تخم‌مرغ می‌خورد.
+see: Nous prenons le petit-déjeuner ensemble. | با هم صبحانه می‌خوریم.
+note: prendre یعنی «گرفتن»، و مثل «گرفتن» در فارسی با هر کس عوض می‌شود: می‌گیرم، می‌گیری، می‌گیرد.
+note: prends و prend صدایشان یکی است، چون d و s آخر خوانده نمی‌شوند.
+note: با nous و vous صدای وسط عوض می‌شود: prenons، prenez.
+note: با ils دو n می‌آید و n شنیده می‌شود: prennent. ent آخر خوانده نمی‌شود.
+row: je | prends | من می‌گیرم
+row: tu | prends | تو می‌گیری
+row: il | prend | او می‌گیرد
+row: nous | prenons | ما می‌گیریم
+row: vous | prenez | شما می‌گیرید
+row: ils | prennent | آن‌ها می‌گیرند
+
+practice:
+Je prends le petit-déjeuner à sept heures. | ساعت هفت صبحانه می‌خورم.
+Tu prends un café ou un thé ? | قهوه می‌خوری یا چای؟
+Léo prend du pain et du beurre. | لئو نان و کره می‌خورد.
+Nous prenons le petit-déjeuner ensemble. | با هم صبحانه می‌خوریم.
+Vous prenez un croissant, madame ? | کروسان میل دارید، خانم؟
+Ils prennent le bus à huit heures. | آن‌ها ساعت هشت اتوبوس سوار می‌شوند.
+Un œuf, s'il te plaît ! | یک تخم‌مرغ، لطفاً!

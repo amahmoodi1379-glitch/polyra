@@ -1,0 +1,52 @@
+code: fr-u13-l08
+title: هفتاد، هشتاد، صد
+can_do: عددها را تا صد، و هزار، بفهمی و بگویی و قیمت‌های بزرگ را بخوانی.
+
+scene: مغازهٔ پالتو. روی هر پالتو یک برچسب قیمت است. کلوئه قیمت‌ها را بلند برای سارا می‌خواند و سر «هشتاد» می‌خندد.
+image: A warm coat shop in Lyon with a long rail of winter coats in grey, black and red. Chloé reads a price tag aloud with an amused face, holding the sleeve of a black coat; Sara, beside her, holds another tag between two fingers and looks puzzled. Price tags hang from the coats without readable numbers.
+Chloé: Ce manteau ? Soixante-dix euros. | این پالتو؟ هفتاد یورو.
+Sara: Et ce manteau noir ? | این پالتوی سیاه چی؟
+- Et cette manteau noir ? | این پالتوی سیاه چی؟
+- Et ce manteau, c'est quand ? | این پالتو کی است؟
+why: manteau با un می‌آید، پس ce manteau. سارا قیمت را می‌خواهد بداند، نه زمان را.
+Chloé: Quatre-vingts euros ! Quatre fois vingt ! | هشتاد یورو! یعنی چهار بار بیست!
+Sara: Quatre fois vingt ? Et le manteau gris ? | چهار بار بیست؟ پالتوی خاکستری چی؟
+- Quatre fois vingt ? Et la manteau gris ? | چهار بار بیست؟ پالتوی خاکستری چی؟
+- Quatre fois vingt ? Et le manteau grise ? | چهار بار بیست؟ پالتوی خاکستری چی؟
+why: manteau با un می‌آید: le manteau gris. gris هم برای un همان gris است، بی e.
+Chloé: Quatre-vingt-dix ! Et le manteau rouge... cent euros ! | نود! و پالتوی قرمز... صد یورو!
+Sara: Cent euros ?! Non, merci ! | صد یورو؟! نه، ممنون!
+- Cinq euros ?! Non, merci ! | پنج یورو؟! نه، ممنون!
+- Mille euros ?! Non, merci ! | هزار یورو؟! نه، ممنون!
+why: کلوئه گفت cent، یعنی «صد». cinq «پنج» است و mille «هزار».
+role: Sara
+
+new:
+soixante-dix | Ce manteau, c'est soixante-dix euros. | این پالتو هفتاد یورو است. | use: soixante-dix یعنی «هفتاد» (۷۰). دقیقاً یعنی «شصت و ده»: فرانسوی برای هفتاد کلمهٔ تازه ندارد. | tip: x در soixante مثل «س» است. دو کلمه را با هم بگو و x آخرِ dix را «س» بخوان.
+quatre-vingts | Quatre-vingts euros ! | هشتاد یورو! | use: quatre-vingts یعنی «هشتاد» (۸۰). دقیقاً یعنی «چهار بیست»، یعنی چهار بار بیست. | tip: re آخرِ quatre خیلی کوتاه است. در vingts، g و t و s خوانده نمی‌شوند.
+quatre-vingt-dix | Mon grand-père a quatre-vingt-dix ans ! | پدربزرگم نود سالش است! | use: quatre-vingt-dix یعنی «نود» (۹۰): چهار بیست و ده، یعنی هشتاد و ده. | tip: سه تکه را پشت سر هم و بی‌مکث بگو. x آخرِ dix اینجا «ز» می‌شود چون بعدش صدادار آمده.
+cent | Cent euros ?! | صد یورو؟! | use: cent یعنی «صد» (۱۰۰)؛ با «صد» فارسی هم‌ریشه است. پیشش un نمی‌آید: cent euros یعنی «صد یورو». | tip: c مثل «س» است و en صدای بینی. t آخر خوانده نمی‌شود، پس درست مثل sans («بدون») شنیده می‌شود.
+mille | Il y a mille livres à la bibliothèque. | در کتابخانه هزار کتاب هست. | use: mille یعنی «هزار» (۱۰۰۰). مثل cent، پیشش un نمی‌آید. | tip: i کوتاه است و ll یک «ل» ساده، برخلافِ fille. e آخر خوانده نمی‌شود.
+
+pattern: هفتاد یعنی «شصت و ده»، هشتاد یعنی «چهار بیست»
+ask: کلوئه قیمت‌ها را می‌خواند. بشنو: در این عددها کدام عددهای آشنا را می‌شنوی؟
+see: Soixante-dix euros. | هفتاد یورو.
+see: Quatre-vingts euros. | هشتاد یورو.
+see: Quatre-vingt-dix euros. | نود یورو.
+note: فارسی برای ۷۰، ۸۰ و ۹۰ کلمه‌های تازه دارد: هفتاد، هشتاد، نود.
+note: فرانسوی آن‌ها را از عددهایی که بلدی می‌سازد. ۷۰ یعنی «شصت و ده»: soixante-dix.
+note: ۸۰ یعنی «چهار بیست»: quatre-vingts. ۹۰ یعنی «چهار بیست و ده»: quatre-vingt-dix.
+note: ۷۱ مثل ۲۱ و ۳۱ است: soixante et onze. ۱۰۰ فقط cent است و ۱۰۰۰ فقط mille.
+row: soixante | dix | هفتاد (۶۰ + ۱۰)
+row: soixante | et | onze | هفتاد و یک (۶۰ + ۱۱)
+row: quatre | vingts | هشتاد (۴ × ۲۰)
+row: quatre-vingt | dix | نود (۸۰ + ۱۰)
+
+practice:
+Ce manteau, c'est soixante-dix euros. | این پالتو هفتاد یورو است.
+Quatre-vingts euros ?! C'est cher ! | هشتاد یورو؟! گران است!
+Mon grand-père a quatre-vingt-dix ans. | پدربزرگم نود سالش است.
+Le pull ? Cent euros ! | پلیور؟ صد یورو!
+Il y a mille livres à la bibliothèque. | در کتابخانه هزار کتاب هست.
+Le pantalon coûte quatre-vingt-dix euros. | شلوار نود یورو است.
+Ma grand-mère a soixante et onze ans. | مادربزرگم هفتاد و یک سالش است.

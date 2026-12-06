@@ -1,0 +1,47 @@
+code: fr-u11-l05
+title: ژانویه تا ژوئن
+can_do: شش ماهِ اول سال را نام ببری و بگویی در کدام ماه چه کار می‌کنی.
+
+scene: اواخر ژانویه، در آشپزخانهٔ خوابگاه. سارا و اما یک تقویم تازه به دیوار زده‌اند و تعطیلات و برنامه‌هایشان را رویش می‌نویسند. سارا یک روز مهم را هم علامت زده: نوروز، اولِ بهار.
+image: The shared kitchen of the student residence on a winter evening. A big new wall calendar hangs next to the fridge; Emma, on tiptoe, writes on it with a pink marker while Sara points at a page and explains something with a big smile. Stickers from Emma's notebook on the calendar, two cups of tea on the table.
+Emma: Sara, il y a des vacances en février ? | سارا، فوریه تعطیلات هست؟
+Sara: Oui ! En février, il y a les vacances d'hiver. | آره! فوریه تعطیلات زمستانی است.
+- Oui ! Au février, il y a les vacances d'hiver. | آره! فوریه تعطیلات زمستانی است.
+- Oui ! En février, il y a les vacances d'été. | آره! فوریه تعطیلات تابستانی است.
+why: پیش از اسم ماه همیشه en می‌آید. و فوریه وسط زمستان است، نه تابستان!
+Emma: Super ! Et en mars ? | عالی! مارس چی؟
+Sara: En mars, je vais faire la cuisine iranienne ! | مارس می‌خواهم غذای ایرانی بپزم!
+- Au mars, je vais faire la cuisine iranienne ! | مارس می‌خواهم غذای ایرانی بپزم!
+- En mars, je vais faire la cuisine iranien ! | مارس می‌خواهم غذای ایرانی بپزم!
+why: باز هم en، نه au. و cuisine مؤنث است، پس iranienne، نه iranien.
+Emma: Et en avril, il y a les vacances de printemps ! | آوریل هم تعطیلات بهاری است!
+role: Sara
+
+new:
+janvier | Il neige en janvier. | ژانویه برف می‌آید. | use: janvier یعنی «ژانویه»، اولین ماه سال میلادی. اسم فارسیِ ماه‌های میلادی از همین اسم‌های فرانسوی آمده! | tip: j مثل «ژ» است و an یک صدای بینی. ier آخر به «یه» نزدیک است و r خوانده نمی‌شود.
+février | En février, il y a les vacances d'hiver. | فوریه تعطیلات زمستانی است. | use: février یعنی «فوریه». در فرانسه بچه‌ها و دانشجوها در فوریه چند روز تعطیلات زمستانی دارند. | tip: v بین دو é می‌آید و r دوم از ته گلوست؛ ier آخر به «یه» نزدیک است.
+mars | Tu viens en février ou en mars ? | فوریه می‌آیی یا مارس؟ | use: mars یعنی «مارس». نوروز، سال نوی ایرانی، در همین ماه است، اولِ بهار. | tip: s آخرِ mars، برخلافِ خیلی از کلمه‌ها، خوانده می‌شود. r از ته گلوست.
+avril | En avril, je suis libre. | آوریل آزادم. | use: avril یعنی «آوریل». en avril یعنی «در آوریل». | tip: n در en به avril می‌چسبد. l آخر خوانده می‌شود.
+mai | En mai, il fait beau. | ماه مه هوا خوب است. | use: mai یعنی «مه»، ماهِ پنجم سال. صدایش درست مثل mais («ولی») است؛ از جمله می‌فهمی کدام است. | tip: ai مثل «اِ» است؛ فقط یک صدای کوتاه.
+juin | En juin, il fait chaud. | ژوئن هوا گرم است. | use: juin یعنی «ژوئن». در لیون، ژوئن اولِ تابستان و آخرِ سال دانشگاه است. | tip: j مثل «ژ» است و ui تند گفته می‌شود. in آخر یک صدای بینی است و n خوانده نمی‌شود.
+
+pattern: در ماه: en
+ask: سارا و اما تقویم را پر می‌کنند. بشنو: پیش از اسم ماه چه کلمه‌ای آمد؟
+see: En février, il y a les vacances d'hiver. | فوریه تعطیلات زمستانی است.
+see: En avril, je suis libre. | آوریل آزادم.
+see: En mai, il fait beau. | ماه مه هوا خوب است.
+note: در فارسی می‌گوییم «در ژانویه» یا فقط «ژانویه».
+note: فرانسوی پیش از همهٔ ماه‌ها en می‌گوید: en janvier، en mars، en mai. اینجا هیچ استثنایی نیست، نه مثل au printemps!
+note: اسم ماه‌ها در فرانسوی با حرف کوچک نوشته می‌شود: janvier، نه Janvier.
+row: *en* | janvier | در ژانویه
+row: *en* | mars | در مارس
+row: *en* | mai | در ماه مه
+
+practice:
+Il neige en janvier. | ژانویه برف می‌آید.
+Les vacances d'hiver ? C'est en février ! | تعطیلات زمستانی؟ فوریه است!
+Tu viens en février ou en mars ? | فوریه می‌آیی یا مارس؟
+En avril, je suis libre. | آوریل آزادم.
+En mai, il fait beau. | ماه مه هوا خوب است.
+Hugo va à Paris en juin. | هوگو ژوئن به پاریس می‌رود.
+En mars, je vais faire la cuisine iranienne. | مارس می‌خواهم غذای ایرانی بپزم.

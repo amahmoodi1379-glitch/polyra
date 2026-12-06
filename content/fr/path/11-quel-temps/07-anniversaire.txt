@@ -1,0 +1,48 @@
+code: fr-u11-l07
+title: تولدت کی است؟
+can_do: تاریخ را بپرسی و بگویی، بگویی تولدت کی است و تولد کسی را تبریک بگویی.
+
+scene: صبحِ اول مارس در آشپزخانهٔ خوابگاه. هوگو جلوی تقویم ایستاده و چیزی یادش می‌آید. سارا هنوز به کسی نگفته که امروز چه روزی است...
+image: Morning in the shared kitchen of the student residence. Hugo stands by the wall calendar, pointing at it with a surprised, delighted face; Sara, at the table with her breakfast, laughs shyly. In the doorway Inès appears carrying a small cake with candles. Spring light through the window, a few paper decorations.
+Hugo: Sara, c'est quand, ton anniversaire ? | سارا، تولدت کِی است؟
+Sara: C'est le premier mars ! | اول مارس است!
+- C'est le un mars ! | اول مارس است!
+- J'ai 22 ans ! | بیست و دو سالم است!
+why: برای روزِ اولِ ماه premier می‌گوییم، نه un. و هوگو پرسید «کی»، نه «چند سالت است».
+Hugo: Le premier mars ? Mais c'est aujourd'hui ! Bon anniversaire ! | اول مارس؟ ولی امروز است! تولدت مبارک!
+Sara: Merci, Hugo ! | ممنون، هوگو!
+- Bon anniversaire, Hugo ! | تولدت مبارک، هوگو!
+- Bonne nuit, Hugo ! | شب بخیر، هوگو!
+why: تولدِ سارا است، نه هوگو؛ سارا فقط تشکر می‌کند. و صبح است، نه وقتِ خواب!
+Inès: Bon anniversaire, Sara ! Voilà un gâteau ! | تولدت مبارک، سارا! این هم یک کیک!
+role: Sara
+
+new:
+anniversaire | C'est mon anniversaire ! | تولدم است! | use: anniversaire یعنی «تولد» یا «سالروز تولد». C'est quand, ton anniversaire ? یعنی «تولدت کی است؟». | tip: an یک صدای بینی است و ss مثل «س». ire آخر کوتاه است و e خوانده نمی‌شود.
+bon anniversaire | Bon anniversaire, Sara ! | تولدت مبارک، سارا! | use: یعنی «تولدت مبارک». روزِ تولدِ کسی به او می‌گویی، به دوست یا به هر کسی. | tip: n آخرِ bon به anniversaire می‌چسبد؛ دو کلمه مثل یکی گفته می‌شوند.
+date | Quelle est la date ? | امروز چندم است؟ | use: date یعنی «تاریخ»، یعنی روز و ماه. Quelle est la date ? یعنی «امروز چندم است؟». | tip: a کوتاه است و t خوانده می‌شود؛ e آخر خوانده نمی‌شود.
+mois | Février, c'est un petit mois. | فوریه ماه کوچکی است. | use: mois یعنی «ماه»، یکی از دوازده ماهِ سال. با «ماه» فارسی هم‌ریشه است! | tip: oi مثل «وا» است و s آخر خوانده نمی‌شود.
+premier | Mon anniversaire, c'est le premier mars. | تولدم اول مارس است. | use: premier یعنی «اول» یا «اولین». در تاریخ، فقط روزِ اولِ ماه را با premier می‌گوییم: le premier mars. | tip: ier آخر به «یه» نزدیک است و r خوانده نمی‌شود.
+
+pattern: تاریخ: le + عدد + ماه
+ask: هوگو و سارا از روزِ تولد حرف می‌زنند. بشنو: «اول مارس» و «دوم مارس» را چطور می‌گویند؟
+see: Le premier mars ! | اول مارس!
+see: Aujourd'hui, c'est le deux mars. | امروز دوم مارس است.
+see: L'anniversaire d'Emma, c'est le douze avril. | تولد اما دوازدهم آوریل است.
+note: در فارسی می‌گوییم «دوم مارس»: اول روز، بعد ماه. فرانسوی هم همین ترتیب را دارد.
+note: پیش از روز le می‌آید: le deux mars یعنی «دوم مارس».
+note: برای روز، فرانسوی همان عددِ ساده را می‌گوید: deux و douze، نه «دوم» و «دوازدهم».
+note: فقط روزِ اولِ ماه فرق دارد: le premier mars، یعنی «اولِ مارس».
+row: le | *premier* | mars | اول مارس
+row: le | *deux* | mars | دوم مارس
+row: le | *douze* | avril | دوازدهم آوریل
+
+practice:
+C'est quand, ton anniversaire ? | تولدت کِی است؟
+Mon anniversaire, c'est le premier mars. | تولدم اول مارس است.
+Bon anniversaire, Hugo ! | تولدت مبارک، هوگو!
+Quelle est la date ? | امروز چندم است؟
+Aujourd'hui, c'est le deux mars. | امروز دوم مارس است.
+L'anniversaire d'Emma, c'est le douze avril. | تولد اما دوازدهم آوریل است.
+Février, c'est un petit mois. | فوریه ماه کوچکی است.
+Inès a un gâteau pour Sara. | اینس برای سارا یک کیک دارد.

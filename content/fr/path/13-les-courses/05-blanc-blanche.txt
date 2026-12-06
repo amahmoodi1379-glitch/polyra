@@ -1,0 +1,50 @@
+code: fr-u13-l05
+title: سفید یا خاکستری؟
+can_do: رنگ‌های بیشتری بگویی و بدانی کدام رنگ‌ها برای une جور دیگری عوض می‌شوند.
+
+scene: سارا جلوی آینهٔ مغازه دو پلیور در دست دارد و نمی‌تواند انتخاب کند. کلوئه پشت سرش می‌خندد.
+image: Sara stands in front of a tall mirror in the clothes shop holding a white sweater in one hand and a grey sweater in the other, frowning, unable to choose. Behind her Chloé holds up a pink dress and points at a brown leather bag on a shelf, laughing.
+Chloé: Alors, Sara ? | خب، سارا؟
+Sara: Le pull blanc ou le pull gris ? | پلیور سفید یا پلیور خاکستری؟
+- Le blanc pull ou le gris pull ? | پلیور سفید یا پلیور خاکستری؟
+- La pull blanche ou la pull grise ? | پلیور سفید یا پلیور خاکستری؟
+why: pull با un می‌آید، پس le pull blanc. رنگ هم بعد از اسم می‌آید.
+Chloé: Le gris ! Et cette robe rose ? | خاکستری! این پیراهن صورتی چی؟
+Sara: Non, merci ! Mais le sac marron, oui ! | نه، ممنون! ولی کیف قهوه‌ای، آره!
+- Non, merci ! Mais la sac marron, oui ! | نه، ممنون! ولی کیف قهوه‌ای، آره!
+- Non, merci ! Mais le marron sac, oui ! | نه، ممنون! ولی کیف قهوه‌ای، آره!
+why: sac با un می‌آید، پس le sac. رنگ هم بعد از اسم می‌آید: le sac marron.
+Chloé: Le pull gris et le sac marron ? Très bien ! | پلیور خاکستری و کیف قهوه‌ای؟ خیلی خوب!
+role: Sara
+
+new:
+blanc | Le lait est blanc. | شیر سفید است. | use: blanc یعنی «سفید». | tip: an صدای بینی است و c آخر خوانده نمی‌شود.
+gris | Le chien de madame Roux est gris. | سگ خانم رو خاکستری است. | use: gris یعنی «خاکستری»، رنگ ابر بارانی و موی سفیدِ نه‌چندان سفید. | tip: r از ته گلوست و s آخر خوانده نمی‌شود.
+rose | Une robe rose ? | یک پیراهن صورتی؟ | use: rose یعنی «صورتی». خودش e دارد، پس برای un و une یکی است. | tip: o بسته است و s بین دو صدادار «ز» می‌شود. e آخر خوانده نمی‌شود.
+marron | J'ai un sac marron. | من یک کیف قهوه‌ای دارم. | use: marron یعنی «قهوه‌ای»، برای چیزها و لباس‌ها. برای مو brun می‌گوییم، که بلدی. | tip: a باز است و rr از ته گلو. on آخر صدای بینی است.
+violet | Mon stylo est violet. | خودکارم بنفش است. | use: violet یعنی «بنفش». | tip: io را با هم بگو. et آخر یک «اِ» است و t خوانده نمی‌شود.
+orange-adj | Un pull orange{orange-adj} ? Non, merci ! | یک پلیور نارنجی؟ نه، ممنون! | use: orange هم میوهٔ «پرتقال» است و هم رنگ «نارنجی». جالب است که هر دو از «نارنج» فارسی آمده‌اند! | tip: o باز است و an صدای بینی. ge آخر مثل «ژ» است.
+
+pattern: سفید، سفید؛ و دو رنگی که عوض نمی‌شوند
+ask: بشنو: blanc برای پلیور و برای پیراهن یک‌جور شنیده می‌شود؟
+see: Un pull blanc. | یک پلیور سفید.
+see: Une robe blanche. | یک پیراهن سفید.
+see: Un sac marron, une robe marron. | یک کیف قهوه‌ای، یک پیراهن قهوه‌ای.
+note: بیشتر رنگ‌ها برای une فقط یک e می‌گیرند: gris، grise. حالا s آخر هم شنیده می‌شود، مثل «ز».
+note: blanc بیشتر عوض می‌شود: blanche، و صدای «ش» آخرش شنیده می‌شود.
+note: violet برای une یک t دیگر هم می‌گیرد: violette.
+note: marron و orange اسم چیزها هم هستند، شاه‌بلوط و پرتقال؛ برای همین هیچ‌وقت عوض نمی‌شوند.
+row: un | pull | blanc | une | robe | blanche | یک پلیور سفید، یک پیراهن سفید
+row: un | pull | gris | une | robe | grise | یک پلیور خاکستری، یک پیراهن خاکستری
+row: un | pull | violet | une | robe | violette | یک پلیور بنفش، یک پیراهن بنفش
+row: un | sac | marron | une | robe | marron | یک کیف قهوه‌ای، یک پیراهن قهوه‌ای
+
+practice:
+Le lait est blanc. | شیر سفید است.
+Chloé a une robe blanche. | کلوئه یک پیراهن سفید دارد.
+Je voudrais le pull gris, s'il vous plaît. | پلیور خاکستری را می‌خواستم، لطفاً.
+Une chemise grise ou une chemise rose ? | پیراهن دکمه‌دار خاکستری یا صورتی؟
+Emma a un sac violet. | اما یک کیف بنفش دارد.
+Ma chambre est violette ! | اتاقم بنفش است!
+Inès a une robe orange{orange-adj}. | اینس یک پیراهن نارنجی دارد.
+Le chien de madame Roux est gris. | سگ خانم رو خاکستری است.

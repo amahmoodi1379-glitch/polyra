@@ -1,0 +1,37 @@
+code: fr-u12-l04
+title: بعد می‌روم سر کلاس
+can_do: کارهای روزت را به ترتیب بگویی: پیش از، بعد، بعد از و آخر سر.
+
+scene: ظهر، کافهٔ دانشگاه. اما دفترچه‌اش را باز کرده و برای کلاس فرانسوی می‌پرسد: روزِ سارا چطور می‌گذرد؟
+image: The university café at lunchtime. Emma sits across from Sara at a small table, her notebook full of colourful stickers open, pen ready, asking with interest; Sara counts on her fingers as she explains her day. Two cups of coffee, students in the background, a big window with plane trees outside.
+Emma: Sara, tu fais quoi le lundi ? | سارا، دوشنبه‌ها چه کار می‌کنی؟
+Sara: Avant le cours, je prends un café. | پیش از کلاس یک قهوه می‌خورم.
+- Avant le cours, je bois un croissant. | پیش از کلاس یک کروسان می‌نوشم.
+- Avant le cours, tu prends un café. | تو پیش از کلاس یک قهوه می‌خوری.
+why: کروسان را که نمی‌نوشند! و اما از روزِ خودِ سارا پرسید، پس je، نه tu.
+Emma: Et ensuite ? | و بعد؟
+Sara: Ensuite, je vais en cours. Après, je mange avec Léo. | بعد می‌روم سر کلاس. بعدش با لئو غذا می‌خورم.
+- Ensuite, je me lève. Après, je me réveille. | بعد بلند می‌شوم. بعدش بیدار می‌شوم.
+- Ensuite, tu vas en cours. Après, tu manges avec Léo. | بعد تو می‌روی سر کلاس. بعدش با لئو غذا می‌خوری.
+why: بیدار شدن و بلند شدن اولِ صبح است، نه بعد از قهوه؛ ترتیبش هم برعکس است! و سارا از خودش می‌گوید: je.
+Emma: Et enfin ? | و آخرش؟
+Sara: Enfin, je vais à la bibliothèque ! | آخر سر هم می‌روم کتابخانه!
+- D'abord, je vais à la bibliothèque ! | اول می‌روم کتابخانه!
+- Enfin, je suis la bibliothèque ! | آخر سر، من کتابخانه هستم!
+why: اما «آخرش» را پرسید؛ d'abord یعنی «اول». و سارا که کتابخانه نیست!
+role: Sara
+
+new:
+ensuite | Ensuite, je vais en cours. | بعد می‌روم سر کلاس. | use: ensuite یعنی «بعد» یا «سپس»، درست مثل puis. وقتی کارها را یکی‌یکی می‌گویی، ensuite و puis را به نوبت بگو تا حرفت تکراری نشود. | tip: en اول صدای بینی است. ui را تند و با هم بگو. t آخر چون e دارد شنیده می‌شود.
+avant | Avant le cours, je prends un café. | پیش از کلاس یک قهوه می‌خورم. | use: avant یعنی «پیش از» یا «قبل از». avant le cours یعنی «قبل از کلاس». | tip: an آخر صدای بینی است و t آخر خوانده نمی‌شود.
+après | Après le cours, je mange avec Léo. | بعد از کلاس با لئو غذا می‌خورم. | use: après یعنی «بعد از»، ضدِ avant: avant le cours، après le cours. تنها هم می‌آید: Après, je mange یعنی «بعدش غذا می‌خورم». | tip: è مثل «اِ»ی باز است و s آخر خوانده نمی‌شود.
+enfin | Enfin, je vais à la bibliothèque. | آخر سر می‌روم کتابخانه. | use: enfin یعنی «در آخر» یا «بالاخره». کارِ آخر را با آن می‌گویی. وقتی منتظرِ چیزی بوده‌ای و بالاخره می‌رسد هم می‌گویی: Enfin ! | tip: هر دو بخش صدای بینی دارند، en و in، و n ها خوانده نمی‌شوند.
+
+practice:
+D'abord, je me lève. Ensuite, je prends une douche. | اول بلند می‌شوم. بعد دوش می‌گیرم.
+Avant le cours, je prends un café. | پیش از کلاس یک قهوه می‌خورم.
+Après le cours, je vais à la bibliothèque. | بعد از کلاس به کتابخانه می‌روم.
+Enfin, le week-end ! | بالاخره آخر هفته!
+Après le petit-déjeuner, je m'habille. | بعد از صبحانه لباس می‌پوشم.
+Je prends une douche avant le dîner. | پیش از شام دوش می‌گیرم.
+Ensuite, on va au cinéma ? | بعد برویم سینما؟

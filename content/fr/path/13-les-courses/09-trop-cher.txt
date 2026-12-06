@@ -1,0 +1,54 @@
+code: fr-u13-l09
+title: خیلی گران است!
+can_do: بگویی چیزی زیادی گران یا خیلی قشنگ است، و با کارت پول بدهی.
+
+scene: پای صندوق مغازهٔ پالتو. سارا قیمت پالتوی خاکستری را می‌بیند و جا می‌خورد؛ کلوئه ولی عاشق پالتو شده.
+image: At the till of the coat shop. Sara stares at the price tag of a warm grey wool coat, shocked, eyebrows raised; Chloé, beside her, holds the coat up admiringly against Sara's shoulders; the Vendeur behind the counter waits patiently with a card payment terminal in his hand.
+Vendeur: Le manteau gris ? Quatre-vingts euros. | پالتوی خاکستری؟ هشتاد یورو.
+Sara: Quatre-vingts euros ?! C'est trop cher ! | هشتاد یورو؟! خیلی گران است!
+- Quatre euros ?! C'est trop cher ! | چهار یورو؟! خیلی گران است!
+- Quatre-vingts euros ?! C'est très bon ! | هشتاد یورو؟! خیلی خوشمزه است!
+why: فروشنده گفت quatre-vingts، «هشتاد»؛ و چهار یورو که گران نیست! bon هم برای مزهٔ غذاست، نه برای قیمت.
+Chloé: Mais c'est un beau manteau ! Et une jolie couleur ! | ولی پالتوی قشنگی است! رنگش هم قشنگ است!
+Sara: Oui, il est beau... D'accord ! | آره، قشنگ است... باشه!
+- Oui, il est belle... D'accord ! | آره، قشنگ است... باشه!
+- Oui, il est cher... Au revoir ! | آره، گران است... خداحافظ!
+why: manteau با un است، پس il est beau. سارا هم نمی‌رود؛ پالتو را می‌خرد!
+Vendeur: Très bien, madame ! | خیلی خوب، خانم!
+Sara: Je voudrais payer avec la carte, s'il vous plaît. | می‌خواستم با کارت حساب کنم، لطفاً.
+- Je voudrais vendre avec la carte, s'il vous plaît. | می‌خواستم با کارت بفروشم، لطفاً.
+- Je voudrais payer avec le carte, s'il vous plaît. | می‌خواستم با کارت حساب کنم، لطفاً.
+why: سارا می‌خرد، نمی‌فروشد: payer یعنی «پول دادن» و vendre یعنی «فروختن». carte هم با une می‌آید: la carte.
+role: Sara
+
+new:
+trop | C'est trop cher ! | خیلی گران است! | use: trop یعنی «زیادی» یا «بیش از حد»: بیشتر از آنچه خوب است. très فقط «خیلی» است، ولی c'est trop cher یعنی آن‌قدر گران که نمی‌خری. | tip: r از ته گلوست و o بسته. p آخر خوانده نمی‌شود.
+vendre | Inès va vendre sa guitare ! | اینس می‌خواهد گیتارش را بفروشد! | use: vendre یعنی «فروختن»، برعکسِ acheter. فروشنده را هم از همین کلمه vendeur می‌گویند. | tip: en صدای بینی است. dre آخر با هم و کوتاه گفته می‌شود و e آخر خوانده نمی‌شود.
+carte | Je voudrais payer avec la carte. | می‌خواستم با کارت حساب کنم. | use: carte یعنی «کارت»، مثل کارت بانکی. در فرانسه بیشتر خریدها را با کارت می‌دهند. با une می‌آید: une carte، la carte. | tip: a باز است و r از ته گلو. t شنیده می‌شود و e آخر خوانده نمی‌شود.
+beau | C'est un beau manteau ! | پالتوی قشنگی است! | use: beau یعنی «زیبا» یا «قشنگ»، برای چیزها، جاها و آدم‌ها. پیش از اسم می‌آید: un beau manteau. | tip: eau آخر فقط یک «اُ» است.
+joli | C'est un joli sac. | کیف قشنگی است. | use: joli هم یعنی «قشنگ»، ولی کمی سبک‌تر و ظریف‌تر از beau: یک کیف، یک رنگ یا یک اتاق کوچکِ قشنگ. | tip: j مثل «ژ» است، o باز و i آخر کوتاه.
+
+pattern: چند صفت کوتاه پیش از اسم می‌آیند
+ask: کلوئه از پالتو تعریف می‌کند. بشنو: beau پیش از manteau آمد یا بعد از آن؟
+see: C'est un beau manteau ! | پالتوی قشنگی است!
+see: Une jolie couleur ! | رنگ قشنگی!
+see: Une belle robe ! | پیراهن قشنگی!
+note: یادت هست رنگ بعد از اسم می‌آید: un pull rouge.
+note: ولی چند صفت کوتاه و پرکاربرد پیش از اسم می‌آیند، مثل petit و grand که بلدی، و حالا beau و joli.
+note: joli برای une یک e می‌گیرد: jolie. ولی beau کاملاً عوض می‌شود: belle.
+note: پیش از صدادار، beau می‌شود bel، درست مثل ce و cet: un bel hôtel.
+row: un | *beau* | pull | یک پلیور قشنگ
+row: une | *belle* | robe | یک پیراهن قشنگ
+row: un | *joli* | sac | یک کیف قشنگ
+row: une | *jolie* | jupe | یک دامن قشنگ
+row: un | *bel* | hôtel | یک هتل قشنگ
+
+practice:
+C'est trop cher ! | خیلی گران است!
+Quatre-vingts euros ? C'est trop cher pour moi. | هشتاد یورو؟ برای من زیادی گران است.
+C'est un beau manteau ! | پالتوی قشنگی است!
+Chloé a une jolie jupe. | کلوئه یک دامن قشنگ دارد.
+Je voudrais payer avec la carte. | می‌خواستم با کارت حساب کنم.
+Lyon est une belle ville. | لیون شهر قشنگی است.
+Inès va vendre sa guitare ! | اینس می‌خواهد گیتارش را بفروشد!
+Il y a un bel hôtel près du{du-contr} parc. | نزدیک پارک یک هتل قشنگ هست.

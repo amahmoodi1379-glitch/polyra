@@ -1,0 +1,49 @@
+code: fr-u11-l04
+title: فصل‌ها
+can_do: چهار فصل را نام ببری و بگویی در هر فصل هوا چطور است.
+
+scene: صبحِ بعد از برف. حیاط خوابگاه سفید است. سارا در راه‌پله خانم رو را می‌بیند که با سگ کوچکش از بیرون برمی‌گردد. خانم رو همهٔ عمرش در لیون زندگی کرده و فصل‌های شهر را خوب می‌شناسد.
+image: The entrance hall of the old stone building on a snowy morning. Madame Roux, in her navy coat with snow on her shoulders, comes in with her small dog wearing a tiny knitted coat; Sara, in her coat and mustard-yellow scarf, holds the door open for them and smiles. Through the open door, a white courtyard and snowy trees.
+Madame Roux: Bonjour, Sara ! Vous avez froid ? | سلام، سارا! سردتان است؟
+Sara: Non, madame ! J'adore l'hiver et la neige ! | نه، خانم! عاشق زمستان و برفم!
+- Non, madame ! J'adore le hiver et la neige ! | نه، خانم! عاشق زمستان و برفم!
+- Non, merci ! Bonne nuit, madame ! | نه، ممنون! شب بخیر، خانم!
+why: h در hiver خوانده نمی‌شود، پس le می‌شود l': l'hiver. و صبح است، نه وقت خواب!
+Madame Roux: En hiver, il fait froid à Lyon. Mais au printemps... c'est beau ! | زمستان در لیون هوا سرد است. ولی بهار... قشنگ است!
+Sara: Et en été ? | تابستان چطور؟
+- Et au été ? | تابستان چطور؟
+- Et en printemps ? | بهار چطور؟
+why: پیش از été، en می‌آید. و پیش از printemps، au؛ تازه خانم رو همین الان از بهار گفت!
+Madame Roux: En été, il fait très chaud ! Et en automne, il pleut. | تابستان هوا خیلی گرم است! پاییز هم باران می‌آید.
+role: Sara
+
+new:
+saison | Tu aimes quelle saison ? | کدام فصل را دوست داری؟ | use: saison یعنی «فصل». مؤنث است: une saison. برای همین می‌پرسیم quelle saison، نه quel. | tip: ai مثل «اِ» است و s وسط مثل «ز». on آخر یک صدای بینی است و n خوانده نمی‌شود.
+printemps | J'aime le printemps. | بهار را دوست دارم. | use: printemps یعنی «بهار». در لیون بهار با گل‌ها و پرنده‌ها می‌آید؛ و نوروزِ ما هم اولِ بهار است. | tip: in و em هر دو صدای بینی‌اند. p و s آخر خوانده نمی‌شوند.
+été | En été, il fait très chaud. | تابستان هوا خیلی گرم است. | use: été یعنی «تابستان». en été یعنی «در تابستان». | tip: دو é پشت سر هم، روشن و کوتاه. n در en به été می‌چسبد.
+automne | En automne, il pleut. | پاییز باران می‌آید. | use: automne یعنی «پاییز». en automne یعنی «در پاییز». | tip: au مثل «اُ» است و m خوانده نمی‌شود؛ فقط n شنیده می‌شود.
+hiver | Je n'aime pas l'hiver. | زمستان را دوست ندارم. | use: hiver یعنی «زمستان». h در فرانسوی خوانده نمی‌شود، برای همین می‌گوییم l'hiver. | tip: h ساکت است؛ کلمه با «ای» شروع می‌شود. r آخر از ته گلوست.
+
+pattern: در فصل: en، ولی au printemps
+ask: خانم رو از فصل‌های لیون می‌گوید. بشنو: پیش از اسم هر فصل چه کلمه‌ای آمد؟
+see: En hiver, il fait froid. | زمستان هوا سرد است.
+see: En été, il fait très chaud. | تابستان هوا خیلی گرم است.
+see: Au printemps, c'est beau ! | بهار قشنگ است!
+note: در فارسی می‌گوییم «در تابستان» یا فقط «تابستان».
+note: فرانسوی پیش از فصل en می‌گوید: en été، en automne، en hiver.
+note: فقط printemps فرق دارد: au printemps. آن سه فصل با صدای «اِ»، «اُ» و «ای» شروع می‌شوند، ولی printemps با p.
+note: n در en به فصل بعدی می‌چسبد: en été، en hiver.
+row: *en* | été | در تابستان
+row: *en* | automne | در پاییز
+row: *en* | hiver | در زمستان
+row: *au* | printemps | در بهار
+
+practice:
+En hiver, il fait froid. | زمستان هوا سرد است.
+Au printemps, c'est beau ! | بهار قشنگ است!
+En été, je vais à Nice. | تابستان به نیس می‌روم.
+En automne, il y a du vent. | پاییز باد می‌آید.
+Tu aimes quelle saison ? | کدام فصل را دوست داری؟
+J'adore l'été ! | عاشق تابستانم!
+En hiver, il neige à Lyon ? | زمستان در لیون برف می‌آید؟
+Je n'aime pas l'hiver. | زمستان را دوست ندارم.

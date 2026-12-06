@@ -1,0 +1,47 @@
+code: fr-u13-l03
+title: این پلیور، این پیراهن
+can_do: در مغازهٔ لباس چیزی را نشان بدهی و بگویی کدام را می‌خواهی.
+
+scene: اولین روزهای سرد پاییز. سارا لباس گرم ندارد و کلوئه او را به یک مغازهٔ لباس در مرکز شهر می‌برد.
+image: A small cosy clothes shop in central Lyon. Chloé holds up a sweater in one hand and a dress in the other, grinning; a rail of shirts beside her. Sara, rubbing her cold hands, looks at a pile of folded trousers on a shelf. The Vendeur folds clothes behind the counter.
+Chloé: Ce pull ? Cette robe ? | این پلیور؟ این پیراهن؟
+Sara: Non, merci. Je voudrais un pantalon. | نه، ممنون. یک شلوار می‌خواستم.
+- Non, merci. Je voudrais une pantalon. | نه، ممنون. یک شلوار می‌خواستم.
+- Non, merci. Je voudrais un café. | نه، ممنون. یک قهوه می‌خواستم.
+why: pantalon با un می‌آید. اینجا هم مغازهٔ لباس است، نه کافه!
+Vendeur: Ce pantalon ? | این شلوار؟
+Sara: Oui, ce pantalon ! Et cette chemise, s'il vous plaît. | بله، همین شلوار! و این پیراهن دکمه‌دار، لطفاً.
+- Oui, ce pantalon ! Et ce chemise, s'il vous plaît. | بله، همین شلوار! و این پیراهن دکمه‌دار، لطفاً.
+- Oui, ce pantalon ! Et cette chaise, s'il vous plaît. | بله، همین شلوار! و این صندلی، لطفاً.
+why: chemise با une می‌آید، پس cette chemise. سارا هم آمده لباس بخرد، نه صندلی!
+role: Sara
+
+new:
+vêtement | Je voudrais un vêtement chaud. | یک لباس گرم می‌خواستم. | use: vêtement یعنی «لباس»، هر چیزی که می‌پوشی. با un می‌آید: un vêtement. | tip: ê یک «اِ»ی باز است. ment آخر صدای بینی است و t خوانده نمی‌شود.
+pull | Tu aimes ce pull ? | این پلیور را دوست داری؟ | use: pull یعنی «پلیور»، لباس گرمِ بافتنی که از سر می‌پوشی. با un می‌آید: un pull. | tip: u همان u گرد است و ll آخر یک «ل» ساده.
+robe | Chloé aime cette robe. | کلوئه این پیراهن را دوست دارد. | use: robe یعنی «پیراهن زنانه»، لباسی یک‌تکه که زن‌ها می‌پوشند. با une می‌آید: une robe. | tip: o باز است و r اول از ته گلوست. b شنیده می‌شود و e آخر خوانده نمی‌شود.
+chemise | Je voudrais une chemise. | یک پیراهن دکمه‌دار می‌خواستم. | use: chemise یعنی «پیراهن دکمه‌دار» با یقه، برای مرد و زن. مراقب باش: «شومیز» در فارسی بلوز زنانه است، ولی chemise یعنی پیراهن. با une می‌آید. | tip: ch مثل «ش» است. e اول خیلی کوتاه است و s بین دو صدادار «ز» می‌شود.
+pantalon | Ce pantalon est grand. | این شلوار بزرگ است. | use: pantalon یعنی «شلوار». در فرانسوی یک شلوار یک چیز است: un pantalon. | tip: an و on هر دو صدای بینی‌اند و n خوانده نمی‌شود.
+
+pattern: «این»: ce، cet، cette، ces
+ask: کلوئه لباس‌ها را یکی‌یکی نشان می‌دهد. بشنو: پیش از pull و robe و chemises چه آمد؟
+see: Ce pull ? | این پلیور؟
+see: Cette robe ? | این پیراهن؟
+see: Ces chemises ? | این پیراهن‌های دکمه‌دار؟
+note: در فارسی «این» برای همه چیز یکی است.
+note: در فرانسوی «این» با اسم عوض می‌شود: با اسم‌هایی که un می‌گیرند ce، و با اسم‌هایی که une می‌گیرند cette.
+note: پیش از صدادار، ce می‌شود cet تا دو صدا به هم نخورند: cet hôtel. cet و cette یک‌جور شنیده می‌شوند.
+note: برای چندتا، «این‌ها»، همیشه ces می‌آید: ces chemises.
+row: *ce* | pull | این پلیور
+row: *cet* | hôtel | این هتل
+row: *cette* | robe | این پیراهن
+row: *ces* | chemises | این پیراهن‌های دکمه‌دار
+
+practice:
+Tu aimes ce pull ? | این پلیور را دوست داری؟
+Je voudrais cette chemise, s'il vous plaît. | این پیراهن دکمه‌دار را می‌خواستم، لطفاً.
+Cette robe est grande. | این پیراهن بزرگ است.
+Ce pantalon est petit ! | این شلوار کوچک است!
+Ces chemises sont pour Léo. | این پیراهن‌های دکمه‌دار برای لئو است.
+Cet hôtel est loin ? | این هتل دور است؟
+C'est combien, ce pull ? | این پلیور چند است؟

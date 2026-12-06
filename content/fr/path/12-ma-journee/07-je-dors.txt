@@ -1,0 +1,56 @@
+code: fr-u12-l07
+title: می‌خوابم
+can_do: بگویی خسته‌ای و می‌خواهی بخوابی، و بپرسی کسی خواب است یا نه.
+
+scene: ساعت یکِ شب. سارا هنوز در آشپزخانهٔ خوابگاه پشت کتاب‌هایش نشسته. لئو برای یک لیوان آب می‌آید و تعجب می‌کند.
+image: The shared kitchen of the student residence at one in the morning. Sara sits at the table among open books and notebooks, yawning, a cold cup of tea beside her; Léo in pyjamas and slippers stands at the door with an empty glass, surprised to see her. Only a small lamp is on; dark window with a moon.
+Léo: Sara ? Il est une{un-num} heure ! Tu ne dors pas ? | سارا؟ ساعت یک است! نمی‌خوابی؟
+Sara: Non, je travaille pour le cours. | نه، برای کلاس کار می‌کنم.
+- Oui, je dors bien, merci. | آره، خوب می‌خوابم، ممنون.
+- Bonjour, Léo ! Bonne journée ! | سلام، لئو! روز خوبی داشته باشی!
+why: سارا بیدار است و دارد درس می‌خواند. و ساعت یکِ شب وقتِ «روز خوبی داشته باشی» نیست!
+Léo: Pendant la nuit ? Tu es fatiguée, non ? | وسطِ شب؟ خسته‌ای، نه؟
+Sara: Oui, je suis très fatiguée. Je me couche ! | آره، خیلی خسته‌ام. می‌روم بخوابم!
+- Oui, je suis très fatiguée. Je prends le petit-déjeuner ! | آره، خیلی خسته‌ام. صبحانه می‌خورم!
+- Oui, je suis très fatiguée. Je me lève ! | آره، خیلی خسته‌ام. بلند می‌شوم!
+why: ساعت یکِ شب است و سارا خسته است: وقتِ خواب است، نه صبحانه و نه بلند شدن.
+Léo: Bonne nuit, Sara ! Dors bien ! | شب بخیر، سارا! خوب بخوابی!
+Sara: Bonne nuit, Léo ! | شب بخیر، لئو!
+- Bonne journée, Léo ! | روز خوبی داشته باشی، لئو!
+- Bonjour, Léo ! | سلام، لئو!
+why: شب است و دارند از هم جدا می‌شوند تا بخوابند؛ پس bonne nuit.
+role: Sara
+
+new:
+se coucher | Je me couche à onze heures. | ساعت یازده به رختخواب می‌روم. | use: se coucher یعنی «به رختخواب رفتن» یا «دراز کشیدن». شب که به تخت می‌روی می‌گویی Je me couche، یعنی «می‌روم بخوابم». | tip: ou مثل «او» و ch مثل «ش» است. er آخرِ coucher مثل é است.
+dormir | Tu dors ? | خوابی؟ | use: dormir یعنی «خوابیدن». se coucher یعنی رفتن به تخت؛ dormir یعنی خودِ خواب. | tip: o باز است و r ها از ته گلو. r آخر هم خوانده می‌شود.
+fatigué | Léo est fatigué. | لئو خسته است. | use: fatigué یعنی «خسته». بعد از یک روزِ طولانی می‌گویی: Je suis fatigué. | tip: gu مثل «گ» است و u آن خوانده نمی‌شود. é آخر روشن است.
+pendant | Pendant le week-end, je dors beaucoup. | در طولِ آخر هفته زیاد می‌خوابم. | use: pendant یعنی «در طولِ» یا «وسطِ»: کاری که در یک مدت انجام می‌شود. pendant le cours یعنی «وسطِ کلاس». | tip: an و en هر دو صدای بینی‌اند. t آخر خوانده نمی‌شود.
+
+teaches:
+fatiguée{fatigué} | خسته (برای زن) | Je suis fatiguée{fatigué}. | خسته‌ام. | note: fatiguée همان fatigué است وقتی دربارهٔ یک زن است، مثل enchantée. صدایش هیچ فرقی ندارد؛ فقط در نوشتن یک e به آخرش اضافه می‌شود. پس سارا می‌نویسد: je suis fatiguée.
+me couche | به رختخواب می‌روم | Je me couche. | می‌روم بخوابم. | note: me couche شکلِ se coucher با je است: je me couche، درست مثل je me lève. e آخرِ couche خوانده نمی‌شود.
+
+pattern: dormir: می‌خوابم، می‌خوابی
+ask: بشنو: dors، dort و dormons. صدای m کجا برمی‌گردد؟
+see: Tu dors ? | خوابی؟
+see: Il dort. | او خواب است.
+see: Nous dormons. | ما می‌خوابیم.
+note: dormir یعنی «خوابیدن». با je، tu و il، صدای m وسطش می‌افتد: dors، dort.
+note: dors و dort صدایشان یکی است، چون s و t آخر خوانده نمی‌شوند.
+note: با nous و ils، m برمی‌گردد: dormons، dorment. ent آخرِ dorment خوانده نمی‌شود.
+row: je | dors | من می‌خوابم
+row: tu | dors | تو می‌خوابی
+row: il | dort | او می‌خوابد
+row: nous | dormons | ما می‌خوابیم
+row: ils | dorment | آن‌ها می‌خوابند
+
+practice:
+Tu ne dors pas ? Il est une{un-num} heure ! | نمی‌خوابی؟ ساعت یک است!
+Je suis fatiguée{fatigué}. Je me couche. | خسته‌ام. می‌روم بخوابم.
+Le dimanche, je dors beaucoup. | یکشنبه‌ها زیاد می‌خوابم.
+Hugo dort pendant le cours ! | هوگو وسطِ کلاس می‌خوابد!
+Nous dormons bien ici. | ما اینجا خوب می‌خوابیم.
+Les enfants dorment. | بچه‌ها خوابند.
+Léo est très fatigué. | لئو خیلی خسته است.
+Bonne nuit ! Dors bien ! | شب بخیر! خوب بخوابی!

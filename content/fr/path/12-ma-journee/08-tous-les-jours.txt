@@ -1,0 +1,51 @@
+code: fr-u12-l08
+title: هر روز
+can_do: بگویی هر روز، همه‌اش یا گاهی چه کار می‌کنی، و بگویی می‌خواهی زود بخوابی یا دیر بلند شوی.
+
+scene: یکشنبه شب، تماس تصویری با مریم در تهران. مادر و دختر قرار گذاشته‌اند هر هفته چند جمله را به فرانسوی بگویند؛ مریم هم کمی یاد گرفته!
+image: Sara's small room at the student residence on a Sunday evening. Sara sits cross-legged on her bed in a big cosy sweater, holding her phone up for a video call; on the screen, Maryam in her kitchen in Tehran smiles with her reading glasses on, looking a little worried. A desk with piles of books, a calendar on the wall, a warm lamp.
+Maryam: Sara, ça va ? Tu travailles beaucoup ? | سارا، خوبی؟ زیاد کار می‌کنی؟
+Sara: Oui ! Tous les jours, c'est le cours, la bibliothèque, le cours... | آره! هر روز کلاس است، کتابخانه، کلاس...
+- Non ! Tous les jours, c'est le cours, la bibliothèque, le cours... | نه! هر روز کلاس است، کتابخانه، کلاس...
+- Oui ! Tous les jours, je me repose sur le canapé. | آره! هر روز روی مبل استراحت می‌کنم.
+why: مریم پرسید «زیاد کار می‌کنی؟». با این‌همه کلاس و کتابخانه، جواب «آره» است. و استراحت روی مبل که کار نیست!
+Maryam: Tout le temps ? Et le week-end ? | همه‌اش؟ آخر هفته چی؟
+Sara: Le week-end, je vais au cinéma de temps en temps. | آخر هفته گاهی می‌روم سینما.
+- Le week-end, je vais à le cinéma de temps en temps. | آخر هفته گاهی می‌روم سینما.
+- Le week-end ? C'est lundi. | آخر هفته؟ دوشنبه است.
+why: à و le با هم می‌شوند au: au cinéma. و آخر هفته شنبه و یکشنبه است، نه دوشنبه!
+Maryam: Tu es fatiguée{fatigué}, Sara... | خسته‌ای، سارا...
+Sara: Oui. Ce soir, je vais me coucher tôt ! | آره. امشب می‌خواهم زود بخوابم!
+- Oui. Ce soir, je vais te coucher tôt ! | آره. امشب می‌خواهم تو را زود بخوابانم!
+- Oui. Ce soir, je vais me lever tôt ! | آره. امشب می‌خواهم زود بلند شوم!
+why: سارا از خودش می‌گوید، پس me، نه te. و شب وقتِ بلند شدن نیست؛ وقتِ خوابیدن است.
+role: Sara
+
+new:
+jour | C'est quel jour, aujourd'hui ? | امروز چه روزی است؟ | use: jour یعنی «روز». lundi، mardi و بقیه هر کدام یک jour هستند. bonjour را یادت هست؟ کلمه‌به‌کلمه یعنی «روزِ خوب»! | tip: j مثل «ژ» است و ou مثل «او». r آخر از ته گلوست.
+tous les jours | Je vais à la bibliothèque tous les jours. | هر روز به کتابخانه می‌روم. | use: یعنی «هر روز». کلمه‌به‌کلمه «همهٔ روزها». اولِ جمله یا آخرش می‌آید. | tip: s آخرِ tous، les و jours هیچ‌کدام خوانده نمی‌شوند. همه را با هم بگو.
+tout le temps | Hugo mange tout le temps ! | هوگو همه‌اش غذا می‌خورد! | use: یعنی «همه‌اش» یا «مدام». وقتی کسی کاری را خیلی زیاد می‌کند می‌گویی، خیلی وقت‌ها با کمی شوخی یا گله. | tip: t آخرِ tout خوانده نمی‌شود. در temps، em صدای بینی است و p و s خوانده نمی‌شوند.
+de temps en temps | De temps en temps, je mange au café. | گاهی در کافه غذا می‌خورم. | use: یعنی «گاهی» یا «هر از گاهی»، مثل parfois. | tip: s آخرِ temps اول به en می‌چسبد و صدای «ز» می‌دهد. temps دوم هیچ صدای آخری ندارد.
+chaque | Chaque matin, je prends un café. | هر صبح یک قهوه می‌خورم. | use: chaque یعنی «هر». پیش از اسمِ مفرد می‌آید: chaque jour، chaque matin. | tip: ch مثل «ش» و qu مثل «ک» است. e آخر خوانده نمی‌شود.
+
+pattern: «می‌خواهم بخوابم»: aller با فعل‌هایی که «خود» دارند
+ask: سارا می‌گوید «Je vais me coucher». بشنو: me کجا آمده، پیش از vais یا پیش از coucher؟
+see: Je vais me coucher. | می‌روم بخوابم.
+see: Tu vas te lever ? | می‌خواهی بلند شوی؟
+see: Il va se reposer. | می‌خواهد استراحت کند.
+note: je vais manger را بلدی: aller و بعد شکلِ اصلیِ فعل.
+note: با فعل‌هایی که «خود» دارند هم همین است؛ فقط «خود» درست پیش از شکلِ اصلی می‌آید: je vais me coucher.
+note: «خود» باز هم با هر کس عوض می‌شود: je vais me، tu vas te، il va se.
+row: je | vais | *me* | coucher | من می‌خواهم بخوابم
+row: tu | vas | *te* | lever | تو می‌خواهی بلند شوی
+row: il | va | *se* | reposer | او می‌خواهد استراحت کند
+
+practice:
+Je vais me coucher tôt ce soir. | امشب می‌خواهم زود بخوابم.
+Tous les jours, je me lève à sept heures. | هر روز ساعت هفت بلند می‌شوم.
+Tu vas te lever ? Il est dix heures ! | می‌خواهی بلند شوی؟ ساعت ده است!
+Dimanche, Hugo va se reposer. | یکشنبه هوگو می‌خواهد استراحت کند.
+De temps en temps, je vais au cinéma avec Chloé. | گاهی با کلوئه به سینما می‌روم.
+Chaque jour, je prends le bus. | هر روز اتوبوس سوار می‌شوم.
+Léo joue au football tout le temps ! | لئو همه‌اش فوتبال بازی می‌کند!
+Le samedi, je ne vais pas me lever tôt ! | شنبه‌ها نمی‌خواهم زود بلند شوم!

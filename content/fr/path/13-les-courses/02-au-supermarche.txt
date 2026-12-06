@@ -1,0 +1,48 @@
+code: fr-u13-l02
+title: سوپرمارکت
+can_do: بگویی چه می‌خری و بپرسی دیگران چه می‌خرند.
+
+scene: عصر، سوپرمارکت نزدیک خوابگاه. سارا فقط یک سیب در سبدش دارد و هوگو را با یک چرخ پر می‌بیند.
+image: Evening in a bright neighbourhood supermarket in Lyon. Hugo pushes a full shopping trolley with fish, cartons of soup, vegetables and a baguette; Sara, holding a small basket with a single apple inside, looks at his trolley wide-eyed. Long shelves of products behind them.
+Hugo: Salut, Sara ! Je fais les courses pour la semaine. | سلام، سارا! دارم خرید این هفته را می‌کنم.
+Sara: Qu'est-ce que tu achètes ? | چی می‌خری؟
+- Au revoir, Hugo ! À demain ! | خداحافظ، هوگو! تا فردا!
+- Tu achètes le supermarché ? | سوپرمارکت را می‌خری؟
+why: هوگو تازه سلام کرده؛ سارا کنجکاو است ببیند او چه می‌خرد. (سوپرمارکت را که نمی‌شود خرید!)
+Hugo: Du poisson, de la soupe, des légumes... Et toi ? | ماهی، سوپ، سبزی... تو چی؟
+Sara: Moi, j'achète une pomme ! | من؟ یک سیب می‌خرم!
+- Moi, tu achètes une pomme ! | من؟ تو یک سیب می‌خری!
+- Moi, j'achète un pomme ! | من؟ یک سیب می‌خرم!
+why: سارا از خودش می‌گوید، پس j'achète، نه tu achètes. pomme هم با une می‌آید.
+Hugo: Une pomme ? Pour la semaine ?! | یک سیب؟ برای یک هفته؟!
+role: Sara
+
+new:
+supermarché | Je vais au supermarché. | می‌روم سوپرمارکت. | use: supermarché همان «سوپرمارکت» است: یک فروشگاه بزرگ که همه چیز دارد. با un می‌آید: un supermarché. | tip: u همان u گرد است: لب‌ها را گرد کن و «ای» بگو. ché آخر مثل «شه» با «ـِ» روشن است.
+acheter | Je vais acheter du pain. | می‌خواهم نان بخرم. | use: acheter یعنی «خریدن». با je vais و acheter می‌گویی چه می‌خواهی بخری: je vais acheter du pain. | tip: ch مثل «ش» است. e وسط خیلی کوتاه است و تقریباً شنیده نمی‌شود، و er آخر مثل é است.
+poisson | Tu aimes le poisson ? | ماهی دوست داری؟ | use: poisson یعنی «ماهی»، هم ماهیِ توی آب و هم ماهیِ توی بشقاب. با un می‌آید: un poisson. | tip: ss مثل «س» است. مراقب باش: poison با یک s و صدای «ز» یعنی «زهر»! on آخر صدای بینی است.
+soupe | J'adore la soupe ! | عاشق سوپم! | use: soupe یعنی «سوپ» و با une می‌آید: une soupe، la soupe. | tip: ou مثل «او» است. p شنیده می‌شود و e آخر خوانده نمی‌شود.
+
+pattern: acheter: می‌خرم، می‌خری
+ask: هوگو و سارا از خریدشان می‌گویند. بشنو: در acheter و j'achète، صدای وسط یکی است؟
+see: Je vais acheter du pain. | می‌خواهم نان بخرم.
+see: J'achète du poisson. | ماهی می‌خرم.
+see: Nous achetons des légumes. | ما سبزی می‌خریم.
+note: acheter مثل «خریدن» است؛ j'achète یعنی «می‌خرم».
+note: در acheter، e وسط خیلی کوتاه است و تقریباً شنیده نمی‌شود.
+note: ولی در achète روی e علامت می‌آید: è. صدایش یک «اِ»ی باز و روشن می‌شود.
+note: با nous علامت نمی‌آید و e دوباره کوتاه است: nous achetons. پیش از achète هم je می‌شود j'.
+row: j'{je} | achète | من می‌خرم
+row: tu | achètes | تو می‌خری
+row: il | achète | او می‌خرد
+row: nous | achetons | ما می‌خریم
+
+practice:
+J'achète du poisson. | ماهی می‌خرم.
+Hugo achète de la soupe. | هوگو سوپ می‌خرد.
+Qu'est-ce que tu achètes ? | چی می‌خری؟
+Nous achetons des légumes au marché. | ما از بازار سبزی می‌خریم.
+Je vais au supermarché ce soir. | امشب می‌روم سوپرمارکت.
+Tu achètes une baguette pour le dîner ? | برای شام یک باگت می‌خری؟
+Elle n'aime pas le poisson. | او ماهی دوست ندارد.
+J'achète un kilo de tomates. | یک کیلو گوجه‌فرنگی می‌خرم.

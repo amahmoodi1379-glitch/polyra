@@ -1,0 +1,54 @@
+code: fr-u12-l06
+title: استراحت
+can_do: بگویی بعد از کلاس می‌نشینی و استراحت می‌کنی، و بگویی کاری را نمی‌کنی.
+
+scene: ساعت شش عصر. سارا خسته از کلاس به سالنِ خوابگاه می‌رسد و یک‌راست به طرف مبل می‌رود. هوگو با توپِ فوتبالش آنجاست.
+image: The common room of the student residence at six in the evening. Sara, tired, drops onto an old comfy sofa with her backpack sliding off her shoulder, the TV remote in her hand; Hugo stands next to the sofa in sports clothes, holding a football and looking at her hopefully. A small television on a low cabinet, warm evening light.
+Sara: Ah, le canapé ! Je m'assieds... | آخیش، مبل! می‌نشینم...
+- Ah, le canapé ! Je me lève... | آخیش، مبل! بلند می‌شوم...
+- Ah, la douche ! Je m'assieds... | آخیش، دوش! می‌نشینم...
+why: سارا خسته است و می‌خواهد بنشیند، نه بلند شود. و روی دوش که نمی‌نشینند!
+Hugo: Sara ! On va jouer au football ? | سارا! برویم فوتبال بازی کنیم؟
+Sara: Non, merci. Je me repose et je regarde la télévision. | نه، ممنون. استراحت می‌کنم و تلویزیون نگاه می‌کنم.
+- Non, merci. Je repose et je regarde la télévision. | نه، ممنون. استراحت می‌کنم و تلویزیون نگاه می‌کنم.
+- Oui ! Je regarde le football à la piscine. | آره! فوتبال را در استخر نگاه می‌کنم.
+why: se reposer همیشه «خود» دارد: je me repose. و فوتبال در استخر؟ نه!
+Hugo: Tu ne te lèves pas ? | بلند نمی‌شوی؟
+Sara: Non, je ne me lève pas ! Bon match ! | نه، بلند نمی‌شوم! بازیِ خوبی داشته باشی!
+- Non, je me ne lève pas ! Bon match ! | نه، بلند نمی‌شوم! بازیِ خوبی داشته باشی!
+- Non, je ne me repose pas ! Bon match ! | نه، استراحت نمی‌کنم! بازیِ خوبی داشته باشی!
+why: ne پیش از me می‌آید، نه بعد از آن: je ne me lève pas. و سارا که دارد استراحت می‌کند!
+role: Sara
+
+new:
+s'asseoir | Je m'assieds à côté de Léo. | کنار لئو می‌نشینم. | use: s'asseoir یعنی «نشستن». این فعل هم «خود» دارد، مثل se lever: کلمه‌به‌کلمه یعنی «خود را نشاندن». | tip: ss مثل «س» است و oi مثل «وا». r آخر از ته گلوست.
+se reposer | Le dimanche, je me repose. | یکشنبه‌ها استراحت می‌کنم. | use: se reposer یعنی «استراحت کردن». باز هم «خود» دارد: je me repose. | tip: e اول کوتاه است. s بین دو صدادار مثل «ز» است. er آخر مثل é.
+canapé | Le canapé est grand. | مبل بزرگ است. | use: canapé یعنی «مبل» یا «کاناپه»؛ کلمهٔ «کاناپه» در فارسی هم از همین آمده. | tip: همهٔ صدادارها کوتاه‌اند و é آخر روشن است.
+télévision | Il y a une télévision dans la cuisine. | در آشپزخانه یک تلویزیون هست. | use: télévision یعنی «تلویزیون». فرانسوی‌ها خیلی وقت‌ها کوتاهش می‌کنند و می‌گویند la télé. | tip: s بین دو صدادار مثل «ز» است. ion آخر صدای بینی دارد و n خوانده نمی‌شود.
+
+teaches:
+m'assieds | می‌نشینم | Je m'assieds sur le canapé. | روی مبل می‌نشینم. | note: m'assieds شکلِ s'asseoir با je است: je m'assieds یعنی «می‌نشینم». شکلش با s'asseoir خیلی فرق دارد، پس همین‌طور یادش بگیر. d و s آخر خوانده نمی‌شوند.
+regarde | نگاه می‌کنم | Je regarde la télévision. | تلویزیون نگاه می‌کنم. | note: regarde شکلِ regarder با je است، مثل je parle. با il و elle هم همین است: il regarde. e آخرش خوانده نمی‌شود.
+
+pattern: «نه» با فعل‌هایی که «خود» دارند
+ask: هوگو می‌پرسد «Tu ne te lèves pas ?». بشنو: ne کجا آمد، پیش از te یا بعد از آن؟
+see: Je me repose. | استراحت می‌کنم.
+see: Je ne me repose pas. | استراحت نمی‌کنم.
+see: Tu ne te lèves pas ? | بلند نمی‌شوی؟
+note: ne ... pas را بلدی: je ne parle pas.
+note: در این فعل‌ها «خود» (me، te، se) به فعل چسبیده است و از آن جدا نمی‌شود.
+note: پس ne پیش از me می‌آید و pas بعد از فعل: je ne me repose pas.
+note: سؤال هم همین است، فقط صدا آخرش بالا می‌رود: Tu ne te lèves pas ?
+row: je | *ne* | me | repose | pas | من استراحت نمی‌کنم
+row: tu | *ne* | te | lèves | pas | تو بلند نمی‌شوی
+row: elle | *ne* | se | réveille | pas | او بیدار نمی‌شود
+
+practice:
+Je m'assieds sur le canapé. | روی مبل می‌نشینم.
+Je me repose et je regarde la télévision. | استراحت می‌کنم و تلویزیون نگاه می‌کنم.
+Tu ne te lèves pas ? Il est huit heures ! | بلند نمی‌شوی؟ ساعت هشت است!
+Le dimanche, je ne me lève pas tôt. | یکشنبه‌ها زود بلند نمی‌شوم.
+Hugo ne se repose jamais ! | هوگو هیچ‌وقت استراحت نمی‌کند!
+Elle ne se réveille pas. | او بیدار نمی‌شود.
+Après le cours, je me repose. | بعد از کلاس استراحت می‌کنم.
+Il y a une télévision dans la chambre ? | در اتاق تلویزیون هست؟

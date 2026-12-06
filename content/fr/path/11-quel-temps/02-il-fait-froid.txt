@@ -1,0 +1,48 @@
+code: fr-u11-l02
+title: هوا سرد است
+can_do: بگویی هوا سرد یا گرم است، بگویی سردت یا گرمت است و از باد بگویی.
+
+scene: بعدازظهرِ یک روز سرد ژانویه. سارا با پالتو و شال‌گردن از بیرون برمی‌گردد و می‌لرزد. در آشپزخانهٔ گرمِ خوابگاه، لئو با تی‌شرت نشسته و چای دم کرده.
+image: Late afternoon in the warm shared kitchen of the student residence. Sara has just come in, shivering in a big winter coat, a thick scarf and a woollen hat, her cheeks red from the cold; Léo sits at the table in a T-shirt, relaxed, pouring steaming tea into a cup for her. Through the window, grey sky and bare trees bending in the wind.
+Léo: Salut, Sara ! Il fait quel temps{temps-2} ? | سلام، سارا! هوا چطور است؟
+Sara: Il fait froid ! Et il y a du vent ! | هوا سرد است! باد هم می‌آید!
+- Il fait chaud ! Et il y a du soleil ! | هوا گرم است! آفتاب هم هست!
+- Il est froid ! Et il y a du vent ! | او سرد است! باد هم می‌آید!
+why: سارا از سرما می‌لرزد، پس هوا گرم نیست. و برای هوا il fait می‌گوییم، نه il est.
+Léo: Ici, il fait chaud. Un thé ? | اینجا گرم است. چای؟
+Sara: Oui, merci ! J'ai froid ! | آره، ممنون! سردم است!
+- Oui, merci ! Je suis froid ! | آره، ممنون! من آدم سردی هستم!
+- Non, merci ! J'ai chaud ! | نه، ممنون! گرمم است!
+why: برای خودت j'ai froid می‌گویی؛ je suis froid یعنی «من آدم سردی هستم». و سارا که گرمش نیست؛ دارد می‌لرزد!
+Léo: Voilà ! Le thé est très chaud. | بفرما! چای خیلی داغ است.
+role: Sara
+
+new:
+faire froid | Il fait froid aujourd'hui ! | امروز هوا سرد است! | use: یعنی «هوا سرد بودن». مثل il fait beau: il fait froid یعنی «هوا سرد است». زمستانِ لیون خیلی وقت‌ها همین است! | tip: oi در froid صدای «وا» می‌دهد و d آخر خوانده نمی‌شود. r از ته گلوست.
+faire chaud | Dans la cuisine, il fait chaud. | توی آشپزخانه گرم است. | use: یعنی «هوا گرم بودن». il fait chaud یعنی «گرم است»، چه بیرون در تابستان، چه توی یک اتاقِ گرم. | tip: ch مثل «ش» است. au یک «اُ» کوتاه است و d آخر خوانده نمی‌شود.
+froid | Le café est froid ! | قهوه سرد است! | use: froid یعنی «سرد». تنها هم می‌آید، برای هر چیزی که سرد است: le café est froid یعنی «قهوه سرد است». | tip: مثل il fait froid: «وا» در وسط، و d آخر خوانده نمی‌شود.
+chaud | Le thé est très chaud. | چای خیلی داغ است. | use: chaud یعنی «گرم» یا «داغ». برای چای و قهوه یعنی «داغ»: le thé est très chaud. | tip: ch مثل «ش» است و au یک «اُ» کوتاه؛ d آخر خوانده نمی‌شود.
+vent | Il y a du vent. | باد می‌آید. | use: vent یعنی «باد». برای روزِ بادی می‌گویی il y a du vent، کلمه‌به‌کلمه «باد هست»، مثل il y a du soleil. | tip: en یک صدای بینی است، نزدیک «آن» بدون ن؛ t آخر خوانده نمی‌شود.
+
+pattern: il fait froid (هوا) و j'ai froid (من)
+ask: سارا دو بار «سرد» گفت. بشنو: کجا fait آمد و کجا ai؟
+see: Il fait froid ! | هوا سرد است!
+see: J'ai froid ! | سردم است!
+note: در فارسی هم دو جور می‌گوییم: «هوا سرد است» و «سردم است».
+note: برای هوا il fait می‌آید: il fait froid، il fait chaud.
+note: برای خودت، فرانسوی سرما و گرما را «دارد»: j'ai froid یعنی «سردم است»، مثل j'ai faim که می‌شناسی.
+note: je suis froid نگو! یعنی «من آدم سردی هستم»، نه «سردم است».
+row: il | *fait* | froid | هوا سرد است
+row: *j'ai* | froid | سردم است
+row: il | *fait* | chaud | هوا گرم است
+row: *j'ai* | chaud | گرمم است
+
+practice:
+Il fait froid aujourd'hui ! | امروز هوا سرد است!
+J'ai froid ! | سردم است!
+Dans la cuisine, il fait chaud. | توی آشپزخانه گرم است.
+Tu as chaud ? | گرمت است؟
+Il y a du vent aujourd'hui. | امروز باد می‌آید.
+Le café est froid ! | قهوه سرد است!
+Il fait froid, mais il y a du soleil. | هوا سرد است، ولی آفتاب است.
+Nous avons froid ! | سردمان است!

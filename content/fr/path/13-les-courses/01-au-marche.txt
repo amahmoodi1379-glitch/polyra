@@ -1,0 +1,49 @@
+code: fr-u13-l01
+title: در بازار
+can_do: در بازار سبزی بخری و بگویی چقدر می‌خواهی.
+
+scene: صبح شنبه، بازار سنت‌آنتوان کنار رودخانه. سارا با یک کیسهٔ پارچه‌ای آمده و فروشنده بلند قیمت‌ها را می‌گوید.
+image: Saturday morning at the open-air Saint-Antoine market along the river in Lyon. The Vendeur stands behind a stall piled with red tomatoes, green lettuces and potatoes in wooden crates, calling out cheerfully with one hand raised; Sara, holding a cloth shopping bag, points at the tomatoes. Old stone buildings across the river, other stalls behind.
+Vendeur: Les tomates ! Un kilo, deux euros ! | گوجه‌فرنگی! کیلویی دو یورو!
+Sara: Bonjour ! Un kilo de tomates, s'il vous plaît. | سلام! یک کیلو گوجه‌فرنگی، لطفاً.
+- Bonjour ! Un kilo des tomates, s'il vous plaît. | سلام! یک کیلو گوجه‌فرنگی، لطفاً.
+- Bonjour ! Un kilo de chocolat, s'il vous plaît. | سلام! یک کیلو شکلات، لطفاً.
+why: بعد از «یک کیلو» فقط de می‌آید، نه des. این فروشنده هم سبزی می‌فروشد، نه شکلات!
+Vendeur: Voilà ! Et avec ça ? | بفرمایید! چیز دیگری هم می‌خواهید؟
+Sara: Une salade, s'il vous plaît. C'est combien ? | یک کاهو، لطفاً. چقدر می‌شود؟
+- Un salade, s'il vous plaît. C'est combien ? | یک کاهو، لطفاً. چقدر می‌شود؟
+- Une salade, s'il vous plaît. C'est quand ? | یک کاهو، لطفاً. کی است؟
+why: salade با une می‌آید. سارا قیمت را می‌پرسد، پس combien («چقدر»)، نه quand («کی»).
+Vendeur: Trois euros cinquante. Merci ! | سه یورو و پنجاه. ممنون!
+role: Sara
+
+new:
+légume | Il y a beaucoup de légumes au marché. | در بازار سبزی زیاد هست. | use: légume یعنی «سبزی» یا «صیفی»: گوجه، سیب‌زمینی، کاهو و هر چیزی که از باغ می‌آید و شیرین نیست. با un می‌آید: un légume. | tip: é صدای «ـِ» روشن دارد. gu مثل «گ» است و u آن خوانده نمی‌شود؛ e آخر هم خوانده نمی‌شود.
+tomate | Un kilo de tomates, s'il vous plaît. | یک کیلو گوجه‌فرنگی، لطفاً. | use: tomate یعنی «گوجه‌فرنگی» و با une می‌آید: une tomate. در بازار معمولاً کیلویی می‌خری. | tip: هر دو o کوتاه و بسته‌اند. t آخر شنیده می‌شود چون بعدش e آمده، ولی خود e خوانده نمی‌شود.
+pomme de terre | Il y a une pomme de terre sous la table ! | زیر میز یک سیب‌زمینی هست! | use: pomme de terre یعنی «سیب‌زمینی»، درست مثل فارسی: «سیبِ زمین». سه کلمه است ولی یک چیز است، و با une می‌آید. | tip: سه کلمه را با هم و پشت سر هم بگو. de خیلی کوتاه است و r آخرِ terre از ته گلوست.
+salade | La salade, un euro ! | کاهو دانه‌ای یک یورو! | use: salade هم یعنی «کاهو» و هم «سالاد». در بازار، une salade یعنی یک کاهوی کامل؛ سر میز یعنی سالاد. | tip: a هر دو باز است، مثل «آ» کوتاه. d شنیده می‌شود و e آخر خوانده نمی‌شود.
+kilo | Un kilo, deux euros ! | کیلویی دو یورو! | use: kilo همان «کیلو» است، برای وزن. در بازار قیمت را برای یک کیلو می‌گویند: un kilo, deux euros. | tip: k مثل «ک» است و o آخر کوتاه و بسته.
+
+pattern: بعد از مقدار فقط de
+ask: سارا «یک کیلو گوجه» می‌خواهد. بشنو: بعد از kilo چه کلمهٔ کوچکی آمد؟
+see: Un kilo de tomates, s'il vous plaît. | یک کیلو گوجه‌فرنگی، لطفاً.
+see: Un peu de sucre ? | کمی شکر؟
+see: Il y a beaucoup de légumes ! | سبزی زیاد هست!
+note: در فارسی می‌گوییم «یک کیلو گوجه» و «کمی شکر»: بین مقدار و چیز، کلمه‌ای نمی‌آید.
+note: در فرانسوی بعد از مقدار همیشه de می‌آید: un kilo de tomates، مثل «یک کیلو از گوجه‌ها».
+note: این de ساده می‌ماند: نه du، نه de la، نه des. پس un peu de sucre، نه un peu du sucre.
+note: پیش از صدادار، de می‌شود d': une bouteille d'eau یعنی «یک بطری آب».
+row: un | kilo | *de* | tomates | یک کیلو گوجه‌فرنگی
+row: une | bouteille | *d'{de}* | eau | یک بطری آب
+row: un | peu | *de* | sucre | کمی شکر
+row: beaucoup | *de* | légumes | سبزی زیاد
+
+practice:
+Un kilo de tomates, s'il vous plaît. | یک کیلو گوجه‌فرنگی، لطفاً.
+Une salade et un kilo de tomates. | یک کاهو و یک کیلو گوجه‌فرنگی.
+Je voudrais un peu de fromage. | کمی پنیر می‌خواستم.
+Il y a beaucoup de légumes au marché. | در بازار سبزی زیاد هست.
+Une bouteille d'eau, s'il vous plaît. | یک بطری آب، لطفاً.
+Léo mange beaucoup de légumes. | لئو خیلی سبزی می‌خورد.
+Les tomates, c'est deux euros le kilo. | گوجه‌فرنگی کیلویی دو یورو است.
+Un peu de sucre ? Non, merci ! | کمی شکر؟ نه، ممنون!

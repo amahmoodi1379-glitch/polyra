@@ -1,0 +1,52 @@
+code: fr-u13-l06
+title: چی پوشیده‌ای؟
+can_do: بگویی چه پوشیده‌ای و لباس‌ها را با رنگشان، یکی یا چندتا، بگویی.
+
+scene: صبح سرد اول دسامبر، جلوی دانشگاه. سارا با لباس گرم می‌رسد و اما را می‌بیند که دامن پوشیده و می‌لرزد.
+image: A cold, frosty morning in front of the university in Lyon. Sara arrives warmly dressed in jeans, a thick sweater and a long grey coat, her mustard scarf around her neck; Emma, in a short skirt and a thin jacket, shivers with her arms wrapped around herself. Breath visible in the cold air, bare trees.
+Emma: Bonjour, Sara ! Il fait froid ! | سلام، سارا! هوا سرد است!
+Sara: Tu portes une jupe ?! | دامن پوشیده‌ای؟!
+- Tu portes un jupe ?! | دامن پوشیده‌ای؟!
+- Tu manges une jupe ?! | داری دامن می‌خوری؟!
+why: jupe با une می‌آید. دامن را هم می‌پوشند، نمی‌خورند!
+Emma: Oui... Et toi ? | آره... تو چی؟
+Sara: Moi, je porte un jean, un pull et un manteau ! | من شلوار جین، پلیور و پالتو پوشیده‌ام!
+- Moi, tu portes un jean, un pull et un manteau ! | من؟ تو شلوار جین، پلیور و پالتو پوشیده‌ای!
+- Moi, je porte une jean, un pull et une manteau ! | من شلوار جین، پلیور و پالتو پوشیده‌ام!
+why: سارا از خودش می‌گوید، پس je porte. jean و manteau هر دو با un می‌آیند.
+Emma: Un manteau ! Bonne idée ! | پالتو! فکر خوبی است!
+role: Sara
+
+new:
+porter | Je vais porter ma robe noire. | می‌خواهم پیراهن سیاهم را بپوشم. | use: porter یعنی «پوشیدن». فرانسوی برای لباسی که الان تنت است هم porter می‌گوید، جایی که فارسی می‌گوید «پوشیده‌ام». | tip: o باز است و r وسط از ته گلو. er آخر مثل é است.
+jupe | Emma porte une jupe. | اما دامن پوشیده. | use: jupe یعنی «دامن». با une می‌آید: une jupe. | tip: j مثل «ژ» است و u همان u گرد. p شنیده می‌شود و e آخر خوانده نمی‌شود.
+veste | C'est ta veste, Léo ? | این کت توست، لئو؟ | use: veste یعنی «کت»، یک لباس کوتاه دکمه‌دار که روی پیراهن یا پلیور می‌پوشی. با une می‌آید. | tip: e یک «اِ»ی باز است. s و t هر دو شنیده می‌شوند و e آخر خوانده نمی‌شود.
+manteau | Il fait froid ! Je porte un manteau. | هوا سرد است! پالتو پوشیده‌ام. | use: manteau یعنی «پالتو»، لباس بلند و گرم زمستان. مراقب باش: «مانتو» در فارسی چیز دیگری است. با un می‌آید. | tip: an صدای بینی است و eau آخر فقط یک «اُ».
+t-shirt | Hugo porte un t-shirt. | هوگو تی‌شرت پوشیده. | use: t-shirt همان «تی‌شرت» است. با un می‌آید: un t-shirt. | tip: مثل انگلیسی گفته می‌شود، ولی r آخرش از ته گلوست.
+jean | Je porte un jean. | شلوار جین پوشیده‌ام. | use: jean یعنی «شلوار جین». مثل pantalon، یک شلوار یک چیز است: un jean. | tip: j مثل «ژ» است و ean یک صدای بینی؛ n خوانده نمی‌شود.
+
+teaches:
+porte | می‌پوشم، پوشیده‌ام | Je porte un manteau. | پالتو پوشیده‌ام. | note: porte شکلِ porter با je است، مثل je parle. با il و elle هم همین است: Emma porte une jupe. این همان کلمهٔ porte («در») است؛ از جمله معلوم می‌شود کدام است.
+portes | می‌پوشی، پوشیده‌ای | Tu portes une jupe ?! | دامن پوشیده‌ای؟! | note: portes شکلِ porter با tu است، مثل tu parles. صدایش درست مثل porte است؛ فقط در نوشتن یک s آخرش دارد.
+
+pattern: چندتا: رنگ هم s می‌گیرد
+ask: بشنو: «یک پلیور سیاه» و «چند پلیور سیاه». در صدای noir چیزی عوض شد؟
+see: Un pull noir. | یک پلیور سیاه.
+see: Des pulls noirs. | چند پلیور سیاه.
+see: Des jupes vertes. | چند دامن سبز.
+note: در فارسی وقتی چیزها چندتا می‌شوند، فقط اسم «ـها» می‌گیرد: «پلیورهای سیاه».
+note: در فرانسوی رنگ هم با اسم جمع می‌شود و یک s می‌گیرد: des pulls noirs.
+note: این s فقط نوشته می‌شود و شنیده نمی‌شود؛ در صدا، des می‌گوید چندتاست.
+note: اسم‌هایی که به eau ختم می‌شوند به‌جای s یک x می‌گیرند: des manteaux. رنگی که خودش s دارد، مثل gris، عوض نمی‌شود.
+row: un | pull | noir | des | pulls | noirs | یک پلیور سیاه، چند پلیور سیاه
+row: une | jupe | verte | des | jupes | vertes | یک دامن سبز، چند دامن سبز
+row: un | manteau | gris | des | manteaux | gris | یک پالتوی خاکستری، چند پالتوی خاکستری
+
+practice:
+Je porte un jean et un t-shirt. | شلوار جین و تی‌شرت پوشیده‌ام.
+Tu portes une jupe ?! | دامن پوشیده‌ای؟!
+Emma porte une veste verte. | اما یک کت سبز پوشیده.
+Il fait froid ! Je porte un manteau. | هوا سرد است! پالتو پوشیده‌ام.
+Hugo a des pulls noirs. | هوگو چند پلیور سیاه دارد.
+J'adore les jupes vertes ! | عاشق دامن‌های سبزم!
+Léo porte un t-shirt ! Il n'a pas froid ? | لئو تی‌شرت پوشیده! سردش نیست؟

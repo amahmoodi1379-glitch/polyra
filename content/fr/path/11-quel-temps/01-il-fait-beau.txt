@@ -1,0 +1,48 @@
+code: fr-u11-l01
+title: هوا خوب است
+can_do: بپرسی هوا چطور است و بگویی هوا خوب است یا بد.
+
+scene: اولین شنبهٔ ژانویه. تعطیلات تمام شده و سارا در لیون مانده. صبح زود در آشپزخانهٔ خوابگاه از پنجره بیرون را نگاه می‌کند. هوگو با لباس ورزشی وارد می‌شود.
+image: Early on a winter Saturday morning in the shared kitchen of the student residence. Sara stands at the open window in a warm sweater, a mug in her hand, looking out at a bright blue sky and sunny rooftops with a little frost on them; Hugo comes in behind her in a tracksuit and running shoes, rubbing his hands. Clear cold light.
+Hugo: Salut, Sara ! Il fait quel temps{temps-2} ? | سلام، سارا! هوا چطور است؟
+Sara: Il fait beau ! Il y a du soleil. | هوا خوب است! آفتاب است.
+- Il est beau ! Il y a du soleil. | او خوش‌تیپ است! آفتاب است.
+- Il fait mauvais ! Il y a du soleil. | هوا بد است! آفتاب است.
+why: برای هوا il fait می‌گوییم؛ il est beau یعنی «او خوش‌تیپ است»! و آسمان آفتابی است، پس هوا بد نیست.
+Hugo: Super ! Je vais courir au parc. Tu viens ? | عالی! می‌خواهم در پارک بدوم. می‌آیی؟
+Sara: Oui, je viens ! | آره، می‌آیم!
+- Oui, tu viens ! | آره، تو می‌آیی!
+- Bonne nuit, Hugo ! | شب بخیر، هوگو!
+why: سارا از خودش حرف می‌زند، پس je viens. و صبح است، نه وقت خواب!
+role: Sara
+
+new:
+temps-2 | Il fait quel temps{temps-2} ? | هوا چطور است؟ | use: temps را با معنی «وقت» می‌شناسی. معنی دیگرش «هوا»ست، هوای بیرون: Il fait quel temps ? یعنی «هوا چطور است؟». | tip: مثل قبل، فقط یک صدای بینی است، نزدیک «آن» بدون ن؛ m، p و s خوانده نمی‌شوند.
+faire beau | Aujourd'hui, il fait beau. | امروز هوا خوب است. | use: یعنی «هوا خوب بودن». بیشتر به شکل il fait beau می‌شنوی: «هوا خوب است»، یعنی آفتابی و دلپذیر. | tip: ai در fait مثل «اِ» است و t آخرش خوانده نمی‌شود. eau در beau فقط یک «اُ» است.
+soleil | Il y a du soleil aujourd'hui. | امروز آفتاب است. | use: soleil یعنی «خورشید» یا «آفتاب». برای روز آفتابی می‌گویی il y a du soleil، کلمه‌به‌کلمه «آفتاب هست». | tip: o کوتاه است و eil آخر به «اِی» نزدیک است؛ l آخر خوانده نمی‌شود.
+mauvais | Il fait mauvais aujourd'hui. | امروز هوا بد است. | use: mauvais یعنی «بد». il fait mauvais یعنی «هوا بد است»: ابری، بارانی یا سرد. برای چیزهای دیگر هم هست: un mauvais film یعنی «یک فیلم بد». | tip: au کوتاه است، مثل «اُ». ai مثل «اِ» است و s آخر خوانده نمی‌شود.
+
+pattern: هوا با il fait
+ask: هوگو و سارا از هوا حرف می‌زنند. بشنو: برای هوا کدام فعل آمد؟
+see: Il fait beau ! | هوا خوب است!
+see: Il fait mauvais aujourd'hui. | امروز هوا بد است.
+see: Il fait quel temps{temps-2} ? | هوا چطور است؟
+note: در فارسی می‌گوییم «هوا خوب است».
+note: فرانسوی برای هوا est نمی‌گوید؛ il fait می‌گوید. fait را از faire («کردن») می‌شناسی.
+note: این il هیچ کس نیست، نه «او»ی مرد؛ فقط جای «هوا» نشسته.
+note: برای پرسیدن، quel temps را آخر جمله بگو، مثل Il est quelle heure ? که بلدی.
+note: برای آفتاب il y a می‌آید: il y a du soleil یعنی «آفتاب است».
+row: il | *fait* | beau | هوا خوب است
+row: il | *fait* | mauvais | هوا بد است
+row: il | fait | *quel* | temps{temps-2} | هوا چطور است؟
+row: il | y | a | du | soleil | آفتاب است
+
+practice:
+Aujourd'hui, il fait beau. | امروز هوا خوب است.
+Il fait quel temps{temps-2} à Lyon ? | هوای لیون چطور است؟
+Il y a du soleil aujourd'hui. | امروز آفتاب است.
+Il fait mauvais aujourd'hui. | امروز هوا بد است.
+Il fait beau. On va au parc ? | هوا خوب است. به پارک برویم؟
+Samedi, il va faire beau. | شنبه هوا خوب می‌شود.
+Il fait mauvais, je ne vais pas courir. | هوا بد است، نمی‌خواهم بدوم.
+C'est un mauvais film. | این فیلم بدی است.

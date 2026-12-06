@@ -1,0 +1,34 @@
+code: fr-u12-l05
+title: ناهار
+can_do: در سلف بپرسی ناهار چیست و بگویی چه می‌خوری.
+
+scene: ظهر، سلفِ دانشگاه. سارا و اما سینی به دست در صف ایستاده‌اند و به غذاها نگاه می‌کنند.
+image: A busy university canteen at noon. Sara and Emma stand in the queue holding trays, looking at the counter: a big dish of roast chicken with rice and a dish of pasta. Emma looks hungry and points at the pasta; a cook in a white cap serves behind the counter. Bright, cheerful light.
+Emma: J'ai faim ! C'est quoi, le déjeuner ? | گرسنه‌ام! ناهار چیه؟
+Sara: C'est du poulet avec du riz. | مرغ با برنج است.
+- C'est du poulet avec un riz. | مرغ با یک برنج است.
+- C'est du poulet avec des lunettes. | مرغ با عینک است.
+why: برنج را نمی‌شمریم، پس du riz، مثل du pain. و عینک که خوردنی نیست!
+Emma: Du poulet ? Je ne mange pas de viande... | مرغ؟ من گوشت نمی‌خورم...
+Sara: Il y a aussi des pâtes ! | ماکارونی هم هست!
+- Il y a aussi du poulet ! | مرغ هم هست!
+- Il y a aussi de la pâtes ! | ماکارونی هم هست!
+why: اما گوشت نمی‌خورد، پس مرغ به دردش نمی‌خورد. و pâtes همیشه جمع است: des pâtes، نه de la.
+Emma: Super ! Des pâtes, s'il vous plaît ! | عالی! ماکارونی، لطفاً!
+role: Sara
+
+new:
+déjeuner | Le déjeuner est à midi. | ناهار ظهر است. | use: déjeuner یعنی «ناهار». در فرانسه ناهار وعدهٔ مهمی است و خیلی‌ها حدودِ ظهر، بین دوازده و دو، ناهار می‌خورند. | tip: é روشن است. eu صدایی بین «اِ» و «اُ» است، با لب‌های گرد. er آخر مثل é است.
+repas | Le petit-déjeuner, le déjeuner et le dîner : trois repas ! | صبحانه، ناهار و شام: سه وعدهٔ غذا! | use: repas یعنی «وعدهٔ غذا»: صبحانه، ناهار و شام هر کدام یک repas است. | tip: e اول خیلی کوتاه است. s آخر خوانده نمی‌شود، چه یکی باشد چه چند تا.
+poulet | Je mange du poulet. | مرغ می‌خورم. | use: poulet یعنی «مرغ»، هم خودِ مرغ و هم گوشتش. برای غذا، مثل pain، می‌گوییم du poulet. | tip: ou مثل «او» است. et آخر مثل «اِ» است و t خوانده نمی‌شود.
+riz | Du poulet avec du riz ! | مرغ با برنج! | use: riz یعنی «برنج». برنج شمردنی نیست، پس می‌گوییم le riz یا du riz، نه un riz. | tip: r از ته گلوست. i کوتاه است و z آخر خوانده نمی‌شود.
+pâtes | J'adore les pâtes ! | عاشق ماکارونی‌ام! | use: pâtes یعنی «ماکارونی» یا «پاستا». در فرانسوی همیشه جمع است: les pâtes، des pâtes. | tip: â کمی کشیده است. t شنیده می‌شود ولی es آخر خوانده نمی‌شود.
+
+practice:
+Le déjeuner, c'est du poulet avec du riz. | ناهار مرغ با برنج است.
+Je mange des pâtes à midi. | ظهر ماکارونی می‌خورم.
+Tu aimes le riz ? | برنج دوست داری؟
+Emma ne mange pas de poulet. | اما مرغ نمی‌خورد.
+Le riz avec du poulet, c'est très bon ! | برنج با مرغ خیلی خوشمزه است!
+Après le déjeuner, je vais en cours. | بعد از ناهار می‌روم سر کلاس.
+Des pâtes ou du riz ? | ماکارونی یا برنج؟

@@ -1,0 +1,50 @@
+code: fr-u13-l04
+title: قرمز، آبی، سبز
+can_do: رنگ لباس‌ها و چیزها را بگویی و بپرسی «چه رنگی؟».
+
+scene: در همان مغازه. کلوئه که عاشق رنگ است، لباس‌های رنگی را یکی‌یکی بالا می‌گیرد. سارا ولی بیشتر لباس تیره دوست دارد.
+image: Inside the clothes shop, Chloé happily holds up a bright red sweater, with a black dress and a green shirt over her arm; Sara laughs and shakes her head. Shelves of colourful folded clothes behind them, a yellow scarf and a blue pair of trousers on hangers.
+Chloé: Un pull rouge ? | یک پلیور قرمز؟
+Sara: Non, merci. Je n'aime pas le rouge. | نه، ممنون. قرمز دوست ندارم.
+- Oui, un rouge pull ! | آره، یک پلیور قرمز!
+- Bonjour, Chloé ! | سلام، کلوئه!
+why: سارا قرمز دوست ندارد و مؤدبانه «نه، ممنون» می‌گوید. رنگ هم همیشه بعد از اسم می‌آید: un pull rouge. (و آن‌ها از صبح با هم‌اند؛ وقت سلام نیست!)
+Chloé: Une robe noire ? Une chemise verte ? | یک پیراهن سیاه؟ یک پیراهن دکمه‌دار سبز؟
+Sara: Une chemise verte ! J'adore le vert. | پیراهن دکمه‌دار سبز! عاشق سبزم.
+- Une chemise vert ! J'adore le vert. | پیراهن دکمه‌دار سبز! عاشق سبزم.
+- Une verte chemise ! J'adore le vert. | پیراهن دکمه‌دار سبز! عاشق سبزم.
+why: رنگ بعد از اسم می‌آید، و چون chemise با une است، vert یک e می‌گیرد: verte، و t آخرش شنیده می‌شود.
+Chloé: Super ! Le vert, c'est très bien pour toi. | عالی! سبز خیلی بهت می‌آید.
+role: Sara
+
+new:
+couleur | Quelle couleur ? | چه رنگی؟ | use: couleur یعنی «رنگ». با une می‌آید: une couleur. وقتی می‌پرسی چیزی چه رنگی است می‌گویی: Quelle couleur ? | tip: ou مثل «او» است و eu صدای گرد: لب‌ها را گرد کن و «اِ» بگو. r آخر از ته گلوست.
+rouge | Un pull rouge ? | یک پلیور قرمز؟ | use: rouge یعنی «قرمز». خودش e دارد، پس برای un و une یکی است: un pull rouge، une robe rouge. | tip: r اول از ته گلوست و ou مثل «او». ge آخر مثل «ژ» است.
+bleu | Mon sac est bleu. | کیف من آبی است. | use: bleu یعنی «آبی». | tip: eu صدای گرد است، کوتاه و بسته: لب‌ها را جلو بده و «اِ» بگو.
+vert | Léo a un pull vert. | لئو یک پلیور سبز دارد. | use: vert یعنی «سبز». | tip: e اینجا یک «اِ»ی باز است. r از ته گلو شنیده می‌شود، ولی t آخر خوانده نمی‌شود.
+jaune | Une banane, c'est jaune ! | موز زرد است! | use: jaune یعنی «زرد». خودش e دارد، پس برای un و une یکی است. | tip: j مثل «ژ» است و au مثل «اُ»ی بسته و کمی کشیده. n آخر شنیده می‌شود.
+noir | Le chat de Léo est noir. | گربهٔ لئو سیاه است. | use: noir یعنی «سیاه» یا «مشکی». | tip: oi مثل «وا» است و r آخر از ته گلو شنیده می‌شود.
+
+pattern: رنگ بعد از اسم؛ برای une یک e
+ask: کلوئه لباس‌ها را نشان می‌دهد. بشنو: رنگ پیش از اسم آمد یا بعد از آن؟
+see: Un pull rouge ? | یک پلیور قرمز؟
+see: Une robe noire ? | یک پیراهن سیاه؟
+see: Une chemise verte ? | یک پیراهن دکمه‌دار سبز؟
+note: در فارسی رنگ بعد از اسم می‌آید: «پلیور قرمز». فرانسوی هم همین‌طور است: un pull rouge.
+note: مثل petit و petite، رنگ هم برای اسم‌هایی که une می‌گیرند یک e می‌گیرد: noir، noire.
+note: این e گاهی حرف آخر را بیدار می‌کند: در vert صدای t نیست، ولی در verte هست.
+note: رنگی که خودش e دارد، مثل rouge و jaune، عوض نمی‌شود: une robe rouge.
+row: un | pull | rouge | یک پلیور قرمز
+row: une | robe | rouge | یک پیراهن قرمز
+row: un | pantalon | noir | یک شلوار سیاه
+row: une | chemise | noire | یک پیراهن دکمه‌دار سیاه
+row: une | robe | verte | یک پیراهن سبز
+
+practice:
+Un pull rouge, s'il vous plaît. | یک پلیور قرمز، لطفاً.
+Chloé a une robe noire. | کلوئه یک پیراهن سیاه دارد.
+J'adore cette chemise verte ! | عاشق این پیراهن دکمه‌دار سبزم!
+Quelle couleur ? Le bleu ou le jaune ? | چه رنگی؟ آبی یا زرد؟
+Mon sac est noir. | کیفم سیاه است.
+Il y a une voiture rouge devant la poste. | جلوی پست‌خانه یک ماشین قرمز هست.
+Léo a un pantalon vert ! | لئو یک شلوار سبز دارد!

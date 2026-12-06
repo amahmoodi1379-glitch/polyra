@@ -1,0 +1,47 @@
+code: fr-u11-l03
+title: باران می‌آید
+can_do: بگویی باران یا برف می‌آید یا هوا ابری است، و بگویی باران و برف را دوست داری یا نه.
+
+scene: یک بعدازظهرِ خاکستری در ژانویه. سارا و اما بعد از کلاس کنار پنجرهٔ دانشگاه ایستاده‌اند. باران می‌آید... و کم‌کم چیز دیگری از آسمان می‌آید.
+image: A big window of the old university building on a grey January afternoon. Emma, in her green wool coat with her sticker notebook under her arm, points outside in surprise; Sara presses her hands to the glass with a delighted face. Outside, heavy clouds, wet streets and the first snowflakes mixing with the rain.
+Emma: Il pleut, encore ! | باز باران می‌آید!
+Sara: Oui... Il y a des nuages. Je n'aime pas la pluie. | آره... ابری است. باران را دوست ندارم.
+- Oui... Il fait beau. Il y a du soleil. | آره... هوا خوب است. آفتاب است.
+- Oui... Il pleuvoir. Je n'aime pas la pluie. | آره... باران آمدن. باران را دوست ندارم.
+why: باران می‌آید، پس هوا آفتابی نیست. و با il همیشه pleut می‌آید؛ pleuvoir شکلِ اصلی فعل است.
+Emma: Sara ! Il neige ! | سارا! برف می‌آید!
+Sara: La neige ! J'adore la neige ! | برف! عاشق برفم!
+- Le neige ! J'adore le neige ! | برف! عاشق برفم!
+- La pluie ! J'adore la pluie ! | باران! عاشق بارانم!
+why: neige با une و la می‌آید: la neige. و حالا برف می‌آید، نه باران؛ تازه سارا باران را دوست ندارد!
+Emma: Moi aussi ! On va au parc ? | من هم! به پارک برویم؟
+role: Sara
+
+new:
+pluie | Je n'aime pas la pluie. | باران را دوست ندارم. | use: pluie یعنی «باران». مؤنث است: une pluie، la pluie. در لیون، پاییز و زمستان باران زیاد است. | tip: ui را تند و با هم بگو، چیزی شبیه «وی»، مثل nuit. e آخر خوانده نمی‌شود.
+pleuvoir | Demain, il va pleuvoir. | فردا باران می‌آید. | use: pleuvoir یعنی «باران آمدن». بیشتر به شکل il pleut می‌شنوی: «باران می‌آید». | tip: eu با لب‌های گرد گفته می‌شود و oi مثل «وا» است. r آخر از ته گلوست.
+neige | J'adore la neige ! | عاشق برفم! | use: neige یعنی «برف». مؤنث است: la neige. در لیون هر زمستان فقط چند روز برف می‌آید، برای همین همه خوشحال می‌شوند! | tip: ei مثل «اِ» است و g اینجا مثل «ژ»؛ e آخر خوانده نمی‌شود.
+neiger | Ce soir, il va neiger. | امشب برف می‌آید. | use: neiger یعنی «برف آمدن». بیشتر به شکل il neige می‌شنوی: «برف می‌آید». | tip: er آخر مثل é است و r خوانده نمی‌شود.
+nuage | Il y a un petit nuage. | یک ابر کوچک هست. | use: nuage یعنی «ابر»: un nuage. برای روزِ ابری می‌گویی il y a des nuages. | tip: u با لب‌های گرد و زبانِ «ای» است و ua تند گفته می‌شود. g مثل «ژ» است.
+
+pattern: il pleut، il neige
+ask: اما از پنجره بیرون را نگاه می‌کند. بشنو: «باران می‌آید» و «برف می‌آید» در فرانسوی چند کلمه‌اند؟
+see: Il pleut ! | باران می‌آید!
+see: Il neige ! | برف می‌آید!
+note: در فارسی می‌گوییم «باران می‌آید» و «برف می‌آید».
+note: فرانسوی فقط دو کلمه می‌گوید: il pleut و il neige. باز هم این il کسی نیست؛ جای «هوا» نشسته، مثل il fait.
+note: pleut از pleuvoir است و neige از neiger. با il همیشه همین شکل‌ها می‌آیند.
+note: برای ابر il y a می‌آید: il y a des nuages یعنی «ابری است»، کلمه‌به‌کلمه «ابرهایی هست».
+row: il | pleut | باران می‌آید
+row: il | neige | برف می‌آید
+row: il | y | a | des | nuages | ابری است
+
+practice:
+Il pleut ! | باران می‌آید!
+Je n'aime pas la pluie. | باران را دوست ندارم.
+Il neige ! J'adore la neige ! | برف می‌آید! عاشق برفم!
+Il y a des nuages aujourd'hui. | امروز ابری است.
+Demain, il va pleuvoir. | فردا باران می‌آید.
+Il pleut, alors je vais au cinéma. | باران می‌آید، پس به سینما می‌روم.
+Il neige à Lyon ? | در لیون برف می‌آید؟
+Il ne pleut pas aujourd'hui. | امروز باران نمی‌آید.

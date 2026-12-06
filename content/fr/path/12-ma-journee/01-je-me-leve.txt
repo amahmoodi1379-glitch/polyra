@@ -1,0 +1,47 @@
+code: fr-u12-l01
+title: بیدار می‌شوم
+can_do: بگویی صبح اول بیدار می‌شوی و بعد بلند می‌شوی.
+
+scene: صبح دوشنبه، ساعت هفت. زنگِ ساعتِ سارا می‌زند، ولی سارا هنوز زیر پتوست. هوگو در راهرو آماده است و در می‌زند.
+image: Early Monday morning in Sara's small room at the student residence. An alarm clock rings on the bedside table; Sara peeks out from under her duvet with one sleepy eye open. Through the half-open door, Hugo, already dressed with his backpack, knocks and grins. Pale blue morning light at the window.
+Hugo: Sara ! Il est sept heures ! Tu te lèves ? | سارا! ساعت هفت است! بلند می‌شوی؟
+Sara: Oui, oui... D'abord, je me réveille. | آره، آره... اول بیدار می‌شوم.
+- Oui, oui... D'abord, je te réveille. | آره، آره... اول تو را بیدار می‌کنم.
+- Bonne nuit, Hugo ! | شب بخیر، هوگو!
+why: سارا از خودش حرف می‌زند، پس با je می‌آید me. je te réveille یعنی «تو را بیدار می‌کنم»؛ هوگو که بیدار است! صبح هم وقتِ «شب بخیر» نیست.
+Hugo: D'abord ? Et puis ? | اول؟ بعدش چی؟
+Sara: Puis je me lève ! | بعد بلند می‌شوم!
+- Puis je se lève ! | بعد بلند می‌شوم!
+- Puis tu te lèves ! | بعد تو بلند می‌شوی!
+why: با je همیشه me می‌آید، نه se: je me lève. و سارا از خودش می‌گوید، نه از هوگو.
+Hugo: Vite ! Le cours commence à huit heures ! | زود باش! کلاس ساعت هشت شروع می‌شود!
+role: Sara
+
+new:
+se réveiller | Je me réveille à sept heures. | ساعت هفت بیدار می‌شوم. | use: se réveiller یعنی «بیدار شدن»: چشم‌هایت را باز می‌کنی و دیگر خواب نیستی. se یعنی «خود»؛ فرانسوی کلمه‌به‌کلمه می‌گوید «خودم را بیدار می‌کنم». | tip: é اول روشن است. در réveille، ill صدای «ی» می‌دهد و e آخر خوانده نمی‌شود.
+se lever | Tu te lèves ? | بلند می‌شوی؟ | use: se lever یعنی «بلند شدن»: از تخت بیرون می‌آیی یا از جایت بلند می‌شوی. بیدار شدن یک چیز است و بلند شدن چیز دیگر! | tip: در lève، è مثل «اِ»ی باز است و e آخر خوانده نمی‌شود. er آخرِ lever مثل é است.
+d'abord | D'abord, je me réveille. | اول بیدار می‌شوم. | use: d'abord یعنی «اول» یا «اول از همه». وقتی کارهایت را به ترتیب می‌گویی، با d'abord شروع می‌کنی. | tip: d' به abord می‌چسبد و یک کلمه می‌شود. r از ته گلوست و d آخر خوانده نمی‌شود.
+puis | Puis je me lève. | بعد بلند می‌شوم. | use: puis یعنی «بعد» یا «سپس»: کارِ دوم را با آن می‌گویی. خیلی وقت‌ها با et می‌آید: Et puis ? یعنی «بعدش چی؟». | tip: ui را تند و با هم بگو، مثل nuit. s آخر خوانده نمی‌شود.
+
+pattern: فعل‌هایی با «خود»: je me lève
+ask: سارا و هوگو از بلند شدن حرف می‌زنند. بشنو: بین je و lève چه آمد؟ بین tu و lèves چه؟
+see: Je me lève. | بلند می‌شوم.
+see: Tu te lèves ? | بلند می‌شوی؟
+see: Hugo se lève. | هوگو بلند می‌شود.
+note: در فارسی بعضی کارها را با «خود» می‌گوییم: «خودم را می‌شویم».
+note: فرانسوی برای بعضی فعل‌ها همیشه این «خود» را دارد، حتی وقتی فارسی ندارد: se lever یعنی «بلند شدن».
+note: این «خود» با هر کس عوض می‌شود: با je می‌گوییم me، با tu می‌گوییم te، و با il و elle می‌گوییم se.
+note: جایش هم همیشه درست پیش از فعل است: je me lève، tu te lèves.
+row: je | *me* | lève | من بلند می‌شوم
+row: tu | *te* | lèves | تو بلند می‌شوی
+row: il | *se* | lève | او بلند می‌شود
+row: je | *me* | réveille | من بیدار می‌شوم
+
+practice:
+D'abord, je me réveille. Puis je me lève. | اول بیدار می‌شوم. بعد بلند می‌شوم.
+Tu te lèves ? Il est sept heures ! | بلند می‌شوی؟ ساعت هفت است!
+Je me réveille à six heures et demie. | ساعت شش و نیم بیدار می‌شوم.
+Léo se lève tard le samedi. | لئو شنبه‌ها دیر بلند می‌شود.
+Le matin, je me lève tôt. | صبح‌ها زود بلند می‌شوم.
+Elle se lève à huit heures. | او ساعت هشت بلند می‌شود.
+D'abord le café, puis le cours ! | اول قهوه، بعد کلاس!

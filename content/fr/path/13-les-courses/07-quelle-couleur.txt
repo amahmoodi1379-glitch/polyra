@@ -1,0 +1,55 @@
+code: fr-u13-l07
+title: کدام رنگ؟
+can_do: بپرسی «کدام؟» و بگویی کدام را بیشتر دوست داری.
+
+scene: مغازهٔ کفش. فروشنده جعبه‌های کفش را جلوی سارا باز می‌کند و کلوئه جلوی آینه کلاه امتحان می‌کند.
+image: A small shoe shop in Lyon. The Vendeur kneels beside two open shoe boxes, one with black shoes and one with brown shoes; Sara sits on a low bench and points at the brown pair. A shelf of colourful socks on the wall; in the background Chloé tries on a felt hat in front of a mirror, posing.
+Vendeur: Quelles chaussures, madame ? | کدام کفش‌ها، خانم؟
+Sara: Je préfère ces chaussures. | این کفش‌ها را بیشتر دوست دارم.
+- Je préfère cette chaussures. | این کفش‌ها را بیشتر دوست دارم.
+- Je préfère cette chaussette. | این جوراب را بیشتر دوست دارم.
+why: chaussures چندتاست، پس ces. فروشنده هم از کفش می‌پرسد، نه جوراب!
+Vendeur: Très bien ! Et quelle couleur ? Noir ou marron ? | خیلی خوب! چه رنگی؟ سیاه یا قهوه‌ای؟
+Sara: Marron, s'il vous plaît. Et un chapeau ! | قهوه‌ای، لطفاً. یک کلاه هم!
+- Marron, s'il vous plaît. Et une chapeau ! | قهوه‌ای، لطفاً. یک کلاه هم!
+- Vingt euros, s'il vous plaît. | بیست یورو، لطفاً.
+why: سارا رنگ را می‌گوید؛ قیمت را فروشنده می‌گوید. chapeau هم با un می‌آید.
+Vendeur: Un chapeau ? Quel chapeau ? | کلاه؟ کدام کلاه؟
+Sara: Ce chapeau, là-bas ! | آن کلاه، آنجا!
+- Cette chapeau, là-bas ! | آن کلاه، آنجا!
+- Quel chapeau ? | کدام کلاه؟
+why: chapeau با un می‌آید، پس ce chapeau. فروشنده سؤال کرده؛ سارا باید جواب بدهد، نه دوباره بپرسد.
+role: Sara
+
+new:
+chaussure | Je voudrais des chaussures. | کفش می‌خواستم. | use: chaussure یعنی «کفش». با une می‌آید: une chaussure، ولی چون کفش جفتی است، بیشتر چندتایی می‌گوییم: des chaussures. | tip: دو ch مثل «ش» است و au مثل «اُ». ure با u گرد است و r آخر از ته گلو.
+chaussette | Il y a une chaussette sous le lit ! | زیر تخت یک جوراب هست! | use: chaussette یعنی «جوراب». شبیه chaussure است؛ آخرش را خوب بشنو: ette یعنی جوراب. با une می‌آید. | tip: ch مثل «ش» است و au مثل «اُ». ette آخر یک «اِت» کوتاه است.
+chapeau | Chloé porte un chapeau. | کلوئه کلاه سرش گذاشته. | use: chapeau یعنی «کلاه»، مثل «کلاه شاپو» در فارسی که از همین کلمه آمده. با un می‌آید. | tip: ch مثل «ش» است. eau آخر فقط یک «اُ» است.
+préférer | Je préfère le thé. | من چای را بیشتر دوست دارم. | use: préférer یعنی «ترجیح دادن»، یعنی از میان دو یا چند چیز یکی را بیشتر دوست داشتن. | tip: é اول و دوم هر دو «ـِ» روشن‌اند. er آخر مثل é است.
+
+teaches:
+préfère | ترجیح می‌دهم، بیشتر دوست دارم | Je préfère ces chaussures. | این کفش‌ها را بیشتر دوست دارم. | note: préfère شکلِ préférer با je است. با il و elle هم همین است: Sara préfère le thé. علامت روی e دوم è است و صدایش یک «اِ»ی باز می‌شود.
+
+pattern: کدام؟ quel، quelle، quels، quelles
+ask: فروشنده می‌پرسد «کدام؟». بشنو: quel و quelle و quelles یک‌جور شنیده می‌شوند؟
+see: Quel chapeau ? | کدام کلاه؟
+see: Quelle couleur ? | چه رنگی؟
+see: Quelles chaussures ? | کدام کفش‌ها؟
+note: quel یعنی «کدام» یا «چه». Quel âge ? و Quelle heure ? را بلدی.
+note: quel مثل رنگ‌ها با اسم عوض می‌شود: با اسم‌هایی که un می‌گیرند quel، با اسم‌هایی که une می‌گیرند quelle.
+note: برای چندتا یک s می‌گیرد: quels، quelles.
+note: خبر خوب: هر چهار شکل یک‌جور شنیده می‌شوند! فرقشان فقط در نوشتن است.
+row: *quel* | pull | کدام پلیور
+row: *quelle* | couleur | چه رنگی
+row: *quels* | chapeaux | کدام کلاه‌ها
+row: *quelles* | chaussures | کدام کفش‌ها
+
+practice:
+Quelle couleur ? Le noir ou le marron ? | چه رنگی؟ سیاه یا قهوه‌ای؟
+Je préfère ces chaussures. | این کفش‌ها را بیشتر دوست دارم.
+Quel chapeau ? Ce chapeau rose ? | کدام کلاه؟ این کلاه صورتی؟
+Quelles chaussures, Sara ? | کدام کفش‌ها، سارا؟
+Je préfère le thé, merci. | من چای را ترجیح می‌دهم، ممنون.
+Il y a une chaussette sous le lit ! | زیر تخت یک جوراب هست!
+Chloé porte un chapeau noir. | کلوئه یک کلاه سیاه سرش گذاشته.
+Quel pull ? Le pull gris ? | کدام پلیور؟ پلیور خاکستری؟
