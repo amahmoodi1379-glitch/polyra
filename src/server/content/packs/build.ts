@@ -221,7 +221,7 @@ export function buildPack(language: LanguageCode, options: BuildOptions = {}): P
       units: grammar.units,
       tables: tables.tables.filter((table) => table.level === level),
       sentences: sentences.records,
-      exceptions: unique([...grammar.exceptions, ...sentences.exceptions, ...texts.exceptions, ...dialogues.exceptions, ...production[index].errorfix.exceptions]),
+      exceptions: unique([...grammar.exceptions, ...sentences.exceptions, ...texts.exceptions, ...dialogues.exceptions, ...production[index].errorfix.exceptions, ...(level === "A1" ? (path?.exceptions ?? []) : [])]),
       texts: texts.texts,
       dialogues: dialogues.dialogues,
       errorfix: production[index].errorfix.items,

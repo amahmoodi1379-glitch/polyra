@@ -230,6 +230,8 @@ async function formsStep(run: Run, level: PackLevel) {
     const wordId = ids.get(item.code);
     if (!wordId) continue;
     await tx.formException.upsert({ where: { word_id_surface: { word_id: wordId, surface: item.surface } }, create: { word_id: wordId, surface: item.surface }, update: {} });
+    // A mapping stored as doubtful before its form was confirmed is settled with it, as «حل کردن» would.
+    await tx.sentenceWord.updateMany({ where: { word_id: wordId, suspect: true, surface: { equals: item.surface, mode: "insensitive" } }, data: { suspect: false } });
     remember(run, "exception", `${item.code}|${item.surface}`, item);
   }
 }

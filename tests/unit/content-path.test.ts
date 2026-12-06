@@ -11,6 +11,9 @@ describe("the French A1 path (content/fr/path)", () => {
     const pathErrors = pack.errors.filter((error) => error.file.includes("/path/"));
     expect(pathErrors).toEqual([]);
     const lessons = pack.levels.find((level) => level.level === "A1")?.path ?? [];
+    // Forms the import would doubt are confirmed by the pack, so the load reports no «doubtful word mappings» for the path.
+    const exceptions = pack.levels.find((level) => level.level === "A1")?.exceptions ?? [];
+    expect(exceptions.some((item) => item.surface === "promenée")).toBe(true);
     expect(lessons.length).toBeGreaterThanOrEqual(8);
     const unitOne = lessons.filter((lesson) => lesson.record.unit.no === 1);
     expect(unitOne.map((lesson) => lesson.record.no)).toEqual(unitOne.map((_, i) => i + 1));

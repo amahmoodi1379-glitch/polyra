@@ -5,6 +5,7 @@ import { hasCard, isCardRegister, type Gender, type Pos, type WordC } from "@/en
 import { containsForm, formKey, readableAt, readPieces, taughtForms, untaught } from "@/engine/pathforms";
 import { fold } from "@/engine/tokens";
 import type { Analyzer, MappedToken, Token } from "./analyze";
+import { formExceptions } from "./sentences";
 import type { PackWord } from "./words";
 
 /**
@@ -45,7 +46,7 @@ export type PathRecord = {
 export type PathSource = { file: string; order: number; code: string; record: PathRecord; codes: string[] };
 /** Who sees the path; `complete`: it holds the whole of A1, so a learner who finished it goes on with the usual engine (PRD §8ج.2). */
 export type PathRelease = { testers: boolean; live: boolean; complete?: boolean };
-export type BuiltPath = { lessons: PathSource[]; release: PathRelease; errors: Note[]; notes: Note[] };
+export type BuiltPath = { lessons: PathSource[]; release: PathRelease; errors: Note[]; notes: Note[]; exceptions: { code: string; surface: string }[] };
 
 type Character = { label: string; gender: "f" | "m"; fa: string; look: string; say: string | null };
 
@@ -120,7 +121,7 @@ const asWord = (item: PackWord): Pick<WordC, "lemma" | "pos" | "gender" | "numbe
 
 export function buildPath(analyzer: Analyzer, contentRoot: string, language: string): BuiltPath {
   const base = join("content", language, "path");
-  const out: BuiltPath = { lessons: [], release: { testers: false, live: false }, errors: [], notes: [] };
+  const out: BuiltPath = { lessons: [], release: { testers: false, live: false }, errors: [], notes: [], exceptions: [] };
   const dir = join(contentRoot, base);
   if (!existsSync(dir)) return out;
   out.release = readRelease(join(base, "release.json"), join(dir, "release.json"), out.errors);
@@ -283,6 +284,8 @@ export function buildPath(analyzer: Analyzer, contentRoot: string, language: str
       for (const note of analysis.notes) out.notes.push({ file, line, text: note });
       if (analysis.errors.length > 0) return null;
       for (const token of analysis.tokens) if (token.code) used.add(token.code);
+      // Forms the import would doubt («promenée» for se promener, «vais … bien» for aller bien) are confirmed, as for sentences.
+      out.exceptions.push(...formExceptions(analysis.tokens, (code) => analyzer.word(code)?.word.lemma));
       const person = speaker ? people.get(speaker) : undefined;
       if (speaker && person) record.people[speaker] = person.fa;
       // A name the machine voice would misread is said as characters.txt asks (Vanda → «Wanda»).
