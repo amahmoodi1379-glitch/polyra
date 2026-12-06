@@ -1,10 +1,10 @@
 code: fr-u11-l08
 title: در پارک
-can_do: از آسمان، درخت، گل و پرنده بگویی و یک روزِ بهاری را توصیف کنی.
+can_do: از آسمان، درخت، گل و پرنده بگویی و یک روزِ آفتابی را توصیف کنی.
 
-scene: یک یکشنبهٔ آوریل. سارا و کلوئه در پارک بزرگِ لیون، پارک تت دور، قدم می‌زنند. زمستان تمام شده و همه‌جا سبز است.
-image: A sunny Sunday in April in the Parc de la Tête d'Or in Lyon. Sara and Chloé walk along a path by a lake; Chloé, with her sketchbook under her arm, points up at a small bird singing on a branch of a big blossoming tree; Sara looks up, smiling. A little flower at the foot of the tree, a clear blue sky without clouds, people on the grass in the background.
-Chloé: Il fait beau aujourd'hui ! J'adore le printemps. | امروز هوا خوب است! عاشق بهارم.
+scene: یک یکشنبهٔ آفتابی ولی سرد در فوریه. سارا و کلوئه با پالتو و شال‌گردن در پارک بزرگِ لیون، پارک تت دور، قدم می‌زنند. درخت‌ها هنوز برگ ندارند، ولی آسمان صاف و آبی است.
+image: A sunny but cold Sunday in February in the Parc de la Tête d'Or in Lyon. Sara and Chloé, in warm coats and scarves, walk along a path by a lake; Chloé, with her sketchbook under her arm, points up at a small bird singing on a branch of a big bare tree; Sara looks up, smiling. A single little early flower at the foot of the tree, a clear blue sky without clouds, a few people walking in warm clothes in the background.
+Chloé: Il fait froid, mais il fait beau ! J'adore le soleil. | سرد است، ولی هوا خوب است! عاشق آفتابم.
 Sara: Moi aussi ! Il n'y a pas un nuage dans le ciel. | من هم! یک ابر هم در آسمان نیست.
 - Moi aussi ! Il y a beaucoup de nuages dans le ciel. | من هم! آسمان خیلی ابری است.
 - Moi aussi ! Il pleut et il fait froid. | من هم! باران می‌آید و هوا سرد است.
@@ -14,7 +14,7 @@ Sara: Et dans l'arbre, il y a un oiseau ! | و روی درخت یک پرنده �
 - Et dans l'arbre, il y a une oiseau ! | و روی درخت یک پرنده هست!
 - Et dans l'arbre, il y a un chien ! | و روی درخت یک سگ هست!
 why: oiseau با un می‌آید: un oiseau. و سگ که از درخت بالا نمی‌رود!
-Chloé: Il chante ! C'est super, le printemps ! | دارد آواز می‌خواند! بهار عالی است!
+Chloé: Il chante ! Il aime le soleil, lui aussi ! | دارد آواز می‌خواند! او هم آفتاب را دوست دارد!
 role: Sara
 
 new:

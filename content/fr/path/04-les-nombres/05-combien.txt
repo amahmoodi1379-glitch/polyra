@@ -1,6 +1,6 @@
 code: fr-u04-l05
 title: چندتا؟
-can_do: تا شانزده بشمری و بپرسی «چندتا؟».
+can_do: تا نوزده بشمری و بپرسی «چندتا؟».
 
 scene: امشب در آشپزخانهٔ خوابگاه یک مهمانی کوچک است. اینس صندلی‌ها را می‌شمارد و سارا کمکش می‌کند.
 image: The shared kitchen of the student residence before a small party, with paper garlands on the wall. Inès, holding a mug, counts a long row of mismatched chairs with her finger; Sara carries one more chair and smiles.
@@ -24,6 +24,17 @@ quinze | Quinze ! | پانزده! | use: quinze یعنی «پانزده». | tip
 seize | Seize, avec moi ! | با من، شانزده نفر! | use: seize یعنی «شانزده». | tip: s اول مثل «س» است و ze آخر مثل «ز». seize را با treize قاطی نکن: یکی با «س» شروع می‌شود و یکی با «ت».
 combien | Combien ? Quinze ! | چندتا؟ پانزده! | use: combien یعنی «چندتا» یا «چقدر». وقتی تعداد چیزی را می‌پرسی می‌گویی؛ بعدها برای پرسیدن قیمت هم به کارش می‌بری. | tip: com و bien هر دو صدای بینی دارند. m و n خوانده نمی‌شوند.
 
+pattern: هفده، هجده، نوزده: ده و هفت
+ask: سارا تا seize شمرد. بشنو: بعد از seize، در عددها کدام عددهای آشنا را می‌شنوی؟
+see: Seize, dix-sept, dix-huit, dix-neuf ! | شانزده، هفده، هجده، نوزده!
+see: Il a dix-neuf ans. | او نوزده سالش است.
+note: بعد از seize، فرانسوی اسم تازه نمی‌سازد: dix و یک عدد را کنار هم می‌گذارد، با یک خط کوچک (-) میانشان.
+note: dix-sept یعنی «ده و هفت»، یعنی هفده. dix-huit هجده است و dix-neuf نوزده.
+note: x در dix-sept مثل «س» است، ولی در dix-huit و dix-neuf مثل «ز»: «دیسِت»، «دیزویت»، «دیزنُف».
+row: dix | sept | هفده (۱۰ + ۷)
+row: dix | huit | هجده (۱۰ + ۸)
+row: dix | neuf | نوزده (۱۰ + ۹)
+
 practice:
 Treize, quatorze, quinze, seize ! | سیزده، چهارده، پانزده، شانزده!
 Combien ? Quatorze ? | چندتا؟ چهارده؟
@@ -33,3 +44,5 @@ Combien ? Treize ! | چندتا؟ سیزده!
 Seize ans ? Non, quinze ans ! | شانزده سال؟ نه، پانزده سال!
 Il a quatorze ans. | او چهارده سالش است.
 Quinze livres et seize cahiers. | پانزده کتاب و شانزده دفتر.
+Dix-sept, dix-huit, dix-neuf ! | هفده، هجده، نوزده!
+Il a dix-neuf ans. | او نوزده سالش است.

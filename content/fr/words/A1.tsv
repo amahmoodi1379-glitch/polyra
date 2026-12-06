@@ -671,7 +671,7 @@ brun	adj			قهوه‌ای (مو)، سبزه	قهوه‌ای مو	character
 # free time and media
 sport	noun	m		ورزش	ورزش	leisure	note:«اسپرت» در فارسی یعنی راحت و ورزشی (لباس اسپرت)، ولی sport یعنی «ورزش».
 faire du sport	phrase			ورزش کردن	ورزش کردن	leisure	parts:faire sport
-football	noun	m		فوتبال	فوتبال	leisure
+football	noun	m		فوتبال	فوتبال	leisure	number:sg_only
 jouer au football	phrase			فوتبال بازی کردن	فوتبال بازی کردن	leisure	parts:jouer football
 tennis	noun	m		تنیس	تنیس	leisure
 jeu	noun	m	jeux	بازی	بازی	leisure
@@ -697,7 +697,7 @@ portable	noun	m		تلفن همراه، موبایل	موبایل	media
 téléphoner	verb			تلفن زدن، زنگ زدن	تلفن زدن	media
 message	noun	m		پیام	پیام	media
 e-mail	noun	m		ایمیل	ایمیل	media	checked:level
-internet	noun	m		اینترنت	اینترنت	media	checked:level
+internet	noun	m		اینترنت	اینترنت	media	checked:level	number:sg_only
 lettre	noun	f		نامه	نامه	media
 journal	noun	m	journaux	روزنامه	روزنامه	media	note:«ژورنال» در فارسی مجلهٔ مد یا نشریه است، ولی journal یعنی «روزنامه».
 radio	noun	f		رادیو	رادیو	media
@@ -773,7 +773,7 @@ derrière	prep			پشتِ	پشت	space
 entre	prep			بینِ، میانِ	بین	space
 à côté de	prep			کنارِ، بغلِ	کنار	space
 en face de	prep			روبه‌رویِ	روبه‌رو	space
-droite	noun	f		راست (سمت)	سمت راست	space	coll:à droite → سمت راست
-gauche	noun	f		چپ (سمت)	سمت چپ	space	coll:à gauche → سمت چپ
+droite	noun	f		راست (سمت)	سمت راست	space	coll:à droite → سمت راست	number:sg_only
+gauche	noun	f		چپ (سمت)	سمت چپ	space	coll:à gauche → سمت چپ	number:sg_only
 tout droit	adv			مستقیم	مستقیم	space
 tourner	verb			پیچیدن، چرخیدن	پیچیدن	space	coll:tourner à gauche → به چپ پیچیدن
