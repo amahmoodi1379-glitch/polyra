@@ -20,8 +20,8 @@ role: Sara
 
 new:
 vivre | J'aime vivre à Lyon. | زندگی در لیون را دوست دارم. | use: vivre یعنی «زندگی کردن». مثل habiter است، ولی بیشتر از خودِ زندگی می‌گوید: با چه کسی و چطور زندگی می‌کنی. | tip: v مثل «و» در فارسی است، با لب پایین و دندان. vre آخر کوتاه است و e خوانده نمی‌شود.
-seul | Léo est seul dans la cuisine. | لئو تنها در آشپزخانه است. | use: seul یعنی «تنها»: بی کسی دیگر. | tip: eu گرد است، مثل deux، و l آخر شنیده می‌شود.
-autre | L'autre chambre est à Chloé. | آن یکی اتاق مال کلوئه است. | use: autre یعنی «دیگر». l'autre یعنی «آن یکی»، و un autre café یعنی «یک قهوهٔ دیگر». | tip: au یک «اُ» است. tre آخر کوتاه است و e خوانده نمی‌شود.
+seul | Léo est seul dans la cuisine. | لئو تنها در آشپزخانه است. | use: seul یعنی «تنها»: بی کسی دیگر. | tip: eu گرد و باز است، مثل heure، و l آخر شنیده می‌شود.
+autre | L'autre chambre est à Chloé. | آن یکی اتاق مال کلوئه است. | use: autre یعنی «دیگر». l'autre یعنی «آن یکی»، و un autre café یعنی «یک قهوهٔ دیگر». est à Chloé هم یعنی «مال کلوئه است». | tip: au یک «اُ» است. tre آخر کوتاه است و e خوانده نمی‌شود.
 
 teaches:
 seule{seul} | تنها (برای زن) | Tu vis seule{seul} ? | تنها زندگی می‌کنی؟ | note: seule همان seul است وقتی دربارهٔ یک زن است. صدایش هیچ فرقی ندارد؛ فقط در نوشتن یک e به آخرش اضافه می‌شود. پس مریم به سارا می‌گوید: tu vis seule.

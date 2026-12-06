@@ -23,7 +23,7 @@ role: Sara
 new:
 pouvoir | Tu peux venir ce soir ? | امشب می‌توانی بیایی؟ | use: pouvoir یعنی «توانستن». این شکل اصلی فعل است؛ در جمله شکلش عوض می‌شود، مثل peux در «Tu peux venir ?». | tip: ou مثل «او» است و oi مثل «وا». r آخر از ته گلوست.
 commander | Je peux commander, s'il vous plaît ? | می‌توانم سفارش بدهم، لطفاً؟ | use: commander یعنی «سفارش دادن»، مثلاً غذا در رستوران. وقتی آماده‌ای، به گارسون می‌گویی: Je peux commander ? | tip: o اول کوتاه است و an صدای بینی. er آخر مثل é است.
-serveur | Le serveur est très gentil. | گارسون خیلی مهربان است. | use: serveur یعنی «گارسون»، کسی که در کافه یا رستوران غذا می‌آورد. با un می‌آید: un serveur. | tip: e اول خیلی کوتاه است. eu آخر با لب‌های گرد است و r آخر از ته گلو.
+serveur | Le serveur est très gentil. | گارسون خیلی مهربان است. | use: serveur یعنی «گارسون»، کسی که در کافه یا رستوران غذا می‌آورد. با un می‌آید: un serveur. | tip: e اول یک «اِ»ی باز است و r بعدش از ته گلو. eu آخر با لب‌های گرد است و r آخر از ته گلو.
 délicieux | C'est délicieux ! | خوشمزه است! | use: délicieux یعنی «خوشمزه». بعد از غذا، به آشپز یا گارسون بگویی c'est délicieux، خیلی خوشحالش می‌کنی. | tip: é روشن است. ci مثل «سی» است و eux آخر با لب‌های گرد؛ x خوانده نمی‌شود.
 
 pattern: می‌توانم + فعل دوم

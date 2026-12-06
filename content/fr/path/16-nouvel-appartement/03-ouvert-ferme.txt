@@ -2,12 +2,12 @@ code: fr-u16-l03
 title: باز، بسته
 can_do: بگویی چیزی را باز یا بسته می‌کنی و بپرسی مغازه باز است یا بسته.
 
-scene: روز اسباب‌کشی. هوگو کمک آمده و کارتن‌ها را تا طبقهٔ دوم بالا آورده‌اند. هوا گرم است و هر دو خسته‌اند.
-image: Moving day in Chloé's apartment. Cardboard boxes everywhere in the living room; Hugo, sweaty and smiling, sits on a box fanning himself with his hand; Sara opens the tall old window wide, and the curtains fly in the wind towards the open front door behind them.
+scene: روز اسباب‌کشی. بیرون سرد است، ولی هوگو و سارا کارتن‌ها را تا طبقهٔ دوم بالا آورده‌اند و حالا هر دو گرمشان است و خسته‌اند.
+image: Moving day in Chloé's apartment on a cold winter day. Cardboard boxes everywhere in the living room; Hugo, sweaty and smiling, sits on a box fanning himself with his hand; Sara opens the tall old window wide, and the curtains fly in the wind towards the open front door behind them.
 Sara: Il fait chaud ! J'ouvre la fenêtre. | هوا گرم است! پنجره را باز می‌کنم.
 - Il fait froid ! J'ouvre la fenêtre. | هوا سرد است! پنجره را باز می‌کنم.
 - Il fait chaud ! Je ferme la fenêtre. | هوا گرم است! پنجره را می‌بندم.
-why: هوا گرم است و هوگو خیس عرق است؛ پنجره را باز می‌کنیم، نمی‌بندیم.
+why: بعد از بالا آوردن کارتن‌ها اتاق گرم است و هوگو خیس عرق است؛ پنجره را باز می‌کنیم، نمی‌بندیم.
 Hugo: Merci ! Mais il y a du vent... Ferme la porte, s'il te plaît ! | ممنون! ولی باد می‌آید... در را ببند، لطفاً!
 Sara: D'accord ! Voilà, la porte est fermée. | باشه! بفرما، در بسته است.
 - D'accord ! Voilà, la fenêtre est fermée. | باشه! بفرما، پنجره بسته است.
@@ -21,7 +21,7 @@ why: «نه» یعنی باز نیست، پس بسته است. در فرانسه
 role: Sara
 
 new:
-ouvrir | Il fait chaud. Je vais ouvrir la fenêtre. | هوا گرم است. می‌خواهم پنجره را باز کنم. | use: ouvrir یعنی «باز کردن»: در، پنجره، کیف یا کتاب. | tip: ou مثل «او» است. vr با هم گفته می‌شود و r آخر خوانده نمی‌شود.
+ouvrir | Il fait chaud. Je vais ouvrir la fenêtre. | هوا گرم است. می‌خواهم پنجره را باز کنم. | use: ouvrir یعنی «باز کردن»: در، پنجره، کیف یا کتاب. | tip: ou مثل «او» است. vr با هم گفته می‌شود. r آخر، برخلاف er، خوانده می‌شود.
 fermer | Il fait froid ! Je vais fermer la porte. | هوا سرد است! می‌خواهم در را ببندم. | use: fermer یعنی «بستن»، برعکسِ ouvrir. | tip: e اول باز است، مثل «اِ». er آخر مثل é است.
 ouvert | Le magasin est ouvert. | مغازه باز است. | use: ouvert یعنی «باز». برای در و پنجره، و برای مغازه‌ای که می‌شود به آن رفت. | tip: t آخر خوانده نمی‌شود. ert آخر مثل «اِغ» نرم است.
 fermé | Le musée est fermé. | موزه بسته است. | use: fermé یعنی «بسته»، برعکسِ ouvert. روی در مغازه‌ها زیاد می‌بینی‌اش. | tip: é آخر روشن و کمی کشیده است.

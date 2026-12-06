@@ -29,14 +29,14 @@ see: Il y a un lit. | یک تخت هست.
 see: Il y a seize chambres. | شانزده تا اتاق هست.
 see: Il y a combien de chambres ? | چند تا اتاق هست؟
 note: در فارسی می‌گوییم «یک تخت هست» و «شانزده اتاق هست»؛ «هست» برای یکی و چندتا یکی است.
-note: فرانسوی هم همین‌طور است: il y a، هم برای یکی و هم برای چندتا. فقط il y a اول جمله می‌آید.
+note: فرانسوی هم همین‌طور است: il y a، هم برای یکی و هم برای چندتا. فقط il y a پیش از اسم می‌آید، نه بعد از آن.
 note: il y a را کلمه‌به‌کلمه معنی نکن؛ هر سه کلمه با هم یعنی «هست».
 note: برای پرسیدن تعداد بگو il y a combien de ...؟ پیش از اسم، de می‌آید: combien de chambres یعنی «چند تا اتاق».
 row: il | y | a | *un* | lit | یک تخت هست
 row: il | y | a | *une* | chaise | یک صندلی هست
 row: il | y | a | *des* | livres | چند تا کتاب هست
 row: il | y | a | *cinq* | étages | پنج طبقه هست
-row: il | y | a | combien | de | chambres | چند تا اتاق هست؟
+row: il | y | a | *combien* | de | chambres | چند تا اتاق هست؟
 
 practice:
 Il y a un lit et une table. | یک تخت و یک میز هست.

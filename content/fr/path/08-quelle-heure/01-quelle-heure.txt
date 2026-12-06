@@ -2,7 +2,7 @@ code: fr-u08-l01
 title: ساعت چند است؟
 can_do: ساعت را بپرسی و بگویی: ساعت دو، دو و نیم، سه و ربع، ظهر.
 
-scene: اولین هفتهٔ کلاس فرانسه. کلاس طولانی است و سارا گرسنه است. آرام از اما، هم‌کلاسی‌اش، ساعت را می‌پرسد.
+scene: سر کلاس فرانسه. کلاس طولانی است و سارا گرسنه است. آرام از اما، هم‌کلاسی‌اش، ساعت را می‌پرسد.
 image: A university classroom in Lyon at the end of the morning. Sara leans towards Emma and whispers behind her hand; Emma, her sticker-covered notebook open, glances at her wristwatch and smiles. In the background Monsieur Dubois writes at the blackboard with his back turned; a round wall clock without numbers shows a quarter past twelve.
 Sara: Pardon, Emma... Il est quelle heure ? | ببخشید، اما... ساعت چند است؟
 - Pardon, Emma... Tu as quel âge ? | ببخشید، اما... چند سالت است؟
@@ -18,7 +18,7 @@ role: Sara
 
 new:
 heure | Il est une{un-num} heure. | ساعت یک است. | use: heure یعنی «ساعت»، یعنی وقت، نه ساعتِ مچی. Il est une heure یعنی «ساعت یک است». | tip: h اول خوانده نمی‌شود. eu صدایی است بین «اِ» و «او»: لب‌ها را گرد کن و «اِ» بگو. r آخر از ته گلوست.
-midi | Il est midi ! | ظهر است! | use: midi یعنی «ظهر»، یعنی ساعت دوازدهِ روز. فرانسوی‌ها برای دوازده ظهر douze heures نمی‌گویند؛ می‌گویند midi. | tip: دو i کوتاه و روشن، مثل «ای» کوتاه.
+midi | Il est midi ! | ظهر است! | use: midi یعنی «ظهر»، یعنی ساعت دوازدهِ روز. فرانسوی‌ها برای دوازده ظهر بیشتر همین midi را می‌گویند. | tip: دو i کوتاه و روشن، مثل «ای» کوتاه.
 minute | Une minute, s'il vous plaît ! | یک دقیقه، لطفاً! | use: minute یعنی «دقیقه». Une minute ! را مثل فارسی می‌گویی وقتی می‌خواهی کسی کمی صبر کند. | tip: u فرانسوی را با لب‌های گرد مثل «او» بگو، ولی زبان را جای «ای» نگه دار. e آخر خوانده نمی‌شود.
 demi | Il est midi et demi. | ساعت دوازده و نیم است. | use: demi یعنی «نیم». et demi یعنی «و نیم»: midi et demi یعنی «دوازده و نیم». | tip: e اول خیلی کوتاه و کم‌رنگ است. i آخر مثل «ای» است.
 quart | Il est midi et quart. | ساعت دوازده و ربع است. | use: quart یعنی «ربع». et quart یعنی «و ربع»، درست مثل فارسی: midi et quart یعنی «دوازده و ربع». | tip: qu مثل «ک» است. r از ته گلوست و t آخر خوانده نمی‌شود.

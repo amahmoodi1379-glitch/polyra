@@ -20,7 +20,7 @@ role: Sara
 new:
 aimer | J'aime le chocolat. | شکلات دوست دارم. | use: aimer یعنی «دوست داشتن». با آن می‌گویی از چه چیزی خوشت می‌آید: غذا، شهر، موسیقی. j'aime یعنی «دوست دارم». | tip: ai مثل «اِ» باز است. در j'aime، e آخر خوانده نمی‌شود و m آخرین صداست.
 adorer | J'adore la musique ! | عاشق موسیقی‌ام! | use: adorer یعنی «خیلی دوست داشتن» یا «عاشق چیزی بودن». از aimer قوی‌تر است و فرانسوی‌ها خیلی زیاد می‌گویندش. | tip: o اول باز است و r از ته گلو. در j'adore، e آخر خوانده نمی‌شود.
-détester | Je déteste le café. | از قهوه بدم می‌آید. | use: détester یعنی «متنفر بودن» یا «بدِ آدم آمدن». برعکسِ adorer است: وقتی چیزی را اصلاً دوست نداری. | tip: هر دو é روشن‌اند. در déteste، s و t با هم می‌آیند و e آخر خوانده نمی‌شود.
+détester | Je déteste le café. | از قهوه بدم می‌آید. | use: détester یعنی «متنفر بودن» یا «از چیزی بد آمدن». برعکسِ adorer است: وقتی چیزی را اصلاً دوست نداری. | tip: هر دو é روشن‌اند. در déteste، s و t با هم می‌آیند و e آخر خوانده نمی‌شود.
 musique | Tu aimes la musique ? | موسیقی دوست داری؟ | use: musique یعنی «موسیقی»، همان «موزیک» فارسی. مؤنث است: la musique. | tip: u گرد است و s اینجا مثل «ز». que آخر مثل یک «ک» کوتاه است.
 chocolat | Un chocolat, s'il vous plaît. | یک شکلات، لطفاً. | use: chocolat را از درس اول می‌شناسی: «شکلات». در کافه، un chocolat یعنی یک فنجان شکلات داغ. | tip: ch مثل «ش» است و t آخر خوانده نمی‌شود.
 
@@ -30,7 +30,7 @@ see: J'aime le chocolat. | شکلات دوست دارم.
 see: Tu aimes la musique ? | موسیقی دوست داری؟
 see: Je déteste le café. | از قهوه بدم می‌آید.
 note: در فارسی می‌گوییم «شکلات دوست دارم»، بدون هیچ کلمه‌ای پیش از شکلات.
-note: فرانسوی بعد از aimer، adorer و détester همیشه le یا la می‌گذارد: j'aime le chocolat، j'adore la musique.
+note: فرانسوی بعد از aimer، adorer و détester پیش از اسم یک چیز le یا la می‌گذارد: j'aime le chocolat، j'adore la musique.
 note: aime و adore هم با صدادار شروع می‌شوند، پس j'aime و j'adore. ولی déteste با d شروع می‌شود و می‌گوییم je déteste.
 note: این سه هم مثل parler عوض می‌شوند: aime، aimes و aime یک‌جور شنیده می‌شوند.
 row: j'{je} | aime | من دوست دارم

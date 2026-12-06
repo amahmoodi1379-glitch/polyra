@@ -5,23 +5,23 @@ can_do: بگویی گرسنه یا تشنه‌ای، سردت یا گرمت اس
 scene: سارا و هوگو بعد از یک پیاده‌روی طولانی در سرمای پاییز به خوابگاه برمی‌گردند. آشپزخانه خالی است.
 image: The shared kitchen of the student residence on a cold autumn evening. Hugo, still in his coat, rubs his hands and looks sadly into an empty cupboard; Sara, in her mustard-yellow scarf, holds out two steaming mugs of hot chocolate with a big smile. Dark window, falling leaves outside.
 Hugo: Sara, tu as froid ? | سارا، سردت است؟
-Sara: Oui, j'ai froid. Et j'ai faim ! | آره، سردم است. گرسنه‌ام هم هست!
+Sara: Oui, j'ai froid. Et j'ai faim ! | آره، سردم است. گرسنه هم هستم!
 - Oui, je suis faim ! | آره، من گرسنگی هستم!
 - Non, je n'ai pas de chien. | نه، سگ ندارم.
 why: هوگو پرسید سردش است یا نه. در فرانسوی سرما و گرسنگی را «داریم»: j'ai froid، j'ai faim. «je suis faim» غلط است.
-Hugo: Moi aussi ! Et j'ai soif ! Mais il n'y a pas de café... | من هم! تشنه‌ام هم هست! ولی قهوه نیست...
+Hugo: Moi aussi ! Et j'ai soif ! Mais il n'y a pas de chocolat... | من هم! تشنه هم هستم! ولی شکلات نیست...
 Sara: Pas de problème ! Voilà un chocolat ! | مشکلی نیست! این هم یک شکلات داغ!
 - Pas de problème ! J'ai chaud ! | مشکلی نیست! گرمم است!
 - Bonne nuit ! Il y a quinze chaises. | شب بخیر! پانزده صندلی هست.
-why: هوگو تشنه است و قهوه نیست؛ سارا به او یک شکلات داغ می‌دهد.
+why: هوگو تشنه است و در آشپزخانه شکلات نیست؛ سارا به او یک شکلات داغ می‌دهد.
 Hugo: Merci, Sara ! Ça va très bien ! | ممنون، سارا! حالم خیلی خوب است!
 role: Sara
 
 new:
 avoir faim | J'ai faim ! | گرسنه‌ام! | use: یعنی «گرسنه بودن». فرانسوی‌ها گرسنگی را «دارند»: j'ai faim کلمه‌به‌کلمه یعنی «گرسنگی دارم». | tip: aim یک صدای بینی است و m خوانده نمی‌شود.
 avoir soif | Tu as soif ? | تشنه‌ای؟ | use: یعنی «تشنه بودن». این هم با avoir می‌آید: tu as soif یعنی «تشنه‌ای». | tip: oi صدای «وا» می‌دهد و f آخر خوانده می‌شود.
-avoir froid | J'ai froid. | سردم است. | use: یعنی «سردِ کسی بودن». وقتی تنت سردش است می‌گویی j'ai froid، نه je suis froid. | tip: fr با r از ته گلوست. oi صدای «وا» می‌دهد و d آخر خوانده نمی‌شود.
-avoir chaud | Il a chaud. | گرمش است. | use: یعنی «گرمِ کسی بودن». وقتی تنت گرمش است می‌گویی j'ai chaud. | tip: ch مثل «ش» است، au مثل «اُ»، و d آخر خوانده نمی‌شود.
+avoir froid | J'ai froid. | سردم است. | use: یعنی «سردم بودن»، وقتی احساس سرما می‌کنی: j'ai froid یعنی «سردم است»، نه je suis froid. | tip: fr با r از ته گلوست. oi صدای «وا» می‌دهد و d آخر خوانده نمی‌شود.
+avoir chaud | Il a chaud. | گرمش است. | use: یعنی «گرمم بودن»، وقتی احساس گرما می‌کنی: j'ai chaud یعنی «گرمم است». | tip: ch مثل «ش» است، au مثل «اُ»، و d آخر خوانده نمی‌شود.
 
 pattern: گرسنه‌ام = «گرسنگی دارم»
 ask: هوگو و سارا می‌گویند سردشان است و گرسنه‌اند. بشنو: «هستم» می‌گویند یا «دارم»؟

@@ -18,7 +18,7 @@ Emma: D'accord ! Et vendredi, on va au cinéma ! | باشه! و جمعه می‌
 role: Sara
 
 new:
-lundi | Lundi, on a cours de français. | دوشنبه کلاس فرانسه داریم. | use: lundi یعنی «دوشنبه». در فرانسه هفته از lundi شروع می‌شود، نه از شنبه. | tip: un صدای بینی است. i آخر کوتاه و روشن است. همهٔ روزها با di تمام می‌شوند.
+lundi | Lundi, on a cours de français. | دوشنبه کلاس فرانسه داریم. | use: lundi یعنی «دوشنبه». در فرانسه هفته از lundi شروع می‌شود، نه از شنبه. | tip: un صدای بینی است. i آخر کوتاه و روشن است. lundi تا vendredi همه با di تمام می‌شوند.
 mardi | Mardi, je vais à la banque. | سه‌شنبه به بانک می‌روم. | use: mardi یعنی «سه‌شنبه». | tip: ar کوتاه است و r از ته گلو. i آخر روشن است.
 mercredi | Mercredi, pas de cours ! | چهارشنبه کلاس نداریم! | use: mercredi یعنی «چهارشنبه». در فرانسه بچه‌های مدرسه چهارشنبه‌ها معمولاً کلاس ندارند یا نیم‌روزند. | tip: er اول یک «اِ» باز است با r از ته گلو. e وسط تقریباً خوانده نمی‌شود.
 jeudi | Jeudi, je travaille. | پنجشنبه کار می‌کنم. | use: jeudi یعنی «پنجشنبه». | tip: j مثل «ژ» است. eu صدایی است بین «اِ» و «او»، با لب‌های گرد.
