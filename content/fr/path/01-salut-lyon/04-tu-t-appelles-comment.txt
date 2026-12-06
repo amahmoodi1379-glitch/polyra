@@ -18,15 +18,18 @@ Nathan: Je m'appelle Nathan. Et toi ? | اسم من ناتان است. تو چی
 role: Sara
 
 new:
-je m'appelle | Je m'appelle Sara. | اسم من سارا است. | tip: کلمه‌به‌کلمه یعنی «خودم را ... صدا می‌زنم». e آخرِ appelle خوانده نمی‌شود.
-tu t'appelles comment | Tu t'appelles comment ? | اسمت چیه؟ | tip: es آخرِ appelles هم خوانده نمی‌شود. t آخرِ comment هم همین‌طور. خودمانی است، برای هم‌سن‌ها.
-et toi | Et toi ? | تو چی؟ | tip: t در et خوانده نمی‌شود: et فقط یک «اِ» کوتاه است.
+je m'appelle | Je m'appelle Sara. | اسم من سارا است. | use: یعنی «اسم من ... است». کلمه‌به‌کلمه یعنی «خودم را ... صدا می‌زنم»، و اسمت را بعدش می‌گویی. | tip: e آخرِ appelle خوانده نمی‌شود.
+tu t'appelles comment | Tu t'appelles comment ? | اسمت چیه؟ | use: یعنی «اسمت چیه؟». comment یعنی «چطور»؛ کلمه‌به‌کلمه می‌پرسی «خودت را چطور صدا می‌زنی؟». خودمانی است، برای دوست‌ها و هم‌سن‌ها. | tip: es آخرِ appelles خوانده نمی‌شود. t آخرِ comment هم همین‌طور.
+et toi | Et toi ? | تو چی؟ | use: یعنی «تو چی؟»: جواب دادی و حالا همان را از خودش می‌پرسی. et یعنی «و» و toi یعنی «تو»؛ وقتی «تو» تنها می‌آید، فرانسوی‌ها toi می‌گویند، نه tu. | tip: t در et خوانده نمی‌شود: et فقط یک «اِ» کوتاه است.
 
 pattern: دو راه برای گفتن اسم
 ask: این دو جمله را بشنو. معنی‌شان خیلی فرق دارد؟
 see: Je suis Sara. | من سارا هستم.
 see: Je m'appelle Sara. | اسم من سارا است.
-note: نه! هر دو برای معرفی خوب‌اند. je m'appelle دقیقاً یعنی «اسمم ... است».
+note: نه! هر دو برای معرفی خوب‌اند و هر دو را زیاد می‌شنوی.
+note: Je suis Sara یعنی «من سارا هستم».
+note: Je m'appelle Sara یعنی «اسم من سارا است». در فارسی هم هر دو را می‌گوییم.
+note: برای پرسیدن اسم یک دوست: Tu t'appelles comment ?
 
 practice:
 Je m'appelle Inès. | اسم من اینس است.

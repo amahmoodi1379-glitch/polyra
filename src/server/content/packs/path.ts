@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { hasCard, isCardRegister, type Gender, type Pos, type WordC } from "@/engine/content";
-import { formKey, readableAt, readPieces, taughtForms, untaught } from "@/engine/pathforms";
+import { containsForm, formKey, readableAt, readPieces, taughtForms, untaught } from "@/engine/pathforms";
 import { fold } from "@/engine/tokens";
 import type { Analyzer, MappedToken, Token } from "./analyze";
 import type { PackWord } from "./words";
@@ -19,6 +19,7 @@ type Note = { file: string; line: number; text: string };
 
 /** A sentence of a lesson as the importer stores it; `role` is the machine voice (0 or 1) its speaker asks for. */
 export type PathSentence = { text: string; tts_text: string | null; translation_fa: string; tokens: Token[]; role: 0 | 1 | null; bank: boolean };
+export type PathSmall = { s: PathSentence; example: PathSentence; note_fa: string };
 export type PathLine = { speaker: string; s: PathSentence; wrong: PathSentence[]; why_fa: string | null };
 export type PathRecord = {
   code: string;
@@ -29,8 +30,10 @@ export type PathRecord = {
   known: PathSentence[];
   scene: { fa: string; image_prompt: string | null; lines: PathLine[] } | null;
   role: string | null;
-  chunks: { code: string; say: PathSentence; tip_fa: string | null }[];
-  teaches: PathSentence[];
+  /** `use_fa`: what the chunk means and when it is said, in plain Persian; `tip_fa`: how to hear and say it. */
+  chunks: { code: string; say: PathSentence; use_fa: string | null; tip_fa: string | null }[];
+  /** Small words, each explained before any question asks about it (owner, 6 Dec 2026): the word, an example, the note. */
+  teaches: PathSmall[];
   pattern: { title_fa: string; ask_fa: string | null; see: PathSentence[]; notes_fa: string[]; rows: { cells: string[]; s: PathSentence }[] } | null;
   practice: PathSentence[];
   /** The forms this lesson teaches first (`formKey`), in the order met. */
@@ -189,7 +192,7 @@ export function buildPath(analyzer: Analyzer, contentRoot: string, language: str
         for (const form of own.needs) needs.push({ form, line: chunk.line, chunk: chunk.code });
         if (!chunk.say.tokens.some((token) => token.code === chunk.code)) say(file, chunk.line, `the sentence of «${chunk.code}» must hold it`);
       }
-      for (const sentence of [...record.teaches, ...record.known]) add(formKey(sentence.text));
+      for (const sentence of [...record.teaches.map((item) => item.s), ...record.known]) add(formKey(sentence.text));
       for (const row of record.pattern?.rows ?? []) for (const cell of row.cells) add(formKey(cell));
       const now = taughtForms([...before, { forms }]);
       const index = before.length;
@@ -226,7 +229,7 @@ export function buildPath(analyzer: Analyzer, contentRoot: string, language: str
     const head = new Map<string, string>();
     const sentences: { line: number; sentence: PathSentence; skip: [number, number][] }[] = [];
     const used = new Set<string>();
-    const chunks: { code: string; say: PathSentence; tip_fa: string | null; line: number }[] = [];
+    const chunks: { code: string; say: PathSentence; use_fa: string | null; tip_fa: string | null; line: number }[] = [];
     const record: PathRecord = {
       code: "",
       unit: { no: 0, title_fa: "", can_do_fa: "" },
@@ -323,10 +326,25 @@ export function buildPath(analyzer: Analyzer, contentRoot: string, language: str
         continue;
       }
       switch (section) {
-        case "known":
-        case "teaches": {
+        case "known": {
           const made = sentence(at, line);
-          if (made) record[section].push(made.s);
+          if (made) record.known.push(made.s);
+          break;
+        }
+        case "teaches": {
+          // «form | Persian | example | its Persian | note: …»: nothing is asked before it is explained (owner, 6 Dec 2026).
+          const cells = line.split("|").map((cell) => cell.trim());
+          const note = cells.find((cell, k) => k >= 4 && cell.startsWith("note:"));
+          if (cells.length < 5 || !note || !cells[2] || !cells[3]) {
+            fail(at, "a small word is «form | Persian | example sentence | its Persian | note: what it is and when we say it»");
+            break;
+          }
+          const made = sentence(at, `${cells[0]} | ${cells[1]}`);
+          const example = sentence(at, `${cells[2]} | ${cells[3]}`);
+          if (made && example) {
+            if (!containsForm(example.s.text, made.s.text)) fail(at, `the example of «${made.s.text}» must hold it`);
+            record.teaches.push({ s: made.s, example: example.s, note_fa: note.slice(5).trim() });
+          }
           break;
         }
         case "practice": {
@@ -337,12 +355,15 @@ export function buildPath(analyzer: Analyzer, contentRoot: string, language: str
         case "new": {
           const cells = line.split("|").map((cell) => cell.trim());
           const tip = cells.find((cell, k) => k >= 3 && cell.startsWith("tip:"));
+          const use = cells.find((cell, k) => k >= 3 && cell.startsWith("use:"));
           if (cells.length < 3 || !cells[0]) {
-            fail(at, "a new chunk is «word code | its sentence | Persian» (and «| tip: …»)");
+            fail(at, "a new chunk is «word code | its sentence | Persian | use: … | tip: …»");
             break;
           }
+          // Every chunk says in plain Persian what it means and when it is said, before any question (owner, 6 Dec 2026).
+          if (!use) fail(at, "a new chunk needs «use: …»: what it means and when we say it, in plain Persian");
           const made = sentence(at, `${cells[1]} | ${cells[2]}`, { bank: true });
-          if (made) chunks.push({ code: cells[0], say: made.s, tip_fa: tip ? tip.slice(4).trim() : null, line: at });
+          if (made) chunks.push({ code: cells[0], say: made.s, use_fa: use ? use.slice(4).trim() : null, tip_fa: tip ? tip.slice(4).trim() : null, line: at });
           break;
         }
         case "scene": {
@@ -392,7 +413,7 @@ export function buildPath(analyzer: Analyzer, contentRoot: string, language: str
     record.title_fa = head.get("title") ?? "";
     record.can_do_fa = head.get("can_do") ?? "";
     for (const k of ["code", "title", "can_do"]) if (!head.get(k)) fail(1, `missing header «${k}:»`);
-    record.chunks = chunks.map(({ code, say: s, tip_fa }) => ({ code, say: s, tip_fa }));
+    record.chunks = chunks.map(({ code, say: s, use_fa, tip_fa }) => ({ code, say: s, use_fa, tip_fa }));
 
     const scene = record.scene;
     if (scene) {
@@ -417,7 +438,7 @@ export function buildPath(analyzer: Analyzer, contentRoot: string, language: str
     if (record.practice.length < SIZES.practice[0] || record.practice.length > SIZES.practice[1]) fail(1, `a lesson has ${SIZES.practice[0]} to ${SIZES.practice[1]} practice sentences`);
     const pattern = record.pattern;
     if (pattern) {
-      if (pattern.notes_fa.length === 0 || pattern.notes_fa.length > 3) fail(1, "a pattern has one to three «note:» lines (PRD §8ج.9)");
+      if (pattern.notes_fa.length === 0 || pattern.notes_fa.length > 5) fail(1, "a pattern has one to five «note:» lines (PRD §8ج.9)");
       if (pattern.see.length > 0 && pattern.see.length < 2) fail(1, "a pattern's discovery («see:») has two to four examples");
       if (pattern.see.length > 4) fail(1, "a pattern's discovery («see:») has two to four examples");
     }

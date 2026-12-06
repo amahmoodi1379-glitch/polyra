@@ -94,6 +94,7 @@ export const exerciseDefs: ExerciseDef[] = [
   def("M6", "path", 1, false, "time.arrange"),
   def("M7", "path", 1, false, "time.arrange", { multiPair: true }),
   def("M9", "path", 1, true, "time.choice"),
+  def("M10", "path", 1, false, "time.choice"),
 ];
 
 const byCode = new Map(exerciseDefs.map((item) => [item.code, item]));

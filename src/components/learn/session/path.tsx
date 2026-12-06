@@ -7,7 +7,7 @@ import { pop, squish } from "@/components/learn/motion";
 import { sfx } from "@/components/learn/sfx";
 import { hush, say, usePlaying } from "@/components/learn/speak";
 import type { RawAnswer, SentenceView } from "@/engine/ex";
-import type { Card, PathLessonView, PathLineView } from "@/engine/session";
+import type { Card, PathLessonView, PathLineView, PathSmallView } from "@/engine/session";
 import { t } from "@/i18n";
 import { cn } from "@/lib/utils";
 import { MiniPlay, PlayButton } from "./cards";
@@ -165,7 +165,50 @@ function ScenePart({ id, lesson, first, sound, onFinish }: { id: string; lesson:
   );
 }
 
+/**
+ * One small word explained before anything asks about it (owner, 6 Dec 2026): the word with its sound and meaning, what it is
+ * and when we say it in plain Persian, and an example to hear. Its question comes on the next screen.
+ */
+function SmallPart({ id, lesson, small, sound, onFinish }: { id: string; lesson: PathLessonView; small: PathSmallView; sound: boolean; onFinish: Finish }) {
+  const { word, example, note } = small;
+  const lang = word.speak.lang;
+  return (
+    <>
+      <div className="screen-body path" data-card={id}>
+        <section className="path-part small-card">
+          <p className="path-kicker">{t("learn.path.smallKicker")}</p>
+          <div className="small-head" dir="ltr">
+            <h2 className="small-word-text lat" lang={lang}>
+              {word.text}
+            </h2>
+            <PlayButton id={`${id}:w`} speak={word.speak} autoplay={sound} />
+          </div>
+          {word.translation ? <p className="small-meaning">{word.translation}</p> : null}
+          {note ? (
+            <div className="ear-tip use-note">
+              <Icon name="l-info" className="i s" />
+              <p>
+                <b>{t("learn.path.smallWhat")}</b>
+                <GlossText text={note} glossary={lesson.glossary} lang={lang} />
+              </p>
+            </div>
+          ) : null}
+          {example ? (
+            <div className="small-example">
+              <p className="path-lead">{t("learn.path.smallExample")}</p>
+              <HeardLine id={`${id}:e`} sentence={example} />
+            </div>
+          ) : null}
+        </section>
+      </div>
+      <Primary label={t("learn.path.smallGot")} onClick={() => onFinish({ seen: true })} />
+    </>
+  );
+}
+
+/** A plan made before 6 Dec 2026: the small words on one screen, as they were then. */
 function TeachesPart({ id, lesson, onFinish }: { id: string; lesson: PathLessonView; onFinish: Finish }) {
+  const words = (lesson.teaches as (PathSmallView | SentenceView)[]).map((item) => ("word" in item ? item.word : item));
   return (
     <>
       <div className="screen-body path" data-card={id}>
@@ -173,7 +216,7 @@ function TeachesPart({ id, lesson, onFinish }: { id: string; lesson: PathLessonV
           <h2 className="path-title">{t("learn.path.teachesTitle")}</h2>
           <p className="path-lead">{t("learn.path.teachesLead")}</p>
           <div className="heard-list">
-            {lesson.teaches.map((sentence, index) => (
+            {words.map((sentence, index) => (
               <HeardLine key={sentence.id} id={`${id}:t${index}`} sentence={sentence} className="small-word" />
             ))}
           </div>
@@ -385,6 +428,10 @@ export function PathStage({
       return <KnownPart id={id} lesson={lesson} languageName={languageName} onFinish={onFinish} />;
     case "scene":
       return lesson.scene ? <ScenePart id={id} lesson={lesson} first={lesson.known.length === 0} sound={sound} onFinish={onFinish} /> : <Skip onFinish={onFinish} />;
+    case "small": {
+      const small = lesson.teaches[info.small ?? -1];
+      return small && "word" in small ? <SmallPart key={id} id={id} lesson={lesson} small={small} sound={sound} onFinish={onFinish} /> : <Skip onFinish={onFinish} />;
+    }
     case "teaches":
       return <TeachesPart id={id} lesson={lesson} onFinish={onFinish} />;
     case "pattern":

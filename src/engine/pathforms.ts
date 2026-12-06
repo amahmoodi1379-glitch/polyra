@@ -68,3 +68,20 @@ export function untaught(pieces: readonly string[], taught: TaughtForms, upTo: n
   }
   return [...new Set(pieces.filter((_, index) => !covered[index]))];
 }
+
+/**
+ * Where a form is written in a text («un» in «Bonjour ! Un café.», «s'il vous plaît»), as the span of its pieces, or null.
+ * The first place it is written whole; a form inside a longer word does not count.
+ */
+export function formSpan(text: string, form: string): [number, number] | null {
+  const want = splitPieces(form).map((piece) => fold(piece.text));
+  if (want.length === 0) return null;
+  const pieces = splitPieces(text);
+  for (let i = 0; i + want.length <= pieces.length; i++) {
+    if (want.every((value, k) => fold(pieces[i + k].text) === value)) return [pieces[i].start, pieces[i + want.length - 1].end];
+  }
+  return null;
+}
+
+/** The text writes the form whole (`formSpan`). */
+export const containsForm = (text: string, form: string) => formSpan(text, form) !== null;
