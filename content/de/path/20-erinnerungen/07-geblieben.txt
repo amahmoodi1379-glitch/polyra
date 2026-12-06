@@ -1,0 +1,46 @@
+code: de-u20-l07
+title: ماندم
+can_do: بگویی کسی پرواز کرد و رسید، تو ماندی، یا کی بلند شدی.
+
+scene: یکشنبه، تماس تصویری با تهران. مینا تعریف می‌کند که امیر امروز صبح برای دیدن پدربزرگ و مادربزرگ به اصفهان پرواز کرده. وندا هم از آخر هفته‌اش می‌گوید: با میا به یک روستای کوچک بیرون از برلین رفته بودند.
+image: Wanda in the flat-share kitchen on a sunny Sunday, talking on a video call; on the screen Mina in her Tehran kitchen holds up her own phone showing a photo of Amir at Isfahan airport. On the table beside Wanda lie a bunch of wild flowers and a small photo of a village with a church tower (no text) and a lake.
+Mina: Wanda, Amir ist heute nach Isfahan geflogen. | وندا، امیر امروز به اصفهان پرواز کرد.
+Wanda: Ist er gut angekommen? | به‌سلامت رسید؟
+- Hat er gut angekommen? | به‌سلامت رسید؟
+- Gute Reise, Mama! | سفر بخیر، مامان!
+why: برای «رسیدن» آلمانی sein می‌گیرد، نه haben: Ist er angekommen? مامان هم که سفر نمی‌رود!
+Mina: Ja! Er ist gut angekommen. Und du? Bist du am Wochenende in Berlin geblieben? | آره! به‌سلامت رسید. تو چی؟ آخر هفته برلین ماندی؟
+Wanda: Nein, ich bin mit Mia in ein Dorf gefahren. | نه، با میا به یک روستا رفتم.
+- Nein, ich habe mit Mia in ein Dorf gefahren. | نه، با میا به یک روستا رفتم.
+- Ja, ich bin mit Mia in ein Dorf gefahren. | آره، با میا به یک روستا رفتم.
+why: وندا در برلین نماند، پس «نه». و برای رفتن sein می‌آید: ich bin gefahren.
+Mina: Ein Dorf? Schön! Und heute? Wann bist du aufgestanden? | روستا؟ قشنگ است! امروز چی؟ کی بیدار شدی؟
+Wanda: Um zehn Uhr! | ساعت ده!
+- Um zehn Uhr gestern! | ساعت ده دیروز!
+- Ich bin in Berlin! | من برلینم!
+why: مامان پرسید امروز کی بلند شده؛ وندا فقط ساعتش را می‌گوید. «دیروز» جواب سؤالِ «امروز» نیست.
+role: Wanda
+
+new:
+Dorf | Wir sind in ein Dorf gefahren. | به یک روستا رفتیم. | use: Dorf یعنی «روستا» یا «ده». اسمی از das است: das Dorf. | tip: o کوتاه است و r نرم: «دُرف».
+
+pattern: گذشته با sein: پرواز کرد، ماند، رسید
+ask: مینا گفت Amir ist geflogen و Bist du geblieben?. بشنو: این‌ها هم با sein آمده‌اند؟
+see: Amir ist nach Isfahan geflogen. | امیر به اصفهان پرواز کرد.
+see: Er ist gut angekommen. | به‌سلامت رسید.
+see: Ich bin in Berlin geblieben. | در برلین ماندم.
+note: این‌ها هم sein می‌گیرند: fliegen (پرواز کردن)، ankommen (رسیدن)، aufstehen (بلند شدن).
+note: bleiben («ماندن») هم sein می‌گیرد، با اینکه جایی نمی‌روی. فقط حفظش کن: ich bin geblieben.
+note: فعل‌های دوتکه باز ge را وسطشان می‌گیرند: an + ge + kommen = angekommen، auf + ge + standen = aufgestanden.
+row: er | ist | *geflogen* | او پرواز کرد
+row: ich | bin | *geblieben* | من ماندم
+row: er | ist | *angekommen* | او رسید
+row: ich | bin | *aufgestanden* | من بلند شدم
+
+practice:
+Amir ist nach Isfahan geflogen. | امیر به اصفهان پرواز کرد.
+Ich bin zu Hause geblieben. | خانه ماندم.
+Bist du gut angekommen? | به‌سلامت رسیدی؟
+Ich bin um sieben Uhr aufgestanden. | ساعت هفت بلند شدم.
+Das Dorf ist klein und schön. | روستا کوچک و قشنگ است.
+Wir sind in ein Dorf gefahren. | به یک روستا رفتیم.

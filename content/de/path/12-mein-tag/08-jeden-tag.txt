@@ -1,0 +1,51 @@
+code: de-u12-l08
+title: هر روز
+can_do: بگویی هر روز کی می‌خوابی و کجا می‌مانی، و روزت را تعریف کنی.
+
+scene: ساعت ده و نیم شب. وندا در تختش است و با مامانش، مینا، تلفنی حرف می‌زند. در تهران ساعت یک بامداد است، ولی مینا هنوز بیدار است تا صدای دخترش را بشنود.
+image: Late evening in Wanda's room, only the bedside lamp on. Wanda sits in bed under the duvet in pyjamas, holding her phone to her ear and smiling tiredly; on the bedside table an alarm clock showing half past ten, a German book and a glass of water. Through the window, a dark Berlin sky with a few lit windows across the courtyard.
+Mina: Wanda, wann gehst du ins Bett? | وندا، کی می‌خوابی؟
+Wanda: Jeden Tag um elf Uhr. | هر روز ساعت یازده.
+- Jede Tag um elf Uhr. | هر روز ساعت یازده.
+- Jeden Tag um elf Jahre. | هر روز ساعت یازده سال.
+why: Tag از اسم‌های der است و برای وقت می‌گوییم jeden Tag. و برای ساعت Uhr می‌گوییم، نه Jahre!
+Mina: Und am Sonntag? | یکشنبه چی؟
+Wanda: Am Sonntag bleibe ich im Bett! | یکشنبه در رختخواب می‌مانم!
+- Am Sonntag ich bleibe im Bett! | یکشنبه در رختخواب می‌مانم!
+- Am Sonntag bleibe ich im Kühlschrank! | یکشنبه در یخچال می‌مانم!
+why: فعل همیشه دوم است: Am Sonntag bleibe ich. و در یخچال که نمی‌مانند!
+Mina: Und morgen wieder Kurs? | و فردا دوباره کلاس؟
+Wanda: Ja, Mama, so ist das! | آره، مامان، این‌طوری است دیگر!
+- Nein, Mama, morgen ist wieder Kurs! | نه، مامان، فردا دوباره کلاس است!
+- Herzlichen Glückwunsch, Mama! | تبریک می‌گویم، مامان!
+why: فردا کلاس هست، پس «نه» درست نیست. و امروز تولد کسی نیست!
+role: Wanda
+
+new:
+ins Bett gehen | Ich gehe ins Bett. | می‌روم بخوابم. | use: یعنی «به رختخواب رفتن»، یعنی رفتن برای خواب. ins را از ins Kino می‌شناسی؛ Bett از اسم‌های das است. | tip: ins و Bett را به هم بچسبان: «اینس بِت».
+bleiben | Ich bleibe zu Hause. | خانه می‌مانم. | use: bleiben یعنی «ماندن»: جایی که هستی، از آن‌جا نمی‌روی. | tip: ei مثل «آی» است: «بلایبن».
+jeder | Jeden Tag um elf Uhr. | هر روز ساعت یازده. | use: jeder یعنی «هر». مثل ein با اسمِ بعدش عوض می‌شود: jeden Tag یعنی «هر روز». | tip: j مثل «ی» و e کشیده: «یِیدا».
+wieder | Morgen ist wieder Kurs. | فردا دوباره کلاس است. | use: wieder یعنی «دوباره». آن را از auf Wiedersehen می‌شناسی: یعنی «تا دوباره دیدن»! | tip: w مثل «و» و ie کشیده: «ویدا».
+so | So ist das! | این‌طوری است دیگر! | use: so یعنی «این‌طور» یا «این‌قدر». So ist das یعنی «همین است دیگر، کاریش نمی‌شود کرد». | tip: s اول مثل «ز» و o کشیده: «زو».
+
+pattern: هر: jeden Tag
+ask: بشنو: jeden Tag، jeden Abend و jede Woche. jeder با هر اسم چه شکلی شد؟
+see: Ich gehe jeden Tag um elf Uhr ins Bett. | من هر روز ساعت یازده می‌خوابم.
+see: Jede Woche gehe ich schwimmen. | هر هفته می‌روم شنا.
+note: jeder یعنی «هر» و مثل ein با اسم بعدش جور می‌شود.
+note: وقتی از وقت حرف می‌زنی، با اسم‌های der می‌گوییم jeden: jeden Tag، jeden Abend.
+note: با اسم‌های die می‌گوییم jede: jede Woche.
+note: bleiben باقاعده است، مثل wohnen: ich bleibe.
+row: *jeden* | Tag | هر روز
+row: *jeden* | Abend | هر شب
+row: *jede* | Woche | هر هفته
+row: ich | *bleibe* | من می‌مانم
+
+practice:
+Ich gehe jeden Tag um elf Uhr ins Bett. | من هر روز ساعت یازده می‌خوابم.
+Am Sonntag bleibe ich zu Hause. | یکشنبه خانه می‌مانم.
+Morgen ist wieder Kurs. | فردا دوباره کلاس است.
+Jede Woche gehe ich schwimmen. | هر هفته می‌روم شنا.
+So ist das! | این‌طوری است دیگر!
+Wann gehst du ins Bett? | کی می‌خوابی؟
+Jeden Abend höre ich Musik. | هر شب موسیقی گوش می‌دهم.

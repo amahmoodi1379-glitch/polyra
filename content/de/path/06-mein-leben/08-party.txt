@@ -1,0 +1,33 @@
+code: de-u06-l08
+title: امشب مهمانی است!
+can_do: بگویی وقت داری یا نه، و یک دعوت را با خوشحالی قبول کنی.
+
+scene: جمعه بعدازظهر. لوکاس با یک بستهٔ بادکنک و یک بلندگوی کوچک در راهروی خوابگاه در اتاق‌ها را می‌زند. امشب در آشپزخانهٔ خوابگاه مهمانی است.
+image: Friday afternoon in the corridor of the student residence. Lukas, beaming, holds a bunch of colourful balloons and a small portable speaker, standing at Wanda's open door; Wanda leans on the door frame, delighted. A handmade paper garland hangs along the corridor wall.
+Lukas: Wanda, hast du heute Zeit? Wir machen eine Party! | وندا، امروز وقت داری؟ یک مهمانی می‌گیریم!
+Wanda: Toll! Ja, ich habe Zeit. | عالی! آره، وقت دارم.
+- Toll! Ja, ich hat Zeit. | عالی! آره، وقت دارم.
+- Toll! Ja, ich bin Zeit. | عالی! آره، من وقت هستم.
+why: با ich می‌گوییم habe، نه hat. و وقت را «داریم»، مثل فارسی: Ich habe Zeit.
+Lukas: Super! Lena und Mia kommen auch. | عالی! لنا و میا هم می‌آیند.
+Wanda: Super! Ich komme! | عالی! من می‌آیم!
+- Super! Ich kommst! | عالی! من می‌آیم!
+- Tschüss! Ich habe keine Zeit. | خداحافظ! وقت ندارم.
+why: با ich می‌گوییم komme، نه kommst. وندا همین حالا گفت وقت دارد، پس «وقت ندارم» درست نیست.
+role: Wanda
+
+new:
+Zeit | Zeit ist wichtig. | وقت مهم است. | use: Zeit یعنی «وقت» یا «زمان». | tip: Z مثل «تس» و ei مثل «آی»: «تسایت».
+Zeit haben | Ja, ich habe Zeit. | آره، وقت دارم. | use: Zeit haben یعنی «وقت داشتن»، درست مثل فارسی: Ich habe Zeit یعنی «وقت دارم». برای «وقت ندارم» می‌گویی keine Zeit. | tip: habe را با b نرم بگو و Zeit را واضح: «هابه تسایت».
+Party | Wir machen eine Party! | یک مهمانی می‌گیریم! | use: Party یعنی «مهمانی» یا «جشن». آلمانی برای «مهمانی گرفتن» می‌گوید eine Party machen. | tip: مثل انگلیسی گفته می‌شود، با r نرم: «پارتی».
+toll | Die Party ist toll! | مهمانی عالی است! | use: toll یعنی «عالی» یا «معرکه». وقتی چیزی خیلی خوشحالت می‌کند، می‌گویی Toll!. | tip: o کوتاه است و l آخر واضح: «تُل».
+super | Super! | عالی! | use: super یعنی «عالی» یا «فوق‌العاده»، مثل toll. جوان‌ها خیلی می‌گویندش. | tip: s اول مثل «ز» است و u کشیده: «زوپا».
+
+practice:
+Hast du morgen Zeit? | فردا وقت داری؟
+Lena hat heute keine Zeit. | لنا امروز وقت ندارد.
+Die Party ist toll! | مهمانی عالی است!
+Wir machen eine Party. | یک مهمانی می‌گیریم.
+Hast du Zeit? Wir kochen zusammen! | وقت داری؟ با هم آشپزی می‌کنیم!
+Das ist toll! | این عالی است!
+Lena und Mia kommen auch. | لنا و میا هم می‌آیند.

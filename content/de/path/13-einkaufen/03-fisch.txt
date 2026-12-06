@@ -1,0 +1,34 @@
+code: de-u13-l03
+title: ماهی و مرغ
+can_do: بگویی چه غذایی می‌پزی و برایش چه لازم داری.
+
+scene: سوپرمارکتِ نزدیک خوابگاه. وندا دلش برای سبزی‌پلو با ماهی تنگ شده و می‌خواهد امشب برای خودش و میا بپزد. میا سبد خرید را هل می‌دهد.
+image: Inside a bright Berlin supermarket. Mia pushes a shopping trolley; Wanda holds a bag of long-grain rice and looks at the fish counter, where fish lie on ice; behind them, shelves with chicken and meat in the cold section and a fruit corner further away. Cheerful, everyday scene, no readable labels.
+Mia: Was kochst du heute? | امروز چه می‌پزی؟
+Wanda: Reis mit Fisch! Ich brauche Reis und Fisch. | برنج با ماهی! برنج و ماهی لازم دارم.
+- Reis mit Fisch! Ich brauchen Reis und Fisch. | برنج با ماهی! برنج و ماهی لازم دارم.
+- Reis mit Fisch! Ich brauche keinen Reis. | برنج با ماهی! برنج لازم ندارم.
+why: با ich می‌گوییم brauche، نه brauchen. و برای برنج با ماهی، برنج لازم است!
+Mia: Und Hähnchen? Kein Fleisch? | مرغ چی؟ گوشت نه؟
+Wanda: Nein, heute kein Fleisch. Aber ich brauche etwas Obst. | نه، امروز گوشت نه. ولی کمی میوه لازم دارم.
+- Nein, heute keine Fleisch. Aber ich brauche etwas Obst. | نه، امروز گوشت نه. ولی کمی میوه لازم دارم.
+- Ja, heute kein Fleisch. Aber ich brauche etwas Obst. | آره، امروز گوشت نه. ولی کمی میوه لازم دارم.
+why: Fleisch از اسم‌های das است، پس kein Fleisch، مثل kein Auto. «آره» هم اینجا با «گوشت نه» جور نیست.
+Mia: Obst ist dort! | میوه آنجاست!
+role: Wanda
+
+new:
+Reis | Ich koche Reis. | برنج می‌پزم. | use: Reis یعنی «برنج»؛ برای ما ایرانی‌ها مهم‌ترین غذا! | tip: ei مثل «آی» و s آخر مثل «س»: «رایس».
+Fisch | Ich esse gern Fisch. | ماهی دوست دارم. | use: Fisch یعنی «ماهی»؛ هم در آب، هم در بشقاب. | tip: sch مثل «ش»: «فیش».
+Hähnchen | Das Hähnchen ist lecker. | مرغ خوشمزه است. | use: Hähnchen یعنی «مرغ»، مرغی که می‌پزیم و می‌خوریم. | tip: ä مثل «اِ»ی کشیده، h دوم خوانده نمی‌شود و ch نرم است: «هِین‌شِن».
+Fleisch | Ich esse kein Fleisch. | من گوشت نمی‌خورم. | use: Fleisch یعنی «گوشت». از اسم‌های das است و جمع ندارد. | tip: ei مثل «آی» و sch مثل «ش»: «فلایش».
+etwas | Ich brauche etwas Obst. | کمی میوه لازم دارم. | use: etwas یعنی «چیزی» یا «کمی». Möchten Sie etwas trinken? یعنی «چیزی میل دارید بنوشید؟». | tip: e کوتاه و w مثل «و»: «اِتواس».
+
+practice:
+Ich brauche Reis und Fisch. | برنج و ماهی لازم دارم.
+Isst du Fleisch? | گوشت می‌خوری؟
+Wir kochen Hähnchen mit Reis. | مرغ با برنج می‌پزیم.
+Der Fisch ist sehr gut. | ماهی خیلی خوب است.
+Möchten Sie etwas trinken? | چیزی میل دارید بنوشید؟
+Ich esse kein Fleisch. | من گوشت نمی‌خورم.
+Reis mit Hähnchen ist lecker. | برنج با مرغ خوشمزه است.

@@ -1,0 +1,48 @@
+code: de-u10-l06
+title: قدم زدن
+can_do: بگویی دوست داری قدم بزنی، بدوی، موسیقی گوش بدهی یا آواز بخوانی.
+
+scene: یکشنبه، کنار رود اشپره. لنا وندا را برای قدم زدن صدا کرده؛ فلیکس هم با هدفون پشت سرشان می‌آید و آرام چیزی زمزمه می‌کند.
+image: A sunny Sunday afternoon on a path along the river Spree in Berlin, golden autumn trees, people walking. Lena, in her yellow sweater and a light coat, walks next to Wanda and chats; a few steps behind, Felix with headphones on his ears hums with his eyes half closed. Ducks on the water, a bridge in the distance.
+Lena: Am Sonntag gehen wir spazieren. Kommst du mit? | یکشنبه می‌رویم قدم بزنیم. تو هم می‌آیی؟
+Wanda: Ja, gern! Ich laufe gern. | آره، با کمال میل! پیاده‌روی را دوست دارم.
+- Ja, gern! Ich läuft gern. | آره، با کمال میل! پیاده‌روی را دوست دارم.
+- Leider! Ich laufe gern. | متأسفانه! پیاده‌روی را دوست دارم.
+why: با ich می‌گوییم laufe؛ läuft برای «او» است. leider هم برای خبر بد است، نه برای «آره».
+Lena: Super! Und Felix hört Musik und singt. | عالی! فلیکس هم موسیقی گوش می‌دهد و آواز می‌خواند.
+Wanda: Felix singt? Toll, ich will das hören! | فلیکس آواز می‌خواند؟ معرکه، می‌خواهم بشنوم!
+- Felix singt? Toll, ich will das essen! | فلیکس آواز می‌خواند؟ معرکه، می‌خواهم بخورمش!
+- Felix singt? Leider, ich will das hören! | فلیکس آواز می‌خواند؟ متأسفانه، می‌خواهم بشنوم!
+why: آواز را می‌شنویم، نمی‌خوریم! و leider اینجا جا ندارد؛ وندا خوشحال است.
+Lena: Am Sonntag um zehn! | یکشنبه ساعت ده!
+role: Wanda
+
+new:
+spazieren gehen | Wir gehen spazieren. | قدم می‌زنیم. | use: یعنی «قدم زدن» یا «گردش رفتن»: بی‌عجله و برای لذت در پارک یا کنار رودخانه راه می‌روی. آلمانی‌ها یکشنبه‌ها خیلی spazieren gehen! | tip: sp اول کلمه مثل «اشپ» است و z مثل «تس»: «اشپاتسیرن».
+laufen | Ich laufe gern. | پیاده‌روی را دوست دارم. | use: laufen یعنی «دویدن» یا «پیاده رفتن». آلمانی برای هر دو همین را می‌گوید. | tip: au مثل «آئو» است: «لائوفن».
+Musik hören | Felix hört Musik. | فلیکس موسیقی گوش می‌دهد. | use: یعنی «موسیقی گوش دادن». hören را می‌شناسی: یعنی «شنیدن». | tip: ö را با لب‌های گرد بگو: «هُورن». در Musik، u کشیده است و فشار صدا روی ik: «موزیک».
+singen | Felix singt gern. | فلیکس آواز خواندن را دوست دارد. | use: singen یعنی «آواز خواندن». | tip: s اول مثل «ز» است و ng یک «نگ»ِ نرم که g آخرش جدا شنیده نمی‌شود: «زینگن».
+
+pattern: laufen: au در «تو» و «او» äu می‌شود
+ask: بشنو: laufe، läufst، läuft. کدام‌ها صدای وسطشان عوض شد؟
+see: Ich laufe gern. | پیاده‌روی را دوست دارم.
+see: Lena läuft gern. | لنا پیاده‌روی را دوست دارد.
+note: laufen مثل fahren است: با du و er صدای وسطش عوض می‌شود.
+note: au می‌شود äu و صدایش «اُی» است: du läufst، er läuft.
+note: hören و singen عوض نمی‌شوند؛ با er فقط یک t آخرشان می‌آید: er hört، er singt.
+note: spazieren gehen هم دو تکه است: gehen دوم جمله و spazieren آخر جمله: Wir gehen spazieren.
+row: ich | *laufe* | من می‌دوم
+row: du | *läufst* | تو می‌دوی
+row: er | *läuft* | او می‌دود
+row: er | *hört* | او می‌شنود
+row: er | *singt* | او آواز می‌خواند
+row: wir | gehen | *spazieren* | ما قدم می‌زنیم
+
+practice:
+Wir gehen am Sonntag spazieren. | یکشنبه می‌رویم قدم بزنیم.
+Lena läuft oft. | لنا زیاد پیاده‌روی می‌کند.
+Läufst du gern? | پیاده‌روی را دوست داری؟
+Ich höre gern Musik. | دوست دارم موسیقی گوش بدهم.
+Felix hört Musik und singt. | فلیکس موسیقی گوش می‌دهد و آواز می‌خواند.
+Mia singt sehr schön. | میا خیلی قشنگ آواز می‌خواند.
+Kannst du singen? | آواز خواندن بلدی؟

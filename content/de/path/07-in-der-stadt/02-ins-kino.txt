@@ -1,0 +1,35 @@
+code: de-u07-l02
+title: سینما یا موزه؟
+can_do: پیشنهاد بدهی کجا برویم: سینما، موزه یا کافه.
+
+scene: یکشنبه بعدازظهر. وندا و میا بیرون آمده‌اند و نمی‌دانند کجا بروند. برلین پر از سینما و موزه است؛ جزیرهٔ موزه‌ها هم همین نزدیکی است.
+image: Sunday afternoon on a Berlin street corner near the river, with a grand old museum building with columns in the background and a small cinema with a striped awning on the corner. Mia points cheerfully at a cosy café across the street; Wanda, holding a folded city map, looks from the cinema to the museum, undecided.
+Mia: Wanda, gehen wir heute ins Kino? | وندا، امروز برویم سینما؟
+Wanda: Ins Kino? Oder ins Museum? | سینما؟ یا موزه؟
+- Ins Kino? Oder zur Museum? | سینما؟ یا موزه؟
+- Ins Kino? Oder ins Apotheke? | سینما؟ یا داروخانه؟
+why: Museum با das می‌آید، پس ins Museum، نه zur. داروخانه هم که جای گردش نیست!
+Mia: Kino, Museum ... Gehen wir ins Café! Das Café dort ist schön. | سینما، موزه... برویم کافه! آن کافه قشنگ است.
+Wanda: Toll! Ich trinke gern Kaffee. | عالی! قهوه را دوست دارم.
+- Toll! Ich gehe zur Café. | عالی! به کافه می‌روم.
+- Toll! Ich trinke gern Museum. | عالی! موزه نوشیدن را دوست دارم.
+why: Café با das می‌آید، پس ins Café، نه zur Café. موزه را هم که نمی‌نوشند!
+role: Wanda
+
+new:
+Kino | Das Kino ist dort. | سینما آنجاست. | use: Kino یعنی «سینما». | tip: i کشیده است: «کینو».
+Museum | Das Museum ist interessant. | موزه جالب است. | use: Museum یعنی «موزه». برلین بیشتر از صد و هفتاد موزه دارد! | tip: تکیه روی se است: «موزِئوم». s مثل «ز».
+Café | Das Café ist schön. | کافه قشنگ است. | use: Café یعنی «کافه»، جایی که می‌نشینی و قهوه می‌نوشی. خودِ قهوه Kaffee است؛ Café جایش است. | tip: تکیه روی آخر است: «کافه».
+ins Kino gehen | Gehen wir ins Kino? | برویم سینما؟ | use: یعنی «به سینما رفتن». Gehen wir ...? یعنی «برویم ...؟»، برای پیشنهاد دادن به دوست. | tip: ins و Kino را به هم بچسبان: «اینس‌کینو».
+
+teaches:
+ins | به | Ich gehe ins Museum. | به موزه می‌روم. | note: ins یعنی «به» (به داخلِ)، برای جاهایی که اسمشان با das می‌آید: das Kino، پس ins Kino. برای جاهای die گفتیم zur: zur Bank.
+
+practice:
+Gehen wir ins Kino? | برویم سینما؟
+Ich gehe ins Museum. | به موزه می‌روم.
+Das Café ist nah. | کافه نزدیک است.
+Mia geht ins Café. | میا به کافه می‌رود.
+Gehst du heute ins Kino? | امروز سینما می‌روی؟
+Das Museum ist interessant. | موزه جالب است.
+Ich gehe zur Bank, und du gehst ins Café. | من به بانک می‌روم و تو به کافه می‌روی.

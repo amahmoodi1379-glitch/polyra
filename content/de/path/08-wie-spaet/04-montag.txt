@@ -1,0 +1,35 @@
+code: de-u08-l04
+title: دوشنبه، سه‌شنبه...
+can_do: روزهای کاری هفته را بگویی و بگویی کدام روز چه کار داری.
+
+scene: خانم نویمان برنامهٔ هفتگی کلاس را روی تخته می‌کشد. در آلمان هفته از دوشنبه شروع می‌شود و جمعه روز کار و درس است، نه تعطیل.
+image: The classroom of the language school. Frau Neumann points at a weekly timetable drawn on the whiteboard as five columns, three of them coloured in pink; Wanda copies it into her notebook, and Paolo leans over with a hopeful grin. Morning light through big windows.
+Frau Neumann: Der Kurs ist am Montag, am Mittwoch und am Freitag. | کلاس دوشنبه، چهارشنبه و جمعه است.
+Wanda: Und am Dienstag und am Donnerstag? | سه‌شنبه و پنجشنبه چی؟
+- Und am Montag? | دوشنبه چی؟
+- Und in Dienstag und in Donnerstag? | در سه‌شنبه و در پنجشنبه چی؟
+why: خانم نویمان دوشنبه را گفته بود؛ وندا دربارهٔ روزهای دیگر می‌پرسد. پیش از روزها هم am می‌آید، مثل am Morgen.
+Frau Neumann: Dann{=در این صورت} sind Sie frei! | آن روزها آزادید!
+Wanda: Super! Am Dienstag gehen wir ins Museum, Paolo? | عالی! سه‌شنبه برویم موزه، پائولو؟
+- Super! Am Montag gehen wir ins Museum, Paolo? | عالی! دوشنبه برویم موزه، پائولو؟
+- Super! Am Dienstag wir gehen ins Museum, Paolo? | عالی! سه‌شنبه برویم موزه، پائولو؟
+why: دوشنبه کلاس دارند؛ سه‌شنبه آزادند. و بعد از am Dienstag فعل دوم است: am Dienstag gehen wir.
+Paolo: Ja, gern! Die Woche ist toll! | آره، با کمال میل! هفته عالی است!
+role: Wanda
+
+new:
+Montag | Der Kurs ist am Montag. | کلاس دوشنبه است. | use: Montag یعنی «دوشنبه»، اولین روز هفته در آلمان. این اسم از Mond آمده، یعنی «ماهِ آسمان»: «روزِ ماه». | tip: o کشیده است و g آخر مثل «ک»: «مونتاک».
+Dienstag | Am Dienstag bin ich frei. | سه‌شنبه آزادم. | use: Dienstag یعنی «سه‌شنبه». | tip: ie یک «ای» کشیده است: «دینس‌تاک».
+Mittwoch | Am Mittwoch gehe ich ins Schwimmbad. | چهارشنبه به استخر می‌روم. | use: Mittwoch یعنی «چهارشنبه». کلمه‌به‌کلمه یعنی «وسطِ هفته». | tip: ch آخر از ته گلوست: «میت‌واخ».
+Donnerstag | Hast du am Donnerstag Zeit? | پنجشنبه وقت داری؟ | use: Donnerstag یعنی «پنجشنبه». | tip: o کوتاه است: «دُنِرس‌تاک».
+Freitag | Am Freitag ist der Kurs. | جمعه کلاس است. | use: Freitag یعنی «جمعه». در آلمان جمعه روز کار و مدرسه است؛ تعطیلی آخر هفته شنبه و یکشنبه است. | tip: ei مثل «آی» است: «فرای‌تاک».
+Woche | Die Woche beginnt am Montag. | هفته از دوشنبه شروع می‌شود. | use: Woche یعنی «هفته». | tip: o کوتاه است و ch مثل «خ»: «وُخه».
+
+practice:
+Der Kurs ist am Montag. | کلاس دوشنبه است.
+Am Freitag bin ich frei. | جمعه آزادم.
+Die Woche beginnt am Montag. | هفته از دوشنبه شروع می‌شود.
+Am Mittwoch gehe ich ins Schwimmbad. | چهارشنبه به استخر می‌روم.
+Hast du am Donnerstag Zeit? | پنجشنبه وقت داری؟
+Am Dienstag arbeitet Lena. | سه‌شنبه لنا کار می‌کند.
+Eine Woche in Berlin! | یک هفته در برلین!

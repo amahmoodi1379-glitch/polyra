@@ -1,0 +1,46 @@
+code: de-u08-l08
+title: همیشه، گاهی، هرگز
+can_do: بپرسی «کِی؟» و بگویی کاری را همیشه، اغلب، گاهی یا هیچ‌وقت می‌کنی.
+
+scene: شب در آشپزخانهٔ خوابگاه. لوکاس دوباره دارد آشپزی می‌کند؛ بوی سیب‌زمینی سرخ‌کرده همه‌جا را پر کرده. وندا با یک لیوان چای کنارش ایستاده.
+image: Evening in the shared kitchen of the student residence. Lukas, wearing a funny striped apron over his flannel shirt, flips potatoes in a big frying pan with great enthusiasm; Wanda leans against the counter with a glass of tea, laughing. A weekly cooking rota on the fridge with Lukas's name written many times.
+Lukas: Wanda, wann kochst du? | وندا، تو کِی آشپزی می‌کنی؟
+Wanda: Ich koche oft am Abend, aber nie am Morgen. | اغلب سرِ شب آشپزی می‌کنم، ولی صبح هیچ‌وقت.
+- Ich koche oft zu Hause, aber nie in Kreuzberg. | اغلب در خانه آشپزی می‌کنم، ولی در کرویتسبرگ هیچ‌وقت.
+- Ich koche oft in Abend, aber nie in Morgen. | اغلب در شب آشپزی می‌کنم، ولی در صبح هیچ‌وقت.
+why: لوکاس پرسید «کِی؟»، نه «کجا؟». و پیش از بخش‌های روز am می‌گوییم: am Abend، am Morgen.
+Lukas: Und am Mittag? | ظهر چی؟
+Wanda: Manchmal. Und du? Wann kochst du? | گاهی. تو چی؟ تو کِی آشپزی می‌کنی؟
+- Manchmal. Und du? Wo kochst du? | گاهی. تو چی؟ کجا آشپزی می‌کنی؟
+- Manchmal. Und Sie? Wann kochen Sie? | گاهی. شما چطور؟ شما کِی آشپزی می‌کنید؟
+why: لوکاس همین‌جا در آشپزخانه است؛ وندا می‌پرسد کِی، نه کجا. و با دوست du می‌گوییم، نه Sie.
+Lukas: Ich? Ich koche immer! Am Morgen, am Mittag und am Abend! | من؟ من همیشه آشپزی می‌کنم! صبح، ظهر و شب!
+role: Wanda
+
+new:
+wann | Wann beginnt der Kurs? | کلاس کِی شروع می‌شود؟ | use: wann یعنی «کِی» یا «چه وقت». جوابش یک ساعت، روز یا بخشی از روز است: um neun Uhr، am Montag، am Abend. | tip: w مثل «و» و a کوتاه: «وان».
+immer | Ich trinke immer Tee. | من همیشه چای می‌نوشم. | use: immer یعنی «همیشه»: هر بار، بدون استثنا. | tip: i کوتاه است و r آخر نرم: «ایمِا».
+oft | Ich gehe oft ins Kino. | اغلب سینما می‌روم. | use: oft یعنی «اغلب» یا «زیاد»: خیلی وقت‌ها، ولی نه همیشه. | tip: o کوتاه است: «اُفت».
+manchmal | Manchmal fahre ich Fahrrad. | گاهی دوچرخه‌سواری می‌کنم. | use: manchmal یعنی «گاهی» یا «بعضی وقت‌ها». | tip: ch اینجا نرم است، مثل ich: «مانش‌مال».
+nie | Ich trinke nie Cola. | هیچ‌وقت کولا نمی‌نوشم. | use: nie یعنی «هیچ‌وقت» یا «هرگز». خودش منفی است؛ nicht لازم ندارد. | tip: ie یک «ای» کشیده است: «نی».
+
+pattern: چند وقت یک بار؟
+ask: بشنو: لوکاس و وندا هر کدام چقدر آشپزی می‌کنند؟
+see: Ich koche immer! | همیشه آشپزی می‌کنم!
+see: Ich koche oft am Abend, aber nie am Morgen. | اغلب سرِ شب آشپزی می‌کنم، ولی صبح هیچ‌وقت.
+note: از زیاد به کم: immer، oft، manchmal، nie.
+note: این کلمه‌ها معمولاً درست بعد از فعل می‌آیند: Ich koche oft.
+note: nie خودش «هیچ‌وقت ...نمی» است. فارسی می‌گوید «هیچ‌وقت نمی‌پزم» با دو منفی؛ آلمانی فقط nie: Ich koche nie، بدون nicht.
+row: ich | koche | *immer* | همیشه آشپزی می‌کنم
+row: ich | koche | *oft* | اغلب آشپزی می‌کنم
+row: ich | koche | *manchmal* | گاهی آشپزی می‌کنم
+row: ich | koche | *nie* | هیچ‌وقت آشپزی نمی‌کنم
+
+practice:
+Wann kochst du? | کِی آشپزی می‌کنی؟
+Ich koche oft am Abend. | اغلب سرِ شب آشپزی می‌کنم.
+Ich trinke nie Cola. | هیچ‌وقت کولا نمی‌نوشم.
+Manchmal gehe ich zu Fuß. | گاهی پیاده می‌روم.
+Lukas ist immer da. | لوکاس همیشه آنجاست.
+Wann hast du Zeit? | کِی وقت داری؟
+Am Wochenende bin ich oft zu Hause. | آخر هفته‌ها اغلب خانه‌ام.

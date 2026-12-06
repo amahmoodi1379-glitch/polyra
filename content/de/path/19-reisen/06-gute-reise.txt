@@ -1,0 +1,41 @@
+code: de-u19-l06
+title: سفر بخیر!
+can_do: برای مسافر آرزوی سفر خوب کنی، با «شما»ی جمع حرف بزنی و بگویی رانندگی می‌کنی یا نه.
+
+scene: کمی پیش از پرواز، مادرشان مینا از تهران تماس تصویری می‌گیرد. هر دو صورتشان را جلوی موبایل می‌گیرند. مینا نگران است که دیر نرسیده باشند.
+image: Wanda and Amir squeeze their faces together in front of Wanda's phone at the airport gate, both smiling; on the screen Mina in her bright Tehran kitchen waves, wearing her light floral scarf and glasses. Behind them a big window with a plane at the gate.
+Mina: Hallo, Wanda! Hallo, Amir! Fahrt ihr jetzt zum Flughafen? | سلام، وندا! سلام، امیر! الان دارید به فرودگاه می‌روید؟
+Wanda: Nein, Mama, wir sind schon da! | نه، مامان، ما دیگر اینجاییم!
+- Ja, Mama, wir fliegen nach Hamburg! | آره، مامان، به هامبورگ پرواز می‌کنیم!
+- Gute Reise, Mama! | سفر بخیر، مامان!
+why: آن‌ها دیگر در فرودگاه‌اند و امیر به تهران پرواز می‌کند، نه هامبورگ. مامان هم مسافر نیست!
+Amir: Wanda fährt nicht Auto, Mama. Wir fahren immer Bus und Bahn! | وندا رانندگی نمی‌کند، مامان. ما همیشه با اتوبوس و قطار می‌رویم!
+Mina: Gut! Gute Reise, Amir! Und Wanda, du kommst im Sommer, ja? | خوب است! سفر بخیر، امیر! و وندا، تو تابستان می‌آیی، نه؟
+Wanda: Ja, Mama! Im Sommer mache ich eine Reise nach Teheran. | آره، مامان! تابستان به تهران سفر می‌کنم.
+- Nein, Mama! Im Sommer mache ich eine Reise nach Teheran. | نه، مامان! تابستان به تهران سفر می‌کنم.
+- Gute Reise, Amir! Ich fahre Auto. | سفر بخیر، امیر! من رانندگی می‌کنم.
+why: وندا تابستان به تهران می‌رود، پس جوابش «آره» است. وندا هم که رانندگی نمی‌کند!
+role: Wanda
+
+new:
+gute Reise | Gute Reise, Amir! | سفر بخیر، امیر! | use: gute Reise یعنی «سفر بخیر». به کسی می‌گویی که دارد به سفر می‌رود، درست مثل فارسی. | tip: «گوته رایزه»؛ s در Reise مثل «ز».
+Auto fahren | Ich fahre nicht Auto. | من رانندگی نمی‌کنم. | use: Auto fahren یعنی «رانندگی کردن». مثل Bus fahren و Fahrrad fahren، بدون der یا das. | tip: au مثل «آئو» است: «آئوتو فارِن».
+
+pattern: با «شما»ی جمع: ihr fahrt
+ask: مامان به هر دوی آن‌ها گفت Fahrt ihr jetzt zum Flughafen?. بشنو: fahrt با ihr چه شکلی دارد؟
+see: Fahrt ihr jetzt zum Flughafen? | الان دارید به فرودگاه می‌روید؟
+see: Ihr fahrt Zug. | شما با قطار می‌روید.
+note: ihr یعنی «شما»ی خودمانی وقتی با چند نفر حرف می‌زنی، مثل مامان با وندا و امیر.
+note: با ihr، آخرِ فعل فقط t می‌آید: ihr fahrt، ihr wohnt. a در fahren اینجا ä نمی‌شود، برعکسِ du fährst.
+note: برای سؤال، مثل همیشه فعل اول می‌آید: Fahrt ihr?
+row: ihr | *fahrt* | شما می‌روید
+row: *fahrt* | ihr | شما می‌روید؟
+
+practice:
+Gute Reise! | سفر خوبی داشته باشید!
+Gute Reise, Amir! | سفر بخیر، امیر!
+Ich fahre nicht Auto. | من رانندگی نمی‌کنم.
+Fährst du gern Auto? | رانندگی را دوست داری؟
+Fahrt ihr Zug? | با قطار می‌روید؟
+Ihr fahrt nach Hamburg. | شما به هامبورگ می‌روید.
+Mein Vater fährt Auto. | پدرم رانندگی می‌کند.

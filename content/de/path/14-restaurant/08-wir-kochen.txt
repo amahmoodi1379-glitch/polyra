@@ -1,0 +1,46 @@
+code: de-u14-l08
+title: شام ایرانی
+can_do: از کسی بخواهی چیزی بیاورد و بگویی خودت چه می‌آوری.
+
+scene: آخر دسامبر، پیش از تعطیلات. وندا برای دوست‌های خوابگاه شام ایرانی می‌پزد: چلو مرغ با ته‌دیگ. هر کس قرار است چیزی بیاورد.
+image: The shared kitchen of the student residence in the evening, decorated with a few fairy lights. Wanda, in an apron, lifts the lid of a big pot of saffron rice with a golden crust; Lukas comes in with a cake box, Lena is making coffee at the machine, and Felix sets the long table with plates. Steam, laughter, a small Christmas star in the window.
+Wanda: Heute koche ich! Lukas, holst du Brot? | امروز من آشپزی می‌کنم! لوکاس، می‌روی نان بیاوری؟
+- Heute koche ich! Lukas, hole ich Brot? | امروز من آشپزی می‌کنم! لوکاس، من نان بیاورم؟
+- Heute koche ich! Lukas, isst du Brot? | امروز من آشپزی می‌کنم! لوکاس، نان می‌خوری؟
+why: وندا از لوکاس می‌خواهد برود نان بیاورد، پس با du می‌پرسد: holst du. «نان می‌خوری؟» چیز دیگری است.
+Lukas: Klar! Und ich bringe Kuchen. | حتماً! کیک هم می‌آورم.
+Lena: Und ich koche Kaffee. | و من قهوه درست می‌کنم.
+Wanda: Vielen Dank! Ihr seid super! | خیلی ممنون! شما فوق‌العاده‌اید!
+- Es tut mir leid! Ihr seid super! | متأسفم! شما فوق‌العاده‌اید!
+- Vielen Dank! Du bist ein Kuchen! | خیلی ممنون! تو یک کیک هستی!
+why: دوست‌ها کمک می‌کنند؛ وندا از همه تشکر می‌کند. اینجا جای «متأسفم» نیست.
+Lukas: Reis mit Hähnchen? Lecker! | برنج با مرغ؟ خوشمزه!
+role: Wanda
+
+new:
+holen | Holst du Brot? | می‌روی نان بیاوری؟ | use: holen یعنی «رفتن و آوردن»: جایی می‌روی، چیزی برمی‌داری و برمی‌گردی. Ich hole Brot یعنی «می‌روم نان می‌گیرم و می‌آورم». | tip: o کشیده است: «هولن».
+bringen | Ich bringe Kuchen. | کیک می‌آورم. | use: bringen یعنی «آوردن»: چیزی را با خودت پیش کسی می‌بری. به مهمانی که می‌روی می‌گویی Ich bringe Kuchen. | tip: ng آخر مثل «نگ» است، ولی g تقریباً شنیده نمی‌شود: «برینگِن».
+Kaffee kochen | Ich koche Kaffee. | قهوه درست می‌کنم. | use: Kaffee kochen یعنی «قهوه درست کردن». kochen یعنی «پختن»، ولی آلمانی برای قهوه هم همین را می‌گوید. | tip: Kaffee را با تکیه روی ka بگو: «کافه». ch در kochen از ته گلوست: «کُخِن».
+vielen Dank | Vielen Dank! | خیلی ممنون! | use: vielen Dank یعنی «خیلی ممنون»، گرم‌تر از danke. وقتی کسی برایت کار بزرگ‌تری می‌کند، می‌گویی. | tip: v مثل «ف» است، مثل viel: «فیلن دانک».
+
+pattern: holen و bringen
+ask: وندا گفت holst du و لوکاس گفت ich bringe. بشنو: آخر فعل با ich و du چه می‌شود؟
+see: Lukas, holst du Brot? | لوکاس، می‌روی نان بیاوری؟
+see: Ich bringe Kuchen. | کیک می‌آورم.
+note: holen و bringen مثل wohnen و lernen عوض می‌شوند؛ هیچ حرفی وسطشان عوض نمی‌شود.
+note: با ich آخرش e می‌آید، با du آخرش st و با er آخرش t.
+note: holen یعنی «بروی و بیاوری»؛ bringen یعنی «با خودت بیاوری».
+row: du | *holst* | تو می‌روی و می‌آوری
+row: ich | *hole* | من می‌روم و می‌آورم
+row: ich | *bringe* | من می‌آورم
+row: du | *bringst* | تو می‌آوری
+row: er | *bringt* | او می‌آورد
+
+practice:
+Ich hole Wasser. | می‌روم آب بیاورم.
+Bringst du Milch? | شیر می‌آوری؟
+Vielen Dank für das Geschenk! | خیلی ممنون بابت هدیه!
+Lukas bringt Kuchen. | لوکاس کیک می‌آورد.
+Ich hole die Pizza. | می‌روم پیتزا را بیاورم.
+Wir kochen Kaffee. | قهوه درست می‌کنیم.
+Vielen Dank, Lena! | خیلی ممنون، لنا!

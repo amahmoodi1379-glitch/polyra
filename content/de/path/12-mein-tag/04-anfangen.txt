@@ -1,0 +1,44 @@
+code: de-u12-l04
+title: کلاس شروع می‌شود
+can_do: بگویی کارت یا کلاست کی شروع می‌شود و هرکس کجا می‌رود.
+
+scene: ساعت هشت و نیم، جلوی در خوابگاه. لنا با کیفش به سرِ کار می‌رود و وندا به کلاس آلمانی. در خیابان بچه‌ها با کوله‌پشتی‌های رنگی به مدرسه می‌روند.
+image: Half past eight on a cold, bright November morning in front of the residence building in Kreuzberg. Lena, in her coat with a work bag, waves goodbye; Wanda, with her tote bag and a book under her arm, waves back. On the pavement, a few small children with colourful school backpacks walk to school with a parent. Bicycles, old apartment blocks.
+Lena: Ich gehe zur Arbeit. Und du? | من سرِ کار می‌روم. تو چی؟
+Wanda: Ich gehe zur Schule{=آموزشگاه}. Der Kurs fängt um neun Uhr an. | من می‌روم آموزشگاه. کلاس ساعت نه شروع می‌شود.
+- Ich gehe zur Schule{=آموزشگاه}. Der Kurs fange um neun Uhr an. | من می‌روم آموزشگاه. کلاس ساعت نه شروع می‌شود.
+- Ich gehe zur Arbeit. Der Kurs fängt um neun Uhr an. | من سرِ کار می‌روم. کلاس ساعت نه شروع می‌شود.
+why: کلاس یعنی «او»، پس fängt، نه fange. و وندا هنوز کار ندارد؛ او به کلاس می‌رود.
+Lena: Ist die Schule{=آموزشگاه} weit? | آموزشگاه دور است؟
+Wanda: Nein, sie ist nah. Ich gehe zu Fuß. | نه، نزدیک است. پیاده می‌روم.
+- Nein, er ist nah. Ich gehe zu Fuß. | نه، نزدیک است. پیاده می‌روم.
+- Nein, sie ist weit. Ich gehe zu Fuß. | نه، دور است. پیاده می‌روم.
+why: Schule از اسم‌های die است، پس به‌جایش sie می‌گوییم، نه er. «نه، دور است» هم با هم جور نیست.
+Lena: Oh, die Kinder gehen auch zur Schule! | اوه، بچه‌ها هم به مدرسه می‌روند!
+role: Wanda
+
+new:
+anfangen | Der Kurs fängt um neun Uhr an. | کلاس ساعت نه شروع می‌شود. | use: anfangen یعنی «شروع کردن» یا «شروع شدن»، مثل beginnen. در حرف زدنِ روزمره anfangen را بیشتر می‌شنوی. | tip: دو تکه است: an و fangen. صدا را روی an محکم کن: «آن‌فانگن».
+Schule | Die Schule ist nah. | مدرسه نزدیک است. | use: Schule یعنی «مدرسه». آموزشگاه زبانِ وندا هم برای او یک Schule است. | tip: sch مثل «ش» و u کشیده: «شوله».
+zur Schule gehen | Die Kinder gehen zur Schule. | بچه‌ها به مدرسه می‌روند. | use: یعنی «به مدرسه رفتن». zur را از zur Bank می‌شناسی؛ Schule هم از اسم‌های die است. | tip: zur و Schule را به هم بچسبان: «تسورشوله».
+zur Arbeit gehen | Ich gehe zur Arbeit. | من سرِ کار می‌روم. | use: یعنی «سرِ کار رفتن». Arbeit هم از اسم‌های die است، پس zur Arbeit. | tip: Arbeit با «آ» شروع می‌شود و ei مثل «آی»: «تسور آربایت».
+
+pattern: anfangen: an می‌رود آخر جمله
+ask: بشنو: Der Kurs fängt um neun Uhr an. an کجا رفت؟ fangen چه شد؟
+see: Der Kurs fängt um neun Uhr an. | کلاس ساعت نه شروع می‌شود.
+see: Ich fange heute an! | من امروز شروع می‌کنم!
+note: anfangen هم مثل aufstehen دوتکه است: fängt سرِ جای فعل و an آخر جمله.
+note: fangen مثل fahren است: با er، a می‌شود ä: er fängt. با ich عوض نمی‌شود: ich fange.
+note: Kinder یعنی «بچه‌ها»، جمعِ Kind: das Kind، die Kinder.
+row: der | Kurs | *fängt* | an | کلاس شروع می‌شود
+row: ich | *fange* | an | من شروع می‌کنم
+row: das | Kind | die | *Kinder* | بچه، بچه‌ها
+
+practice:
+Der Kurs fängt um neun Uhr an. | کلاس ساعت نه شروع می‌شود.
+Wann fängt der Film an? | فیلم کی شروع می‌شود؟
+Ich gehe zur Arbeit. | من سرِ کار می‌روم.
+Die Kinder gehen zur Schule. | بچه‌ها به مدرسه می‌روند.
+Die Schule ist sehr groß. | مدرسه خیلی بزرگ است.
+Lena geht um acht Uhr zur Arbeit. | لنا ساعت هشت سرِ کار می‌رود.
+Ich fange heute an! | من امروز شروع می‌کنم!

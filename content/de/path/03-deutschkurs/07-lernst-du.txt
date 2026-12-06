@@ -1,0 +1,46 @@
+code: de-u03-l07
+title: سؤال بله و نه: فعل اول
+can_do: سؤالی بپرسی که جوابش «بله» یا «نه» است.
+
+scene: سرِ کلاس، خانم نویمان دارد شاگردها را بهتر می‌شناسد و از هر کس یک سؤال می‌پرسد.
+image: The classroom again, chairs in a half circle. Frau Neumann sits on the edge of her desk with a list in her hand, asking Wanda a question; Wanda answers with confidence, and Paolo leans over towards Wanda with a curious, playful look.
+Frau Neumann: Eine Frage, Wanda: Studieren Sie hier in Berlin? | یک سؤال، وندا: شما اینجا در برلین دانشجو هستید؟
+Wanda: Ja, ich studiere hier. | بله، اینجا دانشجو هستم.
+- Ja, studiere ich hier. | بله، اینجا دانشجو هستم.
+- Ja, ich studieren hier. | بله، اینجا دانشجو هستم.
+why: جوابِ سؤال یک جملهٔ معمولی است: ich اول، بعد فعل. با ich هم studiere می‌گوییم.
+Paolo: Lernst du auch Englisch? | انگلیسی هم یاد می‌گیری؟
+Wanda: Nein, ich lerne Deutsch! | نه، من آلمانی یاد می‌گیرم!
+- Nein, lerne ich Deutsch! | نه، من آلمانی یاد می‌گیرم!
+- Nein, ich lernst Deutsch! | نه، من آلمانی یاد می‌گیرم!
+why: فعلِ اول فقط برای سؤال است؛ در جواب ich اول می‌آید. با ich هم lerne می‌گوییم.
+Paolo: Ich studiere auch hier! Die Universität ist sehr groß. | من هم اینجا دانشجو هستم! دانشگاه خیلی بزرگ است.
+role: Wanda
+
+new:
+lernen | Ich lerne Deutsch. | آلمانی یاد می‌گیرم. | use: lernen یعنی «یاد گرفتن» یا «درس خواندن»، هر درسی و هر جایی. | tip: e کوتاه است و r نرم: «لِرنِن».
+studieren | Ich studiere in Berlin. | در برلین تحصیل می‌کنم. | use: studieren یعنی «در دانشگاه درس خواندن». برای کلاس زبان یا مدرسه lernen می‌گویی. | tip: st اول «شت» است و ie یک «ای» کشیده: «شتودیرِن».
+Universität | Die Universität ist groß. | دانشگاه بزرگ است. | use: Universität یعنی «دانشگاه»: die Universität. | tip: v مثل «و» است و تأکید روی آخرش: «اونیوِرزیتِت».
+Frage | Eine Frage, bitte! | یک سؤال، لطفاً! | use: Frage یعنی «سؤال»: die Frage. سرِ کلاس، وقتی سؤالی داری، دستت را بالا می‌بری و می‌گویی Eine Frage, bitte! | tip: a کشیده است و e آخر نرم: «فراگه».
+
+pattern: سؤال بله و نه: فعل اول
+ask: بشنو: Du lernst Deutsch. و Lernst du Deutsch? کدام سؤال است؟
+see: Du lernst Deutsch. | تو آلمانی یاد می‌گیری.
+see: Lernst du Deutsch? | آلمانی یاد می‌گیری؟
+note: در فارسی سؤالِ بله و نه همان جمله است، با صدای بالا در آخر.
+note: آلمانی هم گاهی همین کار را می‌کند (Du bist Wanda?)، ولی بیشتر فعل را اول جمله می‌گذارد: Lernst du Deutsch?
+note: جوابش با ja یا nein شروع می‌شود، و در جواب دوباره ich اول می‌آید: Ja, ich lerne Deutsch.
+row: du | lernst | Deutsch | تو آلمانی یاد می‌گیری
+row: *lernst* | du | Deutsch | آلمانی یاد می‌گیری؟
+row: ich | lerne | Deutsch | من آلمانی یاد می‌گیرم
+row: ich | studiere | hier | من اینجا دانشجو هستم
+row: *studieren* | Sie | hier | شما اینجا دانشجو هستید؟
+
+practice:
+Lernst du Englisch? | انگلیسی یاد می‌گیری؟
+Ja, ich lerne Englisch. | آره، انگلیسی یاد می‌گیرم.
+Kommst du aus Italien? | اهل ایتالیایی؟
+Wohnst du in Kreuzberg? | در کرویتسبرگ زندگی می‌کنی؟
+Ist das eine Frage? | این یک سؤال است؟
+Sprichst du Deutsch? | آلمانی حرف می‌زنی؟
+Ist die Universität groß? | دانشگاه بزرگ است؟

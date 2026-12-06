@@ -1,0 +1,47 @@
+code: de-u02-l05
+title: «او»: er، sie، es
+can_do: به‌جای اسم کسی یا چیزی بگویی «او» یا «آن»، و دوستانت را معرفی کنی.
+
+scene: میا، همان دختری که در کافه با او آشنا شد، اولین بار به خوابگاه آمده. دنبال دوست‌های تازهٔ وندا می‌گردد.
+image: The common room of the student residence, a big old sofa and a plant. Mia, with her sketchbook under her arm, looks around curiously; Wanda points down the corridor where Lukas waves from far away, while Lena sits close by with a cup of tea.
+Mia: Hallo, Wanda! Wo ist Lukas? | سلام، وندا! لوکاس کجاست؟
+Wanda: Lukas? Er ist dort. | لوکاس؟ آنجاست.
+- Lukas? Sie ist dort. | لوکاس؟ آنجاست.
+- Lukas? Es ist dort. | لوکاس؟ آنجاست.
+why: لوکاس مرد است، پس به‌جای او er می‌گوییم.
+Mia: Und Lena? | لنا چی؟
+Wanda: Lena? Sie ist da! | لنا؟ آنجاست!
+- Lena? Er ist da! | لنا؟ آنجاست!
+- Lena? Das ist ein Buch! | لنا؟ این یک کتاب است!
+why: لنا زن است، پس sie. و لنا کتاب نیست!
+Mia: Oh, hallo, Lena! Lukas ist ein Freund, ja? | اوه، سلام، لنا! لوکاس یک دوست است، نه؟
+role: Wanda
+
+new:
+Freund | Lukas ist ein Freund. | لوکاس یک دوست است. | use: Freund یعنی «دوست»، وقتی دوست مرد است: der Freund. | tip: eu مثل «اُی» است و d آخر مثل «ت»: «فرُیْنت».
+Freundin | Lena ist eine Freundin. | لنا یک دوست است. | use: Freundin یعنی «دوست»، وقتی دوست زن است: die Freundin. آن in آخر نشان می‌دهد زن است. | tip: «فرُیْن‌دین»؛ اینجا d خودِ «د» است.
+Mann | Der Mann ist dort. | آن مرد آنجاست. | use: Mann یعنی «مرد»: der Mann. | tip: a کوتاه است و nn یک «ن» ساده: «مان».
+Frau | Die Frau ist hier. | آن زن اینجاست. | use: Frau را می‌شناسی: پیش از اسم یعنی «خانم»، مثل Frau Becker. با die و تنها یعنی «زن»: die Frau. | tip: au مثل «آئو» است: «فرائو».
+
+pattern: er، sie، es: برای آدم‌ها و چیزها
+ask: بشنو. وندا برای لوکاس چه گفت و برای لنا چه؟
+see: Lukas? Er ist dort. | لوکاس؟ آنجاست.
+see: Lena? Sie ist da! | لنا؟ آنجاست!
+note: فارسی برای مرد و زن یک «او» دارد.
+note: آلمانی برای مرد er می‌گوید و برای زن sie.
+note: برای چیزها هم همین‌ها را می‌گوید، از روی der، die و das: der می‌شود er، die می‌شود sie و das می‌شود es. پس کلید (der Schlüssel) er است!
+note: sie با s کوچک یعنی «او»ی زن؛ Sie با S بزرگ یعنی «شما». صدایشان یکی است.
+row: der | Schlüssel | *er* | کلید: آن
+row: die | Lampe | *sie* | چراغ: آن
+row: das | Bett | *es* | تخت: آن
+row: der | Mann | *er* | مرد: او
+row: die | Frau | *sie* | زن: او
+
+practice:
+Wo ist der Tisch? Er ist dort. | میز کجاست؟ آنجاست.
+Die Lampe? Sie ist hier. | چراغ؟ اینجاست.
+Wo ist das Bett? Es ist da. | تخت کجاست؟ آنجاست.
+Jonas ist ein Freund. | یوناس یک دوست است.
+Mia ist eine Freundin. | میا یک دوست است.
+Wo ist die Frau? Sie ist dort. | آن زن کجاست؟ آنجاست.
+Der Schlüssel? Er ist hier! | کلید؟ اینجاست!

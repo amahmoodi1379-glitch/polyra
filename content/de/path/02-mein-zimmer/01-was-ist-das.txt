@@ -1,0 +1,38 @@
+code: de-u02-l01
+title: این چیست؟
+can_do: چیزی را نشان بدهی، بپرسی «این چیست؟» و اسمش را بگویی.
+
+scene: وندا تازه در اتاقش در خوابگاه جا افتاده. لوکاس جعبه‌ای می‌آورد که دانشجوی قبلی جا گذاشته، و وندا یکی‌یکی چیزها را بیرون می‌آورد.
+image: Wanda's small, still half-empty room in the student residence. Lukas has just put a cardboard box on the floor and grins; Wanda kneels beside it and holds up a framed picture of a lake with a curious look, an old book still in the box. Afternoon light from a tall window.
+Lukas: Hallo, Wanda! Bitte! | سلام، وندا! بفرما!
+Wanda: Danke, Lukas! Was ist das? | ممنون، لوکاس! این چیست؟
+- Danke! Ich bin Lukas. | ممنون! من لوکاس هستم.
+- Gute Nacht, Lukas! | شب بخیر، لوکاس!
+why: لوکاس برایش جعبه‌ای آورده. وندا تشکر می‌کند و می‌پرسد توی جعبه چیست. (وندا لوکاس نیست، و روز است، نه شب!)
+Lukas: Das ist ein Buch. Und hier? | این یک کتاب است. اینجا چی؟
+Wanda: Hier ist ein Bild! | اینجا یک عکس هست!
+- Hier ist ein Taxi! | اینجا یک تاکسی هست!
+- Das ist ein Hotel! | این یک هتل است!
+why: تاکسی و هتل که توی جعبه جا نمی‌شوند! وندا یک عکس پیدا کرده.
+Lukas: Ein Bild? Oh, sehr gut! | یک عکس؟ اوه، خیلی خوب!
+role: Wanda
+
+new:
+was | Was ist das? | این چیست؟ | use: was یعنی «چه» یا «چی». با Was ist das? چیزی را نشان می‌دهی و اسمش را می‌پرسی: «این چیست؟». | tip: w مثل «و» است و a کوتاه؛ s آخر یک «س» است: «واس».
+Buch | Das ist ein Buch. | این یک کتاب است. | use: Buch یعنی «کتاب». روی کارتش می‌بینی das Buch؛ این das را در درس بعد بهتر می‌شناسی. | tip: u کشیده است و ch بعد از u از ته گلوست، مثل «خ»: «بوخ».
+Bild | Das ist ein Bild. | این یک عکس است. | use: Bild یعنی «عکس» یا «تصویر». تابلوی روی دیوار هم Bild است. | tip: i کوتاه است و d آخر مثل «ت» گفته می‌شود: «بیلت».
+hier | Hier ist ein Buch. | یک کتاب اینجاست. | use: hier یعنی «اینجا»، همان جایی که خودت هستی. | tip: ie یک «ای» کشیده است و r آخر تقریباً شنیده نمی‌شود: «هیا».
+
+teaches:
+das | این | Das ist ein Bild. | این یک عکس است. | note: das اینجا یعنی «این» یا «آن». با Das ist ... چیزی را نشان می‌دهی و اسمش را می‌گویی. das کار دیگری هم دارد که درس بعد می‌بینی.
+ist | است | Das ist ein Buch. | این یک کتاب است. | note: ist یعنی «است»، و صدایش هم شبیه «است» فارسی است! فقط جایش فرق دارد: درست بعد از das می‌آید، نه آخر جمله.
+ein | یک | Ein Buch? Danke! | یک کتاب؟ ممنون! | note: ein یعنی «یک». پیش از اسم چیزها می‌آید: ein Buch یعنی «یک کتاب». ei مثل «آی» است: «آین».
+
+practice:
+Was ist das? | این چیست؟
+Das ist ein Bild. | این یک عکس است.
+Ein Buch? Danke, Lukas! | یک کتاب؟ ممنون، لوکاس!
+Und das? Das ist ein Hotel. | و این؟ این یک هتل است.
+Hier ist ein Taxi! | اینجا یک تاکسی هست!
+Was ist das? Kaffee? | این چیست؟ قهوه؟
+Hier ist ein Bild. Sehr gut! | یک عکس اینجاست. خیلی خوب!

@@ -1,0 +1,47 @@
+code: de-u11-l08
+title: در پارک
+can_do: بگویی در پارک چه هست و جمعِ چند اسمِ طبیعت را بگویی.
+
+scene: یک یکشنبهٔ سرد و آفتابی در نوامبر. لنا وندا را به تمپلهوفر فِلد برده؛ فرودگاه قدیمی برلین که حالا یک پارک خیلی بزرگ است. مردم دوچرخه‌سواری می‌کنند، بادبادک هوا می‌کنند و سگ‌هایشان را می‌گردانند.
+image: Tempelhofer Feld in Berlin on a cold sunny Sunday in November: a huge open field with the old airport runway, the long curved airport building far away, a few bare trees, kites in the sky and birds flying. Lena, in a yellow hat and her coat, walks with Wanda along the runway; a dachshund in a little coat runs towards them, and Frau Becker follows in the distance.
+Lena: Der Park ist sehr groß! | پارک خیلی بزرگ است!
+Wanda: Ja! Es gibt Bäume und Vögel. | آره! درخت و پرنده هست.
+- Ja! Es gibt Baum und Vögel. | آره! درخت و پرنده هست.
+- Nein! Es gibt keine Bäume. | نه! درخت نیست.
+why: وقتی چندتا درخت هست، می‌گوییم Bäume. و آن‌جا درخت هست؛ وندا دارد می‌بیندشان!
+Lena: Im Frühling gibt es hier auch Blumen. | بهار اینجا گل هم هست.
+Wanda: Und Tiere? Oh, ein Hund! | حیوان چی؟ اوه، یک سگ!
+- Und Tiere? Oh, eine Hund! | حیوان چی؟ اوه، یک سگ!
+- Und Tiere? Oh, ein Blume! | حیوان چی؟ اوه، یک گل!
+why: Hund از اسم‌های der است، پس ein Hund. گل هم حیوان نیست، و Blume از اسم‌های die است: eine Blume.
+Lena: Oh! Und das ist Frau Becker! | اوه! و این هم خانم بکر است!
+role: Wanda
+
+new:
+Park | Der Park ist sehr groß. | پارک خیلی بزرگ است. | use: Park یعنی «پارک»، درست مثل فارسی. | tip: a کشیده و r نرم: «پارک».
+Baum | Der Baum ist sehr alt. | این درخت خیلی پیر است. | use: Baum یعنی «درخت». | tip: au مثل «آئو» است: «باوم».
+Blume | Die Blume ist schön. | گل قشنگ است. | use: Blume یعنی «گل». | tip: u کشیده و e آخر یک «ـه»ی نرم: «بلومه».
+Vogel | Der Vogel singt. | پرنده آواز می‌خواند. | use: Vogel یعنی «پرنده». | tip: V اینجا مثل «ف» است و o کشیده: «فوگل».
+Tier | Der Hund ist ein Tier. | سگ یک حیوان است. | use: Tier یعنی «حیوان» یا «جانور». | tip: ie یک «ای»ِ کشیده است و r آخر نرم: «تیا».
+
+pattern: جمع: Bäume، Blumen، Vögel، Tiere
+ask: بشنو: یکی و چندتا. آخر کلمه‌ها چه شد؟ صدای وسطشان چه؟
+see: Der Baum ist alt. | درخت پیر است.
+see: Die Bäume sind alt. | درخت‌ها پیرند.
+note: برای چندتا، آلمانی همیشه die می‌گوید: die Bäume، die Blumen، die Vögel، die Tiere.
+note: آخر کلمه هم عوض می‌شود: گاهی e (Tiere)، گاهی n (Blumen)، و گاهی هیچ (Vögel).
+note: گاهی صدای وسط هم عوض می‌شود: Baum می‌شود Bäume و Vogel می‌شود Vögel، مثل Buch و Bücher.
+note: پس هر اسم را با جمعش یاد بگیر.
+row: der | Baum | die | *Bäume* | درخت، درخت‌ها
+row: die | Blume | die | *Blumen* | گل، گل‌ها
+row: der | Vogel | die | *Vögel* | پرنده، پرنده‌ها
+row: das | Tier | die | *Tiere* | حیوان، حیوان‌ها
+
+practice:
+Der Park ist schön. | پارک قشنگ است.
+Im Park gibt es Bäume. | در پارک درخت هست.
+Die Blumen sind schön. | گل‌ها قشنگ‌اند.
+Die Vögel singen. | پرنده‌ها آواز می‌خوانند.
+Mia mag Tiere. | میا حیوان‌ها را دوست دارد.
+Im Winter gibt es keine Blumen. | زمستان گل نیست.
+Der Baum ist sehr alt. | این درخت خیلی پیر است.

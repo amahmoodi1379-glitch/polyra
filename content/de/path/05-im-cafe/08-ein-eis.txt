@@ -1,0 +1,46 @@
+code: de-u05-l08
+title: یک بستنی!
+can_do: در بستنی‌فروشی انتخاب کنی و بگویی «... می‌گیرم» و «با ...».
+
+scene: یک بعدازظهرِ آفتابی و گرم در پاییز. میا وندا را به بستنی‌فروشیِ ایتالیاییِ محبوبش در کرویتسبرگ می‌برد؛ برلینی‌ها حتی در پاییز هم بستنی می‌خورند!
+image: A colourful little ice-cream café in Kreuzberg with a long glass counter full of ice-cream tubs: chocolate, banana, orange, strawberry. Mia, pink hair shining in the sun, points excitedly at the chocolate; Wanda leans over the glass, undecided. Outside, people sit on benches with cones.
+Mia: Ich nehme ein Eis. Und du? | من یک بستنی می‌گیرم. تو چی؟
+Wanda: Ich nehme auch ein Eis, mit Schokolade! | من هم یک بستنی می‌گیرم، با شکلات!
+- Ich nimmst auch ein Eis, mit Schokolade! | من هم یک بستنی می‌گیرم، با شکلات!
+- Ich nehme auch einen Eis, mit Schokolade! | من هم یک بستنی می‌گیرم، با شکلات!
+why: با ich می‌گوییم nehme. Eis هم از اسم‌های das است، پس ein Eis، نه einen.
+Mia: Mit Schokolade? Lecker! | با شکلات؟ خوشمزه است!
+Wanda: Und du? Nimmst du auch Schokolade? | تو چی؟ تو هم شکلات می‌گیری؟
+- Und du? Nehme du auch Schokolade? | تو چی؟ تو هم شکلات می‌گیری؟
+- Und du? Nimmt du auch Schokolade? | تو چی؟ تو هم شکلات می‌گیری؟
+why: با du می‌گوییم nimmst؛ nehme برای ich است و nimmt برای er.
+Mia: Nein, ich nehme ein Eis mit Banane! | نه، من بستنی موزی می‌گیرم!
+role: Wanda
+
+new:
+nehmen | Ich nehme ein Eis. | من یک بستنی می‌گیرم. | use: nehmen یعنی «برداشتن» یا «گرفتن». در کافه و مغازه وقتی انتخاب می‌کنی هم می‌گویی: Ich nehme ... یعنی «من ... می‌گیرم». | tip: eh یک «ای» کشیده است: «نِیمِن».
+Eis | Das Eis ist lecker! | بستنی خوشمزه است! | use: Eis یعنی «بستنی»: das Eis. همین کلمه «یخ» هم هست، ولی در کافه یعنی بستنی. | tip: ei مثل «آی» است: «آیس».
+Schokolade | Ich esse gern Schokolade. | شکلات دوست دارم. | use: Schokolade یعنی «شکلات»: die Schokolade. | tip: sch مثل «ش» است، تأکید روی la و e آخر نرم: «شوکولاده».
+lecker | Der Kuchen ist lecker! | کیک خوشمزه است! | use: lecker یعنی «خوشمزه». برای غذا و نوشیدنی زیاد می‌گویی، مخصوصاً وقتی واقعاً خوشت آمده. | tip: e اول کوتاه است و er آخر نرم: «لِکا».
+mit | Kaffee mit Milch, bitte. | قهوه با شیر، لطفاً. | use: mit یعنی «با». برعکسِ ohne است: mit Milch، ohne Milch. | tip: i کوتاه است: «میت».
+
+pattern: nehmen: می‌گیرم، می‌گیری
+ask: بشنو: ich nehme و du nimmst. چند چیز عوض شد؟
+see: Ich nehme ein Eis. | من یک بستنی می‌گیرم.
+see: Nimmst du auch Schokolade? | تو هم شکلات می‌گیری؟
+note: nehmen هم مثل sprechen است، ولی کمی بیشتر عوض می‌شود: با du و er، e می‌شود i، h می‌افتد و m دوتا می‌شود: nimmst، nimmt.
+note: با ich و Sie عوض نمی‌شود: ich nehme، Sie nehmen.
+note: در کافه و بستنی‌فروشی، Ich nehme ... یعنی «من ... می‌گیرم»، درست مثل Ich möchte ....
+row: ich | *nehme* | من می‌گیرم
+row: du | *nimmst* | تو می‌گیری
+row: er | *nimmt* | او می‌گیرد
+row: Sie | *nehmen* | شما می‌گیرید
+
+practice:
+Nimmst du ein Eis? | بستنی می‌گیری؟
+Paolo nimmt einen Kaffee mit Milch. | پائولو یک قهوه با شیر می‌گیرد.
+Das Eis ist sehr lecker! | بستنی خیلی خوشمزه است!
+Ich nehme Tee mit Zucker. | من چای با شکر می‌گیرم.
+Was nehmen Sie? | شما چه می‌گیرید؟
+Eis mit Schokolade, bitte! | بستنی با شکلات، لطفاً!
+Die Pizza ist lecker! | پیتزا خوشمزه است!

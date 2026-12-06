@@ -1,0 +1,48 @@
+code: de-u16-l04
+title: جلوی خانه
+can_do: بگویی چیزی جلو، پشت، بین یا بالای چیز دیگری است، و ایستاده است یا خوابیده.
+
+scene: وندا و میا از خانه بیرون می‌آیند. میا دوچرخه‌اش را همیشه در حیاط پشتی می‌گذارد؛ در برلین دوچرخه را جلوی خانه زیاد می‌دزدند!
+image: The back courtyard of the Neukölln building in winter: a bare tree, a small parked car and, between them, Mia's old pink bicycle. Mia points proudly at her bike; Wanda, wrapped in her teal scarf, looks surprised. A lamp hangs over a small garden table near the door.
+Mia: Mein Fahrrad steht hinter dem Haus. | دوچرخه‌ام پشت خانه است.
+Wanda: Hinter dem Haus? Nicht vor dem Haus? | پشت خانه؟ جلوی خانه نه؟
+- Unter dem Haus? Nicht vor dem Haus? | زیر خانه؟ جلوی خانه نه؟
+- Hinter der Haus? Nicht vor der Haus? | پشت خانه؟ جلوی خانه نه؟
+why: میا گفت hinter dem Haus، «پشت خانه». Haus از das است، پس dem Haus، نه der Haus.
+Mia: Nein! Es steht zwischen dem Baum und dem Auto. | نه! بین درخت و ماشین است.
+Wanda: Und die Lampe? Sie ist über dem Tisch! | و چراغ؟ بالای میز است!
+- Und die Lampe? Sie liegt unter dem Auto! | و چراغ؟ زیر ماشین افتاده!
+- Und die Lampe? Er ist über dem Tisch! | و چراغ؟ بالای میز است!
+why: چراغ بالای میز آویزان است. Lampe از die است، پس sie، نه er.
+Mia: Ja! Die Lampe ist neu. | آره! چراغ نو است.
+role: Wanda
+
+new:
+vor | Das Auto steht vor dem Haus. | ماشین جلوی خانه است. | use: vor یعنی «جلوی». آن را در Viertel vor vier هم دیده‌ای، که یعنی «پیش از». | tip: v اینجا مثل «ف» است: «فُر».
+hinter | Mein Fahrrad steht hinter dem Haus. | دوچرخه‌ام پشت خانه است. | use: hinter یعنی «پشتِ»، ضدِ vor. | tip: i کوتاه است و r آخر نرم: «هینتِر».
+zwischen | Es steht zwischen dem Baum und dem Auto. | بین درخت و ماشین است. | use: zwischen یعنی «بینِ». بعدش دو چیز می‌آید، با und: zwischen dem Baum und dem Auto. | tip: z «تس» است و sch «ش»: «تسویشن».
+über | Die Lampe ist über dem Tisch. | چراغ بالای میز است. | use: über یعنی «بالای»: بالای چیزی، ولی بی‌آنکه به آن بچسبد. چیزی که به آن چسبیده auf است. | tip: ü کشیده است، با لب‌های گرد: «اوبِر».
+stehen | Das Fahrrad steht vor dem Haus. | دوچرخه جلوی خانه است. | use: stehen یعنی «ایستادن»؛ با «ایستادن» فارسی هم‌ریشه است! برای چیزهایی که سرپا هستند هم می‌گوییم: دوچرخه، ماشین، میز، کمد. | tip: st اول «شت» است و e کشیده: «شتی‌اِن».
+
+pattern: ایستاده یا خوابیده: steht و liegt
+ask: میا گفت Mein Fahrrad steht ... و در درس قبل وندا گفت Der Schlüssel liegt .... بشنو: چرا یکی steht است و یکی liegt؟
+see: Mein Fahrrad steht hinter dem Haus. | دوچرخه‌ام پشت خانه است.
+see: Der Schlüssel liegt auf dem Tisch. | کلید روی میز است.
+note: فارسی برای جای چیزها بیشتر می‌گوید «است». آلمانی نگاه می‌کند چیز چطور قرار دارد.
+note: چیزی که سرپاست steht: دوچرخه، ماشین، کمد، صندلی.
+note: چیزی که خوابیده liegt: کلید، کتاب، موبایل.
+note: بعد از vor، hinter، zwischen و über هم، مثل auf و unter: dem برای der و das، و der برای die.
+row: das | Fahrrad | *steht* | دوچرخه (سرپا) هست
+row: das | Buch | *liegt* | کتاب (خوابیده) هست
+row: *vor* | dem | Haus | جلوی خانه
+row: *hinter* | dem | Haus | پشت خانه
+row: *über* | dem | Tisch | بالای میز
+
+practice:
+Das Auto steht vor dem Haus. | ماشین جلوی خانه است.
+Der Stuhl steht hinter dem Tisch. | صندلی پشت میز است.
+Die Katze liegt zwischen dem Sofa und dem Bett. | گربه بین مبل و تخت است.
+Das Bild ist über dem Sofa. | تابلو بالای مبل است.
+Der Schrank steht neben der Tür. | کمد کنار در است.
+Wo steht das Fahrrad? | دوچرخه کجاست؟
+Die Lampe steht neben dem Bett. | چراغ کنار تخت است.

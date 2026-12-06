@@ -1,0 +1,46 @@
+code: de-u03-l02
+title: من ایرانی‌ام
+can_do: بگویی اهل کجایی و چه کاره‌ای: دانشجو، معلم، ایرانی.
+
+scene: زنگ تفریح. پائولو و وندا کنار پنجرهٔ کلاس ایستاده‌اند و بیشتر با هم آشنا می‌شوند.
+image: The corridor of the language school during the break, a coffee machine and a noticeboard. Paolo, in his leather jacket, talks with his hands; Wanda holds a paper cup and laughs. Through an open classroom door Frau Neumann can be seen at her desk.
+Paolo: Du kommst aus Iran. Du bist Iranerin? | تو اهل ایرانی. ایرانی هستی؟
+Wanda: Ja, ich bin Iranerin. Ich bin Studentin. | آره، ایرانی‌ام. دانشجو هستم.
+- Ja, ich bin Iraner. Ich bin Student. | آره، ایرانی‌ام. دانشجو هستم.
+- Ja, ich bin Lehrerin. Ich bin Frau Neumann. | آره، معلم هستم. من خانم نویمان هستم.
+why: وندا زن است، پس آخرِ کلمه in می‌آید: Iranerin، Studentin. و معلم، خانم نویمان است!
+Paolo: Ich bin Student. Und Frau Neumann? | من دانشجو هستم. خانم نویمان چی؟
+Wanda: Sie ist Lehrerin! | او معلم است!
+- Er ist Lehrer! | او معلم است!
+- Sie ist Studentin! | او دانشجو است!
+why: خانم نویمان زن است: sie و Lehrerin. و او معلمِ کلاس است، نه دانشجو.
+Paolo: Ja! Eine Lehrerin aus Berlin. | آره! یک معلم اهل برلین.
+role: Wanda
+
+new:
+Iraner | Reza ist Iraner. | رضا ایرانی است. | use: Iraner یعنی «ایرانی»، برای مرد: der Iraner. | tip: «ایرانا»؛ er آخر نرم است.
+Iranerin | Ich bin Iranerin. | من ایرانی هستم. | use: Iranerin یعنی «ایرانی»، برای زن: die Iranerin. وندا می‌گوید Ich bin Iranerin. | tip: «ایرانِرین»؛ تأکید روی «را».
+Student | Paolo ist Student. | پائولو دانشجو است. | use: Student یعنی «دانشجو»، برای مرد: der Student. | tip: St اول «شت» است: «شتودِنت».
+Studentin | Ich bin Studentin. | من دانشجو هستم. | use: Studentin یعنی «دانشجو»، برای زن: die Studentin. | tip: «شتودِنتین».
+Lehrer | Herr Weber ist Lehrer. | آقای وبر معلم است. | use: Lehrer یعنی «معلم»، برای مرد: der Lehrer. | tip: eh یک «ای»ِ کشیده است و er آخر نرم: «لِرا».
+Lehrerin | Frau Neumann ist Lehrerin. | خانم نویمان معلم است. | use: Lehrerin یعنی «معلم»، برای زن: die Lehrerin. | tip: «لِرِرین».
+
+pattern: برای زن‌ها: in آخر کلمه
+ask: بشنو: Student و Studentin. کدام برای وندا است؟
+see: Paolo ist Student. | پائولو دانشجو است.
+see: Wanda ist Studentin. | وندا دانشجو است.
+note: در فارسی «دانشجو» برای زن و مرد یکی است.
+note: آلمانی برای زن in به آخر کلمه اضافه می‌کند: Student، Studentin. همیشه با die: die Studentin.
+note: وقتی می‌گویی اهل کجایی یا چه کاره‌ای، ein نمی‌گویی: Ich bin Studentin، نه «ich bin eine Studentin».
+row: der | Lehrer | die | *Lehrerin* | معلم (مرد)، معلم (زن)
+row: der | Student | die | *Studentin* | دانشجو (مرد)، دانشجو (زن)
+row: der | Iraner | die | *Iranerin* | ایرانی (مرد)، ایرانی (زن)
+
+practice:
+Mia ist Studentin. | میا دانشجو است.
+Du bist Lehrer? | تو معلمی؟
+Ich bin Iranerin, aus Teheran. | من ایرانی‌ام، اهل تهران.
+Paolo ist Student. Er kommt aus Italien. | پائولو دانشجو است. اهل ایتالیاست.
+Der Lehrer kommt aus Hamburg. | معلم اهل هامبورگ است.
+Sie sind Lehrerin? | شما معلم هستید؟
+Lukas ist Student, und Lena ist Studentin. | لوکاس دانشجو است، و لنا هم دانشجو است.

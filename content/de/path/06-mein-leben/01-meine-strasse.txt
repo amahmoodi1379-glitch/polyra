@@ -1,0 +1,39 @@
+code: de-u06-l01
+title: خیابانم
+can_do: بگویی کجا زندگی می‌کنی، آدرس را بپرسی و بگویی جایی دور است یا نزدیک.
+
+scene: عصر است. وندا و میا از کافهٔ سرِ کوچه بیرون می‌آیند. میا می‌خواهد بداند خانهٔ وندا کجاست.
+image: Late afternoon on a leafy Kreuzberg street with old apartment blocks, tall windows and bicycles leaning on railings. Wanda and Mia have just stepped out of the small corner café; Wanda points down the street towards a tall old building, and Mia, sketchbook under her arm, looks where she points. Golden autumn light, yellow leaves on the pavement.
+Mia: Wo wohnst du, Wanda? Ist das weit? | کجا زندگی می‌کنی، وندا؟ دور است؟
+Wanda: Nein, das ist nah! Ich wohne hier, in Kreuzberg. | نه، نزدیک است! همین‌جا، در کرویتسبرگ زندگی می‌کنم.
+- Nein, das ist weit! Ich wohne hier, in Kreuzberg. | نه، دور است! همین‌جا، در کرویتسبرگ زندگی می‌کنم.
+- Ja, ich wohne in Teheran. | آره، در تهران زندگی می‌کنم.
+why: وندا همین نزدیکی زندگی می‌کند، پس nah یعنی «نزدیک». «همین‌جا» و «دور» با هم جور درنمی‌آیند! وندا حالا در برلین زندگی می‌کند، نه در تهران.
+Mia: Und die Straße? Wie ist die Adresse? | خیابانش چی؟ آدرس چیست؟
+Wanda: Die Adresse? Hier, bitte! Die Straße ist sehr schön. | آدرس؟ بفرما! خیابان خیلی قشنگ است.
+- Die Adresse? Nein, danke! | آدرس؟ نه، ممنون!
+- Die Adresse? Zwei Euro, bitte! | آدرس؟ دو یورو، لطفاً!
+why: میا آدرس را می‌خواهد؛ وندا آن را نشانش می‌دهد و می‌گوید Hier, bitte. آدرس که پول ندارد!
+Mia: Und das Zentrum? | مرکز شهر چی؟
+Wanda: Das Zentrum ist weit, aber Kreuzberg ist schön! | مرکز شهر دور است، ولی کرویتسبرگ قشنگ است!
+- Das Zentrum ist nah, aber weit! | مرکز شهر نزدیک است، ولی دور!
+- Das Zentrum ist eine Straße. | مرکز شهر یک خیابان است.
+why: nah و weit ضد هم‌اند؛ یک جا نمی‌تواند هم نزدیک باشد هم دور. و مرکز شهر یک خیابان نیست.
+role: Wanda
+
+new:
+Straße | Die Straße ist schön. | خیابان قشنگ است. | use: Straße یعنی «خیابان». خانه، کافه و نانوایی همه در یک Straße هستند؛ اسم خیابان‌های آلمانی هم معمولاً با ـstraße تمام می‌شود. | tip: St اول مثل «اِشت» است و ß مثل «س». a کشیده است: «اِشتراسه».
+Adresse | Wie ist die Adresse? | آدرس چیست؟ | use: Adresse یعنی «آدرس» یا «نشانی»، همان کلمه‌ای که فارسی هم دارد. برای پرسیدن آدرس می‌گویی Wie ist die Adresse?. | tip: تکیه روی وسط است: «آدرِسه». e آخر نرم و کوتاه است.
+Zentrum | Das Zentrum ist weit. | مرکز شهر دور است. | use: Zentrum یعنی «مرکز»، و بیشتر یعنی «مرکز شهر»، جایی که مغازه‌ها و آدم‌ها زیادند. | tip: Z آلمانی همیشه مثل «تس» است: «تسِنتروم».
+weit | Ist das weit? | دور است؟ | use: weit یعنی «دور». وقتی راه زیاد است و باید زیاد راه بروی، می‌گویی Das ist weit. | tip: w مثل «و» و ei مثل «آی»: «وایت».
+nah | Nein, das ist nah. | نه، نزدیک است. | use: nah یعنی «نزدیک»، ضدِ weit. Das ist nah یعنی «نزدیک است»، چند قدم بیشتر نیست. | tip: h خوانده نمی‌شود و فقط a را کشیده می‌کند: «نا».
+
+practice:
+Die Straße ist sehr schön. | خیابان خیلی قشنگ است.
+Ist das Zentrum weit? | مرکز شهر دور است؟
+Nein, das ist nah. | نه، نزدیک است.
+Wie ist die Adresse, bitte? | آدرس چیست، لطفاً؟
+Die Bäckerei ist nah. | نانوایی نزدیک است.
+Iran ist weit. | ایران دور است.
+Lena wohnt in Kreuzberg. Das ist nah! | لنا در کرویتسبرگ زندگی می‌کند. نزدیک است!
+Die Straße ist alt, aber schön. | خیابان قدیمی است، ولی قشنگ.

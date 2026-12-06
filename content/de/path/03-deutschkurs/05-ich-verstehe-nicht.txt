@@ -1,0 +1,43 @@
+code: de-u03-l05
+title: نمی‌فهمم!
+can_do: بگویی چیزی را نمی‌فهمی و مؤدبانه بخواهی دوباره بگویند.
+
+scene: سرِ کلاس، خانم نویمان یک کلمهٔ تازه را خیلی تند می‌گوید. وندا چیزی نمی‌فهمد؛ پائولو هم همین‌طور.
+image: The classroom of the language school. Frau Neumann stands at the whiteboard with a marker, a simple drawing of a fridge on the board; Wanda leans forward with a puzzled face and a hand behind her ear, while Paolo next to her shrugs dramatically.
+Frau Neumann: Das Wort ist: Kühlschrank! | کلمه این است: یخچال!
+Wanda: Wie bitte? Ich verstehe das nicht. | ببخشید، چی گفتید؟ این را نمی‌فهمم.
+- Wie bitte? Ich verstehe nicht das. | ببخشید، چی گفتید؟ این را نمی‌فهمم.
+- Danke! Gute Nacht! | ممنون! شب بخیر!
+why: در آلمانی nicht آخر جمله می‌آید: Ich verstehe das nicht. و هنوز وسط کلاس است، نه وقت خواب!
+Frau Neumann: Noch einmal: Kühlschrank. | یک بار دیگر: یخچال.
+Wanda: Oh, Kühlschrank! Ich verstehe das! | اوه، یخچال! این را می‌فهمم!
+- Oh, Kühlschrank! Ich verstehe das nicht! | اوه، یخچال! این را نمی‌فهمم!
+- Oh, Kühlschrank! Ich bin das! | اوه، یخچال! من این هستم!
+why: وندا Kühlschrank را از اتاقش می‌شناسد! این بار می‌فهمد.
+Paolo: Ich verstehe das nicht! Noch einmal, bitte! | من نمی‌فهمم! یک بار دیگر، لطفاً!
+role: Wanda
+
+new:
+verstehen | Ich verstehe das. | این را می‌فهمم. | use: verstehen یعنی «فهمیدن». سرِ کلاس زیاد لازمش داری: Ich verstehe das nicht یعنی «این را نمی‌فهمم». | tip: v اینجا مثل «ف» است و st وسط کلمه «شت»: «فِرشتِئِن».
+Wort | Das Wort ist neu. | این کلمه جدید است. | use: Wort یعنی «کلمه»: das Wort. | tip: W مثل «و» است و o کوتاه: «وُرت».
+Wie bitte? | Wie bitte? | ببخشید، چی گفتید؟ | use: وقتی حرف کسی را خوب نشنیدی یا نفهمیدی، مؤدبانه می‌گویی Wie bitte? یعنی «ببخشید، چی گفتید؟». | tip: صدایت را آخرش بالا ببر: «وی بیته؟».
+noch einmal | Noch einmal, bitte! | یک بار دیگر، لطفاً! | use: noch einmal یعنی «یک بار دیگر» یا «دوباره». | tip: ch بعد از o از ته گلوست، مثل «خ»: «نُخ آین‌مال».
+
+pattern: nicht آخر جمله
+ask: بشنو: «این را می‌فهمم» و «این را نمی‌فهمم». nicht کجا آمد؟
+see: Ich verstehe das. | این را می‌فهمم.
+see: Ich verstehe das nicht. | این را نمی‌فهمم.
+note: در فارسی «نـ» به اول فعل می‌چسبد: می‌فهمم، نمی‌فهمم.
+note: آلمانی فعل را عوض نمی‌کند؛ nicht را آخر جمله می‌گذارد.
+note: یادت هست؟ بعد از ist هم nicht می‌آمد: Es ist nicht groß.
+row: ich | verstehe | das | من این را می‌فهمم
+row: ich | verstehe | das | *nicht* | من این را نمی‌فهمم
+
+practice:
+Wie bitte? Noch einmal, bitte. | ببخشید، چی گفتید؟ یک بار دیگر، لطفاً.
+Ich verstehe das Wort nicht. | این کلمه را نمی‌فهمم.
+Das Wort ist sehr schön. | این کلمه خیلی قشنگ است.
+Noch einmal: Kühlschrank! | یک بار دیگر: یخچال!
+Wie bitte? Ich verstehe Lukas nicht. | چی؟ حرف لوکاس را نمی‌فهمم.
+Das Wort ist nicht neu. | این کلمه تازه نیست.
+Ich verstehe das nicht. Noch einmal, bitte! | این را نمی‌فهمم. یک بار دیگر، لطفاً!

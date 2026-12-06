@@ -1,0 +1,48 @@
+code: de-u20-l04
+title: چه خوردید؟
+can_do: بگویی چه خوردی، چه نوشیدی، چه دیدی و چه خواندی.
+
+scene: وندا عکس‌های سفر عید با امیر را بالاخره چاپ کرده و در یک آلبوم چسبانده. حالا در تماس تصویری آلبوم را به مادرش نشان می‌دهد: دریا، ماهی، قطار...
+image: Wanda sits at the kitchen table of the flat-share with an open photo album; she holds one printed photo of the grey-blue sea with seagulls up to her phone camera. On the phone screen, Mina leans in with her glasses pushed up, delighted. Other photos on the table: Amir eating fish, a train window.
+Mina: Wanda, die Fotos sind schön! Ist das das Meer? | وندا، عکس‌ها قشنگ‌اند! این دریاست؟
+Wanda: Ja, Mama! Das Meer war so schön. | آره، مامان! دریا خیلی قشنگ بود.
+- Ja, Mama! Das Meer ist morgen. | آره، مامان! دریا فردا است.
+- Nein, Mama, das ist ein Pferd. | نه، مامان، این یک اسب است.
+why: عکس دریاست و وندا تعریف می‌کند دریا چطور بود. دریا که «فردا» ندارد، و در عکس هم اسبی نیست!
+Mina: Und was hat Amir gegessen? | و امیر چه خورد؟
+Wanda: Wir haben Fisch gegessen und Tee getrunken. | ما ماهی خوردیم و چای نوشیدیم.
+- Wir haben Fisch essen und Tee trinken. | ما ماهی خوردن و چای نوشیدن داریم.
+- Wir essen morgen Fisch. | فردا ماهی می‌خوریم.
+why: وندا از چیزی که خوردند و نوشیدند تعریف می‌کند، پس آخر جمله gegessen و getrunken می‌آید.
+Mina: Und hat er viel gesehen? | و خیلی چیزها دید؟
+Wanda: Ja! Er hat viel gesehen und viel gelesen. | آره! خیلی چیزها دید و خیلی خواند.
+- Ja! Er hat viel sehen und viel lesen. | آره! او دیدن زیاد و خواندن زیاد دارد.
+- Nein! Er hat viel gesehen. | نه! خیلی چیزها دید.
+why: امیر در سفر خیلی چیزها دید، پس «آره» و بعد gesehen و gelesen. «نه» با «خیلی چیزها دید» جور نیست.
+role: Wanda
+
+new:
+Meer | Das Meer ist sehr schön. | دریا خیلی قشنگ است. | use: Meer یعنی «دریا». اسمی از das است: das Meer. | tip: ee یک «ای»ِ کشیده است و r آخر نرم: «مِیر». صدایش درست مثل mehr («بیشتر») است!
+
+pattern: گذشته با haben: ge…en
+ask: وندا گفت Wir haben Fisch gegessen und Tee getrunken. بشنو: آخرِ gegessen و getrunken با gemacht چه فرقی دارد؟
+see: Wir haben Fisch gegessen. | ماهی خوردیم.
+see: Wir haben Tee getrunken. | چای نوشیدیم.
+see: Er hat viel gesehen. | خیلی چیزها دید.
+note: بعضی فعل‌ها آخرشان en می‌آید، نه t: essen ← gegessen، sehen ← gesehen، lesen ← gelesen.
+note: در بعضی‌ها وسطِ فعل هم عوض می‌شود: trinken ← getrunken، schreiben ← geschrieben. این‌ها را مثل یک کلمهٔ تازه حفظ کن.
+note: بقیه مثل قبل است: haben جای دوم، و این شکل آخر جمله.
+row: ich | habe | *gegessen* | من خوردم
+row: ich | habe | *getrunken* | من نوشیدم
+row: ich | habe | *gesehen* | من دیدم
+row: ich | habe | *gelesen* | من خواندم
+row: ich | habe | *geschrieben* | من نوشتم
+
+practice:
+Ich habe Fisch gegessen. | ماهی خوردم.
+Hast du Tee getrunken? | چای نوشیدی؟
+Wir haben das Meer gesehen. | دریا را دیدیم.
+Ich habe ein Buch gelesen. | یک کتاب خواندم.
+Ich habe dir eine E-Mail geschrieben. | برایت یک ایمیل نوشتم.
+Das Meer ist sehr schön. | دریا خیلی قشنگ است.
+Amir hat viel gesehen. | امیر خیلی چیزها دید.

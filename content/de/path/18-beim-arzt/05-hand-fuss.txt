@@ -1,0 +1,32 @@
+code: de-u18-l05
+title: پای لوکاس
+can_do: اسم دست، بازو، پا و کف پا را بدانی و بپرسی کجای کسی درد می‌کند.
+
+scene: دو روز بعد، حال وندا بهتر است. زنگ در را می‌زنند: لوکاس است، با یک دسته گل برای وندا. ولی خودش لنگ‌لنگان راه می‌رود! تازه از فوتبال برگشته.
+image: The doorway of Mia's flat-share. Lukas, in a muddy football kit and his checked flannel shirt tied round his waist, leans on the door frame on one leg, holding a small bunch of tulips for Wanda and grimacing comically. Wanda, in a cosy cardigan with her teal scarf, looks at his foot in surprise.
+Lukas: Hallo, Wanda! Die Blumen sind für dich. Oh! Mein Bein tut weh! Und der Fuß! | سلام، وندا! گل‌ها برای توست. آخ! پایم درد می‌کند! و کف پایم!
+Wanda: Oh nein! Und die Hand? Und der Arm? | ای وای! دستت چی؟ بازویت چی؟
+- Toll! Das macht Spaß! | معرکه است! کیف می‌دهد!
+- Gute Nacht, Lukas! | شب بخیر، لوکاس!
+why: لوکاس درد دارد؛ وندا نگران می‌شود و می‌پرسد جای دیگرش هم درد می‌کند یا نه. وقت «شب بخیر» و خداحافظی هم نیست، لوکاس تازه رسیده!
+Lukas: Die Hand ist gut, und der Arm auch. Aber der Fuß ... Ich gehe heute nicht zu Fuß! | دستم خوب است، بازویم هم. ولی کف پایم... امروز پیاده نمی‌روم!
+Wanda: Du musst zur Ärztin gehen. Die Ärztin ist sehr nett. | باید پیش دکتر بروی. دکتر خیلی مهربان است.
+- Du musst Fußball spielen. Das ist gesund. | باید فوتبال بازی کنی. سالم است.
+- Ich muss zur Ärztin gehen. Ich bin krank. | من باید پیش دکتر بروم. من مریضم.
+why: پای لوکاس درد می‌کند، پس او باید پیش دکتر برود. حال وندا دیگر بهتر است.
+role: Wanda
+
+new:
+Hand | Die Hand ist gut. | دستم خوب است. | use: Hand یعنی «دست»، از مچ به پایین. اسمی از die است: die Hand. | tip: d آخر مثل «ت» است: «هانت».
+Arm | Der Arm tut nicht weh. | بازویم درد نمی‌کند. | use: Arm یعنی «بازو»، از شانه تا مچ. اسمی از der است. شبیه انگلیسی arm است. | tip: a کشیده است و r نرم: «آرم».
+Bein | Mein Bein tut weh. | پایم درد می‌کند. | use: Bein یعنی «پا»، همهٔ پا از ران تا مچ. اسمی از das است. | tip: ei مثل «آی» است: «باین».
+Fuß | Der Fuß tut weh. | کف پایم درد می‌کند. | use: Fuß یعنی «پا» از مچ به پایین، جایی که کفش می‌پوشی. zu Fuß gehen را می‌شناسی: «پیاده رفتن». | tip: u کشیده و ß مثل «س»: «فوس».
+
+practice:
+Mein Bein tut weh. | پایم درد می‌کند.
+Der Fuß tut weh. | کف پایم درد می‌کند.
+Meine Hand ist kalt. | دستم سرد است.
+Der Arm tut nicht weh. | بازویم درد نمی‌کند.
+Ich spiele gern Fußball. | فوتبال بازی کردن را دوست دارم.
+Ich gehe heute nicht zu Fuß. | امروز پیاده نمی‌روم.
+Tut die Hand weh? | دستت درد می‌کند؟

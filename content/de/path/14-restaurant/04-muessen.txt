@@ -1,0 +1,51 @@
+code: de-u14-l04
+title: باید حساب کنم
+can_do: صورت‌حساب بخواهی و بگویی چه کاری باید بکنی.
+
+scene: شام تمام شده. وندا صورت‌حساب را می‌خواهد. در آلمان هنوز خیلی از رستوران‌های کوچک کارت بانکی قبول نمی‌کنند و فقط پول نقد می‌گیرند!
+image: The end of the dinner at the restaurant: empty plates, the candle burnt low. Wanda holds up her bank card with a hopeful face; the Kellner, holding the bill, shakes his head apologetically; Mia laughs and pulls banknotes from her purse.
+Wanda: Die Rechnung, bitte! | صورت‌حساب، لطفاً!
+- Die Speisekarte, bitte! | منو، لطفاً!
+- Guten Appetit! | نوش جان!
+why: غذا تمام شده و وندا می‌خواهد پول بدهد، پس صورت‌حساب را می‌خواهد. منو برای سفارش دادن است.
+Kellner: Zusammen? | با هم حساب می‌کنید؟
+Wanda: Ja, zusammen. Mit Karte, bitte. | بله، با هم. با کارت، لطفاً.
+- Ja, zusammen. Mit Kuchen, bitte. | بله، با هم. با کیک، لطفاً.
+- Nein, allein. Zusammen, bitte. | نه، تنها. با هم، لطفاً.
+why: وندا می‌خواهد پول هر دو را بدهد و با کارت. با کیک که پول نمی‌دهند! «نه، تنها» و بعد «با هم» هم با هم جور نیست.
+Kellner: Mit Karte? Leider nicht! | با کارت؟ متأسفانه نه!
+Mia: Kein Problem! Ich habe Geld. | مشکلی نیست! من پول دارم.
+Wanda: Danke, Mia! Morgen muss ich zur Bank gehen. | ممنون، میا! فردا باید به بانک بروم.
+- Danke, Mia! Morgen musst du zur Bank gehen. | ممنون، میا! فردا تو باید به بانک بروی.
+- Danke, Mia! Ich muss mit Karte bezahlen. | ممنون، میا! باید با کارت پول بدهم.
+why: وندا پول نقد ندارد، پس خودش باید به بانک برود: ich muss. گارسون هم همین الان گفت کارت قبول نمی‌کند!
+role: Wanda
+
+new:
+müssen | Morgen muss ich zur Bank gehen. | فردا باید به بانک بروم. | use: müssen یعنی «باید». وقتی کاری لازم است و چاره‌ای نداری، می‌گویی ich muss و کار را آخر جمله می‌آوری. | tip: ü را با لب‌های گرد بگو؛ در muss، u کوتاه است مثل «او»ی کوتاه: «موس».
+Rechnung | Die Rechnung, bitte! | صورت‌حساب، لطفاً! | use: Rechnung یعنی «صورت‌حساب». آخر غذا در رستوران و کافه آن را از گارسون می‌خواهی: Die Rechnung, bitte!. | tip: ch بعد از e نرم است، مثل ich: «رِشنونگ».
+Karte | Mit Karte, bitte. | با کارت، لطفاً. | use: Karte یعنی «کارت»، مثل کارت بانکی. mit Karte bezahlen یعنی «با کارت پول دادن». | tip: a کشیده است و r تقریباً شنیده نمی‌شود: «کارته».
+Geld | Ich habe kein Geld. | من پول ندارم. | use: Geld یعنی «پول». اسمی از das است و جمع ندارد: das Geld، kein Geld. | tip: e کوتاه است و d آخر مثل «ت»: «گِلت».
+
+pattern: müssen: باید
+ask: وندا گفت Morgen muss ich zur Bank gehen. بشنو: muss کجاست و gehen کجا؟
+see: Morgen muss ich zur Bank gehen. | فردا باید به بانک بروم.
+see: Wir müssen bezahlen. | باید پول بدهیم.
+note: müssen یعنی «باید».
+note: مثل können: muss جای دوم جمله است و کار اصلی آخر جمله، بی‌تغییر: ich muss bezahlen.
+note: با ich و er هر دو muss است، بی هیچ چیز اضافه؛ با du می‌شود musst.
+note: با wir و Sie دوباره ü برمی‌گردد: wir müssen.
+row: ich | *muss* | من باید
+row: du | *musst* | تو باید
+row: er | *muss* | او باید
+row: wir | *müssen* | ما باید
+row: ich | muss | *bezahlen* | من باید پول بدهم
+
+practice:
+Ich muss heute arbeiten. | من امروز باید کار کنم.
+Musst du morgen früh aufstehen? | فردا باید زود بیدار شوی؟
+Wir müssen die Rechnung bezahlen. | باید صورت‌حساب را بپردازیم.
+Lukas muss zur Arbeit gehen. | لوکاس باید سر کار برود.
+Bezahlen Sie mit Karte? | با کارت پرداخت می‌کنید؟
+Ich habe kein Geld. Kein Problem! | پول ندارم. مشکلی نیست!
+Die Rechnung, bitte! | صورت‌حساب، لطفاً!

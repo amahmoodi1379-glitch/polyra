@@ -1,0 +1,44 @@
+code: de-u18-l03
+title: کجایت درد می‌کند؟
+can_do: بگویی کجای بدنت درد می‌کند.
+
+scene: هنوز در مطب. دکتر می‌پرسد کجای وندا درد می‌کند. وندا دستش را روی شکمش می‌گذارد، بعد روی کمرش.
+image: Close-up in the doctor's examination room. Wanda, sitting on the edge of the white couch, holds one hand on her stomach and the other on her lower back, wincing. The Ärztin, stethoscope round her neck, listens attentively and takes notes on a clipboard. A poster of a friendly cartoon tooth on the wall (no text).
+Ärztin: Was tut weh? | کجایتان درد می‌کند؟
+Wanda: Mein Bauch tut weh, und der Rücken. | شکمم درد می‌کند، و کمرم.
+- Mein Bauch tut mir leid. | از شکمم معذرت می‌خواهم.
+- Mein Bauch hat Hunger. | شکمم گرسنه است.
+why: برای درد می‌گوییم tut weh. tut mir leid یعنی «متأسفم»، و دکتر از درد پرسیده، نه از گرسنگی.
+Ärztin: Und die Zähne? Tun die Zähne weh? | و دندان‌ها؟ دندان‌هایتان درد می‌کنند؟
+Wanda: Nein, die Zähne sind gut. Aber der Kopf tut auch weh. | نه، دندان‌هایم خوب‌اند. ولی سرم هم درد می‌کند.
+- Ja, die Zähne sind gut. | آره، دندان‌هایم خوب‌اند.
+- Nein, die Zähne tun weh. | نه، دندان‌هایم درد می‌کنند.
+why: دندان‌های وندا درد نمی‌کنند، پس جواب «نه» است. «آره» یا «نه» باید با بقیهٔ جمله جور باشد.
+role: Wanda
+
+new:
+wehtun | Mein Bauch tut weh. | شکمم درد می‌کند. | use: wehtun یعنی «درد کردن». جایی که درد می‌کند اول جمله می‌آید: Mein Kopf tut weh یعنی «سرم درد می‌کند». | tip: eh یک «ای»ِ کشیده است و u در tut کشیده: «توت وِی».
+Bauch | Mein Bauch tut weh. | شکمم درد می‌کند. | use: Bauch یعنی «شکم». اسمی از der است: der Bauch. | tip: au مثل «آئو» است و ch بعد از au از ته گلو، مثل «خ»: «باوخ».
+Rücken | Der Rücken tut weh. | کمرم درد می‌کند. | use: Rücken یعنی «پشت» یا «کمر»، پشتِ بدن از گردن تا پایین. اسمی از der است. | tip: ü با لب‌های گرد است و ck مثل «ک»: «روکِن».
+Zahn | Der Zahn ist gut. | دندان سالم است. | use: Zahn یعنی «دندان». با «دندان» در فارسی هم‌ریشه است! اسمی از der است. | tip: z اول مثل «تس» است و h فقط a را کشیده می‌کند: «تسان».
+
+pattern: درد می‌کند: tut weh و tun weh
+ask: وندا گفت Mein Bauch tut weh و دکتر پرسید Tun die Zähne weh? بشنو: tut و tun کِی می‌آیند؟
+see: Mein Bauch tut weh. | شکمم درد می‌کند.
+see: Die Zähne tun weh. | دندان‌هایم درد می‌کنند.
+note: wehtun دوتکه است: tut جای فعل می‌نشیند و weh می‌رود آخر جمله.
+note: tut را از Es tut mir leid می‌شناسی!
+note: اگر یک چیز درد کند tut می‌گوییم، اگر چندتا (مثل die Zähne) tun.
+note: آلمانی «ـَم» نمی‌خواهد: «شکمم درد می‌کند» می‌شود Mein Bauch tut weh یا خیلی وقت‌ها فقط Der Bauch tut weh.
+row: mein | Bauch | *tut* | weh | شکمم درد می‌کند
+row: die | Zähne | *tun* | weh | دندان‌هایم درد می‌کنند
+row: der | Zahn | die | *Zähne* | دندان، دندان‌ها
+
+practice:
+Was tut weh? | کجایتان درد می‌کند؟
+Mein Bauch tut weh. | شکمم درد می‌کند.
+Der Rücken tut weh. | کمرم درد می‌کند.
+Die Zähne tun weh. | دندان‌هایم درد می‌کنند.
+Mein Kopf tut auch weh. | سرم هم درد می‌کند.
+Tut der Bauch weh? | شکمت درد می‌کند؟
+Der Zahn ist gut. | دندان سالم است.

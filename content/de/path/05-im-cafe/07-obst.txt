@@ -1,0 +1,46 @@
+code: de-u05-l07
+title: چی می‌خوری؟
+can_do: بگویی چه می‌خوری و اسم چند میوه را بگویی.
+
+scene: عصر، آشپزخانهٔ خوابگاه. لنا یک کاسهٔ بزرگ میوه روی میز گذاشته و وندا از کلاس برگشته، گرسنه.
+image: The shared kitchen in the late afternoon. A big bowl of fruit on the table: red apples, bananas and oranges. Lena, in her yellow sweater, offers Wanda an apple; Wanda, still with her tote bag on her shoulder, is already peeling a banana. An orange rolls across the table.
+Lena: Isst du einen Apfel? | یک سیب می‌خوری؟
+Wanda: Nein, ich esse eine Banane. Obst ist gut! | نه، یک موز می‌خورم. میوه خوب است!
+- Nein, ich isst eine Banane. Obst ist gut! | نه، یک موز می‌خورم. میوه خوب است!
+- Nein, ich esse einen Banane. Obst ist gut! | نه، یک موز می‌خورم. میوه خوب است!
+why: با ich می‌گوییم esse؛ isst برای du و er است. Banane هم از اسم‌های die است: eine Banane.
+Lena: Und die Orange? | پرتقال چی؟
+Wanda: Die Orange ist für Lena! | پرتقال برای لناست!
+- Der Orange ist für Lena! | پرتقال برای لناست!
+- Die Orange ist ein Apfel! | پرتقال یک سیب است!
+why: Orange از اسم‌های die است. و پرتقال که سیب نیست!
+Lena: Oh, danke! Ich esse gern Obst. | اوه، ممنون! من میوه دوست دارم.
+role: Wanda
+
+new:
+essen | Wir essen Pizza. | ما پیتزا می‌خوریم. | use: essen یعنی «خوردن»، برای غذا و میوه. برای نوشیدنی trinken می‌گویی. | tip: e کوتاه است و ss «س»: «اِسِن».
+Obst | Obst ist gut! | میوه خوب است! | use: Obst یعنی «میوه»، همهٔ میوه‌ها با هم: das Obst. | tip: O کشیده است: «اوبست».
+Apfel | Der Apfel ist klein. | سیب کوچک است. | use: Apfel یعنی «سیب»: der Apfel. | tip: pf با هم گفته می‌شوند، مثل «پف» سریع: «آپفِل».
+Banane | Ich esse eine Banane. | یک موز می‌خورم. | use: Banane یعنی «موز»: die Banane. | tip: تأکید روی تکهٔ وسط است و e آخر نرم: «بانانه».
+Orange | Die Orange ist für Lena. | پرتقال برای لناست. | use: Orange یعنی «پرتقال»: die Orange. این کلمه از «نارنج» فارسی آمده! | tip: g اینجا مثل «ژ» است: «اُرانژه».
+
+pattern: essen: می‌خورم، می‌خوری
+ask: بشنو: ich esse و du isst. وسط کلمه چه عوض شد؟
+see: Ich esse eine Banane. | یک موز می‌خورم.
+see: Isst du einen Apfel? | یک سیب می‌خوری؟
+note: essen مثل sprechen است: با du و er، e وسط کلمه i می‌شود: isst.
+note: du isst و er isst یکی‌اند؛ آخرشان فقط t است، چون ss از قبل هست.
+note: با ich و wir همان e می‌ماند: ich esse، wir essen.
+row: ich | *esse* | من می‌خورم
+row: du | *isst* | تو می‌خوری
+row: er | *isst* | او می‌خورد
+row: wir | *essen* | ما می‌خوریم
+
+practice:
+Isst du gern Obst? | میوه دوست داری؟
+Paolo isst eine Orange. | پائولو یک پرتقال می‌خورد.
+Ich esse einen Apfel. | من یک سیب می‌خورم.
+Lukas isst gern Pizza. | لوکاس پیتزا دوست دارد.
+Die Banane kostet 30 Cent. | موز ۳۰ سنت است.
+Was isst du? | چه می‌خوری؟
+Obst? Ja, bitte! | میوه؟ آره، لطفاً!

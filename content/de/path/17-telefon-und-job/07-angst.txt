@@ -1,0 +1,45 @@
+code: de-u17-l07
+title: نترس!
+can_do: بگویی می‌ترسی یا ناراحتی، به کسی دلگرمی بدهی و بگویی چه چیزی به چه کسی می‌دهی.
+
+scene: شبِ اولین روز کار. وندا خسته به خانه برگشته و ساکت پشت میز آشپزخانه نشسته. میا می‌بیند حالش خوب نیست و کنارش می‌نشیند.
+image: Evening in the flat-share kitchen, a single warm lamp over the table. Wanda sits with her chin in her hands, looking worried, her green bookshop apron folded beside her. Mia sits down next to her, putting a hand on her shoulder and pushing a steaming mug of tea towards her. Dark blue sky in the window.
+Mia: Wanda, bist du traurig? | وندا، ناراحتی؟
+Wanda: Nein, aber ich habe Angst. Mein Deutsch ist nicht gut! | نه، ولی می‌ترسم. آلمانی‌ام خوب نیست!
+- Nein, ich bin traurig. Ich habe Angst! | نه، من ناراحتم. می‌ترسم!
+- Ja, ich habe Hunger. Die Pizza ist gut! | آره، گرسنه‌ام. پیتزا خوب است!
+why: «نه» و «ناراحتم» با هم جور نیست. وندا ناراحت نیست، ولی نگران است که آلمانی‌اش برای کار کافی نباشد. گرسنگی و پیتزا هم اینجا حرفش نیست!
+Mia: Keine Angst! Dein Deutsch ist gut. Und der Chef gibt dir Zeit. | نترس! آلمانی‌ات خوب است. رئیس هم به تو وقت می‌دهد.
+Wanda: Danke, Mia! Du bist sehr nett. | ممنون، میا! تو خیلی مهربانی.
+- Keine Angst, Mia! Der Chef gibt dir Zeit. | نترس، میا! رئیس به تو وقت می‌دهد.
+- Guten Appetit, Mia! | نوش جان، میا!
+why: میا به وندا دلگرمی داده؛ حالا وقت تشکر است. میا که نمی‌ترسد و کسی هم غذا نمی‌خورد.
+Mia: Hier, ich gebe dir einen Tee. | بیا، یک چای بهت می‌دهم.
+role: Wanda
+
+new:
+Angst | Keine Angst! | نترس! | use: Angst یعنی «ترس». Keine Angst! یعنی «نترس!» یا «نگران نباش!»: وقتی می‌خواهی به کسی دل‌گرمی بدهی. | tip: a کوتاه است و ng مثل «نگ» در «رنگ»، بی صدای گ واضح: «آنگست».
+Angst haben | Ich habe Angst. | می‌ترسم. | use: Angst haben یعنی «ترسیدن». آلمانی کلمه‌به‌کلمه می‌گوید «ترس دارم»، مثل Hunger haben و Zeit haben. | tip: habe و Angst را به هم بچسبان: «هابه آنگست».
+traurig | Bist du traurig? | ناراحتی؟ | use: traurig یعنی «غمگین» یا «ناراحت». وقتی دلت گرفته، می‌گویی ich bin traurig. | tip: au مثل «آئو» است و ig آخر مثل «ایش»: «تراوریش».
+geben | Ich gebe dir das Buch. | کتاب را به تو می‌دهم. | use: geben یعنی «دادن». چیزی را به دست کسی می‌دهی، یا مثل رئیس به کسی وقت می‌دهی. | tip: e اول کشیده است، مثل «ای»ِ بلند: «گِیبِن».
+
+pattern: geben: e در «تو» و «او» i می‌شود
+ask: میا گفت Ich gebe dir einen Tee و Der Chef gibt dir Zeit. بشنو: وسطِ gebe و gibt چه فرقی دارد؟
+see: Ich gebe dir einen Tee. | یک چای بهت می‌دهم.
+see: Der Chef gibt dir Zeit. | رئیس به تو وقت می‌دهد.
+note: geben مثل sprechen و nehmen است: با du و er، e وسطش i می‌شود: du gibst، er gibt.
+note: es gibt را از قبل می‌شناسی؛ یعنی «... هست». کلمه‌به‌کلمه یعنی «آن می‌دهد»، و gibt از همین geben است!
+note: آلمانی به‌جای «به تو» می‌گوید dir: Ich gebe dir den Tee. مثل Ich helfe dir.
+row: ich | *gebe* | من می‌دهم
+row: du | *gibst* | تو می‌دهی
+row: er | *gibt* | او می‌دهد
+
+practice:
+Ich habe Angst. | می‌ترسم.
+Keine Angst! | نترس!
+Bist du traurig? | ناراحتی؟
+Lukas ist heute traurig. | لوکاس امروز ناراحت است.
+Ich gebe dir das Buch. | کتاب را به تو می‌دهم.
+Gibst du mir den Schlüssel? | کلید را به من می‌دهی؟
+Der Chef gibt Wanda Zeit. | رئیس به وندا وقت می‌دهد.
+Hast du Angst? | می‌ترسی؟

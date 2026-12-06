@@ -1,0 +1,47 @@
+code: de-u15-l02
+title: یک جمله بنویسید
+can_do: یک جملهٔ نمونه بسازی، جواب بدهی و از حرف‌های الفبا بگویی.
+
+scene: خانم نویمان روی تخته یک جملهٔ نمونه می‌نویسد. حالا هر کس باید جملهٔ خودش را بنویسد.
+image: The classroom; Frau Neumann writes a short German sentence on the whiteboard with a blue marker, her reading glasses pushed up on her head. Wanda and Paolo bend over their notebooks writing; Paolo raises his hand proudly. One big letter on the board is circled in red.
+Frau Neumann: Schreibt einen Satz! Ein Beispiel: Ich wohne in Berlin. | یک جمله بنویسید! یک مثال: من در برلین زندگی می‌کنم.
+Paolo: Ich antworte: Ich wohne in Kreuzberg! | من جواب می‌دهم: من در کرویتسبرگ زندگی می‌کنم!
+Frau Neumann: Gut, Paolo! Und Wanda? | خوب است، پائولو! و وندا؟
+Wanda: Ich wohne in Kreuzberg und lerne Deutsch. | من در کرویتسبرگ زندگی می‌کنم و آلمانی یاد می‌گیرم.
+- Ich wohnst in Kreuzberg und lerne Deutsch. | من در کرویتسبرگ زندگی می‌کنم و آلمانی یاد می‌گیرم.
+- Ich bin ein Satz. | من یک جمله هستم.
+why: با ich می‌گوییم wohne، نه wohnst؛ wohnst برای du است. وندا که خودش جمله نیست!
+Frau Neumann: Die Antwort ist gut! Aber der Buchstabe hier ist klein. | جواب خوب است! اما این حرف کوچک است.
+Wanda: Oh! Danke! | اوه! ممنون!
+- Oh! Bitte! | اوه! بفرمایید!
+- Oh! Gute Nacht! | اوه! شب بخیر!
+why: معلم اشتباه وندا را نشان داده؛ وندا تشکر می‌کند.
+role: Wanda
+
+new:
+Satz | Schreibt einen Satz! | یک جمله بنویسید! | use: Satz یعنی «جمله». اسمی از der است، پس وقتی یکی می‌نویسی: einen Satz. | tip: a کوتاه است و tz مثل «تس»: «زاتس».
+Beispiel | Ein Beispiel, bitte! | یک مثال، لطفاً! | use: Beispiel یعنی «مثال» یا «نمونه». معلم‌ها زیاد می‌گویند Ein Beispiel: و بعد یک جمله می‌آورند. | tip: هر دو ei مثل «آی» هستند و تکیه روی bei: «بای‌شپیل».
+Buchstabe | Der Buchstabe ist klein. | حرف کوچک است. | use: Buchstabe یعنی «حرف» الفبا، مثل A یا B. با buchstabieren هم‌خانواده است. | tip: ch بعد از u از ته گلوست: «بوخ‌شتابه».
+Antwort | Die Antwort ist gut! | جواب خوب است! | use: Antwort یعنی «جواب». اسمی از die است: die Antwort. | tip: تکیه روی An است و w مثل «و»: «آنت‌وُرت».
+antworten | Ich antworte: Ich wohne in Kreuzberg. | من جواب می‌دهم: من در کرویتسبرگ زندگی می‌کنم. | use: antworten یعنی «جواب دادن». وقتی کسی چیزی می‌پرسد، تو antwortest. | tip: مثل Antwort با یک en آخر: «آنت‌وُرتن».
+
+pattern: antworten: یک e برای راحتی
+ask: پائولو گفت Ich antworte. بشنو: با du و er چه می‌شود؟
+see: Ich antworte. | من جواب می‌دهم.
+see: Paolo antwortet. | پائولو جواب می‌دهد.
+note: antworten مثل arbeiten و warten است: آخرش t است.
+note: پس با du و er یک e وسط می‌آید تا راحت گفته شود: antwortest، antwortet.
+note: schreibt هم دستور به چند نفر است، مثل lest: «بنویسید!».
+row: *schreibt* | einen | Satz | یک جمله بنویسید
+row: ich | *antworte* | من جواب می‌دهم
+row: du | *antwortest* | تو جواب می‌دهی
+row: er | *antwortet* | او جواب می‌دهد
+
+practice:
+Schreibt einen Satz, bitte! | لطفاً یک جمله بنویسید!
+Das ist ein Beispiel. | این یک مثال است.
+Wie ist die Antwort? | جواب چیست؟
+Paolo antwortet schnell. | پائولو تند جواب می‌دهد.
+Antwortest du, Wanda? | تو جواب می‌دهی، وندا؟
+Der Satz ist lang. | جمله بلند است.
+Der Buchstabe ist groß. | حرف بزرگ است.

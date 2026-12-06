@@ -1,0 +1,44 @@
+code: de-u20-l01
+title: دیروز کجا بودی؟
+can_do: بپرسی و بگویی دیروز کجا بودی و چطور بود.
+
+scene: ژوئن است و هوا گرم. دوشنبه صبح وندا در کافهٔ سرِ کوچهٔ خوابگاهِ قدیمی‌اش لنا را می‌بیند. یک سال است که در برلین زندگی می‌کند و حالا می‌تواند از گذشته هم حرف بزند.
+image: A sunny June morning at the small corner café from Wanda's first day, tables outside on the pavement under a tree. Wanda, in a light summer dress with her teal scarf loosely round her neck, sits with Lena (short dark-blonde hair, round glasses, yellow T-shirt), both with iced coffees, chatting happily. Bicycles parked along the street.
+Lena: Hallo, Wanda! Wo warst du gestern? | سلام، وندا! دیروز کجا بودی؟
+Wanda: Ich war im Museum, mit Paolo. Es war toll! | با پائولو در موزه بودم. عالی بود!
+- Ich bin im Museum, mit Paolo. | الان با پائولو در موزه‌ام.
+- Ich war morgen im Museum. | فردا در موزه بودم.
+why: لنا از دیروز پرسید، پس وندا با war جواب می‌دهد: «بودم». «فردا» با «بودم» جور نیست!
+Lena: Im Museum? Super! Wir waren zu Hause. Es war langweilig! | در موزه؟ عالی! ما خانه بودیم. حوصله‌سربر بود!
+Wanda: Und wo war Lukas? | لوکاس کجا بود؟
+- Und wo warst du, Lukas? | تو کجا بودی، لوکاس؟
+- Und wo ist gestern Lukas? | لوکاس دیروز کجا هست؟
+why: لوکاس اینجا نیست؛ وندا دربارهٔ او از لنا می‌پرسد. برای دیروز هم war می‌گوییم، نه ist.
+Lena: Lukas war im Bett. Er war krank! | لوکاس توی تخت بود. مریض بود!
+role: Wanda
+
+new:
+gestern | Wo warst du gestern? | دیروز کجا بودی؟ | use: gestern یعنی «دیروز». morgen را می‌شناسی، «فردا»؛ gestern برعکسش است. | tip: g «گ» است و st وسط کلمه مثل «ست» فارسی، نه «اشت»: «گِستِرن».
+
+pattern: war: بودم، بودی
+ask: لنا پرسید Wo warst du gestern? و وندا گفت Ich war im Museum. بشنو: war و warst چه فرقی دارند؟
+see: Wo warst du gestern? | دیروز کجا بودی؟
+see: Ich war im Museum. | در موزه بودم.
+see: Wir waren zu Hause. | ما خانه بودیم.
+note: war یعنی «بود». برای گفتن گذشتهٔ sein است: ich bin («هستم») ← ich war («بودم»).
+note: با ich و با er، sie و es یکی است: ich war، es war.
+note: با du آخرش st می‌آید: du warst. با wir و Sie، en: wir waren.
+note: Es war toll! یعنی «عالی بود!»: بعد از هر چیز خوبی که تمام شده می‌گویی.
+row: ich | *war* | من بودم
+row: du | *warst* | تو بودی
+row: es | *war* | آن بود
+row: wir | *waren* | ما بودیم
+
+practice:
+Wo warst du gestern? | دیروز کجا بودی؟
+Gestern war ich zu Hause. | دیروز خانه بودم.
+Es war sehr schön! | خیلی قشنگ بود!
+Wir waren im Kino. | ما سینما بودیم.
+Gestern war Sonntag. | دیروز یکشنبه بود.
+Lukas war gestern krank. | لوکاس دیروز مریض بود.
+Ich war in Hamburg. | من در هامبورگ بودم.

@@ -1,0 +1,34 @@
+code: de-u08-l05
+title: آخر هفته
+can_do: از آخر هفته بگویی و به کسی «آخر هفتهٔ خوبی داشته باشی» بگویی.
+
+scene: جمعه بعدازظهر. در آلمان آخر هفته شنبه و یکشنبه است. لوکاس با یک ساک ورزشی از خوابگاه بیرون می‌رود و در راهرو به وندا برمی‌خورد.
+image: Friday afternoon at the entrance of the student residence. Lukas, with a sports bag over his shoulder and football boots tied to it, waves cheerfully as he heads out of the door; Wanda, coming in with a bag of groceries, waves back. A small calendar on the noticeboard by the door has Saturday and Sunday circled in pink.
+Lukas: Heute ist Freitag! Am Samstag und am Sonntag ist Wochenende! | امروز جمعه است! شنبه و یکشنبه آخر هفته است!
+Wanda: Super! Was machst du am Wochenende? | عالی! آخر هفته چه کار می‌کنی؟
+- Super! Was machen Sie am Wochenende? | عالی! شما آخر هفته چه کار می‌کنید؟
+- Super! Was machst du in Wochenende? | عالی! در آخر هفته چه کار می‌کنی؟
+why: لوکاس دوست وندا است، پس du و machst، نه Sie. و پیش از Wochenende هم am می‌آید، مثل am Montag.
+Lukas: Am Samstag spiele ich Fußball, und am Sonntag koche ich. | شنبه فوتبال بازی می‌کنم و یکشنبه آشپزی می‌کنم.
+Wanda: Toll! Schönes Wochenende, Lukas! | عالی! آخر هفتهٔ خوبی داشته باشی، لوکاس!
+- Toll! Gute Nacht, Lukas! | عالی! شب بخیر، لوکاس!
+- Toll! Schönes Wochenende, Frau Becker! | عالی! آخر هفتهٔ خوبی داشته باشید، خانم بکر!
+why: بعدازظهر است و وقت خواب نیست. و این لوکاس است، نه خانم بکر!
+Lukas: Danke! Dir auch! | ممنون! تو هم!
+role: Wanda
+
+new:
+Samstag | Am Samstag spiele ich Fußball. | شنبه فوتبال بازی می‌کنم. | use: Samstag یعنی «شنبه». جالب اینکه Samstag و «شنبه» هر دو از یک کلمهٔ کهن آمده‌اند: «شَبّات». | tip: «زامس‌تاک». S اول مثل «ز» است.
+Sonntag | Am Sonntag koche ich. | یکشنبه آشپزی می‌کنم. | use: Sonntag یعنی «یکشنبه». Sonne یعنی «خورشید»: «روزِ خورشید». یکشنبه در آلمان روز استراحت است و بیشتر مغازه‌ها بسته‌اند. | tip: o کوتاه است: «زُن‌تاک».
+Wochenende | Was machst du am Wochenende? | آخر هفته چه کار می‌کنی؟ | use: Wochenende یعنی «آخر هفته»: شنبه و یکشنبه. Woche یعنی «هفته» و Ende یعنی «آخر». | tip: «وُخن‌اِنده». تکیه روی Wo است.
+Tag | Der Tag ist schön. | روز قشنگ است. | use: Tag یعنی «روز». از Guten Tag! می‌شناسی‌اش؛ اسم همهٔ روزهای هفته هم با ـtag تمام می‌شود، جز Mittwoch. | tip: a کشیده است و g آخر مثل «ک»: «تاک».
+schönes Wochenende | Schönes Wochenende! | آخر هفتهٔ خوبی داشته باشی! | use: جمعه‌ها موقع خداحافظی به همکار، هم‌کلاسی یا فروشنده می‌گویی. جوابش: Danke, dir auch! یا Danke, Ihnen auch!. | tip: ö با لب‌های گرد است: «شُونِس وُخن‌اِنده».
+
+practice:
+Am Samstag bin ich frei. | شنبه آزادم.
+Schönes Wochenende! | آخر هفتهٔ خوبی داشته باشی!
+Was machst du am Sonntag? | یکشنبه چه کار می‌کنی؟
+Das Wochenende ist toll! | آخر هفته عالی است!
+Ein Tag hat 24 Stunden. | یک روز ۲۴ ساعت است.
+Am Sonntag kochen wir zusammen. | یکشنبه با هم آشپزی می‌کنیم.
+Heute ist Samstag! | امروز شنبه است!

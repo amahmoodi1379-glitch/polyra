@@ -1,0 +1,43 @@
+code: de-u12-l06
+title: خرید و شام
+can_do: بگویی خرید می‌روی و کی شام می‌خوری.
+
+scene: ساعت پنج عصر، وندا از کلاس برگشته. لنا در آشپزخانه یخچال خالی را نشان می‌دهد: امشب قرار است با هم شام بپزند.
+image: Five o'clock in the afternoon, already dark outside. In the shared kitchen, Lena holds open an almost empty fridge (one lonely tomato and a bottle of water) and makes a funny sad face; Wanda, still in her coat, laughs and holds up her canvas tote bag, ready to go shopping. Warm kitchen light.
+Lena: Kaufst du heute ein? | امروز خرید می‌کنی؟
+Wanda: Ja, ich gehe einkaufen. Und dann kochen wir das Abendessen! | آره، می‌روم خرید. و بعد شام را می‌پزیم!
+- Nein, ich gehe einkaufen. Und dann kochen wir das Abendessen! | نه، می‌روم خرید. و بعد شام را می‌پزیم!
+- Ja, ich kaufe ein. Und dann schlafen wir das Abendessen! | آره، خرید می‌کنم. و بعد شام را می‌خوابیم!
+why: وندا خرید می‌رود، پس «آره». و شام را می‌پزیم، نمی‌خوابیم!
+Lena: Super! Wir essen um acht Uhr zu Abend. | عالی! ساعت هشت شام می‌خوریم.
+Wanda: Okay! Ich kaufe Brot und Käse ein. | باشه! نان و پنیر می‌خرم.
+- Okay! Ich kaufst Brot und Käse ein. | باشه! نان و پنیر می‌خرم.
+- Okay! Wir essen um acht Uhr zu Mittag. | باشه! ساعت هشت ناهار می‌خوریم.
+why: با ich می‌گوییم kaufe؛ kaufst برای du است. ساعت هشت شب هم وقت شام است، نه ناهار.
+role: Wanda
+
+new:
+einkaufen | Ich kaufe heute ein. | امروز خرید می‌کنم. | use: einkaufen یعنی «خرید کردن»، بیشتر خریدِ خوراکی و چیزهای هر روز. دوتکه است: ein و kaufen. | tip: ei مثل «آی» و au مثل «آئو»: «آین‌کائوفن».
+einkaufen gehen | Wir wollen einkaufen gehen. | می‌خواهیم برویم خرید. | use: یعنی «به خرید رفتن». وقتی gehen جای فعل است، einkaufen آخر جمله یک‌تکه می‌ماند: Ich gehe einkaufen. | tip: دو کلمه را پشت هم بگو: «آین‌کائوفن گِیئن».
+Abendessen | Das Abendessen ist um acht Uhr. | شام ساعت هشت است. | use: Abendessen یعنی «شام»: Abend یعنی «شب» و Essen یعنی «غذا». در آلمان خیلی‌ها زود شام می‌خورند، حدود ساعت هفت. | tip: A اول کشیده است: «آبنت‌اِسن».
+zu Abend essen | Wir essen um acht Uhr zu Abend. | ساعت هشت شام می‌خوریم. | use: یعنی «شام خوردن»، درست مثل zu Mittag essen: essen جای فعل و zu Abend آخر جمله. | tip: «تسو آبنت».
+
+pattern: einkaufen: ein می‌رود آخر جمله
+ask: بشنو: Kaufst du heute ein? و Ich gehe einkaufen. ein کجا رفت؟ کجا نرفت؟
+see: Kaufst du heute ein? | امروز خرید می‌کنی؟
+see: Ich gehe einkaufen. | می‌روم خرید.
+note: einkaufen هم دوتکه است: kaufe سرِ جای فعل و ein آخر جمله: Ich kaufe heute ein.
+note: ولی وقتی gehen یا können جای فعل است، einkaufen آخر جمله یک‌تکه می‌ماند: Ich gehe einkaufen.
+note: zu Mittag essen و zu Abend essen هم همین‌طورند: essen دوم جمله و zu Abend آخر آن.
+row: ich | *kaufe* | ein | من خرید می‌کنم
+row: du | *kaufst* | ein | تو خرید می‌کنی
+row: ich | gehe | *einkaufen* | من می‌روم خرید
+
+practice:
+Ich kaufe heute ein. | امروز خرید می‌کنم.
+Kaufst du am Samstag ein? | شنبه خرید می‌کنی؟
+Wir gehen einkaufen. | می‌رویم خرید.
+Das Abendessen ist lecker! | شام خوشمزه است!
+Wir essen um sieben Uhr zu Abend. | ساعت هفت شام می‌خوریم.
+Ich koche das Abendessen. | من شام را می‌پزم.
+Am Sonntag kaufe ich nicht ein. | یکشنبه خرید نمی‌کنم.

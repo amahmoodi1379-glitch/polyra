@@ -1,0 +1,44 @@
+code: de-u17-l06
+title: همکارهای تازه
+can_do: با همکارهایت آشنا شوی، بگویی چه می‌فروشید و برای کسی آرزوی موفقیت کنی.
+
+scene: دوشنبه صبح، اولین روز کار وندا در کتاب‌فروشی. دو همکار جوان منتظرش هستند: لیزا با موهای قرمزِ بافته و تیمِ قدبلند و کم‌حرف.
+image: Monday morning in the same cosy bookshop. Lisa, with a long red braid and a green shop apron, greets Wanda with a big wave; Tim, tall and thin with a hoodie under his apron, stands shyly beside a pile of books and smiles. Wanda, holding her new green apron, smiles back. Morning sun on the wooden shelves.
+Lisa: Hallo! Ich bin Lisa, deine Kollegin. Und das ist Tim, dein Kollege. | سلام! من لیزا هستم، همکارت. این هم تیم است، همکارت.
+Wanda: Freut mich! Ich bin Wanda. | خوشوقتم! من وندا هستم.
+- Tschüss, Lisa! Bis morgen! | خداحافظ، لیزا! تا فردا!
+- Guten Abend, Herr Tim! | عصر بخیر، آقای تیم!
+why: تازه آشنا شده‌اند، پس وقت خداحافظی نیست. صبح است، نه عصر، و Herr را پیش از اسم خانوادگی می‌گویند، نه پیش از اسم کوچک یک همکار جوان.
+Tim: Hallo, Wanda! Wir verkaufen hier Bücher und Hefte. | سلام، وندا! ما اینجا کتاب و دفتر می‌فروشیم.
+Lisa: Die Kasse ist dort. Heute bist du da! | صندوق آنجاست. امروز تو آنجایی!
+Wanda: Die Kasse? Oh ... okay! | صندوق؟ اوه... باشه!
+- Die Kasse? Guten Appetit! | صندوق؟ نوش جان!
+- Die Kasse? Gute Nacht! | صندوق؟ شب بخیر!
+why: لیزا می‌گوید امروز کارِ وندا پشت صندوق است. وندا کمی جا می‌خورد، ولی قبول می‌کند. صبح است و کسی هم غذا نمی‌خورد.
+Tim: Viel Glück, Wanda! | موفق باشی، وندا!
+role: Wanda
+
+new:
+Kollege | Tim ist mein Kollege. | تیم همکار من است. | use: Kollege یعنی «همکار» (مرد): کسی که با تو در یک جا کار می‌کند. | tip: تکیه روی le است: «کُلِگه». e آخر یک «ـه»ی نرم است.
+Kollegin | Das ist meine Kollegin Lisa. | این همکارم لیزا است. | use: Kollegin یعنی «همکار» وقتی زن است. باز همان in برای زن‌ها! | tip: «کُلِگین»؛ تکیه هنوز روی le است.
+verkaufen | Wir verkaufen Bücher. | ما کتاب می‌فروشیم. | use: verkaufen یعنی «فروختن». از kaufen («خریدن») ساخته شده: ver که اولش بیاید، «خریدن» می‌شود «فروختن». | tip: v مثل «ف» است و au مثل «آئو»: «فِرکائوفِن».
+viel Glück | Viel Glück, Wanda! | موفق باشی، وندا! | use: viel Glück یعنی «موفق باشی» یا «امیدوارم شانس بیاوری». پیش از یک کار تازه، امتحان یا هر کار سخت، به کسی می‌گویی. | tip: v مثل «ف» است و ü با لب‌های گرد: «فیل گلوک».
+
+pattern: verkaufen
+ask: تیم گفت Wir verkaufen Bücher. اگر از خودش یا از رئیس بگوید چه می‌شود؟ بشنو.
+see: Wir verkaufen Bücher. | ما کتاب می‌فروشیم.
+see: Der Chef verkauft Bücher. | رئیس کتاب می‌فروشد.
+note: verkaufen مثل kaufen صرف می‌شود: ich verkaufe، er verkauft، wir verkaufen.
+note: ver هیچ‌وقت جدا نمی‌شود و به فعل چسبیده می‌ماند؛ برعکسِ an در anrufen.
+note: Verkäufer یعنی «کسی که می‌فروشد»؛ از همین verkaufen آمده.
+row: wir | *verkaufen* | ما می‌فروشیم
+row: ich | *verkaufe* | من می‌فروشم
+row: er | *verkauft* | او می‌فروشد
+
+practice:
+Das ist meine Kollegin Lisa. | این همکارم لیزا است.
+Tim ist mein Kollege. | تیم همکار من است.
+Wir verkaufen Bücher. | ما کتاب می‌فروشیم.
+Ich verkaufe mein Fahrrad. | دوچرخه‌ام را می‌فروشم.
+Der Verkäufer verkauft Obst. | فروشنده میوه می‌فروشد.
+Viel Glück morgen! | فردا موفق باشی!

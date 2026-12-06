@@ -1,0 +1,34 @@
+code: de-u10-l08
+title: تعطیلات نزدیک است
+can_do: بگویی کی تعطیلی و برای تعطیلات چه نقشه‌ای داری.
+
+scene: آخرین روز کلاس پیش از تعطیلات پاییزی. پائولو خوشحال است: می‌خواهد به ایتالیا، پیش خانواده‌اش، برود. وندا این تعطیلات را در برلین می‌ماند.
+image: The classroom of the language school after the last lesson before the autumn holidays. Paolo, with a small suitcase by his chair, shows Wanda a photo of the Italian sea on his phone and gestures happily; Wanda, packing her books into her tote bag, smiles. A calendar on the wall with a week circled, autumn leaves outside the window.
+Paolo: Bald sind Ferien! Machst du Urlaub? | به‌زودی تعطیلات است! سفر می‌روی؟
+Wanda: Nein, ich habe frei, aber ich bin in Berlin. | نه، تعطیلم، ولی در برلین می‌مانم.
+- Nein, ich hat frei, aber ich bin in Berlin. | نه، تعطیلم، ولی در برلین می‌مانم.
+- Nein, ich habe Hunger. | نه، گرسنه‌ام.
+why: با ich می‌گوییم habe؛ hat برای «او» است. گرسنگی هم ربطی به سؤال پائولو ندارد!
+Paolo: Ich mache Urlaub in Italien! | من به تعطیلات در ایتالیا می‌روم!
+Wanda: Toll! Viel Spaß, Paolo! | معرکه! خوش بگذرد، پائولو!
+- Das macht nichts, Paolo! | اشکالی ندارد، پائولو!
+- Toll! Ich mache Urlaub in Italien! | معرکه! من به تعطیلات در ایتالیا می‌روم!
+why: پائولو به سفر می‌رود؛ برایش آرزوی خوشی می‌کنیم. das macht nichts جواب عذرخواهی است. و وندا که در برلین می‌ماند!
+Paolo: Danke! Bis bald, Wanda! | ممنون! به‌زودی می‌بینمت، وندا!
+role: Wanda
+
+new:
+Urlaub | Der Urlaub in Italien ist schön. | تعطیلات در ایتالیا قشنگ است. | use: Urlaub یعنی «مرخصی» یا «تعطیلات»: روزهایی که سر کار یا کلاس نمی‌روی، استراحت می‌کنی یا سفر می‌روی. | tip: U مثل «او» و au مثل «آئو»؛ b آخر مثل «پ»: «اورلائوپ».
+Urlaub machen | Ich mache Urlaub in Italien. | من به تعطیلات در ایتالیا می‌روم. | use: یعنی «به تعطیلات رفتن». آلمانی می‌گوید Urlaub machen، کلمه‌به‌کلمه «تعطیلات کردن»، مثل Sport machen. | tip: «ماخن» با «خ»ِ ته گلو.
+Ferien | Bald sind Ferien! | به‌زودی تعطیلات است! | use: Ferien یعنی «تعطیلات»ِ مدرسه و دانشگاه و کلاس. همیشه جمع است، پس با die می‌آید: die Ferien (جمع). | tip: e کشیده است و ie آخر مثل «ی‌ِ»: «فِریِن».
+bald | Paolo kommt bald. | پائولو به‌زودی می‌آید. | use: bald یعنی «به‌زودی». آن را از Bis bald! می‌شناسی. با bald انگلیسی (طاس) هیچ ربطی ندارد! | tip: a کوتاه است و d آخر مثل «ت»: «بالت».
+frei haben | Ich habe am Montag frei. | دوشنبه تعطیلم. | use: یعنی «تعطیل بودن» یا «کار و کلاس نداشتن». frei یعنی «آزاد»؛ پس Ich habe frei یعنی «آزادم، کار ندارم». | tip: ei مثل «آی» است: «فرای».
+
+practice:
+Bald sind Ferien! | به‌زودی تعطیلات است!
+Machst du Urlaub? | سفر می‌روی؟
+Ich habe heute frei. | امروز تعطیلم.
+Paolo macht Urlaub in Italien. | پائولو به تعطیلات در ایتالیا می‌رود.
+Wir haben am Freitag frei. | جمعه تعطیلیم.
+Die Ferien sind toll! | تعطیلات معرکه است!
+Bis bald, Paolo! Viel Spaß! | به‌زودی می‌بینمت، پائولو! خوش بگذرد!

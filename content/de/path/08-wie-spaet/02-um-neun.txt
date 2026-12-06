@@ -1,0 +1,45 @@
+code: de-u08-l02
+title: ساعت نه
+can_do: بگویی کاری ساعت چند شروع می‌شود، تا کی و چقدر طول می‌کشد.
+
+scene: اولِ ترم تازه. برنامهٔ کلاس عوض شده و خانم نویمان برنامهٔ جدید را روی تخته نوشته است. وندا و پائولو می‌خواهند مطمئن شوند.
+image: A bright classroom at the language school. Frau Neumann, glasses pushed up on her head, stands by a whiteboard with a big drawn clock face and arrows; Wanda raises her hand with a question, and Paolo beside her counts on his fingers. Notebooks and coffee cups on the desks.
+Wanda: Frau Neumann, beginnt der Kurs um neun Uhr? | خانم نویمان، کلاس ساعت نه شروع می‌شود؟
+- Frau Neumann, beginnt der Kurs in neun Uhr? | خانم نویمان، کلاس در ساعت نه شروع می‌شود؟
+- Hallo, Neumann! Beginnt der Kurs um neun Uhr? | سلام، نویمان! کلاس ساعت نه شروع می‌شود؟
+why: پیش از ساعت همیشه um می‌آید، نه in. و معلم را با Frau Neumann صدا می‌کنیم، نه فقط با فامیلی‌اش.
+Frau Neumann: Ja, um neun Uhr. Und er dauert bis zwölf Uhr. | بله، ساعت نه. و تا ساعت دوازده طول می‌کشد.
+Wanda: Bis zwölf Uhr? Das sind drei Stunden! | تا ساعت دوازده؟ می‌شود سه ساعت!
+- Bis zwölf Uhr? Das sind drei Minuten! | تا ساعت دوازده؟ می‌شود سه دقیقه!
+- Bis zwölf Uhr? Das sind drei Uhr! | تا ساعت دوازده؟ می‌شود ساعت سه!
+why: از نه تا دوازده سه ساعت است. برای مدت Stunden می‌گوییم؛ Uhr فقط برای گفتنِ ساعت است.
+Paolo: Drei Stunden Deutsch! Super! | سه ساعت آلمانی! عالی!
+role: Wanda
+
+new:
+beginnen | Der Kurs beginnt um neun Uhr. | کلاس ساعت نه شروع می‌شود. | use: beginnen یعنی «شروع شدن» یا «شروع کردن». Der Kurs beginnt یعنی «کلاس شروع می‌شود». | tip: تکیه روی gin است: «بِگینن».
+dauern | Der Kurs dauert drei Stunden. | کلاس سه ساعت طول می‌کشد. | use: dauern یعنی «طول کشیدن». Es dauert drei Stunden یعنی «سه ساعت طول می‌کشد». | tip: au مثل «آئو» است: «داوئرن».
+Stunde | Eine Stunde hat sechzig Minuten. | یک ساعت شصت دقیقه دارد. | use: Stunde یعنی «یک ساعت» به معنی مدت: drei Stunden یعنی «سه ساعت وقت». Uhr برای گفتنِ ساعت است و Stunde برای مدت. | tip: St اول مثل «اِشت» است: «اِشتونده».
+bis | Ich arbeite bis zwölf Uhr. | تا ساعت دوازده کار می‌کنم. | use: bis یعنی «تا». از Bis morgen! می‌شناسی‌اش؛ با ساعت هم می‌آید: bis zwölf Uhr. | tip: s مثل «س» است: «بیس».
+
+teaches:
+um | ساعتِ | Ich komme um neun Uhr. | ساعت نه می‌آیم. | note: um پیش از ساعت می‌آید و یعنی «ساعتِ»: um neun Uhr یعنی «ساعت نه». فارسی‌زبان‌ها گاهی in می‌گویند؛ برای ساعت همیشه um بگو.
+
+pattern: کِی؟ um ... Uhr
+ask: بشنو: کلاس کِی شروع می‌شود و چقدر طول می‌کشد؟
+see: Der Kurs beginnt um neun Uhr. | کلاس ساعت نه شروع می‌شود.
+see: Er dauert drei Stunden. | سه ساعت طول می‌کشد.
+note: برای «ساعتِ چند» um می‌گوییم: um neun Uhr.
+note: beginnen و dauern با er و der Kurs آخرشان t می‌گیرند: beginnt، dauert.
+note: برای مدت Stunden می‌گوییم: drei Stunden یعنی «سه ساعت وقت».
+row: der | Kurs | *beginnt* | um | neun | Uhr | کلاس ساعت نه شروع می‌شود
+row: er | *dauert* | drei | Stunden | سه ساعت طول می‌کشد
+
+practice:
+Der Kurs beginnt um neun Uhr. | کلاس ساعت نه شروع می‌شود.
+Er dauert drei Stunden. | سه ساعت طول می‌کشد.
+Ich arbeite bis zwölf Uhr. | تا ساعت دوازده کار می‌کنم.
+Die Party beginnt um acht Uhr. | مهمانی ساعت هشت شروع می‌شود.
+Eine Stunde hat sechzig Minuten. | یک ساعت شصت دقیقه دارد.
+Ich lerne zwei Stunden. | دو ساعت درس می‌خوانم.
+Bis morgen um neun! | تا فردا ساعت نه!

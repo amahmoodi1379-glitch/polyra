@@ -1,0 +1,45 @@
+code: de-u02-l08
+title: بزرگ نیست، ولی قشنگ است
+can_do: بگویی چیزی «... نیست» و جا و حالِ اتاق و خانه‌ات را تعریف کنی.
+
+scene: خانم بکر، همسایهٔ طبقهٔ وندا، با سگ کوچکش از جلوی در باز رد می‌شود و سرک می‌کشد. اتاق حالا مرتب شده.
+image: The open door of Wanda's now tidy, cosy room: a framed picture on the wall, books on the table, a small new sofa and an old humming fridge in the corner. Frau Becker in her green loden coat looks in with a friendly smile, her dachshund at her feet; Wanda stands proudly in the middle.
+Frau Becker: Guten Tag, Wanda! Das Haus ist alt. | روز بخیر، وندا! خانه قدیمی است.
+Wanda: Guten Tag, Frau Becker! Ja, aber es ist schön! | روز بخیر، خانم بکر! آره، اما قشنگ است!
+- Guten Tag, Frau Becker! Ja, aber sie ist schön! | روز بخیر، خانم بکر! آره، اما قشنگ است!
+- Tschüss, Frau Becker! Gute Nacht! | خداحافظ، خانم بکر! شب بخیر!
+why: Haus از اسم‌های das است، پس به‌جایش es می‌گوییم. خانم بکر هم تازه آمده و شب نیست.
+Frau Becker: Und das Zimmer? | اتاق چطور؟
+Wanda: Es ist nicht groß, aber sehr schön. | بزرگ نیست، اما خیلی قشنگ است.
+- Es ist nicht groß, aber sehr klein. | بزرگ نیست، اما خیلی کوچک است.
+- Er ist nicht groß, aber sehr schön. | بزرگ نیست، اما خیلی قشنگ است.
+why: aber یعنی «اما»: بعدش چیزی خوب و متفاوت می‌آید، نه «کوچک». Zimmer هم das است، پس es.
+Frau Becker: Oh, ein Sofa! Das Sofa ist neu, aber der Kühlschrank ist alt! | اوه، یک کاناپه! کاناپه نو است، اما یخچال کهنه است!
+role: Wanda
+
+new:
+schön | Das Zimmer ist schön. | اتاق قشنگ است. | use: schön یعنی «قشنگ» یا «زیبا»، برای چیزها، جاها و آدم‌ها. | tip: ö را این‌طور بگو: لب‌ها را برای «او» گرد کن و «اِ» بگو: «شُن».
+Haus | Das Haus ist alt. | خانه قدیمی است. | use: Haus یعنی «خانه»، خودِ ساختمان: das Haus. | tip: au مثل «آئو» است و s آخر «س»: «هائوس».
+Sofa | Das Sofa ist neu. | کاناپه نو است. | use: Sofa یعنی «کاناپه» یا «مبل»: das Sofa. | tip: S اول مثل «ز» گفته می‌شود: «زوفا».
+Kühlschrank | Der Kühlschrank ist dort. | یخچال آنجاست. | use: Kühlschrank یعنی «یخچال»: der Kühlschrank. کلمه‌به‌کلمه یعنی «کمدِ خنک»؛ Schrank را می‌شناسی! | tip: دو تکه است: «کول-شرانک». ü را مثل tschüss بگو و h خوانده نمی‌شود.
+
+teaches:
+nicht | نه، نیست | Das Bett ist nicht groß. | تخت بزرگ نیست. | note: nicht یعنی «نه». بعد از ist که بیاید، ist را منفی می‌کند: ist nicht groß یعنی «بزرگ نیست». ch نرم است، مثل ich: «نیشت».
+
+pattern: nicht: «نیست»
+ask: بشنو: «اتاق بزرگ است» و «اتاق بزرگ نیست». کدام کلمه اضافه شد؟
+see: Das Zimmer ist groß. | اتاق بزرگ است.
+see: Das Zimmer ist nicht groß. | اتاق بزرگ نیست.
+note: در فارسی «است» عوض می‌شود و می‌شود «نیست».
+note: آلمانی ist را نگه می‌دارد و بعدش nicht می‌گذارد: ist nicht یعنی «نیست».
+row: das | Zimmer | ist | groß | اتاق بزرگ است
+row: das | Zimmer | ist | *nicht* | groß | اتاق بزرگ نیست
+
+practice:
+Das Haus ist nicht neu. | خانه نو نیست.
+Der Kühlschrank ist klein, aber gut. | یخچال کوچک است، اما خوب است.
+Das Sofa ist sehr schön! | کاناپه خیلی قشنگ است!
+Das Zimmer ist nicht groß, aber schön. | اتاق بزرگ نیست، اما قشنگ است.
+Wo ist das Sofa? Es ist dort. | کاناپه کجاست؟ آنجاست.
+Lukas ist nicht hier. | لوکاس اینجا نیست.
+Die Lampe ist nicht alt. | چراغ کهنه نیست.

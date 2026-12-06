@@ -1,0 +1,35 @@
+code: de-u10-l02
+title: سرگرمی‌ات چیست؟
+can_do: از سرگرمی‌ها و وقت آزادت بگویی.
+
+scene: زنگ تفریح کلاس آلمانی. پائولو با کیف ورزشی‌اش آمده و از وندا می‌پرسد در وقت آزادش چه کار می‌کند.
+image: The break between lessons in the corridor of the language school. Paolo, with a sports bag over his shoulder and a football under his arm, talks with his hands; Wanda leans against the window with her notebook and a deck of playing cards sticking out of her tote bag. Autumn light, a notice board behind them.
+Paolo: Wanda, was ist dein Hobby? | وندا، سرگرمی‌ات چیست؟
+Wanda: Ich mache gern Sport. Und Karten spielen! | دوست دارم ورزش کنم. و ورق‌بازی!
+- Ich spiele gern Sport. Und Karten spielen! | دوست دارم ورزش کنم. و ورق‌بازی!
+- Mein Hobby ist Paolo! | سرگرمی من پائولو است!
+why: ورزش را در آلمانی «می‌کنیم»، مثل فارسی: Sport machen، نه Sport spielen. و پائولو که سرگرمی نیست!
+Paolo: Ich spiele Fußball. Das Spiel ist am Samstag! Kommst du? | من فوتبال بازی می‌کنم. شنبه بازی است! می‌آیی؟
+Wanda: Ja, gern! Ich komme. | آره، با کمال میل! می‌آیم.
+- Ja! Das Spiel ist am Montag. | آره! بازی دوشنبه است.
+- Guten Morgen, Paolo! | صبح بخیر، پائولو!
+why: پائولو گفت بازی شنبه است، نه دوشنبه. و وسط حرف که دوباره سلام نمی‌کنیم؛ وندا دعوت را قبول می‌کند.
+Paolo: Super! Freizeit ist toll! | عالی! وقت آزاد معرکه است!
+role: Wanda
+
+new:
+Hobby | Was ist dein Hobby? | سرگرمی‌ات چیست؟ | use: Hobby یعنی «سرگرمی»: کاری که در وقت آزادت با لذت می‌کنی، مثل ورزش، کتاب یا موسیقی. | tip: o کوتاه است و y آخر مثل «ای»: «هُبی».
+Freizeit | Freizeit ist toll! | وقت آزاد معرکه است! | use: Freizeit یعنی «وقت آزاد». هر دو تکه‌اش را می‌شناسی: frei یعنی «آزاد» و Zeit یعنی «وقت». | tip: ei هر دو بار «آی» است و z مثل «تس»: «فرای‌تسایت».
+Sport machen | Ich mache gern Sport. | دوست دارم ورزش کنم. | use: یعنی «ورزش کردن». درست مثل فارسی، آلمانی هم ورزش را «می‌کند»: Sport machen. | tip: sp اول کلمه مثل «اشپ» است: «اشپُرت».
+Fußball spielen | Ich spiele Fußball. | من فوتبال بازی می‌کنم. | use: یعنی «فوتبال بازی کردن». بازی‌ها را با spielen می‌گوییم: Fußball spielen. | tip: ß مثل «س» است و u کشیده: «فوس‌بال».
+Karten spielen | Wir können Karten spielen! | می‌توانیم ورق‌بازی کنیم! | use: یعنی «ورق‌بازی کردن». در خوابگاه، شب‌ها خیلی‌ها دور میز می‌نشینند و Karten spielen. | tip: a در Karten کشیده است و r نرم: «کارتن».
+Spiel | Das Spiel ist am Samstag. | بازی شنبه است. | use: Spiel یعنی «بازی»: یک مسابقهٔ فوتبال، یا یک بازیِ ورق. از همان spielen می‌آید. | tip: sp اول کلمه اینجا هم «اشپ» است و ie کشیده: «اشپیل».
+
+practice:
+Was ist dein Hobby? | سرگرمی‌ات چیست؟
+Mein Hobby ist Fußball. | سرگرمی من فوتبال است.
+Ich mache gern Sport. | دوست دارم ورزش کنم.
+Wir können Karten spielen. | می‌توانیم ورق‌بازی کنیم.
+Das Spiel ist am Sonntag. | بازی یکشنبه است.
+Ich habe heute keine Freizeit. | امروز وقت آزاد ندارم.
+Ich spiele gern Fußball. | فوتبال بازی کردن را دوست دارم.

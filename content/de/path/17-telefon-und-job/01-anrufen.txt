@@ -1,0 +1,44 @@
+code: de-u17-l01
+title: زنگ می‌زنم
+can_do: بگویی به کسی زنگ می‌زنی، تلفن را جواب بدهی و بگویی حالت «بد نیست».
+
+scene: بهار است و ترم تازه شروع شده. وندا در آشپزخانهٔ خانهٔ مشترکشان با میا پشت لپ‌تاپ نشسته و دنبال یک کار پاره‌وقت می‌گردد. موبایلش در اتاق زنگ می‌زند و میا آن را برایش می‌آورد: مادرش از تهران است.
+image: Spring afternoon in the kitchen of Mia's flat-share in Neukölln, with plants on the windowsill and a big wooden table. Wanda sits at a laptop surrounded by notes; Mia comes in holding out a ringing phone that shows a video call from Mina in her bright Tehran kitchen. Wanda looks up, happy but busy.
+Mia: Wanda, dein Handy! Deine Mutter ruft an. | وندا، موبایلت! مادرت زنگ می‌زند.
+Wanda: Hallo, Mama! Wie geht's? | سلام، مامان! حالت چطوره؟
+- Auf Wiedersehen, Mama! | خداحافظ، مامان!
+- Hallo, Mia! Wie geht's? | سلام، میا! حالت چطوره؟
+why: وندا گوشی را برداشته و با مادرش حرف می‌زند؛ وقت سلام است، نه خداحافظی. میا هم که کنارش است و پشت تلفن نیست!
+Mina: Es geht, danke. Und dir? Hast du Zeit? | بد نیست، ممنون. تو چطوری؟ وقت داری؟
+Wanda: Leider nicht, Mama. Ich rufe dich später an! | متأسفانه نه، مامان. بعداً بهت زنگ می‌زنم!
+- Ja, ich habe Zeit. Tschüss, Mama! | آره، وقت دارم. خداحافظ، مامان!
+- Leider nicht, Mama. Du bist später! | متأسفانه نه، مامان. تو دیری!
+why: وندا حالا سرش شلوغ است، پس می‌گوید بعداً زنگ می‌زند. «وقت دارم» و بعد خداحافظی با هم جور نیست.
+Mina: Okay! Bis später! | باشه! تا بعد!
+role: Wanda
+
+new:
+anrufen | Ich rufe dich später an. | بعداً بهت زنگ می‌زنم. | use: anrufen یعنی «زنگ زدن» به کسی. وقتی شمارهٔ کسی را می‌گیری تا با او حرف بزنی، می‌گویی anrufen. | tip: تکیه روی an است: «آن‌روفن». u در rufen کشیده است، مثل «او» در «روز».
+telefonieren | Ich telefoniere mit Mama. | دارم با مامان تلفنی حرف می‌زنم. | use: telefonieren یعنی «تلفنی حرف زدن». anrufen لحظهٔ زنگ زدن است و telefonieren خودِ گفتگو پشت تلفن. | tip: تکیه روی ie است و ie کشیده: «تِلِفونیرِن».
+es geht | Es geht, danke. | بد نیست، ممنون. | use: es geht یعنی «بد نیست» یا «ای، می‌گذرد». جواب Wie geht's? است وقتی حالت نه خیلی خوب است نه بد. | tip: دو کلمه را به هم بچسبان: «اِس‌گِیت». eh در geht یک «ای»ِ کشیده است.
+
+pattern: anrufen: an آخر جمله
+ask: بشنو: میا گفت Deine Mutter ruft an. کلمهٔ an کجای جمله آمد؟
+see: Deine Mutter ruft an. | مادرت زنگ می‌زند.
+see: Ich rufe dich später an. | بعداً بهت زنگ می‌زنم.
+note: anrufen دوتکه است: an و rufen. این را از mitkommen و aufstehen می‌شناسی.
+note: rufen جای همیشگی فعل، یعنی جای دوم، می‌نشیند و an می‌رود آخر جمله.
+note: فارسی می‌گوید «به تو زنگ می‌زنم»، ولی آلمانی بی «به» می‌گوید: ich rufe dich an.
+note: telefonieren یک‌تکه است و چیزی از آن جدا نمی‌شود: Ich telefoniere mit Mama.
+row: ich | *rufe* | dich | an | من به تو زنگ می‌زنم
+row: sie | *ruft* | an | او زنگ می‌زند
+row: ich | *telefoniere* | من تلفنی حرف می‌زنم
+
+practice:
+Ich rufe dich an! | بهت زنگ می‌زنم!
+Mia ruft Lukas an. | میا به لوکاس زنگ می‌زند.
+Ich telefoniere mit Mama. | دارم با مامان تلفنی حرف می‌زنم.
+Wie geht's? Es geht. | حالت چطوره؟ بد نیست.
+Deine Mutter ruft an! | مادرت زنگ می‌زند!
+Ich rufe Paolo morgen an. | فردا به پائولو زنگ می‌زنم.
+Ich telefoniere jeden Tag mit Mama. | هر روز با مامان تلفنی حرف می‌زنم.

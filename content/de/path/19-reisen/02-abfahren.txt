@@ -1,0 +1,44 @@
+code: de-u19-l02
+title: کی حرکت می‌کند؟
+can_do: بپرسی و بگویی قطار کی حرکت می‌کند و کی می‌رسد.
+
+scene: روی سکوی ۵. امیر به تابلوی بزرگ ساعت‌ها نگاه می‌کند و چیزی سر درنمی‌آورد. وندا ساعت حرکت و رسیدن را برایش می‌خواند.
+image: On platform 5 of the Berlin main station. Amir points up at a large departure board (shown as glowing rows of shapes, no readable text), confused; Wanda beside him holds two paper tickets and checks the big station clock, which shows a few minutes before ten. A white high-speed train waits at the platform.
+Amir: Wann fährt der Zug ab? | قطار کی حرکت می‌کند؟
+Wanda: Um zehn Uhr. Und er kommt um zwölf Uhr in Hamburg an. | ساعت ده. و ساعت دوازده به هامبورگ می‌رسد.
+- Um zehn Uhr. Und er kommt um zwölf Uhr in Teheran an. | ساعت ده. و ساعت دوازده به تهران می‌رسد.
+- Um zehn Uhr. Und er fährt um zwölf Uhr in Hamburg ab. | ساعت ده. و ساعت دوازده از هامبورگ حرکت می‌کند.
+why: قطار به هامبورگ می‌رود، نه تهران! و ساعت دوازده در هامبورگ می‌رسد؛ برای رسیدن ankommen می‌گوییم، نه abfahren.
+Amir: Abfahrt zehn Uhr, Ankunft zwölf Uhr. Super! | حرکت ساعت ده، رسیدن ساعت دوازده. عالی!
+Wanda: Hast du das Ticket? | بلیت را داری؟
+- Hast du den Zug? | قطار را داری؟
+- Wann kommst du in Teheran an? | کی به تهران می‌رسی؟
+why: پیش از سوار شدن، وندا می‌پرسد بلیت دست امیر هست یا نه. قطار را که کسی در جیبش ندارد!
+Amir: Ja, hier ist das Ticket! | آره، بلیت اینجاست!
+role: Wanda
+
+new:
+abfahren | Wann fährt der Zug ab? | قطار کی حرکت می‌کند؟ | use: abfahren یعنی «حرکت کردن» یا «راه افتادن»، برای قطار، اتوبوس یا ماشین. این هم دوتکه است: ab می‌رود آخر جمله. | tip: b در ab مثل «پ» شنیده می‌شود: «آپ‌فارِن».
+ankommen | Wir kommen um zwölf Uhr an. | ساعت دوازده می‌رسیم. | use: ankommen یعنی «رسیدن» به جایی. این هم مثل anrufen است: an می‌رود آخر جمله. | tip: تکیه روی an است: «آن‌کُمِن».
+Abfahrt | Die Abfahrt ist um zehn Uhr. | حرکت ساعت ده است. | use: Abfahrt یعنی «حرکت» یا «زمان حرکت»؛ اسمِ abfahren است. روی تابلوهای ایستگاه می‌بینی‌اش. | tip: «آپ‌فارت»؛ t آخر واضح است.
+Ankunft | Die Ankunft ist um zwölf Uhr. | رسیدن ساعت دوازده است. | use: Ankunft یعنی «رسیدن» یا «ورود»؛ اسمِ ankommen است. آن هم روی تابلوهای ایستگاه و فرودگاه است. | tip: «آن‌کونفت»؛ u کوتاه است.
+Ticket | Hier ist das Ticket! | بلیت اینجاست! | use: Ticket هم یعنی «بلیت»، مثل Fahrkarte، ولی برای هواپیما و کنسرت هم می‌گویند. اسمی از das است. | tip: مثل «تیکِت» در فارسی.
+
+pattern: abfahren و ankommen: دوتکه
+ask: امیر پرسید Wann fährt der Zug ab? و وندا گفت er kommt um zwölf Uhr an. بشنو: ab و an کجای جمله آمدند؟
+see: Der Zug fährt um zehn Uhr ab. | قطار ساعت ده حرکت می‌کند.
+see: Er kommt um zwölf Uhr an. | ساعت دوازده می‌رسد.
+note: abfahren و ankommen هر دو دوتکه‌اند: فعل جای همیشگی‌اش می‌نشیند و ab یا an می‌رود آخر جمله.
+note: fahren با er می‌شود fährt، پس abfahren هم می‌شود fährt ... ab.
+note: از هر کدام یک اسم هم داریم: abfahren ← die Abfahrt و ankommen ← die Ankunft.
+row: der | Zug | *fährt* | ab | قطار حرکت می‌کند
+row: er | *kommt* | an | او می‌رسد
+
+practice:
+Wann fährt der Zug ab? | قطار کی حرکت می‌کند؟
+Der Bus fährt um acht Uhr ab. | اتوبوس ساعت هشت حرکت می‌کند.
+Wann kommst du an? | کی می‌رسی؟
+Wir kommen um zwölf Uhr an. | ساعت دوازده می‌رسیم.
+Die Abfahrt ist um zehn Uhr. | حرکت ساعت ده است.
+Die Ankunft ist um zwölf Uhr. | رسیدن ساعت دوازده است.
+Das Ticket kostet 20 Euro. | بلیت بیست یورو است.

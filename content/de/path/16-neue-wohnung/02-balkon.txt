@@ -1,0 +1,52 @@
+code: de-u16-l02
+title: از خانه خوشم می‌آید
+can_do: بگویی از چیزی خوشت می‌آید و بپرسی کسی از چیزی خوشش می‌آید یا نه.
+
+scene: میا بالکن را نشان می‌دهد. از آنجا حیاط پشتی پیداست، با یک باغچهٔ کوچک که همسایه‌ها با هم درستش کرده‌اند.
+image: A small balcony of the Neukölln flat with two folding chairs and a few empty flower pots, looking down onto a back courtyard with a little shared garden, bare winter trees, a bench and raised flower beds. Wanda stands at the railing smiling with her hands on her heart; Mia leans beside her pointing down at the garden.
+Wanda: Die Wohnung gefällt mir! Und der Balkon ist toll. | از آپارتمان خوشم می‌آید! بالکن هم عالی است.
+- Die Wohnung gefällt dir! Und der Balkon ist toll. | تو از آپارتمان خوشت می‌آید! بالکن هم عالی است.
+- Die Wohnung ist zu teuer. Tschüss! | آپارتمان زیادی گران است. خداحافظ!
+why: وندا از خودش حرف می‌زند، پس gefällt mir: «خوشم می‌آید». او خوشحال است و نمی‌خواهد برود!
+Mia: Es gibt auch einen Garten. | یک باغچه هم هست.
+Wanda: Einen Garten? Ich liebe Gärten! | باغچه؟ من عاشق باغچه‌ام!
+- Einen Garten? Es tut mir leid! | باغچه؟ متأسفم!
+- Einen Garten? Ich bin ein Garten! | باغچه؟ من یک باغچه هستم!
+why: حرف از باغچه است و وندا خوشحال می‌گوید عاشق باغچه است. خبر بدی نیست که بگوید «متأسفم»!
+Mia: Gefällt dir die Küche auch? | از آشپزخانه هم خوشت می‌آید؟
+Wanda: Ja, sehr! | آره، خیلی!
+- Ja, sehr! Gefällt mir nicht. | آره، خیلی! خوشم نمی‌آید.
+- Nein, danke! Sehr! | نه، ممنون! خیلی!
+why: وندا از آشپزخانه هم خوشش آمده، پس «آره، خیلی!».
+role: Wanda
+
+new:
+gefallen | Die Wohnung gefällt mir! | از آپارتمان خوشم می‌آید! | use: gefallen یعنی «خوش آمدن» یا «پسندیدن». آلمانی می‌گوید «آپارتمان به من خوش می‌آید»: Die Wohnung gefällt mir. | tip: در gefällt، ä کوتاه است، مثل «اِ»: «گه‌فِلت». e اول خیلی کوتاه است.
+Balkon | Der Balkon ist toll. | بالکن عالی است. | use: Balkon یعنی «بالکن»؛ فارسی هم همین کلمه را دارد. اسمی از der است: der Balkon. | tip: تکیه روی kon است: «بال‌کُن». در جنوب آلمان «بالکونگ» هم می‌گویند.
+Garten | Es gibt auch einen Garten. | یک باغچه هم هست. | use: Garten یعنی «باغ» یا «باغچه». اسمی از der است، پس einen Garten. | tip: a کشیده است و r نرم: «گارتن».
+lieben | Ich liebe Blumen! | من عاشق گلم! | use: lieben یعنی «خیلی دوست داشتن» یا «عاشق بودن»، قوی‌تر از mögen. برای آدم‌ها و چیزها هر دو. | tip: ie کشیده است: «لیبن».
+
+teaches:
+liebe | دوست دارم، عاشقم | Ich liebe Gärten! | من عاشق باغچه‌ام! | note: liebe همان lieben است با ich، مثل ich wohne: آخرش e. Ich liebe ... یعنی «عاشق ... هستم».
+Gärten | باغچه‌ها | Ich liebe Gärten! | من عاشق باغچه‌ام! | note: Gärten یعنی «باغچه‌ها»، چندتا Garten. a آن ä می‌شود، مثل Glas و Gläser: der Garten، die Gärten.
+
+pattern: gefallen: «خوشم می‌آید»
+ask: وندا گفت Die Wohnung gefällt mir! و میا پرسید Gefällt dir die Küche?. بشنو: «من» و «تو» کجا آمدند؟
+see: Die Wohnung gefällt mir! | از آپارتمان خوشم می‌آید!
+see: Gefällt dir die Küche auch? | از آشپزخانه هم خوشت می‌آید؟
+note: در فارسی می‌گوییم «من از آپارتمان خوشم می‌آید».
+note: آلمانی برعکس می‌گوید: «آپارتمان به من خوش می‌آید». پس آپارتمان اول است و فعل با آن عوض می‌شود: gefällt.
+note: «به من» mir است، «به تو» dir و «به شما» Ihnen؛ مثل helfen.
+row: die | Wohnung | gefällt | *mir* | از آپارتمان خوشم می‌آید
+row: die | Wohnung | gefällt | *dir* | از آپارتمان خوشت می‌آید
+row: die | Wohnung | gefällt | *Ihnen* | از آپارتمان خوشتان می‌آید
+row: es | *gefällt* | mir | خوشم می‌آید
+
+practice:
+Gefällt dir Berlin? | از برلین خوشت می‌آید؟
+Der Garten gefällt mir sehr. | از باغچه خیلی خوشم می‌آید.
+Ich liebe den Balkon! | من عاشق بالکنم!
+Gefällt Ihnen die Wohnung, Frau Becker? | از آپارتمان خوشتان می‌آید، خانم بکر؟
+Die Küche gefällt mir nicht. | از آشپزخانه خوشم نمی‌آید.
+Es gibt einen Balkon und einen Garten. | یک بالکن و یک باغچه هست.
+Es gefällt mir hier! | اینجا خوشم می‌آید!

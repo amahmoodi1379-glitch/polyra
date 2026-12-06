@@ -1,0 +1,35 @@
+code: de-u04-l01
+title: یک، دو، سه
+can_do: از صفر تا پنج بشمری و شمارهٔ اتاقی را بگویی.
+
+scene: میا برای دیدن وندا به خوابگاه آمده، ولی یادش رفته اتاق وندا چندم است. از توی راهرو صدا می‌زند.
+image: The residence corridor with doors numbered 1 to 5 in big painted digits. Mia, holding a small potted plant as a present, stands uncertainly in front of door 3; Wanda leans out of door 4 and waves her over, laughing. Further down, door 5 is half open.
+Mia: Wanda? Zimmer drei? | وندا؟ اتاق سه؟
+Wanda: Nein, Mia! Zimmer vier! | نه، میا! اتاق چهار!
+- Ja, Mia! Zimmer drei! | آره، میا! اتاق سه!
+- Nein, Mia! Zimmer null! | نه، میا! اتاق صفر!
+why: اتاق وندا شمارهٔ چهار است، نه سه. اتاق صفر هم که نداریم!
+Mia: Eins, zwei, drei, vier ... hier! Und Lena? | یک، دو، سه، چهار... اینجا! لنا چی؟
+Wanda: Lena? Zimmer fünf. Dort! | لنا؟ اتاق پنج. آنجا!
+- Lena? Er ist dort, Zimmer fünf. | لنا؟ آنجاست، اتاق پنج.
+- Lena? Zimmer vier. Hier! | لنا؟ اتاق چهار. اینجا!
+why: برای لنا sie می‌گوییم، نه er. اتاق چهار هم اتاق خود وندا است؛ لنا در اتاق پنج است.
+Mia: Zimmer fünf? Danke! | اتاق پنج؟ ممنون!
+role: Wanda
+
+new:
+null | Null, eins, zwei, drei! | صفر، یک، دو، سه! | use: null یعنی «صفر». در شمارهٔ تلفن زیاد می‌شنوی‌اش. | tip: u کوتاه است و ll یک «ل»: «نول».
+eins | Zimmer eins? Hier! | اتاق یک؟ اینجا! | use: eins یعنی «یک» وقتی می‌شماری یا عدد را تنها می‌گویی. پیش از اسم همان ein را می‌گویی: ein Buch. | tip: ei مثل «آی» است: «آینس».
+zwei | Zwei Kaffee, bitte! | دو قهوه، لطفاً! | use: zwei یعنی «دو». با «دو» فارسی هم‌ریشه است! | tip: z در آلمانی «تس» است و ei «آی»: «تسوای».
+drei | Zimmer drei ist dort. | اتاق سه آنجاست. | use: drei یعنی «سه». | tip: r کمی از ته گلوست و ei «آی»: «درای».
+vier | Ich wohne in Zimmer vier. | من در اتاق چهار زندگی می‌کنم. | use: vier یعنی «چهار». | tip: v اینجا مثل «ف» است و r آخر نرم: «فیا».
+fünf | Lena wohnt in Zimmer fünf. | لنا در اتاق پنج زندگی می‌کند. | use: fünf یعنی «پنج». با «پنج» فارسی هم‌ریشه است! | tip: ü را مثل tschüss بگو: «فونف».
+
+practice:
+Eins, zwei, drei, vier, fünf! | یک، دو، سه، چهار، پنج!
+Zimmer fünf? Dort! | اتاق پنج؟ آنجا!
+Zwei Bücher, bitte. | دو کتاب، لطفاً.
+Drei Bleistifte, bitte. | سه مداد، لطفاً.
+Vier Hefte und fünf Bleistifte. | چهار دفتر و پنج مداد.
+Zimmer null? Nein! | اتاق صفر؟ نه!
+Wo ist Zimmer zwei? | اتاق دو کجاست؟

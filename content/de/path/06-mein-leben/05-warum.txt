@@ -1,0 +1,34 @@
+code: de-u06-l05
+title: چرا؟
+can_do: بپرسی «چرا؟» و بگویی چیزی مهم یا جالب است.
+
+scene: وقت استراحت در کلاس آلمانی. پائولو با یک فنجان قهوه کنار پنجره ایستاده و از وندا می‌پرسد چرا آلمانی یاد می‌گیرد.
+image: The break in the language school: a bright classroom corridor with a window and a coffee machine. Paolo, in his leather jacket, holds a paper cup of coffee and gestures with his free hand as he asks a question; Wanda, holding her German workbook to her chest, answers with an earnest smile. A noticeboard with colourful papers behind them.
+Paolo: Wanda, warum lernst du Deutsch? | وندا، چرا آلمانی یاد می‌گیری؟
+Wanda: Ich studiere hier. Deutsch{Deutsch} ist wichtig! | من اینجا درس می‌خوانم. آلمانی مهم است!
+- Ich studiere hier. Deutsch{Deutsch} ist nicht wichtig! | من اینجا درس می‌خوانم. آلمانی مهم نیست!
+- Warum? Ich lerne Englisch! | چرا؟ من انگلیسی یاد می‌گیرم!
+why: وندا در آلمان درس می‌خواند، پس آلمانی برایش خیلی مهم است. و او سرِ کلاس آلمانی است، نه انگلیسی!
+Paolo: Und Deutsch ist interessant? | و آلمانی جالب است؟
+Wanda: Natürlich! Deutsch{Deutsch} ist sehr interessant. | البته! آلمانی خیلی جالب است.
+- Natürlich! Aber Deutsch ist nicht interessant. | البته! ولی آلمانی جالب نیست.
+- Natürlich! Ich lerne Persisch. | البته! من فارسی یاد می‌گیرم.
+why: natürlich یعنی «البته، معلوم است که بله»؛ بعدش «جالب نیست» با آن جور درنمی‌آید. وندا فارسی را از بچگی بلد است!
+Paolo: Natürlich! Ich lerne auch gern Deutsch. | البته! من هم آلمانی یاد گرفتن را دوست دارم.
+role: Wanda
+
+new:
+warum | Warum lernst du Deutsch? | چرا آلمانی یاد می‌گیری؟ | use: warum یعنی «چرا». وقتی دلیل چیزی را می‌خواهی بدانی، سؤال را با warum شروع می‌کنی. | tip: w مثل «و» است و تکیه روی بخش دوم: «واروم».
+wichtig | Deutsch{Deutsch} ist wichtig. | آلمانی مهم است. | use: wichtig یعنی «مهم». وقتی چیزی خیلی به کارت می‌آید یا نباید فراموشش کنی، می‌گویی Das ist wichtig. | tip: ig آخر مثل ich نرم است: «ویشتیش».
+interessant | Das Buch ist interessant. | کتاب جالب است. | use: interessant یعنی «جالب». وقتی چیزی حواست را جمع می‌کند و دوست داری بیشتر بدانی، می‌گویی interessant. | tip: تکیه روی آخر است: «اینترِسانت».
+natürlich | Natürlich! | البته! | use: natürlich یعنی «البته» یا «معلوم است». وقتی جوابت حتماً «بله» است، با خوشحالی می‌گویی Natürlich!. | tip: ü با لب‌های گرد است و ch آخر نرم: «ناتوورلیش».
+
+practice:
+Warum lernst du Deutsch? | چرا آلمانی یاد می‌گیری؟
+Deutsch{Deutsch} ist sehr wichtig. | آلمانی خیلی مهم است.
+Das Buch ist interessant. | کتاب جالب است.
+Ja, natürlich! | آره، البته!
+Warum wohnst du in Kreuzberg? | چرا در کرویتسبرگ زندگی می‌کنی؟
+Berlin ist interessant. | برلین جالب است.
+Das Wort ist wichtig. | کلمه مهم است.
+Warum? Das ist interessant! | چرا؟ جالب است!

@@ -1,0 +1,45 @@
+code: de-u04-l08
+title: گرسنه‌ای؟
+can_do: بگویی گرسنه یا تشنه‌ای، و به سؤال منفی با doch جواب بدهی.
+
+scene: شب، آشپزخانهٔ خوابگاه. لنا تازه از کتابخانه برگشته و خیلی خسته است. وندا یک جعبه پیتزا روی میز گذاشته.
+image: The shared kitchen at night. Lena, tired, drops her bag on a chair and looks hopefully at the table; Wanda, smiling mischievously, lifts the lid of a big pizza box. Two glasses of water on the table and the fridge covered in notes.
+Lena: Hallo, Wanda! Hast du Hunger? | سلام، وندا! گرسنه‌ای؟
+Wanda: Ja! Ich habe Hunger und Durst. | آره! گرسنه‌ام و تشنه.
+- Ja! Ich bin Hunger und Durst. | آره! گرسنه‌ام و تشنه.
+- Ja! Ich hast Hunger und Durst. | آره! گرسنه‌ام و تشنه.
+why: آلمانی برای گرسنگی haben می‌گوید، نه sein: «گرسنگی دارم». با ich هم habe.
+Lena: Du hast keine Pizza? | پیتزا نداری؟
+Wanda: Doch, hier! Eine Pizza für Lena und Wanda! | چرا، اینجاست! یک پیتزا برای لنا و وندا!
+- Ja, hier! Eine Pizza für Lena und Wanda! | آره، اینجاست! یک پیتزا برای لنا و وندا!
+- Nein, hier! Eine Pizza für Lena und Wanda! | نه، اینجاست! یک پیتزا برای لنا و وندا!
+why: لنا پرسید «پیتزا نداری؟». وقتی جوابِ یک سؤالِ منفی مثبت است، آلمانی doch می‌گوید، مثل «چرا» در فارسی.
+Lena: Oh, danke! Sehr gut! | اوه، ممنون! خیلی خوب!
+role: Wanda
+
+new:
+Hunger | Hunger! Pizza, bitte! | گرسنمه! پیتزا، لطفاً! | use: Hunger یعنی «گرسنگی»: der Hunger. | tip: u کوتاه است و er آخر نرم: «هونگا».
+Hunger haben | Ich habe Hunger. | گرسنه‌ام. | use: یعنی «گرسنه بودن». آلمانی می‌گوید «گرسنگی دارم»: Ich habe Hunger، با haben، نه sein. | tip: «ایش هابه هونگا»، روان و با هم.
+Durst | Durst! Kaffee, bitte! | تشنمه! قهوه، لطفاً! | use: Durst یعنی «تشنگی»: der Durst. | tip: u کوتاه، r نرم و st آخر «ست»: «دورست».
+Durst haben | Hast du Durst? | تشنه‌ای؟ | use: یعنی «تشنه بودن»؛ مثل Hunger با haben: Ich habe Durst. | tip: «هاست دو دورست؟»؛ صدایت را آخرش بالا ببر.
+doch | Du hast kein Handy? Doch! | موبایل نداری؟ چرا، دارم! | use: doch جواب مثبت به یک سؤال منفی است، درست مثل «چرا» در فارسی: «نداری؟ چرا، دارم!». | tip: o کوتاه است و ch بعد از o از ته گلو، مثل «خ»: «دُخ».
+
+pattern: ja، nein و doch
+ask: بشنو: «Hast du Hunger? Ja!» و «Du hast keine Pizza? Doch!». چرا یکی ja است و یکی doch؟
+see: Hast du Hunger? Ja! | گرسنه‌ای؟ آره!
+see: Du hast keine Pizza? Doch! | پیتزا نداری؟ چرا!
+note: به سؤال معمولی با ja یا nein جواب می‌دهی.
+note: به سؤال منفی (با kein یا nicht)، اگر جوابت مثبت است، ja نمی‌گویی؛ doch می‌گویی، درست مثل «چرا» در فارسی.
+note: اگر جوابت منفی است، همان nein: Du hast keine Pizza? Nein.
+row: hast | du | Hunger | *ja* | گرسنه‌ای؟ آره
+row: du | hast | keine | Pizza | *doch* | پیتزا نداری؟ چرا (دارم)
+row: du | hast | keine | Pizza | *nein* | پیتزا نداری؟ نه (ندارم)
+
+practice:
+Ich habe Durst. | تشنه‌ام.
+Lukas hat Hunger. | لوکاس گرسنه است.
+Das ist nicht Lukas? Doch! | این لوکاس نیست؟ چرا، هست!
+Wir haben Hunger und Durst. | ما گرسنه و تشنه‌ایم.
+Haben Sie Durst, Frau Becker? | خانم بکر، تشنه‌اید؟
+Du hast kein Auto? Doch! | ماشین نداری؟ چرا، دارم!
+Hast du Hunger? Nein, danke. | گرسنه‌ای؟ نه، ممنون.

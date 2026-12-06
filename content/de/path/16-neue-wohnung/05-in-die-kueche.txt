@@ -1,0 +1,48 @@
+code: de-u16-l05
+title: به آشپزخانه!
+can_do: بگویی چیزی را به کجا می‌بری و چیزی کجاست.
+
+scene: روز اسباب‌کشی. لوکاس با یک ون کرایه‌ای آمده تا وسایل وندا را از خوابگاه به خانهٔ تازه بیاورد. حالا هر چیزی باید به جای خودش برود.
+image: Moving day in the Neukölln flat: cardboard boxes everywhere in the hallway. Lukas, red-cheeked in his flannel shirt, carries a small wooden table and looks at Wanda for directions; Wanda points down the hall towards the kitchen door; Mia, sitting on a box, holds up her laptop and grins. A mattress leans against the wall.
+Lukas: Wohin bringst du den Tisch? | میز را کجا می‌بری؟
+Wanda: In die Küche! | به آشپزخانه!
+- In der Küche! | در آشپزخانه!
+- In den Kühlschrank! | توی یخچال!
+why: لوکاس با wohin می‌پرسد «به کجا؟»، پس جواب in die Küche است. in der Küche جوابِ wo است. میز هم که در یخچال جا نمی‌شود!
+Lukas: Und das Bett? Ins Schlafzimmer? | تخت چی؟ به اتاق خواب؟
+Wanda: Ja, ins Schlafzimmer, bitte. | آره، به اتاق خواب، لطفاً.
+- Ja, im Schlafzimmer, bitte. | آره، در اتاق خواب، لطفاً.
+- Nein, ins Kino, bitte. | نه، به سینما، لطفاً.
+why: باز هم «به کجا؟» است، پس ins Schlafzimmer. تخت را که به سینما نمی‌برند!
+Mia: Hier gibt es auch Internet! Und der Tisch steht jetzt in der Küche. | اینجا اینترنت هم هست! میز هم حالا در آشپزخانه است.
+Wanda: Super! Wir haben Glück! | عالی! شانس آوردیم!
+- Super! Wir haben Hunger! | عالی! گرسنه‌ایم!
+- Es tut mir leid! Wir haben Glück! | متأسفم! شانس آوردیم!
+why: همه چیز خوب پیش رفته؛ وندا خوشحال است و می‌گوید Wir haben Glück.
+role: Wanda
+
+new:
+Internet | Gibt es hier Internet? | اینجا اینترنت هست؟ | use: Internet یعنی «اینترنت»، مثل فارسی. اسمی از das است و جمع ندارد: das Internet. | tip: تکیه روی In است: «این‌تِرنِت».
+Glück | Wir haben Glück! | شانس آوردیم! | use: Glück یعنی «شانس» یا «خوشبختی». Glück haben یعنی «شانس آوردن» و Viel Glück! یعنی «موفق باشی!». | tip: ü کوتاه است، با لب‌های گرد: «گلوک».
+
+pattern: کجا؟ in der Küche / به کجا؟ in die Küche
+ask: لوکاس پرسید Wohin ...? و وندا گفت In die Küche!. میا گفت Der Tisch steht in der Küche. بشنو: die و der کجا آمدند؟
+see: Wohin bringst du den Tisch? In die Küche! | میز را کجا می‌بری؟ به آشپزخانه!
+see: Der Tisch steht jetzt in der Küche. | میز حالا در آشپزخانه است.
+note: wo یعنی «کجا؟»: چیزی جایی هست. wohin یعنی «به کجا؟»: چیزی به جایی می‌رود.
+note: با wo، بعد از in همان dem و der درس قبل می‌آید: in der Küche.
+note: با wohin، اسم عوض نمی‌شود: in die Küche.
+note: in dem کوتاه می‌شود im و in das کوتاه می‌شود ins: im Schlafzimmer، ins Schlafzimmer.
+row: wo | in | *der* | Küche | کجا؟ در آشپزخانه
+row: wohin | in | *die* | Küche | به کجا؟ به آشپزخانه
+row: wo | *im* | Schlafzimmer | کجا؟ در اتاق خواب
+row: wohin | *ins* | Schlafzimmer | به کجا؟ به اتاق خواب
+
+practice:
+Ich bringe den Stuhl in die Küche. | صندلی را به آشپزخانه می‌برم.
+Der Stuhl steht jetzt in der Küche. | صندلی حالا در آشپزخانه است.
+Das Bett ist im Schlafzimmer. | تخت در اتاق خواب است.
+Lukas geht ins Wohnzimmer. | لوکاس به اتاق نشیمن می‌رود.
+Das Internet ist schnell. | اینترنت سریع است.
+Viel Glück, Wanda! | موفق باشی، وندا!
+Wohin gehst du? In die Küche. | کجا می‌روی؟ به آشپزخانه.

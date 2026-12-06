@@ -1,0 +1,45 @@
+code: de-u03-l08
+title: این کیست؟
+can_do: بپرسی «این کیست؟» و با کلمه‌های پرسشی سؤال درست کنی.
+
+scene: زنگ تفریح. وندا روی موبایلش عکس‌های خوابگاه را به پائولو نشان می‌دهد.
+image: Wanda and Paolo sit on the bench in the school courtyard, heads together over Wanda's phone. On the phone screen, a cheerful photo of the residence kitchen with Lukas and Lena waving. Paolo points at the screen and smiles.
+Paolo: Wer ist das? | این کیست؟
+Wanda: Das ist Lukas. Er ist sehr nett. | این لوکاس است. خیلی مهربان است.
+- Das ist Lukas. Sie ist sehr nett. | این لوکاس است. خیلی مهربان است.
+- Das ist ein Kühlschrank. Er ist sehr nett. | این یک یخچال است. خیلی مهربان است.
+why: لوکاس مرد است، پس er. و پائولو دربارهٔ آدمِ توی عکس پرسید، نه یخچال!
+Paolo: Und wer ist das? | این کیست؟
+Wanda: Das ist Lena. Sie ist auch sehr nett. | این لناست. او هم خیلی مهربان است.
+- Das ist Lena. Er ist auch sehr nett. | این لناست. او هم خیلی مهربان است.
+- Wo ist Lena? Sie ist auch sehr nett. | لنا کجاست؟ او هم خیلی مهربان است.
+why: لنا زن است، پس sie. و وندا دارد جواب می‌دهد، نه سؤال می‌کند.
+Paolo: Die Leute hier sind nett! | آدم‌های اینجا مهربان‌اند!
+role: Wanda
+
+new:
+wer | Wer ist das? | این کیست؟ | use: wer یعنی «چه کسی» یا «کی». برای آدم‌ها wer می‌پرسی و برای چیزها was. | tip: e کشیده است و r آخر نرم: «وِا». wer را با wo («کجا») قاطی نکن!
+nett | Lukas ist sehr nett. | لوکاس خیلی مهربان است. | use: nett یعنی «مهربان» یا «خوش‌برخورد». آلمانی‌ها برای تعریف از آدم‌ها زیاد می‌گویند. | tip: e کوتاه است و tt یک «ت» واضح: «نِت».
+Leute | Die Leute hier sind nett. | آدم‌های اینجا مهربان‌اند. | use: Leute یعنی «آدم‌ها» یا «مردم». همیشه چندتایی است و با die می‌آید: die Leute. | tip: eu مثل «اُی» است: «لُیْتِه».
+Mensch | Was ist das? Ein Mensch? | این چیست؟ یک آدم؟ | use: Mensch یعنی «انسان» یا «آدم»، هر آدمی، زن یا مرد: der Mensch. | tip: e کوتاه است و sch مثل «ش»: «مِنش».
+
+pattern: سؤال با کلمهٔ پرسشی: فعل دوم
+ask: بشنو: Wer ist das? و Woher kommst du? کلمهٔ پرسشی کجاست و فعل کجا؟
+see: Wer ist das? | این کیست؟
+see: Woher kommst du? | اهل کجایی؟
+note: کلمه‌های پرسشی را می‌شناسی: wer، was، wo، woher و wie.
+note: آلمانی کلمهٔ پرسشی را اول می‌گذارد و فعل را درست بعدش، جای دوم.
+note: پس: سؤالِ بله و نه، فعل اول (Kommst du?)؛ سؤال با کلمهٔ پرسشی، فعل دوم (Woher kommst du?).
+row: *wer* | ist | das | این کیست؟
+row: *was* | ist | das | این چیست؟
+row: *wo* | wohnst | du | کجا زندگی می‌کنی؟
+row: *woher* | kommst | du | اهل کجایی؟
+
+practice:
+Wer ist der Mann? | آن مرد کیست؟
+Wer ist Frau Neumann? Die Lehrerin! | خانم نویمان کیست؟ معلم!
+Die Leute in Berlin sind sehr nett. | آدم‌های برلین خیلی مهربان‌اند.
+Woher kommt Paolo? | پائولو اهل کجاست؟
+Wer wohnt hier? | کی اینجا زندگی می‌کند؟
+Was lernst du? | چه یاد می‌گیری؟
+Ein Mensch? Nein, das ist ein Stuhl! | یک آدم؟ نه، این یک صندلی است!

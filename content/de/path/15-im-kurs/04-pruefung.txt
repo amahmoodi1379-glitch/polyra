@@ -1,0 +1,35 @@
+code: de-u15-l04
+title: امتحان
+can_do: بگویی چیزی سخت است یا آسان.
+
+scene: فردا امتحان کوتاه کلاس است و پائولو نگران است. فردایش نمره‌ها را می‌دهند. در آلمان نمرهٔ ۱ بهترین نمره است و ۶ بدترین؛ برعکس ایران!
+image: Two moments in the classroom. Left: Paolo, anxious, grips his textbook and asks Frau Neumann a question, while she raises a calming hand; Wanda smiles beside him. Right, the next day: Frau Neumann hands back test papers; Wanda looks at her paper with a big surprised smile, a large "1" circled in red on it.
+Frau Neumann: Morgen ist die Prüfung. | فردا امتحان است.
+Paolo: Oh nein! Ist der Test schwer? | اوه نه! آزمون سخت است؟
+Frau Neumann: Nein, er ist leicht. | نه، آسان است.
+Wanda: Leicht? Super! | آسان؟ عالی!
+- Leicht? Oh nein! Das ist schwer! | آسان؟ اوه نه! این سخت است!
+- Schwer? Super! Ich bin ein Test! | سخت؟ عالی! من یک آزمون هستم!
+why: معلم گفت آزمون آسان است؛ وندا خوشحال است. «آسان؟ این سخت است!» با هم جور نیست.
+Frau Neumann: Wanda: eins! | وندا: یک!
+Wanda: Eins? Die Prüfung ist einfach! | یک؟ امتحان ساده است!
+- Eins? Oh nein! Die Prüfung ist schwer! | یک؟ اوه نه! امتحان سخت است!
+- Zwölf? Die Prüfung ist einfach! | دوازده؟ امتحان ساده است!
+why: در آلمان ۱ بهترین نمره است، پس وندا خوشحال است. معلم هم گفت eins، نه zwölf!
+role: Wanda
+
+new:
+Prüfung | Morgen ist die Prüfung. | فردا امتحان است. | use: Prüfung یعنی «امتحان». اسمی از die است: die Prüfung. | tip: ü کشیده است و ung آخر «اونگ»: «پرووفونگ».
+Test | Ist der Test schwer? | آزمون سخت است؟ | use: Test یعنی «آزمون» یا «تست»، معمولاً کوتاه‌تر از Prüfung. اسمی از der است: der Test. | tip: e کوتاه است: «تِست».
+schwer | Deutsch ist schwer! | آلمانی سخت است! | use: schwer یعنی «سخت»، ضدِ leicht. برای چیزهای سنگین هم همین را می‌گویند. | tip: sch مثل «ش» است و e کشیده: «شوِیر».
+leicht | Der Test ist leicht. | آزمون آسان است. | use: leicht یعنی «آسان»، ضدِ schwer. برای چیزهای سبک هم همین را می‌گویند. | tip: ei مثل «آی» است و ch نرم، مثل ich: «لایشت».
+einfach | Die Frage ist einfach. | سؤال ساده است. | use: einfach یعنی «ساده». نزدیک leicht است: چیزی که پیچیده نیست. | tip: ei مثل «آی» است و ch آخر از ته گلو: «آین‌فاخ».
+
+practice:
+Die Prüfung ist am Montag. | امتحان دوشنبه است.
+Ist Deutsch schwer? Nein, es ist leicht! | آلمانی سخت است؟ نه، آسان است!
+Der Test dauert zwei Stunden. | آزمون دو ساعت طول می‌کشد.
+Die Hausaufgabe ist einfach. | تکلیف ساده است.
+Der Text ist nicht leicht. | متن آسان نیست.
+Wann ist der Test? | آزمون کِی است؟
+Die Tasche ist schwer{=سنگین}. | کیف سنگین است.

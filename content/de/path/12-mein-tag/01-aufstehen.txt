@@ -1,0 +1,45 @@
+code: de-u12-l01
+title: بیدار شو!
+can_do: بگویی کی از خواب بلند می‌شوی و بگویی خسته‌ای.
+
+scene: یک صبح معمولی در نوامبر، ساعت هفت. هوا هنوز تاریک است. زنگ ساعتِ وندا زده، ولی وندا هنوز زیر پتوست. یوناس که همیشه زود بیدار است، در می‌زند.
+image: Seven o'clock on a dark November morning in Wanda's small room. An alarm clock rings on the bedside table; Wanda peeks out from under her duvet with one sleepy eye open, her hair a mess. Through the half-open door, Jonas, already dressed in his navy hoodie and holding a mug, knocks and grins. The window still dark blue, a street lamp outside.
+Jonas: Wanda! Es ist sieben Uhr! Stehst du auf? | وندا! ساعت هفت است! بلند می‌شوی؟
+Wanda: Ich bin sehr müde ... Gleich! | خیلی خسته‌ام... الان!
+- Ich bin sehr müde ... Ich stehst auf! | خیلی خسته‌ام... بلند می‌شوم!
+- Guten Abend, Jonas! | عصر بخیر، یوناس!
+why: با ich می‌گوییم stehe؛ stehst برای du است. و الان صبح است، نه عصر.
+Jonas: Du schläfst noch? Der Kurs beginnt um neun! | هنوز خوابی؟ کلاس ساعت نه شروع می‌شود!
+Wanda: Nein, nein! Ich stehe auf! | نه، نه! دارم بلند می‌شوم!
+- Nein, nein! Ich schläft! | نه، نه! خوابم!
+- Nein, nein! Ich stehe! | نه، نه! ایستاده‌ام!
+why: با ich، schläft درست نیست، و وندا می‌خواهد بگوید بلند می‌شود. بدون auf، ich stehe یعنی «ایستاده‌ام»؛ برای بلند شدن از خواب، auf آخر جمله لازم است.
+role: Wanda
+
+new:
+aufstehen | Ich stehe um sieben Uhr auf. | ساعت هفت بلند می‌شوم. | use: aufstehen یعنی «از خواب بلند شدن»: از تخت بیرون می‌آیی و روزت شروع می‌شود. | tip: دو تکه است: auf و stehen. st اولِ stehen مثل «اشت» است: «آئوف‌اشتِیئن».
+schlafen | Du schläfst noch? | هنوز خوابی؟ | use: schlafen یعنی «خوابیدن». Du schläfst noch? یعنی «هنوز خوابی؟». | tip: sch مثل «ش» و a کشیده: «شلافن».
+müde | Ich bin sehr müde. | خیلی خسته‌ام. | use: müde یعنی «خسته»: وقتی خوابت می‌آید یا جان نداری. | tip: ü را با لب‌های گرد و کشیده بگو: «موُده».
+gleich | Ich komme gleich! | الان می‌آیم! | use: gleich یعنی «همین الان» یا «تا چند لحظهٔ دیگر». وقتی کسی صدایت می‌کند و یک دقیقه وقت می‌خواهی، می‌گویی Gleich! | tip: ei مثل «آی» و ch نرم، مثل ich: «گلایش».
+
+pattern: aufstehen: auf می‌رود آخر جمله
+ask: بشنو: یوناس پرسید Stehst du auf? auf کجا رفت؟ schlafen با du چه شد؟
+see: Ich stehe auf. | بلند می‌شوم.
+see: Du schläfst noch? | هنوز خوابی؟
+note: aufstehen مثل mitkommen دوتکه است: stehe سرِ جای فعل و auf آخر جمله: Ich stehe um sieben Uhr auf.
+note: بدون auf معنی عوض می‌شود: ich stehe یعنی «ایستاده‌ام».
+note: schlafen مثل fahren است: با du و er، a می‌شود ä: du schläfst، er schläft.
+row: ich | *stehe* | auf | من بلند می‌شوم
+row: du | *stehst* | auf | تو بلند می‌شوی
+row: er | *steht* | auf | او بلند می‌شود
+row: du | *schläfst* | تو می‌خوابی
+row: er | *schläft* | او می‌خوابد
+
+practice:
+Ich stehe um sieben Uhr auf. | ساعت هفت بلند می‌شوم.
+Stehst du auf? | بلند می‌شوی؟
+Jonas steht immer früh auf. | یوناس همیشه زود بلند می‌شود.
+Lukas schläft noch. | لوکاس هنوز خواب است.
+Ich bin sehr müde. | خیلی خسته‌ام.
+Ich komme gleich! | الان می‌آیم!
+Am Sonntag stehe ich spät auf. | یکشنبه دیر بیدار می‌شوم.

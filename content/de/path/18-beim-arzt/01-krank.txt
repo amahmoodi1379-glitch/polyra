@@ -1,0 +1,44 @@
+code: de-u18-l01
+title: مریضم
+can_do: بگویی مریضی و سرت درد می‌کند، و بپرسی کسی مریض است یا نه.
+
+scene: یک صبح سرد در ماه مارس. ساعت از نُه گذشته و وندا هنوز از اتاقش بیرون نیامده. میا نگران می‌شود و در می‌زند. وندا زیر پتو است، با دماغ قرمز و یک دستمال در دست.
+image: A grey March morning in Wanda's small room in the flat-share. Wanda lies in bed under a thick duvet, red-nosed and pale, a tissue box on the bedside table and one hand pressed to her forehead. Mia stands in the doorway in her paint-stained overalls, looking worried. Rain on the window.
+Mia: Wanda, du bist noch im Bett? Bist du krank? | وندا، هنوز توی تختی؟ مریضی؟
+Wanda: Ja, ich bin krank. Ich habe Kopfschmerzen. | آره، مریضم. سردرد دارم.
+- Ja, ich bin gesund. Ich habe Kopfschmerzen. | آره، سالمم. سردرد دارم.
+- Ja, ich habe Hunger. Ich esse im Bett! | آره، گرسنه‌ام. توی تخت غذا می‌خورم!
+why: وندا مریض است و سرش درد می‌کند. «سالمم» با «سردرد دارم» جور نیست، و میا پرسید مریض است یا نه، نه اینکه گرسنه است.
+Mia: Oh nein! Dein Kopf ... Du musst zur Ärztin gehen. | ای وای! سرت... باید پیش دکتر بروی.
+Wanda: Ja, ich rufe die Ärztin an. | آره، به دکتر زنگ می‌زنم.
+- Ja, ich verkaufe die Ärztin. | آره، دکتر را می‌فروشم.
+- Nein, ich bin Ärztin. | نه، من پزشکم.
+why: وقتی مریضی، به مطب دکتر زنگ می‌زنی تا وقت بگیری. وندا دانشجوست، نه پزشک!
+Mia: Gut. Ich mache dir einen Tee. | خوب است. برایت یک چای درست می‌کنم.
+role: Wanda
+
+new:
+krank | Ich bin krank. | مریضم. | use: krank یعنی «مریض» یا «بیمار». وقتی حالت خوب نیست و نمی‌توانی سر کار یا کلاس بروی، می‌گویی ich bin krank. | tip: a کوتاه است و nk مثل «نک» در «رنگ‌کار» نرم: «کرانک».
+gesund | Lukas ist wieder gesund. | لوکاس دوباره سالم است. | use: gesund یعنی «سالم»، برعکسِ krank. برای خوراکی هم می‌گویند: Obst ist gesund یعنی «میوه برای سلامتی خوب است». | tip: s اول مثل «ز» است و d آخر مثل «ت»: «گِزونت».
+Kopf | Mein Kopf! | سرم! | use: Kopf یعنی «سر»، بالاترین قسمت بدن. اسمی از der است: der Kopf. | tip: pf را با هم بگو؛ لب‌ها اول برای «پ» بسته می‌شوند و بعد «ف» می‌آید: «کُپف».
+Kopfschmerzen haben | Ich habe Kopfschmerzen. | سردرد دارم. | use: یعنی «سردرد داشتن». آلمانی هم مثل فارسی می‌گوید «سردرد دارم»: Kopf یعنی «سر» و Schmerzen یعنی «دردها». | tip: sch مثل «ش» و z مثل «تس»: «کُپف‌شمِرتسِن».
+
+pattern: Kopfschmerzen: سردرد
+ask: وندا گفت Ich habe Kopfschmerzen. بشنو: این کلمهٔ بلند از کدام دو تکه ساخته شده؟
+see: Ich habe Kopfschmerzen. | سردرد دارم.
+see: Bist du krank? | مریضی؟
+note: آلمانی کلمه‌ها را مثل فارسی به هم می‌چسباند: Kopf («سر») + Schmerzen («دردها») = Kopfschmerzen، «سردرد».
+note: آلمانی سردرد را جمع می‌گوید، ولی معنی‌اش همان «سردرد» است.
+note: مثل Hunger و Angst، با haben می‌آید: ich habe Kopfschmerzen.
+row: ich | habe | *Kopfschmerzen* | من سردرد دارم
+row: du | *bist* | krank | تو مریضی
+
+practice:
+Ich bin krank. | مریضم.
+Bist du krank? | مریضی؟
+Ich habe Kopfschmerzen. | سردرد دارم.
+Hast du Kopfschmerzen? | سردرد داری؟
+Mein Kopf! | سرم!
+Lukas ist wieder gesund. | لوکاس دوباره سالم است.
+Obst ist gesund. | میوه برای سلامتی خوب است.
+Du musst zur Ärztin gehen. | باید پیش دکتر بروی.

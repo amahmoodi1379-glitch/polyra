@@ -1,0 +1,45 @@
+code: de-u12-l07
+title: تلویزیون
+can_do: بگویی شب‌ها تلویزیون تماشا می‌کنی، روزنامه می‌خوانی یا رادیو گوش می‌دهی.
+
+scene: بعد از شام. لوکاس روی مبل آشپزخانه لم داده و دنبال کنترل تلویزیون می‌گردد، ولی تلویزیونِ خوابگاه خراب است. از وندا می‌پرسد او شب‌ها چه کار می‌کند.
+image: Evening in the common room of the residence, after dinner. Lukas lies on an old sofa holding a remote control and looks at a small old television with a blank screen; Wanda sits at the table with her laptop open on a newspaper website and a small radio next to her, a cup of tea in her hand. Cosy lamp light.
+Lukas: Siehst du am Abend fern? | شب‌ها تلویزیون تماشا می‌کنی؟
+Wanda: Nein, ich habe keinen Fernseher. | نه، تلویزیون ندارم.
+- Nein, ich habe kein Fernseher. | نه، تلویزیون ندارم.
+- Ja, ich habe keinen Fernseher. | آره، تلویزیون ندارم.
+why: Fernseher از اسم‌های der است و بعد از habe، kein می‌شود keinen. و «آره» با «تلویزیون ندارم» جور نیست.
+Lukas: Keinen Fernseher? Und die Zeitung? | تلویزیون نداری؟ روزنامه چی؟
+Wanda: Ich lese die Zeitung am Computer und höre Radio. | روزنامه را پای کامپیوتر می‌خوانم و رادیو گوش می‌دهم.
+- Ich lese die Zeitung am Radio und höre Computer. | روزنامه را پای رادیو می‌خوانم و کامپیوتر گوش می‌دهم.
+- Ich sehe die Zeitung fern. | روزنامه را تلویزیون تماشا می‌کنم.
+why: روزنامه را می‌خوانیم و رادیو را گوش می‌دهیم، نه برعکس. روزنامه را هم که «تلویزیون تماشا» نمی‌کنند!
+Lukas: Ich sehe oft fern! | من زیاد تلویزیون تماشا می‌کنم!
+role: Wanda
+
+new:
+fernsehen | Ich sehe am Abend fern. | شب‌ها تلویزیون تماشا می‌کنم. | use: fernsehen یعنی «تلویزیون تماشا کردن». کلمه‌به‌کلمه یعنی «دور دیدن»: fern یعنی «دور» و sehen یعنی «دیدن». دوتکه است. | tip: e در fern کوتاه است و r نرم: «فِرن‌زِیئن».
+Fernseher | Ich habe keinen Fernseher. | تلویزیون ندارم. | use: Fernseher یعنی «تلویزیون»، خودِ دستگاه که در خانه است. | tip: er آخر یک «ا»ی کوتاه است: «فِرن‌زِیا».
+Zeitung | Ich lese die Zeitung. | روزنامه می‌خوانم. | use: Zeitung یعنی «روزنامه»؛ کاغذی یا روی اینترنت. | tip: Z مثل «تس» و ei مثل «آی»: «تسایتونگ».
+Radio | Ich höre Radio. | رادیو گوش می‌دهم. | use: Radio یعنی «رادیو»، درست مثل فارسی. | tip: a کشیده است: «رادیو».
+Computer | Der Computer ist neu. | کامپیوتر نو است. | use: Computer یعنی «کامپیوتر» یا «رایانه»، مثل انگلیسی. | tip: o کوتاه، u مثل «یو» و er آخر «ا»: «کُمپیوتا».
+
+pattern: fernsehen: e در «تو» و «او» ie می‌شود
+ask: بشنو: Ich sehe fern و Siehst du fern? با du صدای وسط چه شد؟ fern کجا رفت؟
+see: Ich sehe am Abend fern. | شب‌ها تلویزیون تماشا می‌کنم.
+see: Siehst du am Abend fern? | شب‌ها تلویزیون تماشا می‌کنی؟
+note: fernsehen دوتکه است: sehe سرِ جای فعل و fern آخر جمله.
+note: sehen مثل lesen است: با du و er، e می‌شود ie: du siehst، er sieht.
+note: am Computer یعنی «پای کامپیوتر» یا «با کامپیوتر».
+row: ich | *sehe* | fern | من تلویزیون تماشا می‌کنم
+row: du | *siehst* | fern | تو تلویزیون تماشا می‌کنی
+row: er | *sieht* | fern | او تلویزیون تماشا می‌کند
+
+practice:
+Ich sehe am Abend fern. | شب‌ها تلویزیون تماشا می‌کنم.
+Siehst du oft fern? | زیاد تلویزیون تماشا می‌کنی؟
+Lukas sieht gern fern. | لوکاس تلویزیون تماشا کردن را دوست دارد.
+Ich lese die Zeitung am Computer. | روزنامه را پای کامپیوتر می‌خوانم.
+Ich höre am Morgen Radio. | صبح‌ها رادیو گوش می‌دهم.
+Der Fernseher ist alt. | تلویزیون کهنه است.
+Hast du einen Computer? | کامپیوتر داری؟

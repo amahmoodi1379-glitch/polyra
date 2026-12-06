@@ -1,0 +1,50 @@
+code: de-u09-l05
+title: متأهل یا مجرد؟
+can_do: بگویی کسی متأهل است یا مجرد، کجا به دنیا آمده‌ای و چیزی مالِ ماست.
+
+scene: عکس بعدی: یک عروسی در تهران. عمویِ وندا با همسرش مریم و دخترِ کوچکشان لیلا. عمه‌اش هم کنارشان ایستاده. بعد عکسِ خانه‌ای که وندا در آن بزرگ شده.
+image: Close-up of Wanda's phone, Lena looking over her shoulder. On the screen: a joyful Tehran wedding photo with Wanda's uncle in a dark suit, his wife Maryam in a white dress, their little daughter Leila holding flowers, and Wanda's aunt laughing beside them. A second photo is half visible: a white apartment building with balconies and plants in Tehran, mountains behind.
+Lena: Ist dein Onkel verheiratet? | عمویت متأهل است؟
+Wanda: Ja, seine Frau{Frau-2} heißt Maryam. | بله، اسم همسرش مریم است.
+- Ja, ihre Frau heißt Maryam. | بله، اسم همسرش مریم است.
+- Nein, seine Frau heißt Maryam. | نه، اسم همسرش مریم است.
+why: عمو مرد است، پس seine Frau، نه ihre. و کسی که همسر دارد متأهل است: پس ja، نه nein.
+Lena: Und deine Tante? | عمه‌ات چی؟
+Wanda: Meine Tante ist ledig. | عمه‌ام مجرد است.
+- Mein Tante ist ledig. | عمه‌ام مجرد است.
+- Meine Tante ist verheiratet und ledig. | عمه‌ام متأهل و مجرد است.
+why: Tante با die می‌آید، پس meine Tante. و یک نفر نمی‌تواند هم متأهل باشد هم مجرد!
+Lena: Und das Haus hier? Ist das euer Haus? | این خانه چی؟ خانهٔ شماست؟
+Wanda: Ja, das ist unser Haus in Teheran. Ich bin in Teheran geboren. | آره، این خانهٔ ما در تهران است. من در تهران به دنیا آمده‌ام.
+- Ja, das ist euer Haus in Teheran. Ich bin in Teheran geboren. | آره، این خانهٔ شما در تهران است. من در تهران به دنیا آمده‌ام.
+- Ja, das ist unser Haus in Teheran. Ich bin in Berlin geboren. | آره، این خانهٔ ما در تهران است. من در برلین به دنیا آمده‌ام.
+why: خانهٔ خانوادهٔ وندا است، پس unser Haus یعنی «خانهٔ ما». euer یعنی «مالِ شما». وندا هم اهل تهران است، نه برلین.
+role: Wanda
+
+new:
+verheiratet | Ist dein Onkel verheiratet? | عمویت متأهل است؟ | use: verheiratet یعنی «متأهل»: کسی که زن یا شوهر دارد. | tip: تکیه روی hei است و ei مثل «آی»: «فِرهایراتِت».
+ledig | Meine Tante ist ledig. | عمه‌ام مجرد است. | use: ledig یعنی «مجرد»: کسی که ازدواج نکرده. در فرم‌های اداری آلمانی زیاد می‌بینی‌اش. | tip: e اول کشیده است و ig آخر مثل ich نرم: «لِیدیش».
+Mann-2 | Mein Mann{Mann-2} ist in Teheran. | شوهرم در تهران است. | use: Mann را با معنی «مرد» می‌شناسی. معنی دیگرش «شوهر» است: mein Mann یعنی «شوهرم». | tip: a کوتاه است: «مان».
+Frau-2 | Seine Frau{Frau-2} heißt Maryam. | اسم همسرش مریم است. | use: Frau را با معنی «خانم» و «زن» می‌شناسی. معنی دیگرش «همسر» است: seine Frau یعنی «همسرش». | tip: au مثل «آئو»: «فرائو».
+geboren | Ich bin in Teheran geboren. | من در تهران به دنیا آمده‌ام. | use: geboren یعنی «به دنیا آمده» یا «متولد». Ich bin in ... geboren یعنی «من در ... به دنیا آمده‌ام». | tip: تکیه روی bo است: «گِبورن».
+
+pattern: مالِ ما و مالِ شما: unser و euer
+ask: لنا پرسید euer Haus و وندا جواب داد unser Haus. کدام «ما» است و کدام «شما»؟
+see: Ist das euer Haus? | خانهٔ شماست؟
+see: Ja, das ist unser Haus. | آره، خانهٔ ماست.
+note: unser یعنی «مالِ ما»، از wir.
+note: euer یعنی «مالِ شما»، وقتی با چند دوست حرف می‌زنی، از ihr.
+note: مثل mein، پیش از die یک e می‌گیرند: unsere Familie.
+row: wir | *unser* | Haus | ما: خانهٔ ما
+row: ihr | *euer* | Haus | شما: خانهٔ شما
+row: wir | *unsere* | Familie | ما: خانوادهٔ ما
+
+practice:
+Mein Onkel ist verheiratet. | عمویم متأهل است.
+Meine Tante ist ledig. | عمه‌ام مجرد است.
+Ich bin in Teheran geboren. | من در تهران به دنیا آمده‌ام.
+Das ist unser Haus. | این خانهٔ ماست.
+Ist das euer Haus? | خانهٔ شماست؟
+Mein Onkel hat eine Tochter, Leila. | عمویم یک دختر دارد، لیلا.
+Unsere Familie ist groß. | خانوادهٔ ما بزرگ است.
+Bist du verheiratet? | متأهلی؟

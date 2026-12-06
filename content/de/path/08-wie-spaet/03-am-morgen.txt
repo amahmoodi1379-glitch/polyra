@@ -1,0 +1,38 @@
+code: de-u08-l03
+title: صبح، ظهر، شب
+can_do: بگویی صبح، ظهر، بعدازظهر و شب چه کار می‌کنی.
+
+scene: میا می‌خواهد فردا با وندا بیرون برود و در راهروی کلاس نقاشی‌اش به او زنگ می‌زند. وندا برنامهٔ فردایش را می‌گوید.
+image: Split picture of a phone call: on the left, Mia in her paint-stained overalls in a bright art studio, phone to her ear; on the right, Wanda at her desk in the residence with an open paper planner showing a day drawn as a sun rising, a high sun and a moon. Afternoon light.
+Mia: Hast du morgen Zeit, Wanda? | فردا وقت داری، وندا؟
+Wanda: Am Morgen nicht. Am Vormittag ist der Kurs. | صبح نه. پیش از ظهر کلاس است.
+- Um Morgen nicht. Am Vormittag ist der Kurs. | صبح نه. پیش از ظهر کلاس است.
+- In Morgen nicht. Am Vormittag ist der Kurs. | صبح نه. پیش از ظهر کلاس است.
+why: پیش از بخش‌های روز am می‌گوییم: am Morgen. um فقط برای ساعت است.
+Mia: Und am Nachmittag? | بعدازظهر چی؟
+Wanda: Am Mittag esse ich, und am Nachmittag lerne ich. Aber am Abend bin ich frei! | ظهر غذا می‌خورم و بعدازظهر درس می‌خوانم. ولی سرِ شب آزادم!
+- Am Mittag esse ich, und am Nachmittag lerne ich. Aber am Abend arbeite ich! | ظهر غذا می‌خورم و بعدازظهر درس می‌خوانم. ولی سرِ شب کار می‌کنم!
+- Am Mittag esse ich, und am Nachmittag lerne ich. Aber am Abend ich bin frei! | ظهر غذا می‌خورم و بعدازظهر درس می‌خوانم. ولی سرِ شب آزادم!
+why: وندا کار نمی‌کند؛ دانشجوست. و بعد از am Abend فعل دوم است: am Abend bin ich.
+Mia: Am Abend? Super! Bis morgen! | سرِ شب؟ عالی! تا فردا!
+role: Wanda
+
+new:
+Morgen | Am Morgen trinke ich Kaffee. | صبح قهوه می‌نوشم. | use: der Morgen یعنی «صبح»، از Guten Morgen! می‌شناسی‌اش. با morgen ِ کوچک یعنی «فردا» اشتباهش نکن؛ صدایشان یکی است و جمله نشان می‌دهد کدام است. | tip: مثل همیشه: «مُرگن».
+Vormittag | Am Vormittag ist der Kurs. | پیش از ظهر کلاس است. | use: Vormittag یعنی «پیش از ظهر»، از حدود ساعت نه تا دوازده. vor یعنی «پیش» و Mittag یعنی «ظهر». | tip: V مثل «ف» است: «فورمیتاک».
+Mittag | Am Mittag esse ich. | ظهر غذا می‌خورم. | use: Mittag یعنی «ظهر»، حدود ساعت دوازده تا یک. | tip: i کوتاه است و g آخر مثل «ک»: «میتاک».
+Nachmittag | Am Nachmittag lerne ich. | بعدازظهر درس می‌خوانم. | use: Nachmittag یعنی «بعدازظهر». nach یعنی «بعد» و Mittag یعنی «ظهر». | tip: «ناخ‌میتاک». ch از ته گلوست.
+Abend | Am Abend bin ich frei. | سرِ شب آزادم. | use: der Abend یعنی «عصر» یا «سرِ شب»، از حدود شش تا وقت خواب. از Guten Abend! می‌شناسی‌اش. | tip: A اول کشیده است و d آخر مثل «ت»: «آبنت».
+Nacht | Die Nacht ist schön. | شب قشنگ است. | use: die Nacht یعنی «شب»، وقت تاریکی و خواب. از Gute Nacht! می‌شناسی‌اش. | tip: ch بعد از a مثل «خ»: «ناخت».
+
+teaches:
+am | در (بخشی از روز) | Am Abend bin ich zu Hause. | سرِ شب خانه‌ام. | note: am پیش از بخش‌های روز می‌آید: am Morgen، am Mittag، am Abend. فارسی فقط می‌گوید «صبح»، ولی آلمانی am می‌خواهد. برای Nacht این‌طور نیست؛ آن را بعداً می‌بینی.
+
+practice:
+Am Morgen trinke ich Kaffee. | صبح قهوه می‌نوشم.
+Am Abend bin ich zu Hause. | سرِ شب خانه‌ام.
+Am Mittag esse ich mit Paolo. | ظهر با پائولو غذا می‌خورم.
+Am Nachmittag lerne ich Deutsch. | بعدازظهر آلمانی یاد می‌گیرم.
+Am Vormittag ist der Kurs. | پیش از ظهر کلاس است.
+Hast du heute Abend Zeit? | امشب وقت داری؟
+Die Nacht in Berlin ist schön. | شب برلین قشنگ است.

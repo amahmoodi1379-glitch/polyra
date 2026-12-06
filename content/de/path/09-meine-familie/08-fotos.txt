@@ -1,0 +1,46 @@
+code: de-u09-l08
+title: عکس برای مامان
+can_do: بگویی کجا زندگی می‌کنی و خوشحالی، و از عکس گرفتن بگویی.
+
+scene: آخر شب. مینا دوباره زنگ می‌زند. لنا رفته، ولی مینا می‌خواهد آلمانی‌اش را تمرین کند و آلمانی حرف می‌زند. وندا کنار پنجره است و چراغ‌های برلین پیداست.
+image: Night in Wanda's room. Wanda stands at the window with her phone held up in a video call, Berlin rooftops and lit windows behind her; on the screen Mina smiles tenderly, a cup of tea in her hand. On the windowsill, a row of printed photos of Wanda's friends: Lena, Lukas, Mia and Paolo.
+Mina: Wanda, lebst du gern in Berlin? | وندا، زندگی در برلین را دوست داری؟
+Wanda: Ja, Mama! Ich bin glücklich hier. Die Leute sind alle nett. | آره، مامان! اینجا خوشحالم. آدم‌ها همه مهربان‌اند.
+- Ja, Mama! Ich bin glücklich hier. Die Leute sind alle nicht nett. | آره، مامان! اینجا خوشحالم. آدم‌ها همه نامهربان‌اند.
+- Ja, Mama! Ich lebst gern hier. Die Leute sind alle nett. | آره، مامان! زندگی اینجا را دوست دارم. آدم‌ها همه مهربان‌اند.
+why: اگر آدم‌ها نامهربان بودند وندا خوشحال نبود! با ich هم می‌گوییم lebe، نه lebst.
+Mina: Machst du Fotos? | عکس می‌گیری؟
+Wanda: Ja, ich mache Fotos für dich! Hier ist ein Foto. | آره، برای تو عکس می‌گیرم! این یک عکس است.
+- Ja, ich mache Fotos für mich! Hier ist ein Foto. | آره، برای خودم عکس می‌گیرم! این یک عکس است.
+- Ja, ich mache Foto für dich! Hier ist ein Foto. | آره، برای تو عکس می‌گیرم! این یک عکس است.
+why: وندا عکس‌ها را برای مادرش می‌فرستد، پس für dich. برای چند عکس هم Fotos می‌گوییم.
+Mina: Oh, alle sind da! Toll! | اوه، همه هستند! عالی!
+role: Wanda
+
+new:
+leben | Ich lebe in Berlin. | در برلین زندگی می‌کنم. | use: leben یعنی «زندگی کردن». wohnen برای جای خانه است؛ leben کلی‌تر است: Ich lebe gern hier یعنی «زندگی اینجا را دوست دارم». | tip: e اول کشیده است: «لِیبن».
+glücklich | Ich bin glücklich hier. | اینجا خوشحالم. | use: glücklich یعنی «خوشحال» یا «خوشبخت»: وقتی از ته دل راضی هستی. | tip: ü با لب‌های گرد و ch آخر نرم: «گلوکلیش».
+alle | Die Leute sind alle nett. | آدم‌ها همه مهربان‌اند. | use: alle یعنی «همه»: همهٔ آدم‌ها یا همهٔ چیزها. Alle sind da! یعنی «همه هستند!». | tip: l را کمی بکش و e آخر نرم: «آله».
+Foto | Hier ist ein Foto. | این یک عکس است. | use: Foto یعنی «عکس»، همان کلمه‌ای که فارسی هم دارد. | tip: o هر دو کشیده‌اند: «فوتو».
+Fotos machen | Ich mache Fotos. | عکس می‌گیرم. | use: Fotos machen یعنی «عکس گرفتن». آلمانی می‌گوید «عکس درست کردن»: Ich mache Fotos. | tip: «ماخه فوتوس».
+
+pattern: lebst و lebe، Foto و Fotos
+ask: مینا پرسید lebst du و وندا گفت ich mache Fotos. بشنو و آخرِ کلمه‌ها را پیدا کن.
+see: Lebst du gern in Berlin? | زندگی در برلین را دوست داری؟
+see: Ich mache Fotos für dich! | برای تو عکس می‌گیرم!
+note: leben و machen مثل wohnen‌اند: با ich آخرشان e و با du آخرشان st.
+note: Foto برای چند تا یک s می‌گیرد: die Fotos. کلمه‌هایی که از زبان‌های دیگر آمده‌اند، مثل Foto و Handy، اغلب s می‌گیرند.
+row: du | *lebst* | تو زندگی می‌کنی
+row: ich | *lebe* | من زندگی می‌کنم
+row: ich | *mache* | Fotos | من عکس می‌گیرم
+row: das | Foto | die | *Fotos* | عکس، عکس‌ها
+
+practice:
+Lebst du gern in Berlin? | زندگی در برلین را دوست داری؟
+Ich bin glücklich hier. | اینجا خوشحالم.
+Die Leute sind alle nett. | آدم‌ها همه مهربان‌اند.
+Ich mache Fotos für dich. | برای تو عکس می‌گیرم.
+Hier ist ein Foto. | این یک عکس است.
+Alle sind da! | همه هستند!
+Machst du gern Fotos? | عکس گرفتن را دوست داری؟
+Ich lebe gern in Berlin. | زندگی در برلین را دوست دارم.

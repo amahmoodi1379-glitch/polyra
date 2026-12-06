@@ -1,0 +1,46 @@
+code: de-u04-l04
+title: چند سالته؟
+can_do: سن خودت را بگویی و سن دیگران را بپرسی.
+
+scene: شب در آشپزخانهٔ خوابگاه. لوکاس، لنا و وندا دور میز نشسته‌اند و چای می‌خورند. لوکاس مثل همیشه شوخی‌اش گرفته.
+image: The shared kitchen in the evening, warm lamp light. Lukas, grinning, holds up ten fingers and then two more as a joke; Lena laughs and shakes her head; Wanda, cup of tea in hand, looks from one to the other, amused.
+Lukas: Wanda, wie alt bist du? | وندا، چند سالته؟
+Wanda: Ich bin 23 Jahre alt. Und du? | ۲۳ سالمه. تو چی؟
+- Ich habe 23 Jahre. Und du? | ۲۳ سالمه. تو چی؟
+- Ich bin 23 Jahr alt. Und du? | ۲۳ سالمه. تو چی؟
+why: آلمانی برای سن sein می‌گوید، نه haben: Ich bin 23 Jahre alt. و برای چند سال Jahre می‌گوییم، نه Jahr.
+Lukas: Ich bin zwölf! | من دوازده سالمه!
+Lena: Nein, Lukas ist 22 Jahre alt! | نه، لوکاس ۲۲ سالشه!
+Wanda: Und du, Lena? Wie alt bist du? | تو چی، لنا؟ چند سالته؟
+- Und du, Lena? Wie alt ist du? | تو چی، لنا؟ چند سالته؟
+- Und du, Lena? Wie heißt du? | تو چی، لنا؟ اسمت چیست؟
+why: با du می‌گوییم bist. و وندا اسم لنا را که می‌داند؛ سنش را می‌پرسد.
+Lena: Ich bin auch 22. | من هم ۲۲ سالمه.
+role: Wanda
+
+new:
+elf | Zimmer elf ist hier. | اتاق یازده اینجاست. | use: elf یعنی «یازده». | tip: e کوتاه است: «اِلف».
+zwölf | Die Klasse hat zwölf Studenten. | کلاس دوازده دانشجو دارد. | use: zwölf یعنی «دوازده». | tip: z «تس» است و ö را این‌طور بگو: لب‌ها گرد برای «او» و «اِ» بگو: «تسوُلف».
+Jahr | Ein Jahr in Berlin! | یک سال در برلین! | use: Jahr یعنی «سال»: das Jahr. | tip: J مثل «ی» است، a کشیده و r آخر نرم: «یار».
+Alter | Alter: 22 Jahre. | سن: ۲۲ سال. | use: Alter یعنی «سن»: das Alter. در فرم‌ها می‌بینی‌اش، کنار نام و نام خانوادگی. | tip: «آلتا»؛ er آخر نرم است.
+Jahre alt sein | Ich bin 23 Jahre alt. | من ۲۳ سالمه. | use: یعنی «... ساله بودن». آلمانی سن را با sein می‌گوید: Ich bin 23 Jahre alt، کلمه‌به‌کلمه «من ۲۳ سال پیر هستم»! | tip: همه را با هم و روان بگو: «یاره آلت».
+
+pattern: یک سال، دو سال: Jahr و Jahre
+ask: بشنو: ein Jahr و zwei Jahre. چه چیزی به آخرش اضافه شد؟
+see: Ein Jahr in Berlin! | یک سال در برلین!
+see: Ich bin 23 Jahre alt. | من ۲۳ سالمه.
+note: در فارسی بعد از عدد اسم عوض نمی‌شود: یک سال، دو سال.
+note: آلمانی برای بیشتر از یکی Jahre می‌گوید: ein Jahr، zwei Jahre.
+note: سن با sein است، نه haben: Ich bin zwölf Jahre alt. و برای پرسیدن: Wie alt bist du? یا مؤدبانه Wie alt sind Sie?
+row: ein | Jahr | یک سال
+row: zwei | *Jahre* | دو سال
+row: ich | bin | zwölf | Jahre | alt | من دوازده سالمه
+
+practice:
+Wie alt bist du? | چند سالت است؟
+Lena ist 22 Jahre alt. | لنا ۲۲ سالشه.
+Frau Becker ist 72 Jahre alt. | خانم بکر ۷۲ سال دارد.
+Wie alt sind Sie? | شما چند سال دارید؟
+Das Haus ist 100 Jahre alt. | این خانه صد سال دارد.
+Alter: elf Jahre. | سن: یازده سال.
+Zwei Jahre in Berlin! | دو سال در برلین!

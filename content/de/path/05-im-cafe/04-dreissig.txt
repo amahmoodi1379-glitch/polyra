@@ -1,0 +1,46 @@
+code: de-u05-l04
+title: سی، چهل، پنجاه
+can_do: عددهای بزرگ‌تر را بفهمی و بگویی، و صورت‌حساب بخواهی.
+
+scene: وندا دوست‌های خوابگاه را به کافهٔ سرِ کوچه دعوت کرده، به شکرانهٔ هفتهٔ اولش در برلین. حالا وقت حساب کردن است.
+image: The corner café, a long table with five empty coffee cups and five cake plates. Wanda, wallet in hand, looks up surprised at the Kellner, who holds a small receipt; Lukas, Lena, Mia and Felix around the table, Lukas already pulling out his own wallet with a grin.
+Wanda: Ich möchte bezahlen, bitte. | می‌خواهم حساب کنم، لطفاً.
+- Ich möchtest bezahlen, bitte. | می‌خواهم حساب کنم، لطفاً.
+- Ich möchte einen Kuchen, bitte. | یک کیک می‌خواهم، لطفاً.
+why: با ich می‌گوییم möchte. و کیک‌ها را خورده‌اند؛ حالا وقت پول دادن است.
+Kellner: Das kostet vierzig Euro. | این چهل یورو است.
+Wanda: Vierzig? Nicht vierzehn? | چهل؟ چهارده نه؟
+- Vierzig? Kein vierzehn? | چهل؟ چهارده نه؟
+- Vierzig? Nicht fünfzig? | چهل؟ پنجاه نه؟
+why: پیش از عدد kein نمی‌گوییم، nicht می‌گوییم. و وندا امیدوار است کمتر باشد، نه بیشتر!
+Kellner: Nein, vierzig: fünf Kaffee und fünf Kuchen! | نه، چهل: پنج قهوه و پنج کیک!
+Lukas: Wanda, kein Problem! Wir bezahlen auch! | وندا، مشکلی نیست! ما هم پول می‌دهیم!
+role: Wanda
+
+new:
+dreißig | Das kostet dreißig Euro. | این سی یورو است. | use: dreißig یعنی «سی». دقت کن: با ß نوشته می‌شود، نه با z مثل zwanzig. | tip: «درای‌سیش»؛ g آخر نرم است.
+vierzig | Vierzig Studenten lernen hier Deutsch. | چهل دانشجو اینجا آلمانی یاد می‌گیرند. | use: vierzig یعنی «چهل». | tip: «فیر-تسیش».
+fünfzig | Das Brötchen kostet fünfzig Cent. | نان کوچک پنجاه سنت است. | use: fünfzig یعنی «پنجاه». | tip: «فونف-تسیش».
+sechzig | Das Handy kostet sechzig Euro. | موبایل شصت یورو است. | use: sechzig یعنی «شصت». مثل sechzehn، s آخرِ sechs اینجا هم می‌افتد. | tip: «زِش-تسیش».
+bezahlen | Ich möchte bezahlen, bitte. | می‌خواهم حساب کنم، لطفاً. | use: bezahlen یعنی «پرداختن» یا «پول دادن». در کافه برای خواستنِ صورت‌حساب می‌گویی Ich möchte bezahlen, bitte. | tip: «بِتسالِن»؛ z مثل «تس» و h خوانده نمی‌شود.
+
+pattern: سی، چهل، پنجاه: zig
+ask: بشنو: vier و vierzig. آخرِ vierzig چه آمده؟
+see: Das kostet vier Euro. | این چهار یورو است.
+see: Das kostet vierzig Euro. | این چهل یورو است.
+note: دهگان‌ها با zig ساخته می‌شوند: vier و zig می‌شود vierzig. zwanzig را هم می‌شناسی.
+note: فقط dreißig فرق دارد: با ß، نه z. و در sechzig، s آخرِ sechs می‌افتد.
+note: آلمانی عددِ دورقمی را برعکس می‌گوید: اول یکان، بعد دهگان. ۲۱ را می‌گوید «یک و بیست» (آین‌اونت‌تسوانتسیش). وقتی قیمت ۲۱ یا ۴۵ است، گوش کن: اول عدد کوچک را می‌شنوی!
+row: drei | *dreißig* | سه، سی
+row: vier | *vierzig* | چهار، چهل
+row: fünf | *fünfzig* | پنج، پنجاه
+row: sechs | *sechzig* | شش، شصت
+
+practice:
+Dreißig, vierzig, fünfzig, sechzig! | سی، چهل، پنجاه، شصت!
+Wir möchten bezahlen, bitte. | لطفاً می‌خواهیم حساب کنیم.
+Das kostet 21 Euro. | این بیست‌ویک یورو است.
+Das kostet 45 Euro? | این چهل‌وپنج یورو است؟
+Das Hotel kostet sechzig Euro. | هتل شصت یورو است.
+Der Kuchen kostet nicht fünfzig Euro! | کیک که پنجاه یورو نیست!
+Ich möchte bezahlen. Wie viel kostet das? | می‌خواهم حساب کنم. چقدر می‌شود؟

@@ -1,0 +1,34 @@
+code: de-u14-l05
+title: بازار کریسمس
+can_do: بگویی چقدر از چیزی می‌خواهی: فقط یکی، کم یا زیاد.
+
+scene: نیمهٔ دسامبر. لوکاس وندا را به بازار کریسمس می‌برد: غرفه‌های چوبی، چراغ‌های کوچک، بوی شیرینی دارچینی و سوسیس کبابی. در آلمان تقریباً هر شهری در ماه دسامبر بازار کریسمس دارد و مردم بعد از کار آنجا قدم می‌زنند و چیزی می‌خورند.
+image: A Berlin Christmas market at dusk: wooden stalls with strings of warm lights, a big decorated tree, people in hats and scarves. Lukas, in a woolly hat, takes a grilled sausage in a bread roll from the Verkäufer at a food stall; Wanda, in her camel coat and teal scarf, points at a single slice of cake on the counter, holding her small purse. Gingerbread hearts hang above the stall.
+Lukas: Eine Wurst, bitte! | یک سوسیس، لطفاً!
+Verkäufer: Bitte! Und ein Stück Kuchen? | بفرمایید! یک تکه کیک هم می‌خواهید؟
+Wanda: Nur ein Stück, bitte! Ich habe wenig Geld. | فقط یک تکه، لطفاً! پول کمی دارم.
+- Zwanzig Stück, bitte! Ich habe wenig Geld. | بیست تکه، لطفاً! پول کمی دارم.
+- Ein Stück Tisch, bitte! | یک تکه میز، لطفاً!
+why: وندا پول کمی دارد، پس فقط یک تکه می‌خواهد. با پول کم که بیست تکه نمی‌خرند! و میز را که نمی‌خورند.
+Lukas: Hier gibt es viel Kuchen! Und viel Musik! | اینجا کلی کیک هست! و کلی موسیقی!
+Wanda: Toll! Der Kuchen ist sehr lecker. | عالی! کیک خیلی خوشمزه است.
+- Toll! Der Kuchen ist sehr schlecht. | عالی! کیک خیلی بد است.
+- Toll! Die Wurst ist ein Kuchen. | عالی! سوسیس یک کیک است.
+why: وندا خوشحال است و «عالی!» می‌گوید، پس کیک باید خوشمزه باشد، نه بد. و سوسیس که کیک نیست!
+role: Wanda
+
+new:
+Wurst | Eine Wurst, bitte! | یک سوسیس، لطفاً! | use: Wurst یعنی «سوسیس» یا «کالباس». آلمان صدها نوع Wurst دارد؛ در برلین Currywurst معروف است: سوسیس با سس کاری. اسمی از die است: die Wurst. | tip: W مثل «و» است و u کوتاه: «ورست».
+Stück | Ein Stück Kuchen, bitte. | یک تکه کیک، لطفاً. | use: Stück یعنی «تکه». ein Stück Kuchen یعنی «یک تکه کیک»؛ مثل Glas، بعدش «از» نمی‌آید. | tip: ü کوتاه است: لب‌ها گرد و «ای» بگو. ck مثل «ک» است: «اشتوک».
+nur | Nur ein Stück, bitte! | فقط یک تکه، لطفاً! | use: nur یعنی «فقط». پیش از چیزی می‌آید که آن را کم یا تنها می‌خواهی: nur ein Stück. | tip: u کشیده است: «نور».
+wenig | Ich habe wenig Geld. | من پول کمی دارم. | use: wenig یعنی «کم». پیش از اسم می‌آید: wenig Geld یعنی «پول کم»، wenig Zeit یعنی «وقت کم». | tip: e کشیده است و g آخر نرم، تقریباً مثل ich: «وه‌نیش».
+viel | Hier gibt es viel Kuchen! | اینجا کلی کیک هست! | use: viel یعنی «زیاد». آن را از viel Spaß می‌شناسی. viel Geld یعنی «پول زیاد» و ضدش wenig Geld است. | tip: v آلمانی اینجا مثل «ف» است و ie یک «ای» کشیده: «فیل».
+
+practice:
+Ich esse nur ein Stück. | فقط یک تکه می‌خورم.
+Lukas isst gern Wurst. | لوکاس سوسیس دوست دارد.
+Ich habe nur wenig Zeit. | فقط کمی وقت دارم.
+Hier gibt es viel Musik. | اینجا کلی موسیقی هست.
+Ein Stück Schokolade? Ja, bitte! | یک تکه شکلات؟ آره، لطفاً!
+Ich trinke wenig Kaffee, aber viel Tee. | قهوهٔ کمی می‌خورم، اما چای زیاد.
+Viel Spaß, Wanda! | خوش بگذرد، وندا!

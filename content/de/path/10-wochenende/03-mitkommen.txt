@@ -1,0 +1,43 @@
+code: de-u10-l03
+title: تو هم می‌آیی؟
+can_do: از کسی بپرسی با تو می‌آید یا نه، و بگویی «من هم می‌آیم».
+
+scene: میا با دو بلیت کنسرت به اتاق وندا می‌آید. یک گروه کوچک شنبه شب در یک باشگاه موسیقی در کرویتسبرگ برنامه دارد.
+image: Wanda's small room in the student residence. Mia stands in the doorway waving two colourful concert tickets, her sketchbook under her arm; Wanda sits on her bed with a German grammar book, looking up curious. Evening, a desk lamp glowing, fairy lights on the wall.
+Mia: Am Samstag ist ein Konzert. Kommst du mit? | شنبه یک کنسرت هست. تو هم می‌آیی؟
+Wanda: Vielleicht. Wann beginnt es? | شاید. کی شروع می‌شود؟
+- Vielleicht. Wo ist Mia? | شاید. میا کجاست؟
+- Nein, ich bin ein Konzert. | نه، من یک کنسرت هستم.
+why: میا همین‌جا جلوی وندا ایستاده! و وندا کنسرت نیست؛ می‌خواهد بداند کنسرت ساعت چند است.
+Mia: Um acht Uhr. Und dann ein Film! | ساعت هشت. و بعدش یک فیلم!
+Wanda: Ein Konzert und ein Film? Super, ich komme mit! | یک کنسرت و یک فیلم؟ عالی، من هم می‌آیم!
+- Ein Konzert und ein Film? Super, ich mit komme! | یک کنسرت و یک فیلم؟ عالی، من هم می‌آیم!
+- Ein Konzert und ein Film? Tschüss, Lukas! | یک کنسرت و یک فیلم؟ خداحافظ، لوکاس!
+why: mit همیشه آخر جمله می‌رود: ich komme mit. و این میا است، نه لوکاس!
+role: Wanda
+
+new:
+mitkommen | Kommst du mit? | با ما می‌آیی؟ | use: mitkommen یعنی «همراه آمدن». وقتی جایی می‌روی و می‌خواهی دوستت هم با تو بیاید، می‌پرسی Kommst du mit? | tip: دو تکه است: mit و kommen. صدا را روی mit محکم‌تر بگو: «میت‌کُمن».
+Konzert | Am Samstag ist ein Konzert. | شنبه یک کنسرت هست. | use: Konzert یعنی «کنسرت»؛ تقریباً همان کلمهٔ فارسی است. | tip: z آخر مثل «تس» است: «کُنتسِرت».
+Film | Der Film ist toll! | فیلم معرکه است! | use: Film یعنی «فیلم»، درست مثل فارسی. | tip: i کوتاه است: «فیلم».
+vielleicht | Vielleicht! | شاید! | use: vielleicht یعنی «شاید». وقتی هنوز مطمئن نیستی و نه «آره» می‌گویی نه «نه». | tip: v آلمانی معمولاً مثل «ف» است! ie «ای»، ei «آی» و ch نرم مثل ich: «فیلایشت».
+
+pattern: فعل‌های دوتکه: mit می‌رود آخر جمله
+ask: بشنو: mitkommen در جمله دو تکه شد. mit کجا رفت؟
+see: Kommst du mit? | با ما می‌آیی؟
+see: Ich komme mit! | من هم می‌آیم!
+note: mitkommen از دو تکه ساخته شده: mit یعنی «با» و kommen یعنی «آمدن».
+note: در جمله این دو تکه از هم جدا می‌شوند: kommen سرِ جای همیشگی فعل می‌ماند و با هر کس عوض می‌شود: komme، kommst، kommt.
+note: mit تنها می‌ماند و می‌رود آخرِ جمله.
+row: ich | *komme* | mit | من هم می‌آیم
+row: kommst | du | *mit* | تو هم می‌آیی؟
+row: er | kommt | *mit* | او هم می‌آید
+
+practice:
+Kommst du mit? | با ما می‌آیی؟
+Ich komme mit! | من هم می‌آیم!
+Lukas kommt auch mit. | لوکاس هم با ما می‌آید.
+Das Konzert beginnt um acht Uhr. | کنسرت ساعت هشت شروع می‌شود.
+Vielleicht gehen wir ins Kino. | شاید برویم سینما.
+Der Film ist sehr gut! | فیلم خیلی خوب است!
+Kommst du am Freitag mit ins Konzert? | جمعه با ما به کنسرت می‌آیی؟

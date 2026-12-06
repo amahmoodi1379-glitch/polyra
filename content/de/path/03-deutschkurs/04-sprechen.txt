@@ -1,0 +1,45 @@
+code: de-u03-l04
+title: آلمانی حرف می‌زنی؟
+can_do: بگویی چه زبان‌هایی حرف می‌زنی و از دیگران بپرسی.
+
+scene: زنگ تفریح در حیاط آموزشگاه. پائولو هنوز آلمانی خوب بلد نیست و دنبال یک زبان مشترک با وندا می‌گردد.
+image: The small courtyard of the language school with a chestnut tree and a bench. Paolo, a coffee in hand, asks something with a hopeful face; Wanda answers with a smile, counting languages on her fingers. In the background Frau Neumann talks with another teacher.
+Paolo: Wanda, du sprichst Englisch? | وندا، تو انگلیسی حرف می‌زنی؟
+Wanda: Ja. Ich spreche Persisch und Englisch. Und du? | آره. من فارسی و انگلیسی حرف می‌زنم. تو چی؟
+- Ja. Ich sprichst Persisch und Englisch. Und du? | آره. من فارسی و انگلیسی حرف می‌زنم. تو چی؟
+- Ja. Ich komme aus Englisch. Und du? | آره. من اهل انگلیسی‌ام. تو چی؟
+why: با ich می‌گوییم spreche. و انگلیسی زبان است، نه جا؛ برای زبان sprechen می‌گوییم.
+Paolo: Ich spreche Englisch. Und Deutsch? Nicht gut! | من انگلیسی حرف می‌زنم. آلمانی؟ خوب نه!
+Wanda: Ich auch nicht! Aber Frau Neumann spricht Deutsch! | من هم نه! اما خانم نویمان آلمانی حرف می‌زند!
+- Ich auch nicht! Aber Frau Neumann sprichst Deutsch! | من هم نه! اما خانم نویمان آلمانی حرف می‌زند!
+- Ich auch nicht! Aber Frau Neumann spricht Persisch! | من هم نه! اما خانم نویمان فارسی حرف می‌زند!
+why: با er و sie می‌گوییم spricht؛ sprichst برای du است. خانم نویمان هم معلمِ آلمانی است، نه فارسی!
+Paolo: Ja, sie spricht sehr gut Deutsch! | آره، او خیلی خوب آلمانی حرف می‌زند!
+role: Wanda
+
+new:
+sprechen | Ich spreche Persisch. | من فارسی صحبت می‌کنم. | use: sprechen یعنی «حرف زدن» یا «صحبت کردن». با اسم یک زبان می‌گویی آن زبان را حرف می‌زنی. | tip: sp اول کلمه «شپ» گفته می‌شود و ch بعد از e نرم است: «شپرِشِن».
+Deutsch | Wir sprechen Deutsch. | ما آلمانی حرف می‌زنیم. | use: Deutsch یعنی «زبان آلمانی». معمولاً بدون der و die و das می‌آید: Ich spreche Deutsch. | tip: eu مثل «اُی» است و tsch مثل «چ»: «دُیْچ».
+Persisch | Wanda spricht Persisch. | وندا فارسی حرف می‌زند. | use: Persisch یعنی «زبان فارسی». | tip: s اول مثل «ز» است و sch مثل «ش»: «پِرزیش».
+Englisch | Du sprichst Englisch? | تو انگلیسی حرف می‌زنی؟ | use: Englisch یعنی «زبان انگلیسی». | tip: E کوتاه است و ng یک «نگ» نرم: «اِنگلیش».
+
+pattern: sprechen: e در «تو» و «او» i می‌شود
+ask: بشنو: ich spreche و du sprichst. وسطِ کلمه چه عوض شد؟
+see: Ich spreche Persisch. | من فارسی صحبت می‌کنم.
+see: Du sprichst Englisch? | تو انگلیسی حرف می‌زنی؟
+note: آخرها مثل kommen است: ich ـe، du ـst، er ـt.
+note: ولی در sprechen چیز دیگری هم عوض می‌شود: با du و er و sie، e وسط کلمه i می‌شود: sprichst، spricht.
+note: با ich و Sie همان e می‌ماند: spreche، sprechen.
+row: ich | *spreche* | من حرف می‌زنم
+row: du | *sprichst* | تو حرف می‌زنی
+row: er | *spricht* | او حرف می‌زند
+row: Sie | *sprechen* | شما حرف می‌زنید
+
+practice:
+Frau Neumann spricht Deutsch. | خانم نویمان آلمانی حرف می‌زند.
+Sie sprechen Englisch? | شما انگلیسی حرف می‌زنید؟
+Lukas spricht sehr gut Englisch. | لوکاس خیلی خوب انگلیسی حرف می‌زند.
+Du sprichst Persisch? | تو فارسی حرف می‌زنی؟
+Ich spreche Persisch und Deutsch. | من فارسی و آلمانی حرف می‌زنم.
+Paolo kommt aus Italien und spricht Englisch. | پائولو اهل ایتالیاست و انگلیسی حرف می‌زند.
+Deutsch ist schön! | آلمانی قشنگ است!

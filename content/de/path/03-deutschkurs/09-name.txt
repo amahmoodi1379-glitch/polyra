@@ -1,0 +1,34 @@
+code: de-u03-l09
+title: اسم و فامیل
+can_do: نام و نام خانوادگی‌ات را بگویی و بفهمی وقتی می‌گویند «هجی کنید».
+
+scene: آخر هفتهٔ اول. خانم نویمان دارد فهرست کلاس را پر می‌کند و اسم کامل هر کس را می‌پرسد. آخرش خودش آرام، حرف‌به‌حرف، نشان می‌دهد هجی کردن یعنی چه.
+image: Frau Neumann at her desk with a class list and a pen, looking up kindly at Wanda, who stands in front of the desk; Paolo waits behind her, grinning. On the desk, a coffee mug and a small pile of notebooks.
+Frau Neumann: Wanda, wie ist der Name, bitte? Der Vorname und der Nachname? | وندا، اسمتان چیست، لطفاً؟ نام کوچک و نام خانوادگی؟
+Wanda: Der Vorname ist Wanda, der Nachname ist Ahmadi. | نام کوچکم وندا است، نام خانوادگی‌ام احمدی.
+- Der Vorname ist Ahmadi, der Nachname ist Wanda. | نام کوچکم احمدی است، نام خانوادگی‌ام وندا.
+- Die Vorname ist Wanda, die Nachname ist Ahmadi. | نام کوچکم وندا است، نام خانوادگی‌ام احمدی.
+why: Wanda نام کوچک است و Ahmadi نام خانوادگی. و Vorname و Nachname هر دو der دارند، مثل der Name.
+Frau Neumann: Der Familienname ist Ahmadi? Buchstabieren Sie, bitte! | نام خانوادگی احمدی است؟ لطفاً هجی کنید!
+Wanda: Wie bitte? Noch einmal, bitte! | ببخشید، چی گفتید؟ یک بار دیگر، لطفاً!
+- Gute Nacht, Frau Neumann! | شب بخیر، خانم نویمان!
+- Ich verstehe das. Tschüss! | می‌فهمم. خداحافظ!
+why: وندا کلمهٔ buchstabieren را هنوز نمی‌شناسد. پس مؤدبانه می‌خواهد خانم نویمان دوباره بگوید.
+role: Wanda
+
+new:
+Name | Wie ist der Name, bitte? | اسمتان چیست، لطفاً؟ | use: Name یعنی «اسم» یا «نام»: der Name. با «نام» فارسی هم‌ریشه است! | tip: a کشیده است و e آخر نرم: «نامه».
+Vorname | Der Vorname ist Wanda. | نام کوچک وندا است. | use: Vorname یعنی «نام کوچک»، اسمی که دوستانت با آن صدایت می‌کنند: der Vorname. | tip: v اینجا مثل «ف» است: «فور-نامه».
+Nachname | Der Nachname ist Ahmadi. | نام خانوادگی احمدی است. | use: Nachname یعنی «نام خانوادگی»: der Nachname. | tip: ch بعد از a از ته گلوست، مثل «خ»: «ناخ-نامه».
+Familienname | Wie ist der Familienname? | نام خانوادگی چیست؟ | use: Familienname هم یعنی «نام خانوادگی»، درست مثل Nachname. در فرم‌ها زیاد می‌بینی‌اش: der Familienname. | tip: کلمهٔ بلندی است؛ تکه‌تکه بگو: «فامیلی‌یِن-نامه».
+buchstabieren | Buchstabieren Sie, bitte! | لطفاً هجی کنید! | use: buchstabieren یعنی «هجی کردن»: کلمه را حرف‌به‌حرف گفتن. در اداره‌ها و پشت تلفن زیاد از تو می‌خواهند اسمت را هجی کنی. | tip: تکه‌تکه بگو: «بوخ-شتا-بی‌رِن». st اینجا هم «شت» است.
+Herr | Das ist Herr Weber. | این آقای وبر است. | use: Herr را می‌شناسی: پیش از نام خانوادگی یک مرد یعنی «آقا». تنها هم، با der، یعنی «آقا»: der Herr. | tip: e کوتاه است و r آخر نرم: «هِر».
+
+practice:
+Wie ist der Vorname? | نام کوچک چیست؟
+Der Familienname ist Neumann. | نام خانوادگی نویمان است.
+Herr Weber ist Lehrer. | آقای وبر معلم است.
+Wie ist der Nachname, bitte? | نام خانوادگی چیست، لطفاً؟
+Wie bitte? Buchstabieren Sie, bitte. | ببخشید، چی گفتید؟ لطفاً هجی کنید.
+Der Name ist Becker. | اسمش بکر است.
+Guten Tag, Herr Schmidt! Wie ist der Vorname? | روز بخیر، آقای اشمیت! نام کوچکتان چیست؟

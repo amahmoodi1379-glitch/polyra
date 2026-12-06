@@ -1,0 +1,45 @@
+code: de-u11-l01
+title: هوا چطور است؟
+can_do: بپرسی هوا چطور است و بگویی آفتابی، گرم یا داغ است.
+
+scene: یک روز آفتابی اول اکتبر. وندا روی نیمکت حیاط خوابگاه نشسته و با مامانش، مینا، تصویری حرف می‌زند. در تهران هنوز هوا داغ است.
+image: A sunny early-October afternoon in the courtyard of the student residence, golden leaves on the ground and bicycles against the wall. Wanda sits on a bench in a light sweater, holding her phone up for a video call; on the screen, Mina in her bright Tehran kitchen fans herself with her hand. Warm sunlight, long shadows.
+Mina: Hallo, Wanda! Wie ist das Wetter in Berlin? | سلام، وندا! هوای برلین چطور است؟
+Wanda: Heute scheint die Sonne. Es ist warm! | امروز آفتاب است. هوا گرم است!
+- Heute scheinen die Sonne. Es ist warm! | امروز آفتاب است. هوا گرم است!
+- Danke, Mama! Ich heiße Wanda. | ممنون، مامان! اسم من وندا است.
+why: یک خورشید داریم، پس می‌گوییم die Sonne scheint، با t آخر. مامان هم اسم وندا را خوب می‌داند؛ هوا را پرسیده!
+Mina: Warm? In Teheran ist es sehr heiß! | گرم؟ در تهران هوا خیلی داغ است!
+Wanda: Hier ist es nicht heiß, aber das Wetter ist schön. | اینجا داغ نیست، ولی هوا خوب است.
+- Hier ist es nicht heiß, aber der Wetter ist schön. | اینجا داغ نیست، ولی هوا خوب است.
+- Hier ist es heiß, aber das Wetter ist schön. | اینجا هوا داغ است، ولی هوا خوب است.
+why: Wetter از اسم‌های das است: das Wetter. و وندا همین الان گفت هوای برلین گرم است، نه داغ!
+role: Wanda
+
+new:
+Wetter | Wie ist das Wetter? | هوا چطور است؟ | use: Wetter یعنی «هوا»، یعنی آب‌وهوا: آفتابی، بارانی، سرد یا گرم. آلمانی‌ها خیلی از Wetter حرف می‌زنند! | tip: W مثل «و» است، e کوتاه و er آخر یک «ا»ی کوتاه: «وِتا».
+Sonne | Heute scheint die Sonne. | امروز آفتاب است. | use: Sonne یعنی «خورشید» یا «آفتاب». | tip: S اول مثل «ز» است و o کوتاه: «زُنه».
+scheinen | Die Sonne scheint. | آفتاب می‌تابد. | use: scheinen یعنی «تابیدن». بیشتر برای خورشید می‌آید: Die Sonne scheint یعنی «آفتاب است». | tip: sch مثل «ش» و ei مثل «آی»: «شاینن».
+warm | Es ist warm. | هوا گرم است. | use: warm یعنی «گرم»؛ برای هوا، اتاق یا چای. | tip: w مثل «و» و a کوتاه: «وارم».
+heiß | In Teheran ist es heiß. | در تهران هوا داغ است. | use: heiß یعنی «داغ» یا «خیلی گرم»، گرم‌تر از warm. تابستان تهران heiß است؛ چای تازه هم! | tip: ei مثل «آی» و ß مثل «س»: «هایس». با heißen اشتباهش نکن.
+
+pattern: هوا: es ist ...
+ask: بشنو: وندا هوای برلین را چطور گفت؟ «هوا» در جملهٔ آلمانی کجاست؟
+see: Es ist warm. | هوا گرم است.
+see: In Teheran ist es heiß. | در تهران هوا داغ است.
+note: در فارسی می‌گوییم «هوا گرم است». آلمانی به‌جای «هوا» فقط es می‌گوید: Es ist warm.
+note: es اینجا کسی یا چیز خاصی نیست؛ فقط جای «هوا» را پر می‌کند.
+note: وقتی کلمهٔ دیگری اول جمله بیاید، ist باز هم دوم است و es بعد از آن می‌آید: Heute ist es warm.
+note: برای آفتاب می‌گوییم Die Sonne scheint: «آفتاب می‌تابد».
+row: die | Sonne | *scheint* | آفتاب می‌تابد
+row: es | ist | *warm* | هوا گرم است
+row: es | ist | *heiß* | هوا داغ است
+
+practice:
+Wie ist das Wetter? | هوا چطور است؟
+Die Sonne scheint. | آفتاب می‌تابد.
+Heute ist es warm. | امروز هوا گرم است.
+In Teheran ist es sehr heiß. | در تهران هوا خیلی داغ است.
+Das Wetter ist schön! | هوا خوب است!
+Ist es in Berlin warm? | در برلین هوا گرم است؟
+Der Tee ist heiß! | چای داغ است!

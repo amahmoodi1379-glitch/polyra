@@ -1,0 +1,44 @@
+code: de-u05-l02
+title: در نانوایی
+can_do: در نانوایی نان بخری و بگویی چندتا می‌خواهی.
+
+scene: صبح شنبه. وندا برای اولین بار به نانوایی کوچکِ کوچه‌شان می‌رود. بوی نانِ تازه همه‌جا هست و صف تا دمِ در رسیده؛ برلینی‌ها صبح‌ها نان گردِ کوچک (Brötchen) می‌خرند.
+image: A small Berlin corner bakery in the morning: wooden shelves full of dark loaves and baskets of round crusty bread rolls, cakes under glass on the counter. The Bäckerin, flour on her apron, smiles over the counter; Wanda points at the basket of rolls, a canvas bag over her arm.
+Bäckerin: Guten Morgen! Was möchten Sie? | صبح بخیر! چه می‌خواهید؟
+Wanda: Drei Brötchen und ein Brot, bitte. | سه تا نان کوچک و یک نان، لطفاً.
+- Drei Brötchen und eine Brot, bitte. | سه تا نان کوچک و یک نان، لطفاً.
+- Drei Bücher und ein Brot, bitte. | سه تا کتاب و یک نان، لطفاً.
+why: Brot از اسم‌های das است، پس ein Brot، نه eine. و اینجا نانوایی است، نه کتاب‌فروشی!
+Bäckerin: Und Kuchen? Der Kuchen ist sehr gut! | کیک چی؟ کیک خیلی خوب است!
+Wanda: Ja, einen Kuchen, bitte! | آره، یک کیک، لطفاً!
+- Ja, eine Kuchen, bitte! | آره، یک کیک، لطفاً!
+- Ja, ein Kuchen, danke! Tschüss! | آره، یک کیک، ممنون! خداحافظ!
+why: Kuchen از اسم‌های der است؛ وقتی آن را می‌خواهی، می‌شود einen Kuchen.
+Bäckerin: Hier, bitte! Danke! | بفرمایید! ممنون!
+role: Wanda
+
+new:
+Bäckerei | Die Bäckerei ist hier. | نانوایی اینجاست. | use: Bäckerei یعنی «نانوایی»: die Bäckerei. در آلمان سرِ هر کوچه یکی هست، با صدها جور نان و کیک. | tip: ä مثل «اِ» است و ei مثل «آی»؛ تأکید روی آخر: «بِکِرای».
+Brot | Ein Brot, bitte. | یک نان، لطفاً. | use: Brot یعنی «نان»، نانِ بزرگ: das Brot. | tip: o کشیده است و t آخر واضح: «بروت».
+Brötchen | Drei Brötchen, bitte! | سه تا نان کوچک، لطفاً! | use: Brötchen یعنی «نانِ گردِ کوچک»، صبحانهٔ هر روزِ آلمانی‌ها: das Brötchen. chen آخر یعنی «کوچک»: Brot، Brötchen. | tip: ö را مثل schön بگو و ch نرم است: «برُوتشِن».
+Kuchen | Der Kuchen ist sehr gut! | کیک خیلی خوب است! | use: Kuchen یعنی «کیک»: der Kuchen. | tip: u کشیده است و ch بعد از u از ته گلو، مثل «خ»: «کوخِن».
+
+pattern: جمعِ اسم‌های chen عوض نمی‌شود
+ask: بشنو: ein Brot، zwei Brote؛ ein Brötchen، drei Brötchen. کدام عوض شد و کدام نه؟
+see: Zwei Brote, bitte. | دو تا نان، لطفاً.
+see: Drei Brötchen, bitte! | سه تا نان کوچک، لطفاً!
+note: Brot برای چندتا یک e می‌گیرد: zwei Brote.
+note: اسم‌هایی که با chen تمام می‌شوند برای چندتا عوض نمی‌شوند: ein Brötchen، drei Brötchen.
+note: Kuchen هم عوض نمی‌شود، مثل Zimmer و Fenster. آنجا فقط عدد یا die می‌گوید چندتاست.
+row: ein | Brot | zwei | *Brote* | یک نان، دو نان
+row: ein | Brötchen | drei | *Brötchen* | یک نان کوچک، سه نان کوچک
+row: ein | Kuchen | zwei | *Kuchen* | یک کیک، دو کیک
+
+practice:
+Die Bäckerei ist sehr schön. | نانوایی خیلی قشنگ است.
+Ich möchte drei Brötchen. | سه تا نان کوچک می‌خواهم.
+Ein Kuchen für Lena! | یک کیک برای لنا!
+Gibt es hier eine Bäckerei? | اینجا نانوایی هست؟
+Die Brötchen sind sehr gut. | نان‌های کوچک خیلی خوب‌اند.
+Hast du Brot? | نان داری؟
+Zwei Brote und vier Brötchen, bitte. | دو تا نان و چهار تا نان کوچک، لطفاً.

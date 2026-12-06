@@ -1,0 +1,34 @@
+code: de-u10-l05
+title: متأسفانه نه
+can_do: پیشنهادی را مؤدبانه رد کنی، یا قبول کنی و بگویی «باشه».
+
+scene: صبح شنبه. میا پشت تلفن است و می‌خواهد با وندا به موزه برود، ولی وندا امروز کلی درس دارد.
+image: Saturday morning. Split picture: on the left, Mia in her colourful art-student room, holding her phone, a museum leaflet in her hand; on the right, Wanda at her desk covered with German books and notebooks, holding her phone to her ear with an apologetic smile. Soft grey autumn light.
+Mia: Wanda, kommst du heute mit ins Museum? | وندا، امروز با ما به موزه می‌آیی؟
+Wanda: Leider nicht. Ich habe heute keine Zeit. | متأسفانه نه. امروز وقت ندارم.
+- Leider! Ich habe heute Zeit. | متأسفانه! امروز وقت دارم.
+- Klar{=حتماً}! Ich habe heute keine Zeit. | حتماً! امروز وقت ندارم.
+why: وندا امروز درس دارد و نمی‌تواند برود. leider برای خبر بد است و klar برای قبول کردن؛ هر دو جمله با هم جور نیستند.
+Mia: Das macht nichts! Und am Sonntag? | اشکالی ندارد! یکشنبه چطور؟
+Wanda: Okay, klar{=حتماً}! Sonntag ist in Ordnung. | باشه، حتماً! یکشنبه خوب است.
+- Leider nicht. Sonntag ist in Ordnung. | متأسفانه نه. یکشنبه خوب است.
+- Das macht nichts! Tschüss! | اشکالی ندارد! خداحافظ!
+why: یکشنبه وندا وقت دارد، پس قبول می‌کند؛ «متأسفانه نه» با «یکشنبه خوب است» جور نیست. das macht nichts را هم وقتی می‌گوییم که کسی عذر بخواهد یا نه بگوید.
+Mia: Super! Bis Sonntag! | عالی! تا یکشنبه!
+role: Wanda
+
+new:
+leider | Leider nicht. | متأسفانه نه. | use: leider یعنی «متأسفانه». وقتی جواب منفی می‌دهی و می‌خواهی مؤدب و مهربان باشی، می‌گویی leider: Leider nicht یعنی «متأسفانه نمی‌شود». | tip: ei مثل «آی» است و er آخر یک «ا»ی کوتاه: «لایدا».
+okay | Okay! | باشه! | use: okay همان «اوکی» است که در فارسی هم می‌گوییم و یعنی «باشه». با دوست‌ها خیلی می‌گویندش. | tip: درست مثل فارسی: «اوکِی».
+klar | Ja, klar{=حتماً}! | آره، حتماً! | use: klar یعنی «روشن» یا «واضح». ولی وقتی تنها در جواب می‌آید، Klar! یعنی «حتماً!» یا «معلومه!»: با کمال میل قبول می‌کنی. | tip: k و l را پشت هم بگو، a کشیده و r آخر نرم: «کلار».
+in Ordnung | Sonntag ist in Ordnung. | یکشنبه خوب است. | use: in Ordnung یعنی «مرتب» یا «روبه‌راه». وقتی چیزی برایت مشکلی ندارد، می‌گویی Das ist in Ordnung: «خوب است، اشکالی ندارد». | tip: O کوتاه است و ng آخر یک «نگ»ِ نرم: «این اُردنونگ».
+das macht nichts | Das macht nichts! | اشکالی ندارد! | use: یعنی «اشکالی ندارد» یا «مهم نیست». وقتی کسی عذر می‌خواهد یا نمی‌تواند بیاید، با این جمله خیالش را راحت می‌کنی. | tip: ch در nichts نرم است، مثل ich: «داس ماخت نیشتس».
+
+practice:
+Leider nicht. | متأسفانه نه.
+Ich habe leider keine Zeit. | متأسفانه وقت ندارم.
+Das macht nichts! | اشکالی ندارد!
+Okay, bis morgen! | باشه، تا فردا!
+Kommst du mit? Ja, klar{=حتماً}! | می‌آیی؟ آره، حتماً!
+Am Sonntag? Das ist in Ordnung. | یکشنبه؟ خوب است.
+Leider kann ich nicht schwimmen. | متأسفانه شنا بلد نیستم.

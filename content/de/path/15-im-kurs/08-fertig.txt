@@ -1,0 +1,45 @@
+code: de-u15-l08
+title: تمام شد!
+can_do: بگویی کارت تمام شده و چه می‌بینی و چه نمی‌بینی.
+
+scene: آخرین تمرین روز. همه باید متن خودشان را بنویسند و اشتباه‌هایش را پیدا کنند. پائولو زودتر از همه تمام کرده و خیلی به خودش مطمئن است...
+image: The classroom at the end of the lesson, afternoon light and snow outside. Paolo leans back proudly with his arms crossed beside his finished page; Wanda leans over his paper and points at one word with her pen; Frau Neumann, glasses on her nose, stands behind them looking down with an amused smile.
+Frau Neumann: Seid ihr fertig? | تمام کردید؟
+Paolo: Ja! Ich sehe keinen Fehler. | بله! هیچ اشتباهی نمی‌بینم.
+Frau Neumann: Wanda, siehst du einen Fehler? | وندا، تو اشتباهی می‌بینی؟
+Wanda: Ja! Das Wort hier ist nicht deutsch, es ist Englisch! | آره! این کلمه آلمانی نیست، انگلیسی است!
+- Ja! Ich siehst einen Fehler. | آره! من یک اشتباه می‌بینم.
+- Nein, ich sehe nichts. Das Wort hier ist falsch! | نه، هیچ چیز نمی‌بینم. این کلمه غلط است!
+why: با ich می‌گوییم sehe، نه siehst. «هیچ چیز نمی‌بینم» و بعد «این کلمه غلط است» هم با هم جور نیست.
+Frau Neumann: Richtig! Und jetzt? Ich sehe nichts mehr. Super! | درست است! و حالا؟ دیگر هیچ چیز نمی‌بینم. عالی!
+Wanda: Paolo, wir sind fertig! | پائولو، تمام کردیم!
+- Paolo, wir sind falsch! | پائولو، ما غلطیم!
+- Paolo, du bist ein Fehler! | پائولو، تو یک اشتباهی!
+why: پائولو اشتباهش را درست کرده و کارشان تمام است: wir sind fertig.
+role: Wanda
+
+new:
+fertig | Seid ihr fertig? | تمام کردید؟ | use: fertig یعنی «تمام‌شده» یا «آماده». Ich bin fertig یعنی «کارم تمام شد». | tip: e کوتاه است و g آخر نرم، مثل ich: «فِرتیش».
+sehen | Ich sehe keinen Fehler. | هیچ اشتباهی نمی‌بینم. | use: sehen یعنی «دیدن». آن را از fernsehen می‌شناسی. | tip: e اول کشیده است و h خوانده نمی‌شود: «زی‌اِن». s اول مثل «ز» است.
+nichts | Ich sehe nichts. | هیچ چیز نمی‌بینم. | use: nichts یعنی «هیچ چیز». خودش منفی است، پس nicht دیگری لازم ندارد: Ich sehe nichts. | tip: ch نرم است، مثل ich، و ts آخر «تس»: «نیشتس».
+deutsch | Das Wort ist nicht deutsch. | این کلمه آلمانی نیست. | use: deutsch با d کوچک یعنی «آلمانی» برای چیزها: یک کلمهٔ آلمانی، غذای آلمانی. Deutsch با D بزرگ اسم خودِ زبان است. | tip: eu مثل «اُی» است و tsch مثل «چ»: «دُیچ».
+
+pattern: sehen: می‌بینم، می‌بینی
+ask: پائولو گفت Ich sehe ... و معلم از وندا پرسید siehst du ...?. بشنو: فعل با du چه می‌شود؟
+see: Ich sehe keinen Fehler. | هیچ اشتباهی نمی‌بینم.
+see: Wanda, siehst du einen Fehler? | وندا، تو اشتباهی می‌بینی؟
+note: sehen مثل fernsehen است: e با du و er به ie تبدیل می‌شود.
+note: ich sehe، ولی du siehst و er sieht.
+note: مثل lesen: ich lese، du liest.
+row: ich | *sehe* | من می‌بینم
+row: du | *siehst* | تو می‌بینی
+row: er | *sieht* | او می‌بیند
+
+practice:
+Bist du fertig? Ja! | تمام کردی؟ آره!
+Siehst du den Bus? | اتوبوس را می‌بینی؟
+Paolo sieht den Fehler. | پائولو اشتباه را می‌بیند.
+Ich sehe nichts. | هیچ چیز نمی‌بینم.
+Ich trinke nichts, danke. | هیچ چیز نمی‌نوشم، ممنون.
+Das Wort ist deutsch. | این کلمه آلمانی است.
+Wir sind fertig! | تمام کردیم!

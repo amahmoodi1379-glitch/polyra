@@ -1,0 +1,47 @@
+code: de-u02-l07
+title: این همه کتاب!
+can_do: از چند چیز با هم حرف بزنی و بگویی چیزی «برای» کیست.
+
+scene: لوکاس با یک جعبهٔ سنگین وارد می‌شود و آن را روی زمین می‌گذارد: هدیهٔ بچه‌های خوابگاه برای کلاس آلمانیِ وندا.
+image: Wanda's room. Lukas, out of breath and grinning, has just put down a heavy cardboard box full of books, notebooks and coloured pencils; Wanda bends over it, delighted, holding up a handful of pencils. Lukas points hopefully at a pen in the box.
+Lukas: Hallo! Bücher und Hefte für Wanda! | سلام! کتاب و دفتر برای وندا!
+Wanda: Oh, danke, Lukas! Und Bleistifte! | اوه، ممنون، لوکاس! مداد هم هست!
+- Oh, danke, Lukas! Und ein Bleistifte! | اوه، ممنون، لوکاس! مداد هم هست!
+- Tschüss, Lukas! Gute Nacht! | خداحافظ، لوکاس! شب بخیر!
+why: Bleistifte یعنی چند مداد، پس ein («یک») پیش از آن نمی‌آید. لوکاس هم تازه آمده!
+Lukas: Und ein Kugelschreiber für Lukas? | یک خودکار هم برای لوکاس؟
+Wanda: Ja! Ein Kugelschreiber für Lukas! | آره! یک خودکار برای لوکاس!
+- Ja! Ein Kugelschreiber für Wanda! | آره! یک خودکار برای وندا!
+- Nein, danke! Auf Wiedersehen! | نه، ممنون! خداحافظ!
+why: لوکاس شوخی می‌کند و برای خودش هم چیزی می‌خواهد. وندا با خوشحالی یک خودکار به او می‌دهد.
+Lukas: Danke! | ممنون!
+role: Wanda
+
+new:
+Heft | Das ist ein Heft. | این یک دفتر است. | use: Heft یعنی «دفتر»، دفترِ نازکی که سرِ کلاس در آن می‌نویسی: das Heft. صدایش درست مثل «هفت» فارسی است، ولی یعنی دفتر! | tip: e کوتاه است: «هِفت».
+Kugelschreiber | Hier ist ein Kugelschreiber. | یک خودکار اینجاست. | use: Kugelschreiber یعنی «خودکار»: der Kugelschreiber. | tip: کلمهٔ بلندی است؛ تکه‌تکه بگو: «کوگل-شرایبا». ei مثل «آی» است.
+Bleistift | Ein Bleistift, bitte. | یک مداد، لطفاً. | use: Bleistift یعنی «مداد»: der Bleistift. | tip: دو تکه است: «بلای-شتیفت». st در Stift هم «شت» گفته می‌شود.
+für | Ein Buch für Wanda! | یک کتاب برای وندا! | use: für یعنی «برای». | tip: ü را مثل tschüss بگو و r آخر نرم است: «فور».
+
+pattern: یکی و چندتا
+ask: بشنو: das Buch و die Bücher. چه چیزهایی عوض شد؟
+see: Das ist ein Buch. | این یک کتاب است.
+see: Bücher und Hefte für Wanda! | کتاب و دفتر برای وندا!
+note: در فارسی برای چندتا «ها» می‌گذاریم: کتاب، کتاب‌ها.
+note: آلمانی هم آخر اسم را عوض می‌کند، ولی نه همیشه یک‌جور: گاهی e می‌گیرد (Hefte)، گاهی n (Lampen)، گاهی er و دو نقطه روی u (Bücher).
+note: پس چندتاییِ هر اسم را با خودش یاد بگیر، مثل der و die و das‌اش.
+note: برای چندتا، der و die و das همه می‌شوند die: die Bücher، die Tische.
+row: das | Buch | die | *Bücher* | کتاب، کتاب‌ها
+row: das | Heft | die | *Hefte* | دفتر، دفترها
+row: der | Bleistift | die | *Bleistifte* | مداد، مدادها
+row: der | Tisch | die | *Tische* | میز، میزها
+row: die | Lampe | die | *Lampen* | چراغ، چراغ‌ها
+
+practice:
+Hefte und Bleistifte, bitte. | دفتر و مداد، لطفاً.
+Ein Heft für Jonas. | یک دفتر برای یوناس.
+Die Tische? Dort! | میزها؟ آنجا!
+Wo ist der Kugelschreiber? | خودکار کجاست؟
+Hier ist ein Bleistift für Felix. | یک مداد برای فلیکس اینجاست.
+Das Heft ist neu. | دفتر نو است.
+Die Lampen? Hier! | چراغ‌ها؟ اینجا!

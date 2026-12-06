@@ -1,0 +1,44 @@
+code: de-u12-l02
+title: دوش
+can_do: بگویی دوش می‌گیری و بپرسی حمام و دستشویی خالی است یا نه.
+
+scene: ساعت هفت و ربع. حمام طبقه مشترک است و صبح‌ها همه با هم کار دارند. لنا با حوله روی شانه پشت در حمام منتظر است.
+image: The corridor outside the shared bathroom of the student residence in the morning. Lena, with a towel over her shoulder and a toothbrush in her hand, knocks on the closed bathroom door; steam escapes from under it. A second door next to it with a small toilet sign drawn as a simple picture (no words). Morning light from a small window.
+Lena: Wanda, ist das Bad frei? | وندا، حمام خالی است؟
+Wanda: Nein, ich dusche! Die Toilette ist frei. | نه، دارم دوش می‌گیرم! دستشویی خالی است.
+- Nein, ich duschst! Die Toilette ist frei. | نه، دارم دوش می‌گیرم! دستشویی خالی است.
+- Ja, ich dusche! Die Toilette ist frei. | آره، دارم دوش می‌گیرم! دستشویی خالی است.
+why: با ich می‌گوییم dusche؛ duschst برای du است. و وقتی وندا زیر دوش است، حمام خالی نیست؛ پس «نه».
+Lena: Okay! Und wann ist die Dusche frei? | باشه! دوش کی خالی می‌شود؟
+Wanda: Gleich! Fünf Minuten! | الان! پنج دقیقه!
+- Gleich! Fünf Monate! | الان! پنج ماه!
+- Vielleicht im Dezember! | شاید دسامبر!
+why: لنا دارد صبر می‌کند؛ پنج ماه یا دسامبر خیلی دیر است! وندا پنج دقیقهٔ دیگر بیرون می‌آید.
+Lena: Okay, ich warte! | باشه، منتظر می‌مانم!
+role: Wanda
+
+new:
+duschen | Ich dusche am Morgen. | صبح دوش می‌گیرم. | use: duschen یعنی «دوش گرفتن». فارسی دو کلمه می‌گوید و آلمانی فقط یکی! | tip: u کوتاه است و sch مثل «ش»: «دوشن».
+Dusche | Die Dusche ist frei. | دوش خالی شد. | use: Dusche یعنی «دوش». شبیه «دوش» فارسی است؛ هر دو از یک کلمهٔ فرانسوی آمده‌اند. | tip: u کوتاه و e آخر یک «ـه»ی نرم: «دوشه».
+Bad | Ist das Bad frei? | حمام خالی است؟ | use: Bad یعنی «حمام». با bad انگلیسی (بد) قاطی‌اش نکن! | tip: a کشیده است و d آخر مثل «ت»: «بات».
+Toilette | Wo ist die Toilette? | دستشویی کجاست؟ | use: Toilette یعنی «دستشویی» یا «توالت». در کافه و رستوران می‌پرسی: Wo ist die Toilette, bitte? | tip: o و i جدا گفته می‌شوند و e آخر نرم است: «تو‌آلِته».
+
+pattern: duschen: دوش می‌گیرم، دوش می‌گیری
+ask: بشنو: dusche و duschst. با du چه چیزی آخرش آمد؟
+see: Ich dusche. | دوش می‌گیرم.
+see: Duschst du? | دوش می‌گیری؟
+note: duschen مثل wohnen است: ich dusche، du duschst، er duscht.
+note: با du آخرش st می‌آید. sch و st را پشت هم بگو: «دوشست».
+note: frei اینجا یعنی «خالی»: Das Bad ist frei یعنی «کسی در حمام نیست».
+row: ich | *dusche* | من دوش می‌گیرم
+row: du | *duschst* | تو دوش می‌گیری
+row: er | *duscht* | او دوش می‌گیرد
+
+practice:
+Ich dusche am Morgen. | صبح دوش می‌گیرم.
+Ist das Bad frei? | حمام خالی است؟
+Die Dusche ist frei! | دوش خالی شد!
+Wo ist die Toilette, bitte? | دستشویی کجاست، لطفاً؟
+Duschst du am Abend? | شب‌ها دوش می‌گیری؟
+Lena duscht jetzt. | لنا الان دارد دوش می‌گیرد.
+Das Bad ist sehr klein. | حمام خیلی کوچک است.

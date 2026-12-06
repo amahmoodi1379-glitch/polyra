@@ -1,0 +1,33 @@
+code: de-u13-l05
+title: لباس زمستانی
+can_do: بگویی برای زمستان چه لباسی لازم داری.
+
+scene: اوایل دسامبر. هوای برلین هر روز سردتر می‌شود و لباس‌هایی که وندا از تهران آورده برای این سرما کافی نیست. میا او را به یک فروشگاه لباس دست‌دوم در کرویتسبرگ می‌برد.
+image: A cosy second-hand clothes shop in Kreuzberg: racks of colourful coats and sweaters, a mirror, warm lamps. Mia holds up a thick knitted sweater against Wanda, who shivers jokingly in her thin camel coat; a pile of trousers and T-shirts on a table, and a man's shirt on a hanger. Snow just starting outside the window.
+Mia: Im Winter ist es kalt. Du brauchst einen Pullover! | زمستان هوا سرد است. یک پلیور لازم داری!
+Wanda: Ja! Und eine Hose und ein T-Shirt. | آره! و یک شلوار و یک تی‌شرت.
+- Ja! Und ein Hose und ein T-Shirt. | آره! و یک شلوار و یک تی‌شرت.
+- Nein! Ich brauche einen Pullover. | نه! یک پلیور لازم دارم.
+why: Hose از اسم‌های die است، پس eine Hose. «نه» هم با «پلیور لازم دارم» جور نیست.
+Mia: Und ein Hemd für Amir? | یک پیراهن هم برای امیر؟
+Wanda: Ja, toll! Die Kleidung hier ist schön. | آره، معرکه است! لباس‌های اینجا قشنگ‌اند.
+- Ja, toll! Der Kleidung hier ist schön. | آره، معرکه است! لباس‌های اینجا قشنگ‌اند.
+- Ja, toll! Die Kleidung hier ist lecker. | آره، معرکه است! لباس‌های اینجا خوشمزه‌اند.
+why: Kleidung از اسم‌های die است: die Kleidung. و لباس را که نمی‌خورند!
+role: Wanda
+
+new:
+Kleidung | Die Kleidung hier ist schön. | لباس‌های اینجا قشنگ‌اند. | use: Kleidung یعنی «لباس» یا «پوشاک»: همهٔ لباس‌ها با هم. جمع ندارد: die Kleidung. | tip: ei مثل «آی» است: «کلایدونگ».
+Pullover | Ich brauche einen Pullover. | یک پلیور لازم دارم. | use: Pullover یعنی «پلیور» یا «ژاکت بافتنی». از اسم‌های der است، پس einen Pullover. | tip: u مثل «او»، v اینجا مثل «و» و er آخر «ا»: «پولُووا».
+Hose | Die Hose ist neu. | شلوار نو است. | use: Hose یعنی «شلوار». در آلمانی یک کلمهٔ مفرد است: eine Hose. | tip: o کشیده و s مثل «ز»: «هوزه».
+T-Shirt | Ein T-Shirt im Winter? Nein! | تی‌شرت در زمستان؟ نه! | use: T-Shirt یعنی «تی‌شرت»، مثل فارسی. از اسم‌های das است. | tip: مثل انگلیسی: «تی‌شُرت».
+Hemd | Ein Hemd für Amir? | یک پیراهن برای امیر؟ | use: Hemd یعنی «پیراهن»ِ دکمه‌دار، بیشتر مردانه. | tip: e کوتاه و d آخر مثل «ت»: «هِمت».
+
+practice:
+Du brauchst einen Pullover! | یک پلیور لازم داری!
+Ich kaufe eine Hose. | یک شلوار می‌خرم.
+Das T-Shirt ist schön. | تی‌شرت قشنگ است.
+Ich brauche ein Hemd. | یک پیراهن لازم دارم.
+Die Kleidung ist für den Winter. | این لباس‌ها برای زمستان است.
+Der Pullover ist sehr groß. | پلیور خیلی بزرگ است.
+Ist die Hose neu? | شلوار نو است؟

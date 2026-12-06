@@ -1,0 +1,49 @@
+code: de-u09-l07
+title: او را می‌شناسی؟
+can_do: بگویی کسی را می‌شناسی و آدم‌ها را با چند صفت ساده توصیف کنی.
+
+scene: وندا یک عکس از کلاس آلمانی‌اش نشان می‌دهد. لنا هیچ‌کدام از آدم‌های کلاس را نمی‌شناسد و کنجکاو است.
+image: Close-up of Wanda's phone showing a class photo in front of the language school: Paolo making a funny face with his hands in the air, and Frau Neumann smiling calmly in her colourful scarf, other students around them. Lena, beside Wanda on the bed, points at Paolo and giggles.
+Lena: Und der Mann hier? Kennst du ihn? | این آقا اینجا چی؟ او را می‌شناسی؟
+Wanda: Ja, ich kenne ihn. Das ist Paolo. Er ist sehr lustig! | آره، او را می‌شناسم. این پائولو است. خیلی بامزه است!
+- Ja, ich kenne sie. Das ist Paolo. Er ist sehr lustig! | آره، او را می‌شناسم. این پائولو است. خیلی بامزه است!
+- Ja, ich kenne er. Das ist Paolo. Er ist sehr lustig! | آره، او را می‌شناسم. این پائولو است. خیلی بامزه است!
+why: پائولو مرد است؛ «او را» برای مرد می‌شود ihn. er برای وقتی است که خودِ او کاری می‌کند: Er ist lustig.
+Lena: Und die Frau? Kennst du sie? | آن خانم چی؟ او را می‌شناسی؟
+Wanda: Ja! Das ist Frau Neumann. Sie ist ruhig und freundlich. | آره! این خانم نویمان است. آرام و خوش‌رو است.
+- Ja! Das ist Frau Neumann. Er ist ruhig und freundlich. | آره! این خانم نویمان است. آرام و خوش‌رو است.
+- Nein! Das ist Frau Neumann. Sie ist ruhig und freundlich. | نه! این خانم نویمان است. آرام و خوش‌رو است.
+why: خانم نویمان زن است، پس sie. و وندا معلمش را خوب می‌شناسد؛ «نه» درست نیست.
+Lena: Und ich? Kennst du mich? | و من؟ من را می‌شناسی؟
+Wanda: Natürlich kenne ich dich! | البته که تو را می‌شناسم!
+- Natürlich kenne ich mich! | البته که خودم را می‌شناسم!
+- Natürlich kennst du mich! | البته که تو من را می‌شناسی!
+why: لنا می‌پرسد «من را می‌شناسی؟»؛ جوابِ وندا: «تو را می‌شناسم»، یعنی dich.
+role: Wanda
+
+new:
+kennen | Ich kenne Paolo. | پائولو را می‌شناسم. | use: kennen یعنی «شناختن»: آدم، جا یا چیزی را می‌شناسی. Kennst du Paolo? یعنی «پائولو را می‌شناسی؟». | tip: e کوتاه است: «کِنِن».
+lustig | Paolo ist sehr lustig! | پائولو خیلی بامزه است! | use: lustig یعنی «بامزه» یا «شوخ»: کسی که همه را می‌خنداند. | tip: ig آخر مثل ich نرم: «لوستیش».
+ruhig | Sie ist ruhig. | او آرام است. | use: ruhig یعنی «آرام» یا «ساکت»: آدمی که کم و آهسته حرف می‌زند، یا جایی که سروصدا ندارد. | tip: h خوانده نمی‌شود: «روئیش».
+freundlich | Frau Neumann ist freundlich. | خانم نویمان خوش‌رو است. | use: freundlich یعنی «خوش‌رو» یا «مهربان»: کسی که با لبخند و با حوصله با تو حرف می‌زند. Freund را می‌شناسی؛ freundlich یعنی «دوستانه». | tip: eu مثل «اُی»: «فرُیندلیش».
+
+pattern: او را، تو را، من را: ihn، sie، dich، mich
+ask: بشنو: وندا گفت ich kenne ihn و لنا پرسید kennst du mich. «او را» و «من را» چه شدند؟
+see: Ja, ich kenne ihn. | آره، او را می‌شناسم.
+see: Kennst du mich? | من را می‌شناسی؟
+note: فارسی «را» را بعد از کلمه می‌آورد: «او را»، «من را». آلمانی خودِ کلمه را عوض می‌کند.
+note: er می‌شود ihn؛ sie همان sie می‌ماند.
+note: ich می‌شود mich و du می‌شود dich.
+row: ich | kenne | *ihn* | او (مرد) را می‌شناسم
+row: ich | kenne | *sie* | او (زن) را می‌شناسم
+row: ich | kenne | *dich* | تو را می‌شناسم
+row: du | kennst | *mich* | تو من را می‌شناسی
+
+practice:
+Kennst du Paolo? | پائولو را می‌شناسی؟
+Ja, ich kenne ihn. | آره، او را می‌شناسم.
+Kennst du Frau Neumann? Ja, ich kenne sie. | خانم نویمان را می‌شناسی؟ آره، او را می‌شناسم.
+Paolo ist sehr lustig. | پائولو خیلی بامزه است.
+Felix ist ruhig und freundlich. | فلیکس آرام و خوش‌رو است.
+Kennst du mich? | من را می‌شناسی؟
+Ich kenne Berlin noch nicht gut. | هنوز برلین را خوب نمی‌شناسم.

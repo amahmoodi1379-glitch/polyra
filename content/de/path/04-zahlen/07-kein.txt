@@ -1,0 +1,49 @@
+code: de-u04-l07
+title: گربه ندارم
+can_do: بگویی چیزی را نداری یا چیزی نیست، با kein و keine.
+
+scene: خانم بکر با سگ کوچکش در حیاط خوابگاه قدم می‌زند و وندا را می‌بیند که دارد دوچرخه‌ها را نگاه می‌کند.
+image: The courtyard of the residence with rows of bicycles, a chestnut tree and a cat sleeping on a windowsill. Frau Becker, in her green loden coat, holds the lead of her small old dachshund; Wanda crouches to stroke the dog, smiling.
+Frau Becker: Guten Tag, Wanda! Das ist ein Hund. Er ist alt, aber sehr nett. | روز بخیر، وندا! این یک سگ است. پیر است، اما خیلی مهربان.
+Wanda: Guten Tag, Frau Becker! Er ist sehr schön! | روز بخیر، خانم بکر! خیلی قشنگ است!
+- Guten Tag, Frau Becker! Sie ist sehr schön! | روز بخیر، خانم بکر! خیلی قشنگ است!
+- Guten Tag, Frau Becker! Es ist sehr schön! | روز بخیر، خانم بکر! خیلی قشنگ است!
+why: Hund از اسم‌های der است، پس به‌جایش er می‌گوییم.
+Frau Becker: Haben Sie eine Katze? | شما گربه دارید؟
+Wanda: Nein, ich habe keine Katze. Und kein Auto! | نه، گربه ندارم. ماشین هم ندارم!
+- Nein, ich habe kein Katze. Und keine Auto! | نه، گربه ندارم. ماشین هم ندارم!
+- Nein, ich habe eine Katze. Und ein Auto! | نه، یک گربه دارم. یک ماشین هم دارم!
+why: Katze از اسم‌های die است، پس keine Katze؛ Auto از das است، پس kein Auto. و وقتی نداری، kein می‌گویی، نه ein.
+Frau Becker: Kein Auto? Kein Problem! Es gibt das Taxi! | ماشین نداری؟ مشکلی نیست! تاکسی هست!
+role: Wanda
+
+new:
+Hund | Der Hund ist alt. | سگ پیر است. | use: Hund یعنی «سگ»: der Hund. | tip: u کوتاه است و d آخر مثل «ت»: «هونت».
+Katze | Ich habe keine Katze. | من گربه ندارم. | use: Katze یعنی «گربه»: die Katze. | tip: tz مثل «تس» است و e آخر نرم: «کاتسه».
+Auto | Das Auto ist neu. | ماشین نو است. | use: Auto یعنی «ماشین» یا «خودرو»: das Auto. همان «اتو»ی «اتومبیل» است! | tip: au مثل «آئو» است: «آئوتو».
+Problem | Das ist ein Problem! | این یک مشکل است! | use: Problem یعنی «مشکل»: das Problem. «پروبلم» را در فارسی هم شنیده‌ای! | tip: تأکید روی آخرش است و e آن کشیده: «پروبلیم».
+kein Problem | Kein Problem! | مشکلی نیست! | use: یعنی «مشکلی نیست» یا «اشکالی ندارد». وقتی کسی عذرخواهی یا تشکر می‌کند هم می‌گویی Kein Problem!. | tip: «کاین پروبلیم»؛ ei مثل «آی».
+
+teaches:
+kein | هیچ، نه (برای der و das) | Ich habe kein Handy. | من موبایل ندارم. | note: kein یعنی «هیچ ... نه». وقتی چیزی را نداری یا چیزی نیست، به‌جای ein می‌گویی kein: ein Handy، kein Handy. فارسی به‌جایش فعل را منفی می‌کند: «ندارم».
+keine | هیچ، نه (برای die) | Lena hat keine Lampe. | لنا چراغ ندارد. | note: keine همان kein است برای اسم‌های die، درست مثل eine: eine Lampe، keine Lampe.
+
+pattern: ein و kein
+ask: بشنو: ein Auto و kein Auto. فقط چه اضافه شد؟
+see: Ich habe ein Handy. | من موبایل دارم.
+see: Ich habe kein Auto. | من ماشین ندارم.
+note: در فارسی برای نداشتن فعل را منفی می‌کنیم: «ماشین ندارم».
+note: آلمانی فعل را نگه می‌دارد و به‌جای ein می‌گوید kein، به‌جای eine می‌گوید keine. فقط یک k جلویش آمده!
+note: Das ist kein Problem یعنی «این مشکل نیست». پیش از اسم kein، و برای بقیه nicht: Das ist nicht groß.
+row: ein | Auto | *kein* | Auto | یک ماشین، هیچ ماشینی
+row: eine | Katze | *keine* | Katze | یک گربه، هیچ گربه‌ای
+row: ein | Problem | *kein* | Problem | یک مشکل، هیچ مشکلی
+
+practice:
+Paolo hat kein Auto. | پائولو ماشین ندارد.
+Das ist kein Hund, das ist eine Katze! | این سگ نیست، گربه است!
+Die Katze ist klein. | گربه کوچک است.
+Kein Problem, Frau Becker! | مشکلی نیست، خانم بکر!
+Wir haben keine Lampe. | ما چراغ نداریم.
+Das ist kein Problem. | این مشکلی نیست.
+Hier gibt es kein Sofa. | اینجا کاناپه نیست.

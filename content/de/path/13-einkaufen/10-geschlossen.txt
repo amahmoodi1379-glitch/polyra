@@ -1,0 +1,50 @@
+code: de-u13-l10
+title: یکشنبه همه‌جا بسته است
+can_do: بپرسی مغازه کی باز می‌کند و کی می‌بندد، و بگویی باز است یا بسته.
+
+scene: یکشنبه صبح. وندا هنوز کفش زمستانی ندارد و با میا به همان فروشگاه آمده؛ ولی درها بسته است. در آلمان یکشنبه روز استراحت است و تقریباً همهٔ مغازه‌ها و سوپرمارکت‌ها بسته‌اند.
+image: A quiet Sunday morning on a Berlin shopping street, light snow on the pavement. Wanda stands in front of the closed glass door of the clothing shop, hands spread in disbelief; Mia beside her laughs and shrugs. Next door, a supermarket with its shutters down. Only a few people walking, church towers in the distance.
+Wanda: Oh nein! Das Geschäft ist geschlossen! | اوه نه! مغازه بسته است!
+- Oh nein! Das Geschäft ist offen! | اوه نه! مغازه باز است!
+- Oh nein! Der Geschäft ist geschlossen! | اوه نه! مغازه بسته است!
+why: در بسته است، پس مغازه geschlossen است، نه offen. و Geschäft از اسم‌های das است: das Geschäft.
+Mia: Heute ist Sonntag. Am Sonntag ist alles{=همه‌جا} geschlossen! | امروز یکشنبه است. یکشنبه‌ها همه‌جا بسته است!
+Wanda: Alles? Und der Supermarkt? | همه‌جا؟ سوپرمارکت چی؟
+- Alles? Und die Supermarkt? | همه‌جا؟ سوپرمارکت چی؟
+- Alles? Dann gehen wir einkaufen! | همه‌جا؟ پس برویم خرید!
+why: Supermarkt از اسم‌های der است: der Supermarkt. و وقتی همه‌جا بسته است، نمی‌شود خرید رفت!
+Mia: Auch geschlossen. Am Montag öffnet er um acht Uhr. | آن هم بسته است. دوشنبه ساعت هشت باز می‌کند.
+Wanda: Und wann schließt er? | و کی می‌بندد؟
+- Und wann schließt sie? | و کی می‌بندد؟
+- Und wann öffnet er? | و کی باز می‌کند؟
+why: برای Supermarkt (der) می‌گوییم er، نه sie. و میا همین الان گفت کی باز می‌کند!
+Mia: Um zehn Uhr am Abend. Heute gehen wir spazieren! | ساعت ده شب. امروز می‌رویم قدم بزنیم!
+role: Wanda
+
+new:
+Geschäft | Das Geschäft ist geschlossen. | مغازه بسته است. | use: Geschäft یعنی «مغازه». | tip: sch مثل «ش» و ä مثل «اِ»: «گِشِفت».
+offen | Das Geschäft ist offen. | مغازه باز است. | use: offen یعنی «باز»؛ برای مغازه، در و پنجره. | tip: o کوتاه است: «اُفن».
+geschlossen | Am Sonntag ist alles{=همه‌جا} geschlossen. | یکشنبه‌ها همه‌جا بسته است. | use: geschlossen یعنی «بسته»، برعکسِ offen. در آلمان یکشنبه‌ها بیشتر مغازه‌ها geschlossen‌اند! | tip: sch مثل «ش» و o کوتاه: «گِشلُسن».
+öffnen | Der Supermarkt öffnet um acht Uhr. | سوپرمارکت ساعت هشت باز می‌کند. | use: öffnen یعنی «باز کردن». مغازه هم «باز می‌کند»: Das Geschäft öffnet um zehn Uhr. | tip: ö را با لب‌های گرد بگو: «اُفنن».
+schließen | Wann schließt das Geschäft? | مغازه کی می‌بندد؟ | use: schließen یعنی «بستن»، برعکسِ öffnen. | tip: ie کشیده و ß مثل «س»: «شلیسن».
+alles | Ich habe alles! | همه‌چیز را دارم! | use: alles یعنی «همه‌چیز». گاهی هم یعنی «همه‌جا»: Alles ist geschlossen. | tip: a کوتاه است: «آلِس».
+
+pattern: öffnet و schließt
+ask: بشنو: öffnet و schließt. آخرِ هر کدام چه آمد؟
+see: Am Montag öffnet er um acht Uhr. | دوشنبه ساعت هشت باز می‌کند.
+see: Und wann schließt er? | و کی می‌بندد؟
+note: öffnen پیش از t یک e می‌گیرد تا راحت گفته شود: er öffnet، مثل wartet و regnet.
+note: schließen فقط یک t می‌گیرد: er schließt.
+note: در آلمانی خودِ مغازه «باز می‌کند» و «می‌بندد»: Das Geschäft öffnet um zehn Uhr.
+row: es | *öffnet* | باز می‌کند
+row: es | *schließt* | می‌بندد
+row: das | Geschäft | ist | *geschlossen* | مغازه بسته است
+
+practice:
+Das Geschäft ist geschlossen. | مغازه بسته است.
+Am Sonntag ist alles{=همه‌جا} geschlossen. | یکشنبه‌ها همه‌جا بسته است.
+Ist der Supermarkt offen? | سوپرمارکت باز است؟
+Die Bank öffnet um neun Uhr. | بانک ساعت نه باز می‌کند.
+Wann schließt die Post? | پست کی می‌بندد؟
+Ich habe alles! | همه‌چیز را دارم!
+Das Fenster ist offen. | پنجره باز است.

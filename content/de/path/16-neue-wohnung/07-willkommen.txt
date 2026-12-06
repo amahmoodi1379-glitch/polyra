@@ -1,0 +1,36 @@
+code: de-u16-l07
+title: خوش آمدید!
+can_do: کسی را به خانه‌ات خوش‌آمد بگویی، تشکر کنی و جواب تشکر را بدهی.
+
+scene: شنبهٔ بعد، خانم بکر با یک دسته گل به دیدن وندا در خانهٔ تازه می‌آید. سگ کوچکش را هم آورده. در آلمان وقتی کسی به خانهٔ تازه می‌رود، برایش گل یا نان و نمک می‌برند.
+image: The front door of the Neukölln flat, opened wide. Frau Becker with her neat silver bob and pearl earrings holds out a bunch of yellow tulips to Wanda, her dachshund sniffing at the doormat; Wanda, delighted, takes the flowers with both hands. Behind her, the bright hallway and the kitchen with a round table.
+Frau Becker: Guten Tag, Wanda! Hier sind Blumen für Sie. | روز بخیر، وندا! این گل‌ها برای شماست.
+Wanda: Oh, danke schön, Frau Becker! Willkommen! | اوه، خیلی ممنون، خانم بکر! خوش آمدید!
+- Oh, bitte schön, Frau Becker! Willkommen! | اوه، بفرمایید، خانم بکر! خوش آمدید!
+- Oh, tschüss, Frau Becker! | اوه، خداحافظ، خانم بکر!
+why: خانم بکر گل آورده؛ وندا تشکر می‌کند و خوش‌آمد می‌گوید. bitte schön را کسی می‌گوید که چیزی می‌دهد. و خانم بکر تازه رسیده!
+Frau Becker: Bitte schön! Die Wohnung ist sehr schön. | خواهش می‌کنم! آپارتمان خیلی قشنگ است.
+Wanda: Mein Zimmer ist hier, neben der Küche. Es gefällt mir sehr! | اتاق من اینجاست، کنار آشپزخانه. خیلی از آن خوشم می‌آید!
+- Mein Zimmer ist hier, neben die Küche. Es gefällt mir sehr! | اتاق من اینجاست، کنار آشپزخانه. خیلی از آن خوشم می‌آید!
+- Mein Zimmer ist hier, neben der Küche. Es gefällt mir nicht. Tschüss! | اتاق من اینجاست، کنار آشپزخانه. از آن خوشم نمی‌آید. خداحافظ!
+why: اتاق جایی است، پس neben der Küche. وندا عاشق خانهٔ تازه‌اش است و مهمانش را تازه به خانه آورده!
+Frau Becker: Und wo stehen die Blumen? | گل‌ها کجا بمانند؟
+Wanda: Auf dem Tisch im Wohnzimmer! | روی میز، در اتاق نشیمن!
+- Auf der Tisch im Wohnzimmer! | روی میز، در اتاق نشیمن!
+- Unter dem Sofa im Wohnzimmer! | زیر مبل، در اتاق نشیمن!
+why: Tisch از der است، پس auf dem Tisch. گل را که زیر مبل نمی‌گذارند!
+role: Wanda
+
+new:
+willkommen | Willkommen in Berlin! | به برلین خوش آمدی! | use: willkommen یعنی «خوش آمدی» یا «خوش آمدید». وقتی کسی به خانه یا شهرت می‌آید، می‌گویی Willkommen!. | tip: w مثل «و» است و ll و mm کوتاه و محکم: «ویل‌کُمن».
+danke schön | Danke schön, Frau Becker! | خیلی ممنون، خانم بکر! | use: danke schön یعنی «خیلی ممنون»، کمی گرم‌تر و مؤدبانه‌تر از danke. | tip: ö مثل «اِ» با لب‌های گرد است: «دانکه شُن».
+bitte schön | Bitte schön! | خواهش می‌کنم! | use: bitte schön دو کار می‌کند: وقتی چیزی به کسی می‌دهی یعنی «بفرمایید»، و جوابِ danke schön است یعنی «خواهش می‌کنم». | tip: «بیته شُن»؛ ö را با لب‌های گرد بگو.
+
+practice:
+Willkommen in Neukölln! | به نویکلن خوش آمدی!
+Danke schön! Bitte schön! | خیلی ممنون! خواهش می‌کنم!
+Hier ist ein Kaffee für Sie. Bitte schön! | این یک قهوه برای شماست. بفرمایید!
+Willkommen, Wanda! Die Küche ist hier. | خوش آمدی، وندا! آشپزخانه اینجاست.
+Danke schön für die Blumen! | خیلی ممنون بابت گل‌ها!
+Die Blumen stehen auf dem Tisch. | گل‌ها روی میز هستند.
+Die Wohnung gefällt mir. Danke schön! | از آپارتمان خوشم می‌آید. خیلی ممنون!

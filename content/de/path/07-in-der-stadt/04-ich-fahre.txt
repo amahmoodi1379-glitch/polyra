@@ -1,0 +1,45 @@
+code: de-u07-l04
+title: با اتوبوس می‌روم
+can_do: بگویی با اتوبوس یا مترو می‌روی و به کدام شهر.
+
+scene: بعد از کلاس، وندا و پائولو کنار ایستگاه اتوبوس ایستاده‌اند. پائولو کوله‌پشتی بسته است: امروز به پوتسدام می‌رود، شهر کوچک و قشنگی کنار برلین با کاخ‌ها و باغ‌های بزرگ.
+image: A Berlin bus stop with a yellow double-decker bus approaching and a sign with a U-Bahn symbol in the background. Paolo, with a packed backpack and his leather jacket, talks with his hands; Wanda, standing at the bus stop, smiles and checks the arrival board. Autumn trees along the street.
+Paolo: Wanda, fährst du U-Bahn oder Bus? | وندا، با مترو می‌روی یا با اتوبوس؟
+Wanda: Ich fahre Bus. Die Haltestelle ist hier. | با اتوبوس می‌روم. ایستگاه همین‌جاست.
+- Ich fährst Bus. Die Haltestelle ist hier. | با اتوبوس می‌روم. ایستگاه همین‌جاست.
+- Ich gehe Bus. Die Haltestelle ist hier. | با اتوبوس می‌روم. ایستگاه همین‌جاست.
+why: برای رفتن با اتوبوس و مترو fahren می‌گوییم، نه gehen. با ich هم fahre، نه fährst.
+Paolo: Ich fahre heute nach Potsdam! | من امروز به پوتسدام می‌روم!
+Wanda: Nach Potsdam? Toll! | به پوتسدام؟ عالی!
+- Zur Potsdam? Toll! | به پوتسدام؟ عالی!
+- Ins Potsdam? Toll! | به پوتسدام؟ عالی!
+why: برای شهرها و کشورها nach می‌گوییم: nach Potsdam، nach Berlin. zur و ins برای جاهای شهرند، مثل zur Bank و ins Kino.
+role: Wanda
+
+new:
+fahren | Fährst du nach Berlin? | به برلین می‌روی؟ | use: fahren یعنی «رفتن با وسیله»: با اتوبوس، مترو، ماشین یا قطار. پیاده رفتن gehen است، ولی با هر وسیله‌ای fahren. | tip: a کشیده است و h خوانده نمی‌شود: «فارن». ä در fährst مثل «اِ» کشیده است.
+Bus | Der Bus ist da! | اتوبوس آمد! | use: Bus یعنی «اتوبوس». | tip: u کوتاه است و s مثل «س»: «بوس».
+U-Bahn | Ich fahre U-Bahn. | با مترو می‌روم. | use: U-Bahn یعنی «مترو»، قطار زیر زمین. در برلین ایستگاه‌هایش یک U سفید روی تابلوی آبی دارند. | tip: U را «او» بگو و h در Bahn خوانده نمی‌شود: «او-بان».
+Haltestelle | Wo ist die Haltestelle? | ایستگاه کجاست؟ | use: Haltestelle یعنی «ایستگاه» اتوبوس یا تراموا، جایی که می‌ایستی و منتظر می‌مانی. | tip: کلمهٔ بلندی است؛ دو تکه‌اش کن: Halte و Stelle، «هالته-اِشتله».
+nach | Ich fahre nach Potsdam. | به پوتسدام می‌روم. | use: nach یعنی «به»، برای شهرها و کشورها: nach Berlin، nach Hamburg. | tip: ch بعد از a از ته گلوست: «ناخ».
+
+pattern: fahren: a می‌شود ä
+ask: بشنو: وندا می‌گوید fahre و پائولو می‌پرسد fährst. صدای وسط چه شد؟
+see: Ich fahre Bus. | با اتوبوس می‌روم.
+see: Fährst du U-Bahn? | با مترو می‌روی؟
+note: fahren هم مثل sprechen و lesen است: با du و er صدای وسطش عوض می‌شود.
+note: a می‌شود ä، صدایی مثل «اِ»ی کشیده: fährst، fährt.
+note: با ich و wir عوض نمی‌شود: ich fahre، wir fahren.
+row: ich | *fahre* | من می‌روم (با وسیله)
+row: du | *fährst* | تو می‌روی (با وسیله)
+row: er | *fährt* | او می‌رود (با وسیله)
+row: wir | *fahren* | ما می‌رویم (با وسیله)
+
+practice:
+Ich fahre nach Hamburg. | به هامبورگ می‌روم.
+Fährst du Bus? | با اتوبوس می‌روی؟
+Paolo fährt nach Potsdam. | پائولو به پوتسدام می‌رود.
+Wir fahren U-Bahn. | با مترو می‌رویم.
+Die Haltestelle ist dort. | ایستگاه آن‌جاست.
+Der Bus kommt! | اتوبوس می‌آید!
+Wo ist die Haltestelle, bitte? | ایستگاه کجاست، لطفاً؟

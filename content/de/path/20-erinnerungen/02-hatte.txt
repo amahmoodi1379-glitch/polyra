@@ -1,0 +1,42 @@
+code: de-u20-l02
+title: داشتم
+can_do: بگویی در گذشته چه داشتی و بپرسی کسی چه داشت.
+
+scene: بعد از کلاس، وندا و پائولو روی یک نیمکت در پارک نشسته‌اند. وندا عکس‌های قدیمی خانوادگی را روی موبایلش نشانش می‌دهد: خانهٔ پدربزرگ در اصفهان، با یک اسب سفید در حیاط!
+image: A park bench in Berlin in June sunshine, under a big leafy tree. Wanda shows Paolo an old family photo on her phone: a white horse standing in the courtyard of an old house in Isfahan with a fountain and fruit trees, a smiling grandfather holding its rope. Paolo leans in, amazed, both hands raised.
+Paolo: Wer ist das? Ein Pferd? | این کیست؟ یک اسب؟
+Wanda: Ja! Mein Großvater hatte ein Pferd. Er hatte ein Haus in Isfahan. | آره! پدربزرگم یک اسب داشت. او در اصفهان یک خانه داشت.
+- Ja! Mein Großvater hat ein Pferd gestern. | آره! پدربزرگم دیروز یک اسب دارد.
+- Nein! Mein Großvater hatte ein Pferd. | نه! پدربزرگم یک اسب داشت.
+why: عکس قدیمی است، پس وندا از گذشته می‌گوید: hatte یعنی «داشت». در عکس هم واقعاً یک اسب هست، پس «آره».
+Paolo: Toll! Hattest du auch ein Pferd? | عالی! تو هم اسب داشتی؟
+Wanda: Nein, ich hatte eine Katze. | نه، من یک گربه داشتم.
+- Ja, ich hatte kein Pferd. | آره، من اسب نداشتم.
+- Nein, du hattest eine Katze. | نه، تو یک گربه داشتی.
+why: وندا اسب نداشت، پس «نه» و بعد می‌گوید چه داشت. «آره» با «نداشتم» جور نیست، و وندا از خودش می‌گوید، نه از پائولو.
+Paolo: Eine Katze? Ich hatte einen Hund! | یک گربه؟ من یک سگ داشتم!
+role: Wanda
+
+new:
+Pferd | Mein Großvater hatte ein Pferd. | پدربزرگم یک اسب داشت. | use: Pferd یعنی «اسب». اسمی از das است: das Pferd. | tip: pf را با هم بگو، اول «پ» و فوراً «ف»: «پفِرت». d آخر مثل «ت».
+
+pattern: hatte: داشتم، داشتی
+ask: وندا گفت Mein Großvater hatte ein Pferd و پائولو پرسید Hattest du auch ein Pferd?. بشنو: hatte و hattest چه فرقی دارند؟
+see: Mein Großvater hatte ein Pferd. | پدربزرگم یک اسب داشت.
+see: Hattest du auch ein Pferd? | تو هم اسب داشتی؟
+note: hatte یعنی «داشت». گذشتهٔ haben است، همان‌طور که war گذشتهٔ sein است.
+note: مثل war، با ich و er یکی است: ich hatte، er hatte.
+note: با du آخرش st می‌آید: du hattest. با wir، n: wir hatten.
+row: ich | *hatte* | من داشتم
+row: du | *hattest* | تو داشتی
+row: er | *hatte* | او داشت
+row: wir | *hatten* | ما داشتیم
+
+practice:
+Ich hatte keine Zeit. | وقت نداشتم.
+Hattest du Hunger? | گرسنه بودی؟
+Wir hatten ein Pferd. | ما یک اسب داشتیم.
+Mein Großvater hatte ein Pferd. | پدربزرگم یک اسب داشت.
+Gestern hatte ich Kopfschmerzen. | دیروز سردرد داشتم.
+Er hatte Fieber. | او تب داشت.
+Das Pferd ist sehr groß. | اسب خیلی بزرگ است.

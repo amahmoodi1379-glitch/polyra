@@ -1,0 +1,45 @@
+code: de-u10-l07
+title: دعوتت می‌کنم
+can_do: کسی را دعوت کنی و بگویی چه کسی را می‌بینی یا به دیدنت می‌آید.
+
+scene: وندا می‌خواهد جمعه شب برای دوستانش غذای ایرانی بپزد. در راهرو لوکاس را می‌بیند.
+image: The residence corridor in the evening. Wanda, holding a shopping bag with rice and saffron peeking out, invites Lukas with a big smile; Lukas, delighted, points at himself as if to ask "me?". Warm light, numbered doors and a notice board behind them.
+Wanda: Lukas, ich lade dich ein! Am Freitag koche ich. | لوکاس، دعوتت می‌کنم! جمعه من آشپزی می‌کنم.
+- Lukas, du lädst mich ein! Am Freitag koche ich. | لوکاس، تو دعوتم می‌کنی! جمعه من آشپزی می‌کنم.
+- Lukas, ich lade mich ein! Am Freitag koche ich. | لوکاس، خودم را دعوت می‌کنم! جمعه من آشپزی می‌کنم.
+why: وندا آشپزی می‌کند، پس او لوکاس را دعوت می‌کند: ich lade dich ein. «خودم را دعوت می‌کنم» هم معنی ندارد!
+Lukas: Toll! Lerne ich deine Freundin kennen? | معرکه! با دوستت هم آشنا می‌شوم؟
+Wanda: Ja, Mia besucht mich auch. | آره، میا هم به دیدنم می‌آید.
+- Ja, Mia besucht dich auch. | آره، میا به دیدن تو هم می‌آید.
+- Nein, Mia besucht mich auch. | نه، میا هم به دیدنم می‌آید.
+why: مهمانی در اتاق وندا است، پس میا به دیدن وندا می‌آید. «نه» هم با بقیهٔ جمله جور نیست.
+Lukas: Super! Wir treffen Mia am Freitag! | عالی! جمعه میا را می‌بینیم!
+role: Wanda
+
+new:
+einladen | Ich lade dich ein! | دعوتت می‌کنم! | use: einladen یعنی «دعوت کردن»: کسی را به خانه، غذا یا مهمانی می‌خوانی. در کافه، Ich lade dich ein یعنی «مهمان من باش»: پول را من می‌دهم! | tip: دو تکه است: ein و laden. ei مثل «آی»: «آین‌لادن».
+kennenlernen | Ich will Mia kennenlernen. | می‌خواهم با میا آشنا شوم. | use: kennenlernen یعنی «آشنا شدن» با کسی. دو کلمهٔ آشنا دارد: kennen یعنی «شناختن» و lernen یعنی «یاد گرفتن»؛ کلمه‌به‌کلمه «شناختن را یاد گرفتن»! | tip: دو تکه را پشت هم بگو: «کِنن‌لِرنن».
+besuchen | Mia besucht mich. | میا به دیدنم می‌آید. | use: besuchen یعنی «به دیدن کسی رفتن» یا «سر زدن». این یکی دوتکه نیست و از هم جدا نمی‌شود. | tip: be را کوتاه بگو و صدا را روی such محکم کن؛ ch بعد از u از ته گلوست: «بِزوخن».
+treffen | Wir treffen Mia. | میا را می‌بینیم. | use: treffen یعنی «دیدن» یا «ملاقات کردن» کسی که با او قرار داری. | tip: e کوتاه است و ff مثل «ف»: «ترِفن».
+
+pattern: einladen و kennenlernen: دوتکه
+ask: بشنو: وندا لوکاس را دعوت کرد. ein کجای جمله رفت؟
+see: Ich lade dich ein! | دعوتت می‌کنم!
+see: Lerne ich deine Freundin kennen? | با دوستت هم آشنا می‌شوم؟
+note: einladen مثل mitkommen دوتکه است: lade سرِ جای فعل می‌ماند و ein می‌رود آخر جمله.
+note: kennenlernen هم همین‌طور است: lerne دوم جمله و kennen آخر جمله.
+note: einladen با du صدای وسطش عوض می‌شود: du lädst، مثل du fährst.
+note: besuchen و treffen دوتکه نیستند: Sie besucht mich. Wir treffen Mia.
+row: ich | *lade* | dich | ein | من دعوتت می‌کنم
+row: du | *lädst* | mich | ein | تو دعوتم می‌کنی
+row: ich | *lerne* | dich | kennen | من با تو آشنا می‌شوم
+row: sie | *besucht* | mich | او به دیدنم می‌آید
+row: wir | *treffen* | Mia | ما میا را می‌بینیم
+
+practice:
+Ich lade dich ein! | دعوتت می‌کنم!
+Lädst du mich ein? | مرا دعوت می‌کنی؟
+Ich will Mia kennenlernen. | می‌خواهم با میا آشنا شوم.
+Mia besucht mich am Samstag. | میا شنبه به دیدنم می‌آید.
+Wir treffen Paolo um sechs Uhr. | ساعت شش پائولو را می‌بینیم.
+Am Freitag koche ich für dich! | جمعه برایت آشپزی می‌کنم!

@@ -1,0 +1,45 @@
+code: de-u09-l02
+title: خانواده‌ات
+can_do: از خانوادهٔ دیگران بپرسی: پدر و مادرت، خواهر و برادرت.
+
+scene: تماس تصویری ادامه دارد. مینا کنجکاو است که این دختر عینکی کیست، و لنا هم دربارهٔ خانوادهٔ وندا سؤال دارد.
+image: The same video call in Wanda's room. On the laptop screen Mina leans close to the camera with a curious, friendly smile, adjusting her glasses; Wanda puts an arm round Lena's shoulders, introducing her; Lena waves shyly at the screen. Evening, warm desk lamp.
+Mina: Wanda, ist das deine Freundin? | وندا، این دوستت است؟
+Wanda: Ja, Mama! Das ist meine Freundin Lena. | بله، مامان! این دوستم لنا است.
+- Ja, Mama! Das ist deine Freundin Lena. | بله، مامان! این دوستِ تو، لنا است.
+- Ja, Mama! Das ist mein Freundin Lena. | بله، مامان! این دوستم لنا است.
+why: لنا دوستِ وندا است، پس meine Freundin، نه deine. Freundin با die می‌آید و e می‌گیرد: meine.
+Lena: Und deine Eltern? Wohnen sie in Teheran? | پدر و مادرت چی؟ در تهران زندگی می‌کنند؟
+Wanda: Ja, meine Eltern wohnen in Teheran. | آره، پدر و مادرم در تهران زندگی می‌کنند.
+- Ja, deine Eltern wohnen in Teheran. | آره، پدر و مادرِ تو در تهران زندگی می‌کنند.
+- Ja, meine Eltern wohnt in Teheran. | آره، پدر و مادرم در تهران زندگی می‌کنند.
+why: وندا از پدر و مادر خودش می‌گوید: meine Eltern. Eltern دو نفرند، پس wohnen، نه wohnt.
+Mina: Und du, Lena? Hast du Geschwister? | تو چی، لنا؟ خواهر و برادر داری؟
+Lena: Ja, eine Schwester! | آره، یک خواهر!
+role: Wanda
+
+new:
+Eltern | Meine Eltern wohnen in Teheran. | پدر و مادرم در تهران زندگی می‌کنند. | use: Eltern یعنی «پدر و مادر» یا «والدین». همیشه جمع است و با die می‌آید: die Eltern. | tip: E اول کوتاه است: «اِلترن».
+Geschwister | Hast du Geschwister? | خواهر و برادر داری؟ | use: Geschwister یعنی «خواهر و برادر» با هم، در یک کلمه. فارسی یک کلمه برایش ندارد. همیشه جمع است: die Geschwister. | tip: g اول «گ» است و sch مثل «ش»: «گِشویستا».
+Sohn | Mina hat einen Sohn. | مینا یک پسر دارد. | use: Sohn یعنی «پسر»، یعنی فرزندِ پسر: امیر پسرِ مینا است. | tip: o کشیده است و h خوانده نمی‌شود: «زون».
+Tochter | Das ist meine Tochter, Wanda. | این دخترم، وندا است. | use: Tochter یعنی «دختر»، یعنی فرزندِ دختر. با «دختر» فارسی هم‌ریشه است! | tip: ch بعد از o از ته گلوست، مثل «خ»: «تُختا».
+
+pattern: مالِ تو: dein و deine
+ask: مینا و لنا از وندا می‌پرسند. بشنو: «دوستت» و «پدر و مادرت» را چطور می‌گویند؟
+see: Ist das deine Freundin? | این دوستت است؟
+see: Und deine Eltern? | پدر و مادرت چی؟
+note: dein یعنی «مالِ تو»، مثل «ـَت» در «دوستت».
+note: درست مثل mein: پیش از der و das می‌گوییم dein، پیش از die می‌گوییم deine.
+note: برای چند تا هم deine: deine Eltern، meine Eltern.
+row: der | Bruder | *dein* | Bruder | برادر، برادرت
+row: die | Freundin | *deine* | Freundin | دوست، دوستت
+row: die | Eltern | *deine* | Eltern | پدر و مادر، پدر و مادرت
+
+practice:
+Ist das deine Freundin? | این دوستت است؟
+Hast du Geschwister? | خواهر و برادر داری؟
+Meine Eltern wohnen in Teheran. | پدر و مادرم در تهران زندگی می‌کنند.
+Mina hat einen Sohn und eine Tochter. | مینا یک پسر و یک دختر دارد.
+Das ist meine Tochter, Wanda. | این دخترم، وندا است.
+Wie heißt dein Bruder? | اسم برادرت چیست؟
+Wo wohnen deine Eltern? | پدر و مادرت کجا زندگی می‌کنند؟

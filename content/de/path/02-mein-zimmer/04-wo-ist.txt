@@ -1,0 +1,34 @@
+code: de-u02-l04
+title: کجاست؟
+can_do: بپرسی کسی یا چیزی کجاست و بگویی «اینجا» یا «آنجا».
+
+scene: لنا کلیدش را در اتاق وندا جا گذاشته. وندا می‌خواهد کلید را به او برگرداند، ولی نمی‌داند اتاق لنا کجاست. فلیکس با هدفون در راهرو است.
+image: The long corridor of the student residence with numbered doors. Wanda, holding a small key, taps Felix on the shoulder; Felix, headphones half off, points to a door further down. At that door Lena peeks out and waves. Warm evening light.
+Wanda: Entschuldigung, Felix! Wo ist Zimmer 5? | ببخشید، فلیکس! اتاق ۵ کجاست؟
+- Entschuldigung, Felix! Was ist Zimmer 5? | ببخشید، فلیکس! اتاق ۵ چیست؟
+- Gute Nacht! Ich bin Zimmer 5. | شب بخیر! من اتاق ۵ هستم.
+why: وندا جای اتاق را می‌خواهد، پس می‌پرسد «کجا»: wo. (و وندا که اتاق نیست!)
+Felix: Zimmer 5? Dort! | اتاق ۵؟ آنجا!
+Lena: Hallo, Wanda! Wo ist der Schlüssel? | سلام، وندا! کلید کجاست؟
+Wanda: Da ist der Schlüssel! Bitte! | کلید اینجاست! بفرما!
+- Wo ist der Schlüssel? | کلید کجاست؟
+- Entschuldigung, wo ist Zimmer 5? | ببخشید، اتاق ۵ کجاست؟
+why: کلید دست وندا است و اتاق را هم پیدا کرده. حالا کلید را نشان می‌دهد و به لنا می‌دهد.
+Lena: Oh, danke, Wanda! | اوه، ممنون، وندا!
+role: Wanda
+
+new:
+wo | Wo ist Lena? | لنا کجاست؟ | use: wo یعنی «کجا». برای پرسیدن جای کسی یا چیزی می‌گویی Wo ist ...? یعنی «... کجاست؟». | tip: w مثل «و» است و o کشیده: «وو».
+da | Da ist der Schlüssel! | کلید اینجاست! | use: da یعنی «آنجا» یا «اینجا»، وقتی با دست جایی را نشان می‌دهی. Da! تنها یعنی «ایناهاش!». | tip: a کشیده است: «دا».
+dort | Der Stuhl ist dort. | صندلی آنجاست. | use: dort یعنی «آنجا»، جایی که از تو دورتر است. | tip: o کوتاه است، r نرم و t آخر واضح: «دُرت».
+Zimmer | Das Zimmer ist hier. | اتاق اینجاست. | use: Zimmer یعنی «اتاق»: das Zimmer. | tip: Z در آلمانی «تس» است و er آخر نرم: «تسیما».
+Entschuldigung | Entschuldigung, wo ist die Tür? | ببخشید، در کجاست؟ | use: Entschuldigung یعنی «ببخشید». وقتی می‌خواهی از کسی سؤال کنی یا اشتباهی کرده‌ای، می‌گویی؛ به دوست و غریبه. | tip: کلمهٔ بلندی است؛ تکه‌تکه بگو: «اِنت-شول-دی-گونگ». sch مثل «ش» است و g آخر تقریباً شنیده نمی‌شود.
+
+practice:
+Wo ist Jonas? | یوناس کجاست؟
+Lena ist dort. | لنا آنجاست.
+Entschuldigung, wo ist das Hotel? | ببخشید، هتل کجاست؟
+Da ist das Taxi! | تاکسی آنجاست!
+Wo ist der Schlüssel? Hier! | کلید کجاست؟ اینجا!
+Das Zimmer ist dort. | اتاق آنجاست.
+Wo ist Felix? Da! | فلیکس کجاست؟ آنجا!

@@ -1,0 +1,44 @@
+code: de-u12-l03
+title: صبحانه
+can_do: بگویی صبحانه چه می‌خوری و بپرسی دیگران صبحانه می‌خورند یا نه.
+
+scene: ساعت هفت و نیم، آشپزخانهٔ خوابگاه. لنا دارد قهوه درست می‌کند. وندا با موهای خیس می‌آید و میز صبحانه را می‌چیند.
+image: The shared kitchen of the student residence at half past seven in the morning. Lena pours coffee from a small pot; Wanda, with damp hair, sets the table: bread, a block of butter, a plate of cheese, a boiled egg in an egg cup and a glass teapot with Persian-style tea. Soft morning light, the window just turning pale.
+Lena: Guten Morgen! Frühstückst du? | صبح بخیر! صبحانه می‌خوری؟
+Wanda: Ja! Brot mit Butter und Käse, und ein Ei. | آره! نان با کره و پنیر، و یک تخم‌مرغ.
+- Ja! Brot mit Butter und Käse, und ein Bett. | آره! نان با کره و پنیر، و یک تخت‌خواب.
+- Nein! Brot mit Butter und Käse, und ein Ei. | نه! نان با کره و پنیر، و یک تخم‌مرغ.
+why: تخت‌خواب را که نمی‌خورند! و وندا دارد صبحانه می‌خورد، پس «آره».
+Lena: Das Frühstück ist wichtig! Kaffee oder Tee? | صبحانه مهم است! قهوه یا چای؟
+Wanda: Tee, bitte! In Iran frühstücken wir Brot, Käse und Tee. | چای، لطفاً! در ایران صبحانه نان و پنیر و چای می‌خوریم.
+- Tee, bitte! In Iran frühstücke wir Brot, Käse und Tee. | چای، لطفاً! در ایران صبحانه نان و پنیر و چای می‌خوریم.
+- Butter, bitte! Ich trinke Butter. | کره، لطفاً! کره می‌نوشم.
+why: با wir آخر فعل en است: wir frühstücken. لنا هم قهوه یا چای پرسید؛ کره را که نمی‌نوشند!
+Lena: Brot, Käse und Tee? Lecker! | نان و پنیر و چای؟ خوشمزه است!
+role: Wanda
+
+new:
+frühstücken | Ich frühstücke um sieben Uhr. | ساعت هفت صبحانه می‌خورم. | use: frühstücken یعنی «صبحانه خوردن». آلمانی برایش یک فعل جدا دارد و لازم نیست essen بگویی. | tip: ü دو بار می‌آید؛ هر دو را با لب‌های گرد بگو: «فروُشتوُکن».
+Frühstück | Das Frühstück ist wichtig. | صبحانه مهم است. | use: Frühstück یعنی «صبحانه». früh را می‌شناسی: یعنی «زود»؛ صبحانه غذای زودِ روز است. | tip: ü گرد و ck مثل «ک»: «فروُشتوُک».
+Butter | Brot mit Butter, bitte. | نان با کره، لطفاً. | use: Butter یعنی «کره»ی خوراکی. همیشه die Butter می‌گوییم. | tip: u کوتاه و tt مثل «ت»: «بوتا».
+Käse | Ich mag Käse. | پنیر دوست دارم. | use: Käse یعنی «پنیر». آلمان صدها جور پنیر دارد! | tip: ä کشیده است، مثل «اِ»ی بلند، و s مثل «ز»: «کِیزه».
+Ei | Ich esse ein Ei. | یک تخم‌مرغ می‌خورم. | use: Ei یعنی «تخم‌مرغ». | tip: ei مثل «آی» است؛ پس Ei را درست مثل «آی» بگو!
+
+pattern: frühstücken: صبحانه می‌خورم، صبحانه می‌خوری
+ask: بشنو: frühstücke، frühstückst و frühstücken. آخرِ کلمه با هر کس چه شد؟
+see: Ich frühstücke um sieben Uhr. | ساعت هفت صبحانه می‌خورم.
+see: Frühstückst du? | صبحانه می‌خوری؟
+note: frühstücken مثل wohnen است: ich frühstücke، du frühstückst، wir frühstücken.
+note: Frühstück (اسم) با F بزرگ نوشته می‌شود و frühstücken (فعل) با f کوچک؛ مثل Essen و essen.
+row: ich | *frühstücke* | من صبحانه می‌خورم
+row: du | *frühstückst* | تو صبحانه می‌خوری
+row: wir | *frühstücken* | ما صبحانه می‌خوریم
+
+practice:
+Ich frühstücke um sieben Uhr. | ساعت هفت صبحانه می‌خورم.
+Frühstückst du? | صبحانه می‌خوری؟
+Das Frühstück ist lecker. | صبحانه خوشمزه است.
+Brot mit Butter und Käse, bitte. | نان با کره و پنیر، لطفاً.
+Ich esse ein Ei. | یک تخم‌مرغ می‌خورم.
+Wir frühstücken zusammen. | ما با هم صبحانه می‌خوریم.
+Lena isst keinen Käse. | لنا پنیر نمی‌خورد.

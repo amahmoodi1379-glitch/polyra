@@ -1,0 +1,51 @@
+code: de-u16-l06
+title: پیش میا
+can_do: بگویی پیش چه کسی زندگی می‌کنی و با چه وسیله‌ای به کجا می‌روی.
+
+scene: عصرِ روز اسباب‌کشی، خانم بکر، همسایهٔ قدیمی وندا در خوابگاه، تلفن می‌زند. شنیده که وندا رفته و می‌خواهد حالش را بپرسد.
+image: Split picture. Left: Frau Becker in her green loden coat sits by her window in the old residence building, her dachshund on her lap, holding an old phone to her ear. Right: Wanda stands by a yellow taxi in front of the Neukölln building, phone at her ear, a big suitcase beside her and a U-Bahn sign glowing further down the street.
+Frau Becker: Wanda, Sie wohnen jetzt bei Mia? | وندا، حالا پیش میا زندگی می‌کنید؟
+Wanda: Ja! Ich wohne jetzt bei Mia. | بله! حالا پیش میا زندگی می‌کنم.
+- Ja! Sie wohnen jetzt bei Mia. | بله! شما حالا پیش میا زندگی می‌کنید.
+- Ja! Ich wohne jetzt mit dem Taxi. | بله! حالا با تاکسی زندگی می‌کنم.
+why: وندا از خودش می‌گوید، پس ich wohne. با تاکسی که نمی‌شود زندگی کرد!
+Frau Becker: Und der Koffer? | چمدان چی؟
+Wanda: Der Koffer ist schon da. Ich fahre mit dem Taxi. | چمدان دیگر آنجاست. من با تاکسی می‌روم.
+- Der Koffer ist schon da. Ich fahre mit der Taxi. | چمدان دیگر آنجاست. من با تاکسی می‌روم.
+- Der Koffer ist ein Taxi. | چمدان یک تاکسی است.
+why: Taxi از das است، پس بعد از mit می‌شود dem Taxi، نه der Taxi.
+Frau Becker: Und zum Kurs? Mit der U-Bahn? | به کلاس چطور؟ با مترو؟
+Wanda: Ja, mit der U-Bahn. Das ist schnell! | بله، با مترو. سریع است!
+- Ja, mit dem U-Bahn. Das ist schnell! | بله، با مترو. سریع است!
+- Nein, zur Post. Das ist schnell! | نه، به اداره پست. سریع است!
+why: U-Bahn از die است، پس mit der U-Bahn. خانم بکر دربارهٔ کلاس پرسید، نه پست.
+role: Wanda
+
+new:
+Taxi | Ich fahre mit dem Taxi. | با تاکسی می‌روم. | use: Taxi یعنی «تاکسی»؛ آن را از اول می‌شناسی. حالا بدان که اسمی از das است: das Taxi، mit dem Taxi. | tip: a کوتاه است و x «کس»: «تاکسی».
+Koffer | Der Koffer ist schon da. | چمدان دیگر آنجاست. | use: Koffer یعنی «چمدان». اسمی از der است: der Koffer. | tip: o کوتاه است و ff محکم: «کُفِر».
+
+teaches:
+bei | پیشِ، خانهٔ | Ich wohne jetzt bei Mia. | حالا پیش میا زندگی می‌کنم. | note: bei یعنی «پیشِ» یا «در خانهٔ» کسی: bei Mia یعنی «پیش میا». ei مثل «آی» است: «بای».
+
+pattern: mit، bei، zu: بعدشان dem و der
+ask: وندا گفت mit dem Taxi و خانم بکر گفت mit der U-Bahn. بشنو: Taxi و U-Bahn از کدام‌اند؟
+see: Ich fahre mit dem Taxi. | با تاکسی می‌روم.
+see: Und zum Kurs? Mit der U-Bahn? | به کلاس چطور؟ با مترو؟
+note: بعد از mit، bei و zu هم، مثل auf و unter: der و das می‌شوند dem، و die می‌شود der.
+note: das Taxi: mit dem Taxi. die U-Bahn: mit der U-Bahn.
+note: zu و dem با هم کوتاه می‌شوند: zum. zu و der می‌شوند zur، که از zur Post می‌شناسی.
+row: mit | *dem* | Taxi | با تاکسی
+row: mit | *der* | U-Bahn | با مترو
+row: *bei* | Mia | پیش میا
+row: *zum* | Kurs | به کلاس (der Kurs)
+row: *zur* | Post | به اداره پست (die Post)
+
+practice:
+Ich wohne bei Mia. | پیش میا زندگی می‌کنم.
+Fährst du mit dem Bus zum Kurs? | با اتوبوس به کلاس می‌روی؟
+Ich gehe zur Post. | به اداره پست می‌روم.
+Wir fahren mit der U-Bahn. | با مترو می‌رویم.
+Mein Koffer ist sehr schwer{=سنگین}. | چمدانم خیلی سنگین است.
+Das Taxi wartet vor dem Haus. | تاکسی جلوی خانه منتظر است.
+Ich bin heute bei Lena. | امروز پیش لنا هستم.

@@ -1,0 +1,44 @@
+code: de-u18-l06
+title: زود خوب شو!
+can_do: برای بیمار آرزوی سلامتی کنی و به دوستت توصیه کنی چه کند.
+
+scene: وندا هنوز کمی تب دارد. خانم بکر، همسایهٔ قدیمیِ خوابگاه، شنیده که او مریض است و زنگ می‌زند. بعد میا با یک فنجان چای بزرگ به اتاق می‌آید.
+image: Wanda sits up in bed with pillows behind her, her phone at her ear, smiling weakly; on the phone screen we see Frau Becker with her silver bob and her dachshund on her lap. Mia comes in carrying a big steaming mug of tea and a plate of orange slices. Soft afternoon light.
+Frau Becker: Hallo, Wanda! Hier ist Frau Becker. Sind Sie krank? | سلام، وندا! خانم بکر هستم. مریضید؟
+Wanda: Ja, ich habe Fieber. Aber es geht. | بله، تب دارم. ولی بد نیست.
+- Ja, ich bin gesund. Danke! | بله، سالمم. ممنون!
+- Nein, Sie sind krank. | نه، شما مریضید.
+why: وندا مریض است و تب دارد، پس «بله». خانم بکر از حال وندا پرسیده، نه از حال خودش.
+Frau Becker: Oh! Gute Besserung, Wanda! Bleiben Sie im Bett! | اوه! زودتر خوب شوید، وندا! در تخت بمانید!
+Wanda: Danke, Frau Becker! | ممنون، خانم بکر!
+- Gute Besserung, Frau Becker! | زودتر خوب شوید، خانم بکر!
+- Bleiben Sie im Bett! | در تخت بمانید!
+why: خانم بکر برای وندا آرزوی سلامتی کرده؛ وندا تشکر می‌کند. خانم بکر مریض نیست که وندا این حرف‌ها را به او بگوید.
+Mia: Trink viel Tee! Und sei nicht traurig: Morgen bist du wieder gesund! | زیاد چای بخور! و ناراحت نباش: فردا دوباره خوب می‌شوی!
+role: Wanda
+
+new:
+gute Besserung | Gute Besserung! | زودتر خوب شوی! | use: gute Besserung یعنی «زودتر خوب شوی» یا «بلا دور باشد». به هر کسی که مریض است می‌گویی، دوست یا غریبه. | tip: g هر دو بار «گ» است و تکیه روی bes: «گوته بِسِرونگ».
+
+pattern: دستور به دوست: sei، bleib، trink
+ask: میا به وندا گفت Trink viel Tee! و خانم بکر گفت Bleiben Sie im Bett!. بشنو: فرقشان چیست؟
+see: Trink viel Tee! | زیاد چای بخور!
+see: Bleiben Sie im Bett! | در تخت بمانید!
+see: Sei nicht traurig! | ناراحت نباش!
+note: وقتی به دوستت (du) می‌گویی کاری بکند، فعل را بدون du و بدون st آخرش می‌گویی: du trinkst ← trink!، du bleibst ← bleib!
+note: این را از Lies den Text! و Frag Frau Neumann! می‌شناسی.
+note: sein شکل خودش را دارد: sei! پس Sei nicht traurig! یعنی «ناراحت نباش!».
+note: با Sie مثل قبل است: اول فعل، بعد Sie: Bleiben Sie im Bett!
+row: *sei* | nicht | traurig | ناراحت نباش
+row: *bleib* | im | Bett | در تخت بمان
+row: *trink* | viel | Tee | زیاد چای بخور
+row: *bleiben* | Sie | im | Bett | در تخت بمانید
+
+practice:
+Gute Besserung! | زودتر خوب شوی!
+Gute Besserung, Lukas! | زودتر خوب شوی، لوکاس!
+Bleib im Bett! | در تخت بمان!
+Trink viel Wasser! | زیاد آب بخور!
+Sei nicht traurig! | ناراحت نباش!
+Bleiben Sie zu Hause! | در خانه بمانید!
+Trink einen Tee und bleib im Bett! | یک چای بخور و در تخت بمان!

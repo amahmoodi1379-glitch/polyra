@@ -1,0 +1,49 @@
+code: de-u17-l02
+title: ایمیل و نامه
+can_do: بگویی ایمیل یا نامه می‌فرستی و می‌گیری، و بگویی از طرف کیست.
+
+scene: همان شب. وندا هنوز پشت لپ‌تاپ است. روی میز کنار لپ‌تاپ یک پاکت نامه با تمبرهای ایرانی هست که امروز رسیده. میا با یک لیوان چای می‌آید و کنجکاو است.
+image: Evening in the flat-share kitchen, warm lamp light. Wanda types at her laptop; beside it lies an open envelope with colourful Iranian stamps and a handwritten letter. Mia leans over Wanda's shoulder with a mug of tea, curious, pointing at the envelope.
+Mia: Was machst du, Wanda? | چه کار می‌کنی، وندا؟
+Wanda: Ich schicke eine E-Mail. | یک ایمیل می‌فرستم.
+- Ich trinke eine E-Mail. | دارم یک ایمیل می‌نوشم.
+- Ich esse eine Pizza. Gute Nacht! | دارم پیتزا می‌خورم. شب بخیر!
+why: وندا پشت لپ‌تاپ است و ایمیل می‌فرستد. ایمیل را که نمی‌نوشند! پیتزا هم روی میز نیست.
+Mia: Bekommst du auch Briefe? | نامه هم می‌گیری؟
+Wanda: Ja, von Mama! Hier: ein Brief aus Teheran. Und ein Gruß für Mia! | آره، از مامان! ببین: یک نامه از تهران. و یک سلام برای میا!
+- Nein, von Mama! Hier: ein Brief aus Teheran. | نه، از مامان! ببین: یک نامه از تهران.
+- Ja, von Mia! Hier: ein Brief aus Teheran. | آره، از میا! ببین: یک نامه از تهران.
+why: وندا نامه می‌گیرد، پس جوابش «آره» است. نامه هم از مادرش است، نه از میا که همین‌جا کنارش است.
+Mia: Für mich? Oh, danke! | برای من؟ اوه، ممنون!
+role: Wanda
+
+new:
+E-Mail | Ich schicke eine E-Mail. | یک ایمیل می‌فرستم. | use: E-Mail همان «ایمیل» است و اسمی از die است: die E-Mail. | tip: درست مثل فارسی می‌گویی: «ایمِیل». تکیه روی اول است.
+schicken | Ich schicke Mama eine E-Mail. | به مامان یک ایمیل می‌فرستم. | use: schicken یعنی «فرستادن»: ایمیل، نامه، عکس یا بسته. | tip: sch مثل «ش» است و ck مثل «ک»: «شیکِن».
+bekommen | Ich bekomme eine E-Mail von Paolo. | از پائولو یک ایمیل می‌گیرم. | use: bekommen یعنی «گرفتن» یا «دریافت کردن»: چیزی به دستت می‌رسد. شبیه کلمهٔ انگلیسی become است، ولی یعنی «گرفتن»، نه «شدن». | tip: تکیه روی kom است: «بِکُمِن». be اول کوتاه است.
+Brief | Hier ist ein Brief für dich. | اینجا یک نامه برای توست. | use: Brief یعنی «نامه»؛ نامه‌ای که روی کاغذ می‌نویسند و با پست می‌آید. اسمی از der است: der Brief. | tip: ie یک «ای»ِ کشیده است: «بریف».
+Gruß | Ein Gruß aus Teheran! | سلامی از تهران! | use: Gruß یعنی «سلام» یا «درود»، ولی نه برای لحظهٔ دیدن کسی؛ سلامی است که در نامه می‌فرستی یا برای کسی می‌رسانی. | tip: u کشیده است و ß مثل «س»: «گروس».
+
+teaches:
+von | از | Ein Brief von Mama! | یک نامه از مامان! | note: von یعنی «از»، وقتی می‌گویی چیزی از طرفِ کیست: von Mama، von Paolo. برای شهر و کشور aus را می‌شناسی: ein Brief aus Teheran.
+
+pattern: schicken و bekommen
+ask: بشنو: Ich schicke و Bekommst du. آخرِ این دو فعل با ich و du چه فرقی دارد؟
+see: Ich schicke eine E-Mail. | یک ایمیل می‌فرستم.
+see: Bekommst du auch Briefe? | نامه هم می‌گیری؟
+note: هر دو مثل wohnen هستند: با ich آخرشان e می‌آید و با du آخرشان st.
+note: bekommen از kommen ساخته شده و مثل آن صرف می‌شود: ich bekomme، du bekommst.
+note: جمعِ Brief با e است: ein Brief، zwei Briefe.
+row: ich | *schicke* | من می‌فرستم
+row: ich | *bekomme* | من می‌گیرم
+row: du | *bekommst* | تو می‌گیری
+row: der | Brief | die | *Briefe* | نامه، نامه‌ها
+
+practice:
+Ich schicke Mama eine E-Mail. | به مامان یک ایمیل می‌فرستم.
+Bekommst du oft Briefe? | زیاد نامه می‌گیری؟
+Ich bekomme eine E-Mail von Paolo. | از پائولو یک ایمیل می‌گیرم.
+Ein Brief von Mama! | یک نامه از مامان!
+Die Briefe sind für dich. | نامه‌ها برای تو هستند.
+Ein Gruß aus Berlin! | سلامی از برلین!
+Ich schicke Fotos. | عکس می‌فرستم.

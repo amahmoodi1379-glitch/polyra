@@ -1,0 +1,34 @@
+code: de-u12-l05
+title: وقت ناهار
+can_do: بگویی استراحت می‌کنی و کسی را به ناهار خوردن با هم دعوت کنی.
+
+scene: ساعت دوازده، کلاس آلمانی. خانم نویمان کتابش را می‌بندد و اعلام می‌کند وقت استراحت است. پائولو گرسنه است و می‌خواهد با وندا به کافه‌تریای آموزشگاه برود.
+image: Noon in the bright classroom of the language school. Frau Neumann, glasses pushed up on her head, closes her book and smiles at the class; students stretch and stand up. Paolo, already at the door, gestures to Wanda to come and eat; Wanda packs her notebook. Through the open door, a small school cafeteria with a counter and steaming plates.
+Frau Neumann: Gut{=خب}, wir machen jetzt Pause! | خب، حالا استراحت می‌کنیم!
+Paolo: Wanda, essen wir zusammen zu Mittag? | وندا، با هم ناهار بخوریم؟
+Wanda: Ja, gern! Ich habe Hunger. | آره، با کمال میل! گرسنه‌ام.
+- Ja, gern! Ich bin Hunger. | آره، با کمال میل! گرسنه‌ام.
+- Nein, danke! Ich habe Hunger. | نه، ممنون! گرسنه‌ام.
+why: گرسنگی را در آلمانی «داریم»: Ich habe Hunger، نه Ich bin Hunger. و اگر گرسنه‌ای، به ناهار «نه» نمی‌گویی!
+Paolo: Super! Das Essen hier ist gut. Das Mittagessen kostet fünf Euro. | عالی! غذای اینجا خوب است. ناهار پنج یورو است.
+Wanda: Fünf Euro? Super! Ich nehme das Mittagessen. | پنج یورو؟ عالی! ناهار را می‌گیرم.
+- Fünf Euro? Super! Ich nimmst das Mittagessen. | پنج یورو؟ عالی! ناهار را می‌گیرم.
+- Fünf Euro? Super! Ich trinke das Mittagessen. | پنج یورو؟ عالی! ناهار را می‌نوشم.
+why: با ich می‌گوییم nehme؛ nimmst برای du است. ناهار را هم که نمی‌نوشند!
+role: Wanda
+
+new:
+Pause | Die Pause ist kurz. | استراحت کوتاه است. | use: Pause یعنی «استراحتِ کوتاه» یا «زنگ تفریح»، وسط کلاس یا کار. همان «پاوز»ی است که روی دکمهٔ فیلم می‌بینی. | tip: au مثل «آئو» و s مثل «ز»: «پائوزه».
+Pause machen | Wir machen Pause. | استراحت می‌کنیم. | use: یعنی «کمی استراحت کردن». مثل Sport machen و Urlaub machen، با machen می‌گوییم. | tip: «ماخن پائوزه»، با «خ»ِ ته گلو.
+Mittagessen | Das Mittagessen ist lecker. | ناهار خوشمزه است. | use: Mittagessen یعنی «ناهار». از دو کلمهٔ آشنا ساخته شده: Mittag یعنی «ظهر» و Essen یعنی «غذا»؛ «غذای ظهر». | tip: صدا را روی Mit محکم کن: «میتاک‌اِسن».
+zu Mittag essen | Essen wir zusammen zu Mittag? | با هم ناهار بخوریم؟ | use: یعنی «ناهار خوردن». آلمانی می‌گوید zu Mittag essen: essen جای فعل می‌آید و zu Mittag آخر جمله. | tip: z در zu مثل «تس» است: «تسو میتاک».
+Essen | Das Essen hier ist gut. | غذای اینجا خوب است. | use: Essen با E بزرگ یعنی «غذا». essen با e کوچک یعنی «خوردن»؛ هر دو را می‌شناسی حالا! | tip: E کوتاه است و ss مثل «س»: «اِسن».
+
+practice:
+Wir machen Pause. | استراحت می‌کنیم.
+Essen wir zusammen zu Mittag? | با هم ناهار بخوریم؟
+Das Essen ist sehr lecker! | غذا خیلی خوشمزه است!
+Das Mittagessen kostet fünf Euro. | ناهار پنج یورو است.
+Um zwölf Uhr machen wir Pause. | ساعت دوازده استراحت می‌کنیم.
+Ich esse um zwölf Uhr zu Mittag. | ساعت دوازده ناهار می‌خورم.
+Die Pause ist kurz. | استراحت کوتاه است.

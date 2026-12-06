@@ -1,0 +1,45 @@
+code: de-u04-l06
+title: اینجا ... هست
+can_do: بگویی جایی چه چیزهایی هست و بپرسی «... هست؟»، و تا بیست بشمری.
+
+scene: پائولو برای اولین بار به خوابگاه وندا آمده. وندا همه‌جا را نشانش می‌دهد: راهروها، آشپزخانه و اتاق نشیمنِ بزرگ.
+image: The big common room of the residence: a long old sofa, many mismatched chairs around a big table, plants on the windowsill. Wanda shows the room with a proud sweep of her arm; Paolo, impressed, counts the chairs with his finger.
+Wanda: Hier gibt es zwanzig Zimmer. | اینجا بیست اتاق هست.
+- Hier ist es zwanzig Zimmer. | اینجا بیست اتاق هست.
+- Hier gibt zwanzig Zimmer. | اینجا بیست اتاق هست.
+why: برای «... هست» آلمانی همیشه es gibt می‌گوید و es را جا نمی‌اندازد: Hier gibt es zwanzig Zimmer.
+Paolo: Zwanzig Zimmer! Gibt es hier ein Sofa? | بیست اتاق! اینجا کاناپه هست؟
+Wanda: Ja, dort! Und es gibt zwanzig Stühle! | آره، آنجا! بیست تا صندلی هم هست!
+- Ja, dort! Und es gibt zwanzig Stuhl! | آره، آنجا! بیست تا صندلی هم هست!
+- Gute Nacht, Paolo! | شب بخیر، پائولو!
+why: برای چندتا صندلی می‌گوییم Stühle. و پائولو تازه رسیده؛ وقت خداحافظی نیست!
+Paolo: Siebzehn, achtzehn, neunzehn ... zwanzig! Sehr gut! | هفده، هجده، نوزده... بیست! خیلی خوب!
+role: Wanda
+
+new:
+es gibt | Hier gibt es ein Sofa. | اینجا یک کاناپه هست. | use: es gibt یعنی «... هست» یا «... وجود دارد». با آن می‌گویی جایی چه چیزهایی هست. | tip: es و gibt را به هم بچسبان: «اِس گیپت». b پیش از t مثل «پ» است.
+siebzehn | Es gibt siebzehn Stühle. | هفده صندلی هست. | use: siebzehn یعنی «هفده». دقت کن: en آخرِ sieben اینجا می‌افتد! | tip: «زیپ-تسین».
+achtzehn | Es gibt achtzehn Bücher. | هجده کتاب هست. | use: achtzehn یعنی «هجده». | tip: «آخ-تسین»؛ ch مثل «خ».
+neunzehn | Neunzehn? Nein, zwanzig! | نوزده؟ نه، بیست! | use: neunzehn یعنی «نوزده». | tip: «نُیْن-تسین».
+zwanzig | Hier gibt es zwanzig Zimmer. | اینجا بیست اتاق هست. | use: zwanzig یعنی «بیست». | tip: «تسوان-تسیش»؛ g آخر نرم است، مثل ch در ich.
+
+pattern: es gibt: «... هست»
+ask: بشنو: Es gibt ein Sofa. و Gibt es ein Sofa? کدام سؤال است؟
+see: Es gibt ein Sofa. | یک کاناپه هست.
+see: Gibt es hier ein Sofa? | اینجا کاناپه هست؟
+note: es gibt یعنی «... هست»، برای یک چیز و برای چندتا.
+note: برای سؤال، مثل سؤال‌های بله و نه، gibt اول می‌آید: Gibt es hier ein Sofa?
+note: با hier اول جمله هم gibt جای دوم است: Hier gibt es zwanzig Zimmer.
+note: Stuhl برای چندتا می‌شود Stühle؛ دو نقطه روی u و e آخر.
+row: es | *gibt* | ein | Sofa | یک کاناپه هست
+row: *gibt* | es | ein | Sofa | کاناپه هست؟
+row: der | Stuhl | die | *Stühle* | صندلی، صندلی‌ها
+
+practice:
+Gibt es hier ein Hotel? | اینجا هتل هست؟
+Es gibt ein Hotel in Kreuzberg. | در کرویتسبرگ یک هتل هست.
+Siebzehn, achtzehn, neunzehn, zwanzig! | هفده، هجده، نوزده، بیست!
+Gibt es hier eine Lampe? | اینجا چراغ هست؟
+Die Klasse hat zwanzig Studenten. | کلاس بیست دانشجو دارد.
+Es gibt drei Stühle und ein Sofa. | سه صندلی و یک کاناپه هست.
+Gibt es hier ein Taxi? | اینجا تاکسی هست؟

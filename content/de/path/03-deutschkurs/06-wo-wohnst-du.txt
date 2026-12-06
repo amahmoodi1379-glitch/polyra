@@ -1,0 +1,48 @@
+code: de-u03-l06
+title: کجا زندگی می‌کنی؟
+can_do: بگویی کجا زندگی می‌کنی و از دیگران بپرسی.
+
+scene: بعد از کلاس، وندا و پائولو با هم تا ایستگاه مترو قدم می‌زنند.
+image: A sunny autumn street in Kreuzberg: old apartment buildings, a small kebab shop, chestnut leaves on the pavement and a yellow U-Bahn train crossing an elevated bridge in the background. Wanda and Paolo walk side by side, chatting, Paolo pointing happily at the street.
+Paolo: Wanda, wo wohnst du? | وندا، کجا زندگی می‌کنی؟
+Wanda: Ich wohne jetzt in Berlin, in Kreuzberg. Und du? | الان در برلین زندگی می‌کنم، در کرویتسبرگ. تو چی؟
+- Ich wohnst jetzt in Berlin, in Kreuzberg. Und du? | الان در برلین زندگی می‌کنم، در کرویتسبرگ. تو چی؟
+- Ich komme aus Kreuzberg. Und du? | من اهل کرویتسبرگم. تو چی؟
+why: با ich می‌گوییم wohne. وندا اهل ایران است؛ فقط الان در کرویتسبرگ زندگی می‌کند.
+Paolo: Ich wohne auch in Kreuzberg! Und Teheran? Das ist eine Stadt in Iran? | من هم در کرویتسبرگ زندگی می‌کنم! تهران چی؟ شهری در ایران است؟
+Wanda: Ja! Teheran ist eine Stadt, sehr groß! | آره! تهران یک شهر است، خیلی بزرگ!
+- Ja! Teheran ist ein Land, sehr groß! | آره! تهران یک کشور است، خیلی بزرگ!
+- Ja! Teheran ist ein Stadt, sehr groß! | آره! تهران یک شهر است، خیلی بزرگ!
+why: تهران شهر است، نه کشور. و Stadt از اسم‌های die است، پس eine Stadt.
+Paolo: Und Italien ist ein Land, sehr schön! | و ایتالیا یک کشور است، خیلی قشنگ!
+role: Wanda
+
+new:
+wohnen | Ich wohne in Berlin. | من در برلین زندگی می‌کنم. | use: wohnen یعنی «زندگی کردن» به معنی ساکن بودن: جایی که خانه‌ات آنجاست. | tip: w مثل «و» است، h خوانده نمی‌شود و o کشیده است: «وونِن».
+in | Lena wohnt in Hamburg. | لنا در هامبورگ زندگی می‌کند. | use: in یعنی «در» یا «توی»: in Berlin یعنی «در برلین». | tip: مثل «این» فارسی، ولی کوتاه: «این».
+Stadt | Berlin ist eine Stadt. | برلین یک شهر است. | use: Stadt یعنی «شهر»: die Stadt. | tip: St اول «شت» است و dt آخر یک «ت»: «شتات».
+Land | Iran ist ein Land. | ایران یک کشور است. | use: Land یعنی «کشور»: das Land. | tip: a کوتاه است و d آخر مثل «ت»: «لانت».
+jetzt | Ich wohne jetzt in Berlin. | الان در برلین زندگی می‌کنم. | use: jetzt یعنی «الان» یا «حالا». | tip: j مثل «ی» است و tzt آخر یک «تست» کوتاه: «یِتست».
+
+pattern: فعل‌های باقاعده: e، st، t، en
+ask: بشنو: ich wohne، du wohnst، wir wohnen. آخرِ wohnen با هر کس چه می‌شود؟
+see: Ich wohne in Kreuzberg. | من در کرویتسبرگ زندگی می‌کنم.
+see: Wo wohnst du? | کجا زندگی می‌کنی؟
+note: wohnen هم مثل kommen است: ich wohne، du wohnst، er wohnt.
+note: با wir و sie («آن‌ها») آخرش en است، مثل خودِ کلمه: wir wohnen. با ihr آخرش t است: ihr wohnt.
+note: خیلی از فعل‌های آلمانی همین‌طورند. این الگو را یاد بگیری، کلی فعل بلدی!
+row: ich | *wohne* | من زندگی می‌کنم
+row: du | *wohnst* | تو زندگی می‌کنی
+row: er | *wohnt* | او زندگی می‌کند
+row: wir | *wohnen* | ما زندگی می‌کنیم
+row: ihr | *wohnt* | شما زندگی می‌کنید
+row: sie | *wohnen* | آن‌ها زندگی می‌کنند
+
+practice:
+Wo wohnst du? | کجا زندگی می‌کنی؟
+Wir wohnen in Berlin. | ما در برلین زندگی می‌کنیم.
+Frau Becker wohnt in Kreuzberg. | خانم بکر در کرویتسبرگ زندگی می‌کند.
+Ihr wohnt in Hamburg? | شما در هامبورگ زندگی می‌کنید؟
+Lukas und Lena wohnen hier. | لوکاس و لنا اینجا زندگی می‌کنند.
+Teheran ist eine Stadt in Iran. | تهران شهری در ایران است.
+Wo wohnen Sie jetzt? | شما الان کجا زندگی می‌کنید؟

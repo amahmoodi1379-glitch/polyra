@@ -1,0 +1,47 @@
+code: de-u05-l03
+title: چند است؟
+can_do: قیمت چیزی را بپرسی و جواب را بفهمی.
+
+scene: همان نانوایی، کنار صندوق. وندا هنوز با پول یورو راحت نیست و هر سکه را با دقت نگاه می‌کند.
+image: The bakery counter with an old cash register and a small dish for coins. The Bäckerin holds up three fingers with a friendly smile; Wanda, a paper bag of rolls in one hand, looks carefully at a few euro coins in her open palm.
+Wanda: Wie viel kostet das? | این چند است؟
+- Was kosten das? | این چند است؟
+- Wie alt ist das? | این چند سالش است؟
+why: برای یک چیز kostet می‌گوییم، نه kosten. و وندا قیمت را می‌خواهد، نه سن را!
+Bäckerin: Das kostet drei Euro. | این سه یورو است.
+Wanda: Drei Euro? Und die Brötchen kosten 50 Cent? | سه یورو؟ و نان‌های کوچک ۵۰ سنت‌اند؟
+- Drei Euro? Und die Brötchen kostet 50 Cent? | سه یورو؟ و نان‌های کوچک ۵۰ سنت‌اند؟
+- Drei Euro? Und die Brötchen kosten 50 Euro? | سه یورو؟ و نان‌های کوچک ۵۰ یورو‌اند؟
+why: Brötchen اینجا چندتاست، پس kosten. و یک نان کوچک که ۵۰ یورو نیست!
+Bäckerin: Ja, 50 Cent. Der Preis ist gut, ja? | بله، ۵۰ سنت. قیمتش خوب است، نه؟
+Wanda: Ja, der Preis ist sehr gut! | آره، قیمتش خیلی خوب است!
+- Ja, die Preis ist sehr gut! | آره، قیمتش خیلی خوب است!
+- Ja, der Preis ist sehr alt! | آره، قیمتش خیلی کهنه است!
+why: Preis از اسم‌های der است. و قیمت که کهنه نمی‌شود!
+role: Wanda
+
+new:
+Wie viel kostet das? | Wie viel kostet das? | این چند است؟ | use: یعنی «این چند است؟» یا «قیمتش چقدر است؟». در هر مغازه و کافه لازمش داری. | tip: «وی فیل کُستِت داس؟»؛ v در viel مثل «ف» است.
+kosten | Das Brot kostet drei Euro. | نان سه یورو است. | use: kosten یعنی «قیمت داشتن». آلمانی می‌گوید «نان سه یورو قیمت دارد». | tip: o کوتاه است: «کُستِن».
+Euro | Zehn Euro, bitte. | ده یورو، لطفاً. | use: Euro یعنی «یورو»، پول آلمان: der Euro. برای چندتا هم Euro می‌ماند: drei Euro. | tip: eu مثل «اُی» است: «اُیرو».
+Cent | Das Brötchen kostet 50 Cent. | نان کوچک ۵۰ سنت است. | use: Cent یعنی «سنت»: صد سنت یک یورو است: der Cent. | tip: C اینجا مثل «س» است: «سِنت».
+Preis | Der Preis ist gut. | قیمتش خوب است. | use: Preis یعنی «قیمت»: der Preis. | tip: ei مثل «آی» است و s آخر «س»: «پرایس».
+
+pattern: قیمت پرسیدن: kostet و kosten
+ask: بشنو: das kostet و die Brötchen kosten. چرا یکی t دارد و یکی en؟
+see: Das kostet drei Euro. | این سه یورو است.
+see: Die Brötchen kosten 50 Cent. | نان‌های کوچک ۵۰ سنت‌اند.
+note: برای یک چیز kostet می‌گوییم، مثل er wohnt.
+note: برای چندتا kosten، مثل sie wohnen.
+note: Euro و Cent برای چندتا عوض نمی‌شوند: drei Euro، 50 Cent.
+row: das | *kostet* | drei | Euro | این سه یورو است
+row: die | Brötchen | *kosten* | zwei | Euro | نان‌های کوچک دو یورو‌اند
+
+practice:
+Was kostet der Kuchen? | کیک چند است؟
+Der Kaffee kostet zwei Euro. | قهوه دو یورو است.
+Wie viel kostet das Brot? | نان چند است؟
+Der Preis ist nicht gut. | قیمت خوب نیست.
+Fünf Euro und 20 Cent, bitte. | پنج یورو و ۲۰ سنت، لطفاً.
+Das Handy kostet zwanzig Euro? | موبایل بیست یورو است؟
+Die Brote kosten vier Euro. | نان‌ها چهار یورو‌اند.

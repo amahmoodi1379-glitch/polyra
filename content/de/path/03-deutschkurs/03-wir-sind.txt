@@ -1,0 +1,50 @@
+code: de-u03-l03
+title: ما دانشجوییم
+can_do: بگویی «ما هستیم»، «شما هستید» و «آن‌ها هستند».
+
+scene: بعد از کلاس، لوکاس جلوی آموزشگاه منتظر وندا است. وندا او را با پائولو آشنا می‌کند.
+image: In front of the language school, an old Berlin building with tall windows, bicycles leaning on the railings. Lukas in his checked flannel shirt waves cheerfully; Wanda and Paolo come down the steps with their bags, Paolo already holding out his hand to shake.
+Lukas: Hallo, Wanda! Ihr seid Studenten? | سلام، وندا! شما دانشجو هستید؟
+Wanda: Ja, wir sind Studenten. Das ist Paolo. | آره، ما دانشجوییم. این پائولو است.
+- Ja, wir seid Studenten. Das ist Paolo. | آره، ما دانشجوییم. این پائولو است.
+- Ja, ihr seid Studenten. Das ist Paolo. | آره، شما دانشجو هستید. این پائولو است.
+why: با wir («ما») می‌گوییم sind؛ seid برای ihr است. و وندا از خودشان حرف می‌زند: «ما».
+Lukas: Hallo, Paolo! Und der Kurs? | سلام، پائولو! کلاس چطور است؟
+Paolo: Der Kurs ist sehr gut! Die Klasse ist klein, aber sehr gut. | کلاس خیلی خوب است! کلاسمان کوچک است، اما خیلی خوب.
+Lukas: Und die Lehrerin? | معلم چطور؟
+Wanda: Sie ist sehr gut! Sie kommt aus Berlin. | خیلی خوب است! اهل برلین است.
+- Er ist sehr gut! Er kommt aus Berlin. | خیلی خوب است! اهل برلین است.
+- Ich bin sehr gut! Ich komme aus Berlin. | من خیلی خوبم! من اهل برلینم.
+why: معلم یک زن است، پس sie. و وندا اهل برلین نیست!
+role: Wanda
+
+new:
+sein | Wir sind Studenten. | ما دانشجوییم. | use: sein یعنی «بودن». bin، bist، ist و sind را می‌شناسی؛ همه شکل‌های همین sein هستند. حالا جدولش کامل می‌شود. | tip: s اول مثل «ز» است و ei مثل «آی»: «زاین».
+Kurs | Der Kurs ist sehr gut. | کلاس خیلی خوب است. | use: Kurs یعنی «دوره» یا «کلاسِ آموزشی»، مثل کلاس آلمانیِ وندا: der Kurs. | tip: u کوتاه است و r نرم: «کورس».
+Klasse | Die Klasse ist hier. | کلاس اینجاست. | use: Klasse یعنی «کلاس»: هم اتاقِ درس، هم همهٔ بچه‌های یک کلاس با هم: die Klasse. | tip: a کوتاه است، ss یک «س» و e آخر نرم: «کلاسه».
+
+pattern: جدول sein: ما هستیم، آن‌ها هستند
+ask: لوکاس پرسید Ihr seid Studenten? و وندا گفت Wir sind Studenten. بشنو: «شما» و «ما» چه شدند؟
+see: Ihr seid Studenten? | شما دانشجو هستید؟
+see: Wir sind Studenten. | ما دانشجوییم.
+note: در فارسی: هستم، هستی، است، هستیم، هستید، هستند. آلمانی هم برای هر کس یک شکل دارد.
+note: wir یعنی «ما». ihr یعنی «شما» برای چند نفری که به هر کدامشان du می‌گویی، مثل چند دوست.
+note: sie با s کوچک دو معنی دارد: «او»ی زن (sie ist) و «آن‌ها» (sie sind). فعلِ بعدش می‌گوید کدام است.
+note: Sie با S بزرگ همان «شما»ی مؤدبانه است: Sie sind. صدایش با sie sind («آن‌ها هستند») یکی است.
+row: ich | *bin* | من ... هستم
+row: du | *bist* | تو ... هستی
+row: er | *ist* | او (مرد) ... است
+row: sie | *ist* | او (زن) ... است
+row: wir | *sind* | Studenten | ما دانشجوییم
+row: ihr | *seid* | شما (دوستان) ... هستید
+row: sie | *sind* | dort | آن‌ها آنجا هستند
+row: Sie | *sind* | شما ... هستید
+
+practice:
+Ihr seid Paolo und Wanda? | شما پائولو و وندا هستید؟
+Lukas und Lena? Sie sind dort. | لوکاس و لنا؟ آنجا هستند.
+Wir sind hier! | ما اینجاییم!
+Der Kurs ist neu. | کلاس تازه است.
+Die Klasse ist groß. | کلاس بزرگ است.
+Paolo und Wanda sind Studenten. | پائولو و وندا دانشجو هستند.
+Ihr seid hier? Sehr gut! | شما اینجایید؟ خیلی خوب!

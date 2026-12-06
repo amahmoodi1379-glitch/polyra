@@ -1,0 +1,35 @@
+code: de-u05-l05
+title: با شیر، بدون شکر
+can_do: بگویی قهوه یا چایت را چطور می‌خواهی و یک نوشیدنی سفارش بدهی.
+
+scene: وندا و میا در کافهٔ سرِ کوچه نشسته‌اند. گارسون قهوهٔ وندا را آورده و یک ظرف شکر و یک پارچ کوچک شیر هم دستش است.
+image: A small round table by the café window. The Kellner holds a tiny jug of milk and a sugar bowl over Wanda's cup of coffee, waiting for her answer; Mia, her sketchbook open on the table, points at the drinks menu on the wall. A glass of orange juice is waiting on the counter.
+Kellner: Möchten Sie Milch und Zucker? | شیر و شکر میل دارید؟
+Wanda: Milch, bitte, aber ohne Zucker. | شیر، لطفاً، اما بدون شکر.
+- Milch, bitte, aber ohne Milch. | شیر، لطفاً، اما بدون شیر.
+- Gute Nacht! Ohne Zucker. | شب بخیر! بدون شکر.
+why: وندا شیر می‌خواهد ولی شکر نه. «شیر، بدون شیر» که نمی‌شود! و هنوز روز است.
+Mia: Und ich möchte einen Saft, bitte! | من هم یک آب‌میوه می‌خواهم، لطفاً!
+Kellner: Einen Saft und einen Kaffee ohne Zucker! | یک آب‌میوه و یک قهوهٔ بدون شکر!
+Wanda: Danke! Der Kaffee ist sehr gut. | ممنون! قهوه خیلی خوب است.
+- Danke! Die Kaffee ist sehr gut. | ممنون! قهوه خیلی خوب است.
+- Danke! Der Kaffee ist sehr alt. | ممنون! قهوه خیلی کهنه است.
+why: Kaffee از اسم‌های der است. و قهوه تازه است، نه کهنه!
+Mia: Und das Getränk hier ist sehr gut! | این نوشیدنی هم خیلی خوب است!
+role: Wanda
+
+new:
+Milch | Kaffee und Milch, bitte. | قهوه و شیر، لطفاً. | use: Milch یعنی «شیر»، شیرِ خوردنی: die Milch. | tip: i کوتاه است و ch بعد از l نرم، مثل ich: «میلش».
+Zucker | Der Zucker ist dort. | شکر آنجاست. | use: Zucker یعنی «شکر»: der Zucker. این کلمه از «شکر» فارسی آمده! | tip: Z «تس» است و ck مثل «ک»: «تسوکا».
+Saft | Ich möchte einen Saft. | یک آب‌میوه می‌خواهم. | use: Saft یعنی «آب‌میوه»: der Saft. | tip: S اول مثل «ز» است: «زافت».
+ohne | Tee ohne Zucker, bitte. | چای بدون شکر، لطفاً. | use: ohne یعنی «بدون». | tip: h خوانده نمی‌شود و o کشیده است: «اونه».
+Getränk | Das Getränk kostet drei Euro. | نوشیدنی سه یورو است. | use: Getränk یعنی «نوشیدنی»: das Getränk. روی منوی کافه، نوشیدنی‌ها زیر Getränke آمده‌اند. | tip: «گِترِنک»؛ ä مثل «اِ».
+
+practice:
+Möchtest du Milch? | شیر می‌خواهی؟
+Einen Kaffee ohne Milch, bitte. | یک قهوه بدون شیر، لطفاً.
+Der Saft kostet vier Euro. | آب‌میوه چهار یورو است.
+Ich möchte ein Getränk ohne Zucker. | یک نوشیدنی بدون شکر می‌خواهم.
+Gibt es hier Zucker? | اینجا شکر هست؟
+Milch und Zucker? Ja, bitte! | شیر و شکر؟ آره، لطفاً!
+Zucker? Nein, danke! | شکر؟ نه، ممنون!

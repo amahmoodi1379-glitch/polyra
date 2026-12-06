@@ -1,0 +1,46 @@
+code: de-u06-l02
+title: دوست دارم
+can_do: بگویی چه چیزی را دوست داری و از دوستت بپرسی چه دوست دارد.
+
+scene: شنبه بعدازظهر در آشپزخانهٔ خوابگاه. لوکاس با پیراهن تیم فوتبالش و یک توپ زیر بغل وارد می‌شود. وندا با هدفون آهنگ گوش می‌دهد.
+image: The shared kitchen of the student residence on a Saturday afternoon. Lukas, in a football jersey over his checked shirt, comes in with a football under his arm and a big grin; Wanda sits at the table with earphones and a cup of tea, pulling one earphone out to listen. A small radio on the shelf, sunny window.
+Lukas: Wanda, magst du Fußball? | وندا، فوتبال دوست داری؟
+Wanda: Nein, aber ich mag Musik! | نه، ولی موسیقی دوست دارم!
+- Nein, aber ich magst Musik! | نه، ولی موسیقی دوست دارم!
+- Ja, ich bin Fußball! | آره، من فوتبال هستم!
+why: با ich می‌گوییم mag، نه magst؛ magst برای du است. و وندا که فوتبال نیست!
+Lukas: Musik? Und Sport? Sport ist gut! | موسیقی؟ ورزش چی؟ ورزش خوب است!
+Wanda: Ja, ich mag Sport. Und du? Magst du Musik? | آره، ورزش دوست دارم. تو چی؟ موسیقی دوست داری؟
+- Ja, ich mag Sport. Und Sie? Mögen Sie Musik? | آره، ورزش دوست دارم. شما چطور؟ موسیقی دوست دارید؟
+- Ja, ich mögen Sport. Und du? Magst du Musik? | آره، ورزش دوست دارم. تو چی؟ موسیقی دوست داری؟
+why: لوکاس دوست وندا است، پس du و magst، نه Sie. با ich هم mag می‌آید، نه mögen.
+Lukas: Ja! Ich mag Musik und Fußball! | آره! من موسیقی و فوتبال دوست دارم!
+role: Wanda
+
+new:
+mögen | Ich mag Musik. | موسیقی دوست دارم. | use: mögen یعنی «دوست داشتن». با آن می‌گویی چه چیزی یا چه کسی را دوست داری: Ich mag Musik یعنی «موسیقی دوست دارم». | tip: ö صدایی است که فارسی ندارد: لب‌ها را برای «او» گرد کن و «اِ» بگو: «مُوگن». در mag، a کشیده است و g آخر مثل «ک»: «ماک».
+Musik | Die Musik ist gut. | موسیقی خوب است. | use: Musik یعنی «موسیقی» یا «آهنگ». | tip: تکیه روی آخر است و s اول مثل «ز»: «موزیک».
+Sport | Sport ist gut! | ورزش خوب است! | use: Sport یعنی «ورزش»، هر ورزشی: دویدن، شنا، فوتبال. | tip: Sp اول آلمانی مثل «اِشپ» است: «اِشپُرت».
+Fußball | Magst du Fußball? | فوتبال دوست داری؟ | use: Fußball یعنی «فوتبال». ورزشِ محبوبِ آلمانی‌هاست؛ شنبه‌ها خیلی‌ها بازی‌ها را تماشا می‌کنند. | tip: ß مثل «س» است و u کشیده: «فوس‌بال».
+
+pattern: mögen: دوست دارم، دوست داری
+ask: وندا و لوکاس از دوست داشتن حرف می‌زنند. بشنو: با ich و du چه می‌گویند؟
+see: Ich mag Musik. | موسیقی دوست دارم.
+see: Magst du Fußball? | فوتبال دوست داری؟
+note: mögen یعنی «دوست داشتن»، ولی وسطش عوض می‌شود: ö می‌شود a.
+note: با ich و er درست یک شکل است: mag. آخرش هیچ چیزی اضافه نمی‌شود.
+note: با du می‌گوییم magst و با Sie همان mögen.
+note: mag برای چیزها و آدم‌هاست: Ich mag Musik. برای کارها gern را داری: Ich trinke gern Tee.
+row: ich | *mag* | من دوست دارم
+row: du | *magst* | تو دوست داری
+row: er | *mag* | او دوست دارد
+row: Sie | *mögen* | شما دوست دارید
+
+practice:
+Ich mag Musik. | موسیقی دوست دارم.
+Magst du Sport? | ورزش دوست داری؟
+Lukas mag Fußball. | لوکاس فوتبال دوست دارد.
+Mögen Sie Kaffee, Frau Becker? | قهوه دوست دارید، خانم بکر؟
+Ich mag Schokolade, aber ich mag keine Milch. | شکلات دوست دارم، ولی شیر دوست ندارم.
+Mia mag Kreuzberg. | میا کرویتسبرگ را دوست دارد.
+Ich mag Berlin sehr. | برلین را خیلی دوست دارم.

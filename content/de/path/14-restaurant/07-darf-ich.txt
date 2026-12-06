@@ -1,0 +1,52 @@
+code: de-u14-l07
+title: اجازه هست؟
+can_do: مؤدبانه اجازه بخواهی و بگویی «متأسفم».
+
+scene: شنبه بعدازظهر، کافه‌ای نزدیک بازار کریسمس شلوغ است. وندا با یک فنجان چای دنبال جایی برای نشستن می‌گردد. در آلمان اگر صندلی خالی‌ای کنار کسی باشد، اول اجازه می‌گیری.
+image: A crowded, cosy café on a winter afternoon, every table full, coats on the backs of chairs, steamed-up windows. Wanda, holding a cup of tea, bends politely towards a table where the Passantin sits with a coffee cup and a scarf on the empty chair beside her; at the next table the Passant waves and points to a free chair.
+Wanda: Entschuldigung, darf ich hier sitzen? | ببخشید، اجازه هست اینجا بنشینم؟
+- Entschuldigung, darfst du hier sitzen? | ببخشید، تو اجازه داری اینجا بنشینی؟
+- Hallo! Ich muss hier sitzen! | سلام! من باید اینجا بنشینم!
+why: وندا برای خودش اجازه می‌خواهد، پس darf ich. «باید اینجا بنشینم!» به یک غریبه بی‌ادبانه است.
+Passantin: Es tut mir leid, der Platz ist nicht frei. | متأسفم، این جا خالی نیست.
+Wanda: Oh, kein Problem! | اوه، مشکلی نیست!
+- Oh, danke! Hier sitzen! | اوه، ممنون! اینجا بنشینم!
+- Es tut mir leid, ich bin frei! | متأسفم، من آزادم!
+why: آن خانم گفت جا خالی نیست؛ وندا مؤدبانه می‌گوید اشکالی ندارد و می‌رود.
+Passant: Hier ist ein Platz frei. Sie dürfen hier sitzen! | اینجا یک جای خالی هست. می‌توانید اینجا بنشینید!
+Wanda: Oh, danke! Das ist sehr nett. | اوه، ممنون! خیلی لطف دارید.
+- Oh, es tut mir leid! Das ist sehr nett. | اوه، متأسفم! خیلی لطف دارید.
+- Oh, nein! Ich darf nicht sitzen. | اوه، نه! من اجازه ندارم بنشینم.
+why: آن آقا به وندا جا تعارف می‌کند؛ وندا تشکر می‌کند. اینجا جای «متأسفم» نیست و آن آقا که گفت اجازه دارد بنشیند!
+role: Wanda
+
+new:
+dürfen | Darf ich hier sitzen? | می‌شود اینجا بنشینم؟ | use: dürfen یعنی «اجازه داشتن». با Darf ich ...? مؤدبانه اجازه می‌خواهی، مثل «اجازه هست ...؟» در فارسی. | tip: در darf، a کوتاه است و r تقریباً شنیده نمی‌شود: «دارف».
+sitzen | Wir sitzen zusammen. | با هم می‌نشینیم. | use: sitzen یعنی «نشستن» یا «نشسته بودن». روی صندلی، در کافه، در کلاس. | tip: i کوتاه است و tz مثل «تس»: «زیتسن». s اول مثل «ز» است.
+es tut mir leid | Es tut mir leid! | متأسفم! | use: es tut mir leid یعنی «متأسفم» یا «ببخشید». وقتی نمی‌توانی کاری برای کسی بکنی یا اشتباهی کرده‌ای، می‌گویی. | tip: «اِس توت میا لایت»: ei مثل «آی» و d آخر مثل «ت».
+leidtun | Das tut mir leid. | خیلی متأسفم. | use: leidtun یعنی «متأسف بودن». Das tut mir leid را وقتی می‌گویی که خبر بدی از کسی می‌شنوی و برایش ناراحتی، مثل «خیلی متأسفم» یا «چه بد!». | tip: در جمله، leid از tut جدا می‌شود و آخر می‌رود: das tut mir leid.
+
+teaches:
+mir | (به) من | Das tut mir leid. | خیلی متأسفم. | note: mir یعنی «به من»، درست مثل dir که یعنی «به تو». es tut mir leid کلمه‌به‌کلمه یعنی «این به من رنج می‌دهد». i کشیده است و r آخر نرم: «میا».
+
+pattern: dürfen: اجازه دارم
+ask: وندا پرسید Darf ich hier sitzen? و مرد گفت Sie dürfen hier sitzen!. بشنو: darf و dürfen چه فرقی دارند؟
+see: Darf ich hier sitzen? | می‌شود اینجا بنشینم؟
+see: Sie dürfen hier sitzen! | می‌توانید اینجا بنشینید!
+note: dürfen یعنی «اجازه داشتن»، مثل «اجازه دارم» در فارسی.
+note: مثل können و müssen: darf جای دوم است و کار اصلی آخر جمله، بی‌تغییر.
+note: با ich و er می‌گوییم darf و با du darfst. با wir و Sie دوباره ü: dürfen.
+note: Das tut mir leid هم یک تکهٔ ثابت است: «متأسفم». آن را مثل یک کلمه حفظ کن.
+row: ich | *darf* | من اجازه دارم
+row: du | *darfst* | تو اجازه داری
+row: Sie | *dürfen* | شما اجازه دارید
+row: das | *tut* | mir | leid | متأسفم
+
+practice:
+Darf ich hier sitzen? | می‌شود اینجا بنشینم؟
+Es tut mir leid, ich habe keine Zeit. | متأسفم، وقت ندارم.
+Du darfst hier nicht sitzen. | تو اجازه نداری اینجا بنشینی.
+Dürfen wir hier sitzen? | اجازه هست اینجا بنشینیم؟
+Du hast kein Geld? Das tut mir leid. | پول نداری؟ خیلی متأسفم.
+Darf ich das Fenster öffnen? | اجازه هست پنجره را باز کنم؟
+Der Platz ist frei. Sie dürfen hier sitzen. | این جا خالی است. می‌توانید اینجا بنشینید.

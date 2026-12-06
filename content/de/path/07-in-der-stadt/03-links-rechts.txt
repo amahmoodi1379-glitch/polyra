@@ -1,0 +1,43 @@
+code: de-u07-l03
+title: چپ یا راست؟
+can_do: راه را بپرسی و بفهمی: مستقیم، چپ، راست.
+
+scene: وندا یک نامه دستش است و دنبال ادارهٔ پست می‌گردد. خیابان‌ها شبیه هم‌اند. از خانمی که با یک لیوان قهوه رد می‌شود راه را می‌پرسد.
+image: A busy Berlin street crossing with old apartment blocks, a yellow post box on the corner and a bus passing. Wanda, holding an envelope, asks the Passantin, who points straight ahead and then to the left with her free hand, a coffee cup in the other. Late morning, light clouds.
+Wanda: Entschuldigung, wo ist die Post? | ببخشید، اداره پست کجاست؟
+- Entschuldigung, wo ist die Apotheke? | ببخشید، داروخانه کجاست؟
+- Tschüss! Wo ist die Post? | خداحافظ! اداره پست کجاست؟
+why: وندا نامه دارد و پست را می‌خواهد. و موقع شروع حرف نمی‌گوییم tschüss؛ اول Entschuldigung می‌گوییم.
+Passantin: Gehen Sie geradeaus, dann links. | مستقیم بروید، بعد چپ.
+Wanda: Links? Nicht rechts? | چپ؟ راست نه؟
+- Rechts? Nicht links? | راست؟ چپ نه؟
+- Links? Gehen Sie links! | چپ؟ شما بروید چپ!
+why: خانم گفت links. وندا می‌خواهد مطمئن شود؛ دستور دادن به او درست نیست، او که راه را بلد است!
+Passantin: Ja, links! Geradeaus, dann links. | آره، چپ! مستقیم، بعد چپ.
+role: Wanda
+
+new:
+links | Die Post ist links. | اداره پست سمت چپ است. | use: links یعنی «چپ» یا «سمت چپ». | tip: «لینکس». n و k با هم مثل «نک».
+rechts | Das Café ist rechts. | کافه سمت راست است. | use: rechts یعنی «راست» یا «سمت راست». با «راست» فارسی هم‌ریشه است! | tip: ch نرم است، مثل ich: «رِشتس».
+geradeaus | Gehen Sie geradeaus! | مستقیم بروید! | use: geradeaus یعنی «مستقیم» یا «رو به جلو»، بدون پیچیدن. | tip: تکیه روی آخر است و au مثل «آئو»: «گِرادِه‌آئوس».
+dann | Geradeaus, dann links. | مستقیم، بعد چپ. | use: dann یعنی «بعد» یا «سپس». وقتی راه را قدم‌به‌قدم می‌گویی، بینِ قدم‌ها dann می‌آید. | tip: a کوتاه است: «دان».
+
+pattern: به کسی بگو چه کند: اول فعل
+ask: بشنو: Sie gehen links و Gehen Sie links. کدام یعنی «بروید چپ!»؟
+see: Sie gehen links. | شما چپ می‌روید.
+see: Gehen Sie geradeaus, dann links. | مستقیم بروید، بعد چپ.
+note: Sie gehen یعنی «شما می‌روید»: فقط خبر می‌دهد.
+note: وقتی مؤدبانه به کسی می‌گویی چه کند، فعل را اول می‌گذاری: Gehen Sie links! یعنی «چپ بروید!».
+note: شکلش مثل سؤال است، ولی صدا آخرش پایین می‌آید، نه بالا.
+row: Sie | gehen | links | شما چپ می‌روید
+row: *gehen* | Sie | links | چپ بروید!
+row: *gehen* | Sie | geradeaus | مستقیم بروید!
+
+practice:
+Gehen Sie geradeaus! | مستقیم بروید!
+Gehen Sie links, dann rechts. | چپ بروید، بعد راست.
+Die Post ist links. | اداره پست سمت چپ است.
+Das Café ist rechts. | کافه سمت راست است.
+Geradeaus, dann links? | مستقیم، بعد چپ؟
+Entschuldigung, wo ist die Bank? | ببخشید، بانک کجاست؟
+Ich gehe zur Bank, dann ins Café. | به بانک می‌روم، بعد به کافه.

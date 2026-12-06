@@ -1,0 +1,45 @@
+code: de-u08-l07
+title: دیر کردم!
+can_do: بگویی دیر یا زود است، عذرخواهی کنی و بگویی منتظری.
+
+scene: جمعه شب، جلوی یک سینمای قدیمی. میا منتظر وندا است. اتوبوس وندا خیلی کند آمد و او دوان‌دوان می‌رسد.
+image: Friday evening in front of an old Berlin cinema with glowing lights and a red awning. Mia stands by the entrance with two tickets in her hand, tapping her foot with mock impatience; Wanda runs up out of breath, one hand raised in apology, her scarf flying. A bus drives away in the background.
+Mia: Wanda! Ich warte schon zwanzig Minuten! | وندا! بیست دقیقه است منتظرم!
+Wanda: Entschuldigung, Mia! Der Bus ist sehr langsam. | ببخشید، میا! اتوبوس خیلی کند است.
+- Super, Mia! Der Bus ist sehr langsam. | عالی، میا! اتوبوس خیلی کند است.
+- Entschuldigung, Mia! Ich wartest! | ببخشید، میا! منتظری!
+why: وندا دیر کرده؛ باید عذرخواهی کند، نه اینکه بگوید «عالی!». با ich هم warte می‌آید، نه wartest.
+Mia: Kein Problem! Es beginnt später, um acht. | مشکلی نیست! دیرتر شروع می‌شود، ساعت هشت.
+Wanda: Um acht? Super! Dann trinken wir einen Kaffee! | ساعت هشت؟ عالی! پس یک قهوه می‌نوشیم!
+- Um acht? Oh nein, das ist früh! | ساعت هشت؟ اوه نه، زود است!
+- Um acht? Super! Dann trinkst wir einen Kaffee! | ساعت هشت؟ عالی! پس یک قهوه می‌نوشیم!
+why: فیلم دیرتر شروع می‌شود و وقت دارند؛ این خبر خوبی است. با wir هم trinken می‌گوییم، نه trinkst.
+Mia: Gut! Aber morgen kommst du früh, ja? | خوب! ولی فردا زود می‌آیی، باشد؟
+role: Wanda
+
+new:
+früh | Es ist noch früh. | هنوز زود است. | use: früh یعنی «زود». ضدِ spät است. | tip: ü با لب‌های گرد است و h خوانده نمی‌شود: «فرو».
+spät | Es ist spät! | دیر است! | use: spät یعنی «دیر». از Wie spät ist es? می‌شناسی‌اش. | tip: Sp اول مثل «اِشپ» و ä کشیده: «اِشپِت».
+später | Bis später! | تا بعد! | use: später یعنی «بعداً» یا «دیرتر». Bis später! یعنی «تا بعد»، وقتی همان روز دوباره کسی را می‌بینی. | tip: «اِشپِتا». r آخر نرم است.
+warten | Ich warte schon zwanzig Minuten! | بیست دقیقه است منتظرم! | use: warten یعنی «منتظر ماندن» یا «صبر کردن». | tip: w مثل «و» است: «وارتن».
+schon | Ich bin schon da! | من رسیده‌ام! | use: schon یعنی «دیگر» یا «از قبل»: یعنی کاری زودتر از آنچه فکر می‌کنی شده است. Ich warte schon zwanzig Minuten یعنی «الان بیست دقیقه است منتظرم». | tip: sch مثل «ش» و o کشیده: «شون».
+
+pattern: warten: یک e برای راحتی
+ask: میا گفت ich warte. اگر از وندا بپرسد «منتظری؟» چه می‌گوید؟ بشنو.
+see: Ich warte schon zwanzig Minuten! | بیست دقیقه است منتظرم!
+see: Wartest du? | منتظری؟
+note: warten مثل arbeiten است: خودش با t تمام می‌شود.
+note: پس با du و er یک e وسط می‌آید تا راحت گفته شود: wartest، wartet.
+row: ich | *warte* | من منتظرم
+row: du | *wartest* | تو منتظری
+row: er | *wartet* | او منتظر است
+
+practice:
+Ich warte schon zwanzig Minuten! | بیست دقیقه است منتظرم!
+Wartest du? | منتظری؟
+Es ist schon spät. | دیگر دیر است.
+Bis später! | تا بعد!
+Ich bin schon da! | من رسیده‌ام!
+Lena wartet dort. | لنا آنجا منتظر است.
+Der Kurs beginnt früh. | کلاس زود شروع می‌شود.
+Wir essen später. | بعداً غذا می‌خوریم.

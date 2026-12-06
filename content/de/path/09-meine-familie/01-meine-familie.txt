@@ -1,0 +1,54 @@
+code: de-u09-l01
+title: خانواده‌ام
+can_do: اعضای خانواده‌ات را معرفی کنی: مادرم، پدرم، برادرم.
+
+scene: یکشنبه عصر. وندا با خانواده‌اش در تهران تماس تصویری دارد و لنا کنارش نشسته. مینا، مادر وندا، چند کلمه آلمانی بلد است و به خاطر لنا آلمانی حرف می‌زند. یکشنبه در تهران روز کاری است.
+image: Wanda's small room in the student residence on a Sunday evening. Wanda and Lena sit side by side on the bed, looking at a laptop on Wanda's knees; on the screen, a video call from a bright kitchen in Tehran shows Mina waving warmly and Amir grinning beside her in a football jersey. A desk lamp gives warm light.
+Mina: Hallo, Wanda! Wie geht's? | سلام، وندا! حالت چطوره؟
+Wanda: Hallo, Mama! Sehr gut! Das ist Lena. | سلام، مامان! خیلی خوب! این لناست.
+- Hallo, Lena! Sehr gut! Das ist Mama. | سلام، لنا! خیلی خوب! این مامان است.
+- Hallo, Mama! Sehr gut! Das bin Lena. | سلام، مامان! خیلی خوب! من لنا هستم.
+why: روی صفحه مادرِ وندا است، پس Hallo, Mama!. وندا لنا را معرفی می‌کند: Das ist Lena. وندا که لنا نیست!
+Lena: Guten Tag! Und wer ist das? | روز بخیر! و این کیست؟
+Wanda: Das ist meine Mutter, Mina. Und das ist mein Bruder, Amir. | این مادرم، مینا است. و این برادرم، امیر است.
+- Das ist mein Mutter, Mina. Und das ist mein Bruder, Amir. | این مادرم، مینا است. و این برادرم، امیر است.
+- Das ist meine Schwester, Mina. Und das ist mein Bruder, Amir. | این خواهرم، مینا است. و این برادرم، امیر است.
+why: Mutter با die می‌آید، پس meine Mutter. و مینا مادرِ وندا است، نه خواهرش!
+Lena: Und der Vater? | پدرت چی؟
+Wanda: Mein Vater ist nicht da. Er arbeitet. | پدرم اینجا نیست. سرِ کار است.
+- Meine Vater ist nicht da. Er arbeitet. | پدرم اینجا نیست. سرِ کار است.
+- Mein Vater ist Amir. Er arbeitet. | پدرم امیر است. سرِ کار است.
+why: Vater با der می‌آید، پس mein Vater، بدون e. امیر هم برادرِ وندا است، نه پدرش!
+role: Wanda
+
+new:
+Familie | Das ist meine Familie. | این خانواده‌ی من است. | use: Familie یعنی «خانواده»: پدر، مادر، خواهر و برادر. با «فامیل» فارسی یکی‌اش نکن؛ Familie یعنی همان خانواده. | tip: تکیه روی mi است و ie آخر مثل «یه»: «فامیلیه».
+Mutter | Das ist meine Mutter. | این مادر من است. | use: Mutter یعنی «مادر». با «مادر» فارسی هم‌ریشه است؛ گوش کن، شبیه هم‌اند! | tip: u کوتاه است و r آخر نرم: «موتا».
+Vater | Mein Vater arbeitet. | پدرم کار می‌کند. | use: Vater یعنی «پدر»، این هم هم‌ریشه با «پدر». | tip: V اینجا مثل «ف» است: «فاتا».
+Bruder | Das ist mein Bruder, Amir. | این برادرم، امیر است. | use: Bruder یعنی «برادر». باز هم هم‌ریشه با فارسی! | tip: u کشیده است: «برودا».
+Schwester | Ich habe keine Schwester. | خواهر ندارم. | use: Schwester یعنی «خواهر»؛ این یکی هم با «خواهر» هم‌ریشه است. | tip: sch مثل «ش» و w مثل «و»: «شوِستا».
+
+teaches:
+Mama | مامان | Hallo, Mama! | سلام، مامان! | note: Mama یعنی «مامان»، درست مثل فارسی. خودمانی است: به مادر خودت می‌گویی. وقتی از مادرت با دیگران حرف می‌زنی، meine Mutter می‌گویی.
+mein | ـَم (برای der و das) | Mein Vater ist nicht da. | پدرم اینجا نیست. | note: mein یعنی «مالِ من»، مثل «ـَم» در «پدرم». پیش از اسم‌های der و das می‌آید: mein Vater، mein Handy.
+meine | ـَم (برای die) | Das ist meine Mutter. | این مادر من است. | note: meine هم یعنی «مالِ من»، ولی پیش از اسم‌های die: meine Mutter، meine Familie. درست مثل ein و eine یک e آخرش می‌آید.
+
+pattern: مالِ من: mein و meine
+ask: وندا خانواده‌اش را معرفی می‌کند. بشنو: پیش از Vater و Mutter چه می‌گوید؟
+see: Mein Vater ist nicht da. | پدرم اینجا نیست.
+see: Das ist meine Mutter. | این مادر من است.
+note: در فارسی «ـَم» را آخر اسم می‌چسبانیم: پدرم، مادرم. آلمانی یک کلمه پیش از اسم می‌گذارد.
+note: mein درست مثل ein کار می‌کند: der و das می‌گیرند mein.
+note: die می‌گیرد meine، مثل eine.
+row: der | Vater | *mein* | Vater | پدر، پدرم
+row: die | Mutter | *meine* | Mutter | مادر، مادرم
+row: das | Handy | *mein* | Handy | موبایل، موبایلم
+
+practice:
+Das ist meine Familie. | این خانواده‌ی من است.
+Meine Mutter heißt Mina. | اسم مادرم مینا است.
+Mein Bruder ist in Teheran. | برادرم در تهران است.
+Ich habe keine Schwester. | خواهر ندارم.
+Mein Vater spricht Englisch. | پدرم انگلیسی حرف می‌زند.
+Hallo, Mama! Wie geht's? | سلام، مامان! حالت چطوره؟
+Das ist mein Handy. | این موبایلم است.

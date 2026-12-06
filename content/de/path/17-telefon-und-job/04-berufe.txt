@@ -1,0 +1,44 @@
+code: de-u17-l04
+title: شغل‌ها
+can_do: بگویی پدر و مادر و آشناهایت چه کاره‌اند.
+
+scene: زنگ تفریح کلاس. وندا روی موبایلش عکسی از پدر و مادرش را به پائولو نشان می‌دهد. پائولو هم از خانواده‌اش در ایتالیا تعریف می‌کند.
+image: Break time in the language school corridor, sunny spring light through big windows. Wanda shows Paolo a photo on her phone of her smiling parents in Tehran (her father in a shirt with a hard hat under his arm, her mother in a white doctor's coat). Paolo laughs and gestures with both hands, as if describing his own family.
+Paolo: Wer ist das? | این کیست؟
+Wanda: Das sind meine Eltern. Mein Vater ist Ingenieur, und meine Mutter ist Ärztin. | این‌ها پدر و مادرم هستند. پدرم مهندس است و مادرم پزشک.
+- Das sind meine Eltern. Mein Vater ist Ärztin, und meine Mutter ist Ingenieur. | این‌ها پدر و مادرم هستند. پدرم پزشک (زن) است و مادرم مهندس.
+- Das ist mein Hund. Er ist Ingenieur. | این سگ من است. او مهندس است.
+why: Ärztin برای زن است و پدر وندا مرد است. در عکس هم پدر و مادر وندا هستند، نه سگ!
+Paolo: Toll! Mein Bruder ist Koch, und mein Onkel ist Arzt. | عالی! برادرم آشپز است و عمویم پزشک.
+Wanda: Und du? | تو چی؟
+- Und Sie? | شما چی؟
+- Und dir? | تو چطوری؟
+why: پائولو هم‌کلاسی و دوستِ وندا است، پس du، نه Sie. Und dir? هم فقط بعد از Wie geht's? می‌آید.
+Paolo: Ich bin Student, aber am Samstag bin ich Verkäufer! | من دانشجو هستم، ولی شنبه‌ها فروشنده‌ام!
+role: Wanda
+
+new:
+Arzt | Mein Onkel ist Arzt. | عمویم پزشک است. | use: Arzt یعنی «پزشک» یا «دکتر» (مرد). وقتی مریضی، پیش Arzt می‌روی. | tip: z آلمانی مثل «تس» است: «آرتست». a کشیده است.
+Ärztin | Meine Mutter ist Ärztin. | مادرم پزشک است. | use: Ärztin یعنی «پزشک» وقتی زن است. مثل Lehrerin، برای زن‌ها in آخرش می‌آید، و a هم ä می‌شود. | tip: ä مثل «اِ» است: «اِرتستین».
+Ingenieur | Mein Vater ist Ingenieur. | پدرم مهندس است. | use: Ingenieur یعنی «مهندس». این کلمه از فرانسوی آمده و فارسی هم «اَنژنیور» را می‌شناسد. | tip: g مثل «ژ» است و تکیه روی آخر: «اینژنیؤر».
+Koch | Mein Bruder ist Koch. | برادرم آشپز است. | use: Koch یعنی «آشپز»: کسی که کارش آشپزی است، مثلاً در رستوران. از kochen می‌آید. | tip: o کوتاه است و ch بعد از o از ته گلو، مثل «خ»: «کُخ».
+Verkäufer | Paolo ist Verkäufer. | پائولو فروشنده است. | use: Verkäufer یعنی «فروشنده»: کسی که در مغازه یا بازار چیزی می‌فروشد. | tip: V اول مثل «ف» است و äu مثل «اُی»: «فِرکُیفِر».
+
+pattern: شغل: بدون ein
+ask: وندا گفت Mein Vater ist Ingenieur. بشنو: پیش از Ingenieur کلمهٔ ein آمد؟
+see: Er ist Arzt. | او پزشک است.
+see: Sie ist Ärztin. | او پزشک است.
+note: در فارسی می‌گوییم «پدرم مهندس است»، بی «یک». آلمانی هم برای گفتن شغل ein نمی‌گذارد: Er ist Arzt.
+note: برای زن‌ها اغلب in آخر شغل می‌آید، مثل Lehrer و Lehrerin. در Arzt، a هم ä می‌شود: Ärztin.
+note: این را قبلاً هم گفته‌ای: Ich bin Studentin.
+row: er | ist | *Arzt* | او پزشک است
+row: sie | ist | *Ärztin* | او (زن) پزشک است
+
+practice:
+Mein Vater ist Ingenieur. | پدرم مهندس است.
+Meine Mutter ist Ärztin. | مادرم پزشک است.
+Ist dein Onkel Arzt? | عمویت پزشک است؟
+Der Koch ist sehr nett. | آشپز خیلی مهربان است.
+Paolo ist Verkäufer. | پائولو فروشنده است.
+Die Ärztin ist hier. | دکتر اینجاست.
+Ich bin Studentin, nicht Ärztin. | من دانشجو هستم، نه پزشک.

@@ -1,0 +1,43 @@
+code: de-u18-l04
+title: چشم و گوش
+can_do: اسم دهان، چشم، گوش و بینی را بدانی و بگویی کدام درد می‌کند.
+
+scene: آخر معاینه. دکتر با یک چراغ‌قوهٔ کوچک دهان، گوش‌ها و چشم‌های وندا را نگاه می‌کند. وندا خیلی خسته است.
+image: The Ärztin shines a small penlight into Wanda's open mouth while Wanda sits very still, eyes wide; an otoscope lies ready on the tray beside them. Soft daylight, a calm, kind atmosphere.
+Ärztin: Öffnen Sie bitte den Mund! ... Gut. | لطفاً دهانتان را باز کنید! ... خوب است.
+Ärztin: Tun die Ohren weh? | گوش‌هایتان درد می‌کنند؟
+Wanda: Nein, die Ohren sind gut. Aber die Nase! | نه، گوش‌هایم خوب‌اند. ولی دماغم!
+- Nein, die Ohren tun weh. | نه، گوش‌هایم درد می‌کنند.
+- Ja, die Augen sind blau. | آره، چشم‌هایم آبی‌اند.
+why: گوش‌های وندا درد نمی‌کنند، پس «نه، خوب‌اند». دکتر هم از رنگ چشم نپرسیده بود!
+Ärztin: Und die Augen? | و چشم‌ها؟
+Wanda: Die Augen tun auch weh. Ich bin sehr müde. | چشم‌هایم هم درد می‌کنند. خیلی خسته‌ام.
+- Die Augen tun auch weh. Ich bin sehr toll. | چشم‌هایم هم درد می‌کنند. من خیلی معرکه‌ام.
+- Die Ohren tun auch weh. Ich bin sehr müde. | گوش‌هایم هم درد می‌کنند. خیلی خسته‌ام.
+why: دکتر از چشم‌ها پرسید و وندا تازه گفته بود گوش‌هایش خوب‌اند. حالِ وندا هم معرکه نیست؛ خسته است.
+Ärztin: Sie müssen viel schlafen. | باید زیاد بخوابید.
+role: Wanda
+
+new:
+Mund | Öffnen Sie bitte den Mund! | لطفاً دهانتان را باز کنید! | use: Mund یعنی «دهان». اسمی از der است. دکتر می‌گوید den Mund، نه «دهانتان»: آلمانی برای بدن خیلی وقت‌ها فقط der و die و das می‌گوید. | tip: u کوتاه است و d آخر مثل «ت»: «مونت».
+Auge | Meine Augen tun weh. | چشم‌هایم درد می‌کنند. | use: Auge یعنی «چشم». اسمی از das است و چون دوتاست، بیشتر جمعش را می‌شنوی: die Augen. | tip: au مثل «آئو» و g مثل «گ»: «آئوگه».
+Ohr | Die Ohren sind gut. | گوش‌هایم خوب‌اند. | use: Ohr یعنی «گوش». اسمی از das است: das Ohr، die Ohren. | tip: h فقط o را کشیده می‌کند: «اُر».
+Nase | Die Nase ist rot. | دماغم قرمز است. | use: Nase یعنی «بینی» یا «دماغ». اسمی از die است: die Nase. | tip: a کشیده است و s وسط مثل «ز»: «نازه».
+
+pattern: جمع: Augen و Ohren
+ask: دکتر پرسید Tun die Ohren weh? و Und die Augen?. بشنو: آخرِ Auge و Ohr در جمع چه آمد؟
+see: Die Augen tun weh. | چشم‌هایم درد می‌کنند.
+see: Die Ohren sind gut. | گوش‌هایم خوب‌اند.
+note: Auge و Ohr هر دو das هستند. در جمع، مثل همه، die می‌گیرند.
+note: جمعِ Auge فقط یک n می‌گیرد: die Augen. جمعِ Ohr، en: die Ohren.
+note: چون هر کدام دوتاست، بیشتر وقت‌ها جمعشان را می‌گویی.
+row: das | Auge | die | *Augen* | چشم، چشم‌ها
+row: das | Ohr | die | *Ohren* | گوش، گوش‌ها
+
+practice:
+Öffnen Sie bitte den Mund! | لطفاً دهانتان را باز کنید!
+Meine Augen tun weh. | چشم‌هایم درد می‌کنند.
+Die Ohren sind gut. | گوش‌هایم خوب‌اند.
+Die Nase ist rot. | دماغم قرمز است.
+Meine Augen sind braun. | چشم‌هایم قهوه‌ای است.
+Ich habe einen Mund, zwei Augen und zwei Ohren. | من یک دهان، دو چشم و دو گوش دارم.

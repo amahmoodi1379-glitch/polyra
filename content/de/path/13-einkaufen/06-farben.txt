@@ -1,0 +1,35 @@
+code: de-u13-l06
+title: قرمز یا آبی؟
+can_do: رنگ‌ها را بگویی و بگویی چیزی چه رنگی است.
+
+scene: همان فروشگاه لباس. میا دو پلیور را بالا گرفته، یکی قرمز و یکی آبی. وندا جلوی آینه دارد فکر می‌کند.
+image: In front of a tall mirror in the second-hand clothes shop. Mia holds up two sweaters, a red one and a blue one; Wanda, holding a pair of black trousers over her arm, points at the blue one. On a rack behind them, a green and a bright yellow jacket. Warm lamps, snowflakes outside.
+Mia: Die Farbe? Rot oder blau? | رنگش؟ قرمز یا آبی؟
+Wanda: Blau! Rot ist nicht meine Farbe. | آبی! قرمز رنگ من نیست.
+- Blau! Rot ist nicht mein Farbe. | آبی! قرمز رنگ من نیست.
+- Schwarz! Blau ist rot. | مشکی! آبی قرمز است.
+why: Farbe از اسم‌های die است، پس meine Farbe. و میا فقط قرمز یا آبی را پرسید؛ آبی هم که قرمز نیست!
+Mia: Und die Hose? Grün? | شلوار چی؟ سبز؟
+Wanda: Nein, die Hose ist schwarz. Und gelb? Nein! | نه، شلوار مشکی است. زرد؟ نه!
+- Ja, die Hose ist schwarz. Und gelb? Nein! | آره، شلوار مشکی است. زرد؟ نه!
+- Nein, die Hose ist Farbe. Und gelb? Nein! | نه، شلوار رنگ است. زرد؟ نه!
+why: میا پرسید «سبز؟»، ولی شلوار مشکی است؛ پس «نه». و باید بگویی شلوار چه رنگی است، نه فقط «رنگ».
+Mia: Schwarz ist immer gut! | مشکی همیشه خوب است!
+role: Wanda
+
+new:
+Farbe | Die Farbe ist sehr schön. | این رنگ خیلی قشنگ است. | use: Farbe یعنی «رنگ». از اسم‌های die است: die Farbe. | tip: a کشیده و e آخر نرم: «فاربه».
+rot | Die Tomate ist rot. | گوجه‌فرنگی قرمز است. | use: rot یعنی «قرمز». | tip: r از ته گلو و o کشیده: «روت».
+blau | Der Pullover ist blau. | پلیور آبی است. | use: blau یعنی «آبی». | tip: au مثل «آئو»: «بلائو».
+grün | Der Baum ist grün. | درخت سبز است. | use: grün یعنی «سبز». | tip: ü را با لب‌های گرد و کشیده بگو: «گروُن».
+gelb | Die Banane ist gelb. | موز زرد است. | use: gelb یعنی «زرد». | tip: e کوتاه و b آخر مثل «پ»: «گِلپ».
+schwarz | Die Hose ist schwarz. | شلوار مشکی است. | use: schwarz یعنی «سیاه» یا «مشکی». | tip: sch مثل «ش» و z آخر مثل «تس»: «شوارتس».
+
+practice:
+Rot oder blau? | قرمز یا آبی؟
+Der Pullover ist blau. | پلیور آبی است.
+Die Hose ist schwarz. | شلوار مشکی است.
+Die Blumen sind gelb. | گل‌ها زردند.
+Der Park ist grün. | پارک سبز است.
+Rot ist meine Farbe! | قرمز رنگِ من است!
+Die Farbe ist sehr schön. | این رنگ خیلی قشنگ است.

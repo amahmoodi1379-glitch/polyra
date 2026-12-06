@@ -1,0 +1,52 @@
+code: de-u09-l04
+title: پدربزرگ و مادربزرگ
+can_do: از پدربزرگ، مادربزرگ، عمو و عمه‌ات بگویی و بگویی چیزی مالِ اوست.
+
+scene: وندا عکس‌های بیشتری نشان می‌دهد: یک خانهٔ قدیمی با حیاط و حوض در اصفهان، یک زوج پیر، و یک مهمانیِ بزرگ خانوادگی.
+image: Close-up of Wanda's phone in her hand, Lena looking over her shoulder. On the screen: an old couple sitting by a blue-tiled pool in the courtyard of a traditional house in Isfahan, with a pomegranate tree; the grandfather has a white moustache, the grandmother a light floral scarf. Lena smiles warmly at the picture.
+Lena: Wer ist das? | این کیست؟
+Wanda: Das sind meine Großeltern. Mein Großvater ist 80. | این‌ها پدربزرگ و مادربزرگم هستند. پدربزرگم ۸۰ سال دارد.
+- Das ist meine Großeltern. Mein Großvater ist 80. | این پدربزرگ و مادربزرگم است. پدربزرگم ۸۰ سال دارد.
+- Das sind meine Eltern. Mein Großvater ist 80. | این‌ها پدر و مادرم هستند. پدربزرگم ۸۰ سال دارد.
+why: برای چند نفر می‌گوییم das sind، نه das ist. و این‌ها پدربزرگ و مادربزرگ‌اند، نه پدر و مادر؛ پدربزرگ ۸۰ سال دارد!
+Lena: Und deine Großmutter? | مادربزرگت چی؟
+Wanda: Sie ist sehr nett. Ihr{ihr-det} Haus ist in Isfahan. | خیلی مهربان است. خانه‌اش در اصفهان است.
+- Sie ist sehr nett. Sein Haus ist in Isfahan. | خیلی مهربان است. خانه‌اش در اصفهان است.
+- Er ist sehr nett. Ihr{ihr-det} Haus ist in Isfahan. | خیلی مهربان است. خانه‌اش در اصفهان است.
+why: مادربزرگ زن است: برای او می‌گوییم sie و خانه‌اش ihr Haus. sein برای مردهاست.
+Lena: Und der Mann hier? Ist das dein Vater? | این آقا اینجا چی؟ پدرت است؟
+Wanda: Nein, das ist mein Onkel. Und das ist meine Tante. | نه، این عمویم است. و این عمه‌ام است.
+- Nein, das ist meine Onkel. Und das ist meine Tante. | نه، این عمویم است. و این عمه‌ام است.
+- Ja, das ist mein Onkel. Und das ist meine Tante. | آره، این عمویم است. و این عمه‌ام است.
+why: Onkel با der می‌آید، پس mein Onkel. و «آره، پدرم است» با «عمویم است» جور درنمی‌آید.
+role: Wanda
+
+new:
+Großmutter | Meine Großmutter ist sehr nett. | مادربزرگم خیلی مهربان است. | use: Großmutter یعنی «مادربزرگ». groß یعنی «بزرگ»، درست مثل فارسی: «مادرِ بزرگ». | tip: ß مثل «س» و o کشیده: «گروس‌موتا».
+Großvater | Mein Großvater ist 80. | پدربزرگم ۸۰ سال دارد. | use: Großvater یعنی «پدربزرگ». | tip: V مثل «ف»: «گروس‌فاتا».
+Großeltern | Das sind meine Großeltern. | این‌ها پدربزرگ و مادربزرگم هستند. | use: Großeltern یعنی «پدربزرگ و مادربزرگ» با هم. مثل Eltern همیشه جمع است: die Großeltern. | tip: «گروس‌اِلترن».
+Onkel | Das ist mein Onkel. | این عمویم است. | use: Onkel یعنی «عمو» و همین‌طور «دایی». آلمانی این دو را از هم جدا نمی‌کند: برادرِ پدر و برادرِ مادر هر دو Onkel‌اند. | tip: o کوتاه است: «اُنکل».
+Tante | Meine Tante wohnt in Teheran. | عمه‌ام در تهران زندگی می‌کند. | use: Tante یعنی «عمه» و همین‌طور «خاله»: خواهرِ پدر و خواهرِ مادر هر دو Tante‌اند. | tip: e آخر نرم است: «تانته».
+
+pattern: مالِ او: sein و ihr
+ask: وندا از خانهٔ مادربزرگش گفت: ihr Haus. اگر خانهٔ پدربزرگ بود چه می‌گفت؟
+see: Ihr{ihr-det} Haus ist in Isfahan. | خانهٔ او در اصفهان است.
+see: Das sind meine Großeltern. | این‌ها پدربزرگ و مادربزرگم هستند.
+note: فارسی برای مرد و زن یکی می‌گوید: «خانه‌اش». آلمانی فرق می‌گذارد.
+note: اگر صاحبش مرد است، sein می‌گوییم: sein Vater. اگر زن است، ihr: ihr Vater.
+note: پیش از اسم‌های die یک e می‌آید، مثل meine: seine Mutter، ihre Mutter.
+note: برای چند نفر یا چند چیز می‌گوییم das sind، نه das ist.
+row: er | *sein* | Vater | پدرش (پدرِ آن مرد)
+row: er | *seine* | Mutter | مادرش (مادرِ آن مرد)
+row: sie | *ihr{ihr-det}* | Vater | پدرش (پدرِ آن زن)
+row: sie | *ihre* | Mutter | مادرش (مادرِ آن زن)
+row: das | *sind* | meine | Großeltern | این‌ها پدربزرگ و مادربزرگم هستند
+
+practice:
+Das sind meine Großeltern. | این‌ها پدربزرگ و مادربزرگم هستند.
+Mein Großvater ist 80 Jahre alt. | پدربزرگم ۸۰ سال دارد.
+Ihr{ihr-det} Haus ist in Isfahan. | خانهٔ او در اصفهان است.
+Mein Onkel hat ein Auto. Sein Auto ist alt. | عمویم یک ماشین دارد. ماشینش قدیمی است.
+Meine Tante wohnt in Teheran. | عمه‌ام در تهران زندگی می‌کند.
+Lena hat eine Schwester. Ihre Schwester wohnt in Hamburg. | لنا یک خواهر دارد. خواهرش در هامبورگ زندگی می‌کند.
+Amir und seine Mutter sind in Teheran. | امیر و مادرش در تهران هستند.

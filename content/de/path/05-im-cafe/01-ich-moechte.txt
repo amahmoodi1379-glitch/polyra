@@ -1,0 +1,48 @@
+code: de-u05-l01
+title: یک چای می‌خواهم
+can_do: در کافه مؤدبانه چیزی سفارش بدهی: Ich möchte ...
+
+scene: وندا دوباره به همان کافهٔ کوچکِ سرِ کوچه رفته، همان که روز اولش در برلین قهوه خورد. این بار می‌خواهد مثل یک برلینی سفارش بدهد.
+image: The same small cosy corner café of Wanda's first morning, now on a sunny autumn morning. Wanda stands confidently at the counter, one finger raised as she orders; the Kellner, recognising her, smiles and reaches for a teapot. A glass bottle of water and cups on the counter.
+Kellner: Guten Morgen! Was möchten Sie? | صبح بخیر! چه می‌خواهید؟
+Wanda: Ich möchte einen Tee, bitte. Und ein Wasser. | یک چای می‌خواهم، لطفاً. و یک آب.
+- Ich möchte ein Tee, bitte. Und ein Wasser. | یک چای می‌خواهم، لطفاً. و یک آب.
+- Ich möchtest einen Tee, bitte. Und ein Wasser. | یک چای می‌خواهم، لطفاً. و یک آب.
+why: Tee از اسم‌های der است؛ وقتی آن را می‌خواهی، ein می‌شود einen. با ich هم möchte می‌گوییم، نه möchtest.
+Kellner: Einen Tee und ein Wasser! Und einen Kaffee? | یک چای و یک آب! قهوه هم می‌خواهید؟
+Wanda: Nein, danke. Tee und Wasser, bitte! | نه، ممنون. چای و آب، لطفاً!
+- Nein, danke. Einen Pizza, bitte! | نه، ممنون. یک پیتزا، لطفاً!
+- Nein, danke. Gute Nacht! | نه، ممنون. شب بخیر!
+why: Pizza از اسم‌های die است، پس eine Pizza؛ einen فقط برای اسم‌های der است. و صبح است، نه شب!
+Kellner: Gut! Einen Tee und ein Wasser, bitte! | خوب! یک چای و یک آب، بفرمایید!
+role: Wanda
+
+new:
+möchten | Ich möchte einen Kaffee. | من یک قهوه می‌خواهم. | use: möchten یعنی «خواستن»، ولی مؤدبانه: «میل دارم». در کافه و مغازه همیشه همین را می‌گویی: Ich möchte ... یعنی «... می‌خواهم». | tip: ö را این‌طور بگو: لب‌ها گرد برای «او» و «اِ» بگو. ch نرم است، مثل ich: «مُشتِه».
+Kaffee | Der Kaffee ist gut. | قهوه خوب است. | use: Kaffee را از روز اول می‌شناسی؛ حالا با der: der Kaffee. | tip: تأکید روی آخرش است، e آخر کشیده: «کافِه».
+Tee | Der Tee ist sehr gut. | چای خیلی خوب است. | use: Tee یعنی «چای»: der Tee. | tip: ee یک «ای»ِ کشیده است: «تِی».
+Wasser | Ein Wasser, bitte. | یک آب، لطفاً. | use: Wasser یعنی «آب»: das Wasser. | tip: W مثل «و» و ss مثل «س»: «واسا».
+
+teaches:
+einen | یک (برای اسم‌های der، وقتی چیزی را می‌خواهی یا داری) | Einen Tee, bitte! | یک چای، لطفاً! | note: einen همان ein است برای اسم‌های der، وقتی آن را می‌خواهی، می‌گیری یا داری: der Tee، ولی Ich möchte einen Tee. برای das و die همان ein و eine می‌ماند: ein Wasser، eine Pizza.
+
+pattern: möchte: «می‌خواهم» مؤدبانه
+ask: بشنو: Ich möchte einen Tee. و Was möchten Sie? کدام از کیست؟
+see: Was möchten Sie? | چه میل دارید؟
+see: Ich möchte einen Tee. | یک چای می‌خواهم.
+note: ich möchte (بدون t در آخر)، du möchtest، Sie möchten.
+note: در کافه، به گارسون می‌گویی Ich möchte ...؛ و او از تو می‌پرسد Was möchten Sie?
+note: وقتی چیزی را می‌خواهی، ein پیش از اسم‌های der می‌شود einen: einen Tee، einen Kaffee. das و die عوض نمی‌شوند.
+row: ich | *möchte* | من می‌خواهم
+row: du | *möchtest* | تو می‌خواهی
+row: Sie | *möchten* | شما می‌خواهید
+row: ich | möchte | *einen* | Tee | من یک چای می‌خواهم
+
+practice:
+Was möchtest du? | چه می‌خواهی؟
+Ich möchte ein Wasser, bitte. | یک آب می‌خواهم، لطفاً.
+Möchten Sie einen Kaffee? | شما یک قهوه میل دارید؟
+Einen Kaffee, bitte! | یک قهوه، لطفاً!
+Ich möchte eine Pizza. | یک پیتزا می‌خواهم.
+Der Kaffee hier ist sehr gut! | قهوهٔ اینجا خیلی خوب است!
+Möchtest du einen Tee? | یک چای می‌خواهی؟

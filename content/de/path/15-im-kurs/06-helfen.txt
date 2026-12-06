@@ -1,0 +1,47 @@
+code: de-u15-l06
+title: کمکم می‌کنی؟
+can_do: کمک بخواهی، کمک کنی و چیزی را به کسی نشان بدهی.
+
+scene: یکشنبه عصر، تماس تصویری با تهران. امیر، برادر هجده‌سالهٔ وندا، سال آخر مدرسه است و در یک کلاس آزاد آلمانی می‌خواند. تکلیفش سخت است و از خواهرش کمک می‌خواهد. مادرشان، مینا، هم پشت سرش پیداست.
+image: Wanda at her desk in her residence room on a Sunday evening, laptop open, a cup of tea beside her. On the screen, Amir in a football jersey holds up a German schoolbook with a desperate grin; their mother Mina peeks in behind him in the bright Tehran kitchen. Wanda holds her own book up to the camera, pointing at a page.
+Amir: Wanda, kannst du mir helfen? Deutsch ist schwer! | وندا، می‌توانی کمکم کنی؟ آلمانی سخت است!
+Wanda: Klar, ich helfe dir! | حتماً، کمکت می‌کنم!
+- Klar, ich helfe mir! | حتماً، به خودم کمک می‌کنم!
+- Klar, ich helfe Ihnen! | حتماً، به شما کمک می‌کنم!
+why: وندا به برادرش کمک می‌کند، پس dir: «به تو». mir یعنی «به من»، و Ihnen برای کسی است که «شما» صدایش می‌کنی، نه برادر!
+Amir: Danke! Ich bin Schüler, und die Hausaufgaben sind schwer. | ممنون! من دانش‌آموزم و تکلیف‌ها سخت‌اند.
+Wanda: Ich zeige dir das Buch. Seite zwölf! | کتاب را نشانت می‌دهم. صفحهٔ دوازده!
+- Ich zeige mir das Buch. Seite zwölf! | کتاب را به خودم نشان می‌دهم. صفحهٔ دوازده!
+- Ich helfe dir das Buch. Seite zwölf! | کتاب را کمکت می‌کنم. صفحهٔ دوازده!
+why: وندا کتاب را به امیر نشان می‌دهد: ich zeige dir. «کمک کردن» کتاب معنی ندارد.
+Mina: Danke, Wanda! Du bist eine gute Lehrerin! | ممنون، وندا! تو معلم خوبی هستی!
+role: Wanda
+
+new:
+helfen | Kannst du mir helfen? | می‌توانی کمکم کنی؟ | use: helfen یعنی «کمک کردن». کسی که کمکش می‌کنی با «به» می‌آید: mir، dir، Ihnen. Kannst du mir helfen? یعنی «می‌توانی به من کمک کنی؟». | tip: e کوتاه است و f واضح: «هِلفن».
+zeigen | Ich zeige dir das Buch. | کتاب را نشانت می‌دهم. | use: zeigen یعنی «نشان دادن». مثل helfen، کسی که چیزی را به او نشان می‌دهی dir یا mir می‌شود. | tip: z اول «تس» است و ei «آی»: «تسایگن».
+Schüler | Ich bin Schüler. | من دانش‌آموزم. | use: Schüler یعنی «دانش‌آموز»، کسی که به مدرسه می‌رود. کسی که به دانشگاه می‌رود Student است. | tip: sch مثل «ش» است و ü کشیده: «شوولر».
+Schülerin | Lena ist keine Schülerin. Sie ist Studentin. | لنا دانش‌آموز نیست. دانشجوست. | use: Schülerin یعنی دختری که دانش‌آموز است؛ مثل Lehrerin، in آخر برای زن‌هاست. | tip: «شوولرین»؛ تکیه روی Schü می‌ماند.
+
+pattern: به من، به تو، به شما: mir، dir، Ihnen
+ask: امیر گفت kannst du mir helfen? و وندا گفت ich helfe dir!. بشنو: «به من» و «به تو» کدام‌اند؟
+see: Kannst du mir helfen? | می‌توانی کمکم کنی؟
+see: Klar, ich helfe dir! | حتماً، کمکت می‌کنم!
+note: در فارسی می‌گوییم «به من کمک کن». آلمانی هم برای helfen «به» می‌خواهد.
+note: «به من» mir است و «به تو» dir؛ این دو را از Es tut mir leid و Und dir? می‌شناسی.
+note: «به شما»ی مؤدبانه Ihnen است، با I بزرگ.
+note: با zeigen هم همین‌طور: ich zeige dir das Buch.
+row: kannst | du | *mir* | helfen | می‌توانی به من کمک کنی؟
+row: ich | helfe | *dir* | به تو کمک می‌کنم
+row: ich | helfe | *Ihnen* | به شما کمک می‌کنم
+row: ich | *helfe* | من کمک می‌کنم
+row: ich | *zeige* | dir | das | این را به تو نشان می‌دهم
+
+practice:
+Ich helfe dir! | کمکت می‌کنم!
+Kann ich Ihnen helfen? | می‌توانم کمکتان کنم؟
+Ich zeige dir die Stadt. | شهر را به تو نشان می‌دهم.
+Amir ist Schüler in Teheran. | امیر در تهران دانش‌آموز است.
+Frau Neumann, ich helfe Ihnen! | خانم نویمان، کمکتان می‌کنم!
+Kannst du mir das Wort zeigen? | می‌توانی آن کلمه را نشانم بدهی؟
+Die Schülerin hat eine Frage. | دانش‌آموز یک سؤال دارد.

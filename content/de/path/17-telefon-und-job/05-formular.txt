@@ -1,0 +1,46 @@
+code: de-u17-l05
+title: فرم را پر کنید
+can_do: برای یک کار درخواست بدهی، فرم پر کنی و دستور مؤدبانه را بفهمی.
+
+scene: وندا در محله‌اش از جلوی یک کتاب‌فروشی کوچک و قدیمی رد می‌شود. پشت شیشه یک برگهٔ دست‌نویس چسبانده‌اند: دنبال یک همکار پاره‌وقت هستند! وندا نفس عمیقی می‌کشد و وارد می‌شود. صاحب مغازه، مردی آرام با ریش سفید، پشت پیشخوان است.
+image: Inside a small old bookshop in Neukölln, wooden shelves up to the ceiling full of colourful books, warm light. Behind the counter the Chef, an older man with a white beard, cardigan and glasses on a cord, hands Wanda a sheet of paper and a pen with a kind smile. Wanda, a little nervous, takes it. A small handwritten note (no readable letters) is taped to the shop window behind her.
+Wanda: Guten Tag! Ich suche einen Job. Ist hier ein Job frei? | روز بخیر! دنبال کار می‌گردم. اینجا کاری هست؟
+- Hallo! Wie geht's? Ich suche einen Job. | سلام! حالت چطوره؟ دنبال کار می‌گردم.
+- Gute Nacht! Ich suche ein Buch. | شب بخیر! دنبال یک کتاب می‌گردم.
+why: این آقا غریبه و بزرگ‌تر است؛ «Wie geht's?» برای او زیادی خودمانی است. وندا هم برای کار آمده، نه کتاب، و الان وقت «شب بخیر» نیست.
+Chef: Ja! Füllen Sie bitte das Formular aus. | بله! لطفاً فرم را پر کنید.
+Wanda: Name, Adresse, Telefonnummer ... Fertig! Hier, bitte. | اسم، نشانی، شمارهٔ تلفن... تمام! بفرمایید.
+- Füllen Sie bitte das Formular aus! | لطفاً فرم را پر کنید!
+- Ich fülle das Formular nicht aus. Tschüss! | فرم را پر نمی‌کنم. خداحافظ!
+why: رئیس از وندا خواسته فرم را پر کند. وندا کار می‌خواهد، پس فرم را پر می‌کند و به او می‌دهد.
+Chef: Super! Ich bin der Chef. Sie können am Montag beginnen. | عالی! من رئیس هستم. می‌توانید دوشنبه شروع کنید.
+Wanda: Danke schön! Bis Montag! | خیلی ممنون! تا دوشنبه!
+- Bitte schön! Guten Appetit! | خواهش می‌کنم! نوش جان!
+- Es tut mir leid! Bis Montag! | متأسفم! تا دوشنبه!
+why: رئیس به وندا کار داده؛ وندا تشکر می‌کند و می‌گوید «تا دوشنبه». bitte schön جوابِ تشکر است و اینجا کسی غذا نمی‌خورد. وندا کار بدی هم نکرده که بگوید «متأسفم».
+role: Wanda
+
+new:
+Chef | Ich bin der Chef. | من رئیس هستم. | use: Chef یعنی «رئیس»: کسی که در کار، بالاتر از توست. در فارسی «شف» آشپز است، ولی در آلمانی Chef یعنی «رئیس»! | tip: Ch اول مثل «ش» است: «شِف».
+Formular | Füllen Sie bitte das Formular aus. | لطفاً فرم را پر کنید. | use: Formular یعنی «فرم»: برگه‌ای که اسم و نشانی و چیزهای دیگرت را در آن می‌نویسی. اسمی از das است. | tip: تکیه روی آخر است: «فُرمولار».
+ausfüllen | Ich fülle das Formular aus. | فرم را پر می‌کنم. | use: ausfüllen یعنی «پر کردن» یک فرم یا برگه. این هم دوتکه است: aus و füllen. | tip: au مثل «آئو» و ü با لب‌های گرد: «آئوس‌فولِن».
+
+pattern: ausfüllen و دستورِ مؤدبانه
+ask: رئیس گفت Füllen Sie bitte das Formular aus. بشنو: فعل کجای جمله آمد و aus کجا؟
+see: Füllen Sie bitte das Formular aus. | لطفاً فرم را پر کنید.
+see: Ich fülle das Formular aus. | فرم را پر می‌کنم.
+see: Sie können am Montag beginnen. | می‌توانید دوشنبه شروع کنید.
+note: ausfüllen هم مثل anrufen دوتکه است: aus می‌رود آخر جمله.
+note: وقتی مؤدبانه از کسی چیزی می‌خواهی، فعل اول جمله می‌آید و بعد Sie. این را از Gehen Sie geradeaus می‌شناسی.
+note: با können، فعل دوم دست‌نخورده آخر جمله می‌آید: Sie können am Montag beginnen.
+row: *füllen* | Sie | das | Formular | aus | فرم را پر کنید
+row: ich | *fülle* | das | Formular | aus | من فرم را پر می‌کنم
+row: Sie | *können* | beginnen | شما می‌توانید شروع کنید
+
+practice:
+Füllen Sie bitte das Formular aus! | لطفاً فرم را پر کنید!
+Ich fülle das Formular aus. | فرم را پر می‌کنم.
+Der Chef ist sehr nett. | رئیس خیلی مهربان است.
+Wo ist das Formular? | فرم کجاست؟
+Sie können morgen beginnen. | می‌توانید فردا شروع کنید.
+Das Formular ist fertig. | فرم آماده است.

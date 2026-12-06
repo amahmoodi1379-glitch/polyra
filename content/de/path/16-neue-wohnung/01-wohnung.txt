@@ -1,0 +1,37 @@
+code: de-u16-l01
+title: یک اتاق خالی
+can_do: دربارهٔ یک خانه و اتاق‌هایش بپرسی و اجاره را بپرسی.
+
+scene: فوریه. قرارداد خوابگاه وندا تمام می‌شود. میا در نویکلن در یک «وگه» زندگی می‌کند: خانه‌ای که چند جوان با هم اجاره می‌کنند و هر کس یک اتاق دارد و آشپزخانه مال همه است. حالا یک اتاق آنجا خالی شده.
+image: An old Berlin apartment in Neukölln with high ceilings, wooden floors and tall windows, a bit of winter light. Mia, with her pink hair and paint-stained overalls, opens a door and shows Wanda round with a sweeping gesture; through the doors you see a small kitchen with a round table and a living room with a worn sofa and plants. A small empty bedroom with one window waits at the end of the hall.
+Mia: Wanda, ich habe eine Wohnung in Neukölln. Ein Zimmer ist frei! | وندا، من در نویکلن یک آپارتمان دارم. یک اتاقش خالی است!
+Wanda: Toll! Wie viel kostet die Miete? | عالی! اجاره‌اش چقدر است؟
+- Toll! Wie alt ist die Miete? | عالی! اجاره چند سالش است؟
+- Es tut mir leid! Wie viel kostet die Miete? | متأسفم! اجاره‌اش چقدر است؟
+why: وندا خوشحال است و می‌خواهد بداند اجاره چقدر است: Wie viel kostet ...?. اجاره که سن ندارد! و اینجا جای «متأسفم» نیست.
+Mia: 450 Euro. Komm! Hier ist die Küche, und dort ist das Wohnzimmer. | ۴۵۰ یورو. بیا! این آشپزخانه است و آنجا اتاق نشیمن.
+Wanda: Und das Schlafzimmer? | اتاق خواب چی؟
+- Und das Schlafzimmer? Ich habe Hunger! | اتاق خواب چی؟ گرسنه‌ام!
+- Und die Küche? | آشپزخانه چی؟
+why: میا آشپزخانه را نشان داده؛ وندا حالا اتاق خواب را می‌خواهد ببیند.
+Mia: Das Schlafzimmer ist klein, aber schön. | اتاق خواب کوچک است، اما قشنگ.
+role: Wanda
+
+new:
+Wohnung | Ich habe eine Wohnung in Neukölln. | من در نویکلن یک آپارتمان دارم. | use: Wohnung یعنی «آپارتمان» یا «خانه»ای که در آن زندگی می‌کنی؛ از wohnen می‌آید. Haus یعنی خودِ ساختمان. | tip: o کشیده است و ung آخر «اونگ»: «وُنونگ».
+Miete | Wie viel kostet die Miete? | اجاره‌اش چقدر است؟ | use: Miete یعنی «اجاره‌بها»، پولی که هر ماه برای خانه می‌دهی. | tip: ie یک «ای» کشیده است: «میته».
+Küche | Hier ist die Küche. | این آشپزخانه است. | use: Küche یعنی «آشپزخانه». در Kuchen (کیک) ü نیست؛ مواظب باش! | tip: ü کوتاه است و ch نرم، مثل ich: «کوشه». با لب‌های گرد.
+Wohnzimmer | Das Wohnzimmer ist groß. | اتاق نشیمن بزرگ است. | use: Wohnzimmer یعنی «اتاق نشیمن» یا «پذیرایی»: wohnen و Zimmer با هم. | tip: «وون‌تسیمر»؛ z «تس» است.
+Schlafzimmer | Das Schlafzimmer ist klein, aber schön. | اتاق خواب کوچک است، اما قشنگ. | use: Schlafzimmer یعنی «اتاق خواب»: schlafen و Zimmer با هم. | tip: «شلاف‌تسیمر»؛ a کشیده است.
+
+teaches:
+komm | بیا | Komm! Hier ist die Küche. | بیا! این آشپزخانه است. | note: komm یعنی «بیا!»: به کسی که «تو» صدایش می‌کنی می‌گویی همراهت بیاید. مثل lies و frag، du و st را برمی‌داری.
+
+practice:
+Die Miete ist 450 Euro. | اجاره ۴۵۰ یورو است.
+Die Küche ist sehr klein. | آشپزخانه خیلی کوچک است.
+Das Wohnzimmer hat ein Sofa. | اتاق نشیمن یک مبل دارد.
+Wo ist das Schlafzimmer? | اتاق خواب کجاست؟
+Die Wohnung ist nicht teuer. | آپارتمان گران نیست.
+Die Miete ist zu teuer! | اجاره زیادی گران است!
+Mia hat eine Wohnung. | میا یک آپارتمان دارد.

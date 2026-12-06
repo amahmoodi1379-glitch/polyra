@@ -1,0 +1,44 @@
+code: de-u05-l06
+title: دوست دارم بنوشم
+can_do: بگویی چه نوشیدنی‌ای دوست داری و از دیگران بپرسی.
+
+scene: هنوز در کافه. میا دربارهٔ عادت‌های وندا کنجکاو است: در ایران همه چای می‌خورند، نه؟
+image: Wanda and Mia at the café window table, relaxed. Wanda holds a glass of tea with both hands and smiles; Mia sips a cola through a straw and gestures with her free hand. A small plate with a slice of cake between them.
+Mia: Wanda, trinkst du gern Kaffee? | وندا، قهوه دوست داری؟
+Wanda: Ja, aber ich trinke sehr gern Tee! | آره، اما چای را خیلی دوست دارم!
+- Ja, aber ich trinkst sehr gern Tee! | آره، اما چای را خیلی دوست دارم!
+- Ja, aber ich gern trinke Tee! | آره، اما چای را دوست دارم!
+why: با ich می‌گوییم trinke. و gern بعد از فعل می‌آید، نه پیش از آن: ich trinke gern.
+Mia: Ich trinke gern Cola. Und Lukas? | من کولا دوست دارم. لوکاس چی؟
+Wanda: Lukas trinkt gern Saft! | لوکاس آب‌میوه دوست دارد!
+- Lukas trinkst gern Saft! | لوکاس آب‌میوه دوست دارد!
+- Lukas gern trinkt Saft! | لوکاس آب‌میوه دوست دارد!
+why: با er (لوکاس) می‌گوییم trinkt. و gern بعد از فعل است.
+Mia: Saft? Nein! Er trinkt gern Cola! | آب‌میوه؟ نه! او کولا دوست دارد!
+role: Wanda
+
+new:
+trinken | Ich trinke Tee. | من چای می‌نوشم. | use: trinken یعنی «نوشیدن»، برای آب، چای، قهوه و هر نوشیدنی دیگر. | tip: i کوتاه است و nk مثل «نک»: «ترینکِن».
+gern | Ich trinke gern Tee. | من دوست دارم چای بنوشم. | use: gern یعنی «با میل». با آن می‌گویی چه کاری را دوست داری: Ich trinke gern Tee یعنی «چای خوردن را دوست دارم». | tip: e کوتاه است و r نرم: «گِرن».
+Cola | Eine Cola, bitte! | یک کولا، لطفاً! | use: Cola یعنی «نوشابهٔ کولا»: die Cola. | tip: o کشیده است: «کولا».
+
+pattern: gern: «دوست دارم»
+ask: بشنو: Ich trinke Tee. و Ich trinke gern Tee. gern چه چیزی اضافه می‌کند؟
+see: Ich trinke Tee. | من چای می‌نوشم.
+see: Ich trinke gern Tee. | من دوست دارم چای بنوشم.
+note: gern یعنی «با میل». آلمانی برای «دوست دارم ...» فعل را می‌گوید و gern را درست بعد از آن: Ich trinke gern Tee.
+note: sehr gern یعنی «خیلی دوست دارم»؛ nicht gern یعنی «دوست ندارم».
+note: trinken مثل wohnen است: ich trinke، du trinkst، er trinkt.
+row: ich | *trinke* | Tee | من چای می‌نوشم
+row: ich | trinke | *gern* | Tee | من چای دوست دارم
+row: du | *trinkst* | gern | Kaffee | تو قهوه دوست داری
+row: er | *trinkt* | gern | Cola | او کولا دوست دارد
+
+practice:
+Trinkst du gern Tee? | چای دوست داری؟
+Lena trinkt gern Wasser. | لنا آب دوست دارد.
+Wir trinken gern Kaffee. | ما قهوه دوست داریم.
+Ich trinke nicht gern Cola. | من کولا دوست ندارم.
+Paolo trinkt sehr gern Kaffee. | پائولو قهوه را خیلی دوست دارد.
+Eine Cola ohne Zucker, bitte. | یک کولای بدون شکر، لطفاً.
+Trinken Sie gern Milch? | شیر دوست دارید؟

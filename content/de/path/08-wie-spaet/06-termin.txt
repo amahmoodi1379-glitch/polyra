@@ -1,0 +1,33 @@
+code: de-u08-l06
+title: وقت دکتر
+can_do: تلفنی وقت بگیری و روز و ساعتش را بفهمی.
+
+scene: وندا برای یک معاینهٔ ساده به مطب دکترِ نزدیک خوابگاه زنگ می‌زند. در آلمان برای دکتر، اداره و خیلی جاهای دیگر باید از قبل وقت گرفت.
+image: Split picture of a phone call: on the left, Wanda sitting on her bed in the residence with her phone to her ear and a small paper calendar on her knee; on the right, the Arzthelferin at the reception desk of a doctor's practice, wearing a headset and looking at a computer screen with a calendar grid. Calm morning light.
+Arzthelferin: Guten Tag! | روز بخیر!
+Wanda: Guten Tag! Ich heiße Wanda Ahmadi. Ich möchte einen Termin machen. | روز بخیر! اسم من وندا احمدی است. می‌خواهم وقت بگیرم.
+- Guten Tag! Ich heiße Wanda Ahmadi. Ich möchte ein Termin machen. | روز بخیر! اسم من وندا احمدی است. می‌خواهم وقت بگیرم.
+- Hallo! Ich möchte eine Pizza, bitte. | سلام! یک پیتزا می‌خواهم، لطفاً.
+why: Termin با der می‌آید، پس einen Termin، مثل einen Tee. و اینجا مطب دکتر است، نه پیتزافروشی!
+Arzthelferin: Moment, bitte ... Am Montag um zehn Uhr? | یک لحظه، لطفاً... دوشنبه ساعت ده؟
+Wanda: Am Montag? Ja, gut. Danke! | دوشنبه؟ بله، خوب است. ممنون!
+- Um Montag? Ja, gut. Danke! | دوشنبه؟ بله، خوب است. ممنون!
+- Am Montag? Ja, gut. Tschüss, Lena! | دوشنبه؟ بله، خوب است. خداحافظ، لنا!
+why: پیش از روز am می‌آید و پیش از ساعت um: am Montag um zehn Uhr. پشت تلفن هم منشی مطب است، نه لنا!
+Arzthelferin: Gut. Auf Wiedersehen, Frau Ahmadi! | خوب. خداحافظ، خانم احمدی!
+role: Wanda
+
+new:
+Termin | Der Termin ist am Montag. | قرار دوشنبه است. | use: Termin یعنی «وقت قبلی» یا «قرار». برای دکتر، آرایشگاه یا اداره اول باید Termin بگیری؛ آلمانی‌ها بی Termin جایی نمی‌روند! | tip: تکیه روی آخر است: «تِرمین».
+einen Termin machen | Ich möchte einen Termin machen. | می‌خواهم وقت بگیرم. | use: یعنی «وقت گرفتن». آلمانی می‌گوید «یک وقت درست کردن». machen می‌رود آخر جمله، بعد از möchte. | tip: einen و Termin را به هم بچسبان: «آینن تِرمین ماخن».
+einen Termin haben | Ich habe einen Termin. | وقت قبلی دارم. | use: یعنی «وقت قبلی داشتن» یا «قرار داشتن». وقتی به مطب می‌رسی، اول می‌گویی Ich habe einen Termin. | tip: «ایش هابه آینن تِرمین».
+Moment | Moment, bitte! | یک لحظه، لطفاً! | use: Moment یعنی «لحظه». Moment, bitte! یعنی «یک لحظه صبر کنید»؛ پشت تلفن و در مغازه خیلی می‌شنوی. | tip: تکیه روی آخر است: «مومِنت».
+
+practice:
+Ich möchte einen Termin machen. | می‌خواهم وقت بگیرم.
+Ich habe einen Termin. | وقت قبلی دارم.
+Der Termin ist am Montag um zehn Uhr. | قرار دوشنبه ساعت ده است.
+Moment, bitte! | یک لحظه، لطفاً!
+Hast du am Freitag einen Termin? | جمعه قرار داری؟
+Der Termin dauert zehn Minuten. | وقت ده دقیقه طول می‌کشد.
+Einen Moment, bitte. | یک لحظه، لطفاً.

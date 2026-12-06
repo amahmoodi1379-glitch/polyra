@@ -1,0 +1,47 @@
+code: de-u04-l03
+title: یک موبایل دارم
+can_do: بگویی چه داری و بپرسی دیگران چه دارند.
+
+scene: وندا به یک مغازهٔ موبایل در کرویتسبرگ می‌رود تا یک سیم‌کارت آلمانی بگیرد.
+image: A small, bright phone shop on a Kreuzberg street, phones and cables on the wall behind the counter. The Verkäufer smiles and holds out a small SIM card envelope; Wanda shows him her phone. Through the shop window, a yellow tram passes.
+Verkäufer: Guten Tag! Haben Sie ein Handy? | روز بخیر! موبایل دارید؟
+Wanda: Ja, ich habe ein Handy. Aber die Nummer ist aus Iran. | بله، موبایل دارم. اما شماره‌اش مال ایران است.
+- Ja, ich hast ein Handy. Aber die Nummer ist aus Iran. | بله، موبایل دارم. اما شماره‌اش مال ایران است.
+- Ja, ich habe ein Taxi. Aber die Nummer ist aus Iran. | بله، تاکسی دارم. اما شماره‌اش مال ایران است.
+why: با ich می‌گوییم habe؛ hast برای du است. و اینجا مغازهٔ موبایل است، نه تاکسی!
+Verkäufer: Gut! Hier ist eine Telefonnummer für Sie! | خوب! این هم یک شماره تلفن برای شما!
+Wanda: Danke! Und das Telefon hier? Ist es neu? | ممنون! این تلفن چطور؟ نو است؟
+- Danke! Und das Telefon hier? Ist er neu? | ممنون! این تلفن چطور؟ نو است؟
+- Danke! Gute Nacht! | ممنون! شب بخیر!
+why: Telefon از اسم‌های das است، پس به‌جایش es می‌گوییم. و روز است، نه شب!
+Verkäufer: Ja, das Telefon ist neu. | بله، این تلفن نو است.
+role: Wanda
+
+new:
+haben | Ich habe ein Handy. | من موبایل دارم. | use: haben یعنی «داشتن». با آن می‌گویی چه چیزی داری. | tip: a کشیده است و b واضح: «هابِن».
+Handy | Das Handy ist neu. | موبایل نو است. | use: Handy یعنی «موبایل»: das Handy. فقط آلمانی‌ها این‌طور می‌گویند؛ انگلیسی‌زبان‌ها نمی‌فهمند! | tip: «هِندی»؛ y آخر مثل «ای».
+Telefon | Das Telefon ist dort. | تلفن آنجاست. | use: Telefon یعنی «تلفن»: das Telefon. | tip: تأکید روی آخرش است: «تِلِفون».
+Telefonnummer | Wie ist die Telefonnummer? | شماره تلفن چیست؟ | use: Telefonnummer یعنی «شماره تلفن»: die Telefonnummer. دو کلمه‌ای است که می‌شناسی، به هم چسبیده! | tip: «تِلِفون-نوما».
+
+pattern: haben: دارم، داری، دارد
+ask: بشنو: ich habe، du hast، er hat. کدام‌ها شبیه wohnen نیستند؟
+see: Ich habe ein Handy. | من موبایل دارم.
+see: Hast du ein Handy? | موبایل داری؟
+note: haben یعنی «داشتن» و تقریباً مثل wohnen است: ich habe، wir haben، Sie haben.
+note: ولی با du و er یک تکه جا می‌افتد: du hast (نه habst) و er hat (نه habt).
+note: این دو را خوب یاد بگیر؛ haben را هر روز لازم داری.
+row: ich | *habe* | من دارم
+row: du | *hast* | تو داری
+row: er | *hat* | او (مرد) دارد
+row: sie | *hat* | او (زن) دارد
+row: wir | *haben* | ما داریم
+row: Sie | *haben* | شما دارید
+
+practice:
+Hast du ein Handy? | موبایل داری؟
+Wir haben eine Frage. | ما یک سؤال داریم.
+Lena hat ein Handy. | لنا موبایل دارد.
+Haben Sie eine Telefonnummer? | شما شماره تلفن دارید؟
+Paolo hat ein Zimmer in Kreuzberg. | پائولو یک اتاق در کرویتسبرگ دارد.
+Die Telefonnummer ist: null, eins, sieben, neun. | شماره تلفن این است: صفر، یک، هفت، نُه.
+Das Handy ist neu, aber das Telefon ist alt. | موبایل نو است، اما تلفن کهنه است.

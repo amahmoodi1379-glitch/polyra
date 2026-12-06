@@ -1,0 +1,46 @@
+code: de-u20-l05
+title: خرید کردم، زنگ زدم
+can_do: بگویی خرید کردی، کسی زنگ زد یا تلویزیون دیدی، و بگویی چند بار.
+
+scene: شنبه شب. میا خسته از کارگاه نقاشی به خانه برمی‌گردد. وندا روی مبل نشسته و تلویزیونِ کوچکِ میا روشن است. روی میز آشپزخانه کیسه‌های خرید هست.
+image: Saturday evening in the flat-share living room. Mia comes in through the door with paint on her hands and a portfolio under her arm; Wanda, cosy on the sofa with a blanket, points proudly to full shopping bags on the kitchen table (bread, cheese, fruit). A small old television glows in the corner.
+Mia: Hallo! Hast du eingekauft? | سلام! خرید کردی؟
+Wanda: Ja! Brot, Käse und Obst. | آره! نان، پنیر و میوه.
+- Nein! Brot, Käse und Obst. | نه! نان، پنیر و میوه.
+- Ja! Ich kaufe morgen ein. | آره! فردا خرید می‌کنم.
+why: وندا خرید کرده و کیسه‌ها روی میزند، پس «آره» و می‌گوید چه خریده. «فردا» برای کاری است که هنوز نکرده.
+Mia: Super! Und Lukas? Hat er angerufen? | عالی! لوکاس چی؟ زنگ زد؟
+Wanda: Ja, einmal. Und Mama hat auch angerufen. | آره، یک بار. مامان هم زنگ زد.
+- Ja, einmal. Und Mama hat auch anrufen. | آره، یک بار. مامان هم زنگ زدن دارد.
+- Nein, einmal. Und Mama ruft gestern an. | نه، یک بار. مامان هم دیروز زنگ می‌زند.
+why: لوکاس یک بار زنگ زده، پس «آره، یک بار». مادرش هم قبلاً زنگ زده: hat ... angerufen.
+Mia: Und dann? | بعدش؟
+Wanda: Dann habe ich ferngesehen. Dein Fernseher ist toll! | بعد تلویزیون دیدم. تلویزیونت معرکه است!
+- Dann habe ich ferngesehen. Mein Fernseher ist toll! | بعد تلویزیون دیدم. تلویزیونِ من معرکه است!
+- Dann sehe ich morgen fern. | بعد فردا تلویزیون می‌بینم.
+why: تلویزیون مالِ میاست، نه وندا، پس dein Fernseher. وندا هم تعریف می‌کند چه کرده، نه اینکه فردا چه می‌کند.
+role: Wanda
+
+new:
+einmal | Lukas hat einmal angerufen. | لوکاس یک بار زنگ زد. | use: einmal یعنی «یک بار». noch einmal را می‌شناسی: «یک بار دیگر». | tip: ei مثل «آی» و a کشیده: «آین‌مال».
+
+pattern: گذشتهٔ فعل‌های دوتکه: ge وسطشان
+ask: میا پرسید Hast du eingekauft? و وندا گفت Mama hat angerufen. بشنو: ge کجای eingekauft و angerufen آمده؟
+see: Hast du eingekauft? | خرید کردی؟
+see: Mama hat auch angerufen. | مامان هم زنگ زد.
+see: Ich habe ferngesehen. | تلویزیون دیدم.
+note: فعل‌های دوتکه مثل einkaufen، anrufen و fernsehen ge را وسطشان می‌گیرند: ein + ge + kauft = eingekauft.
+note: آخرشان مثل فعلِ اصلی است: kaufen ← gekauft، پس einkaufen ← eingekauft. rufen ← gerufen، پس anrufen ← angerufen. sehen ← gesehen، پس fernsehen ← ferngesehen.
+note: این بار تکه‌ها جدا نمی‌شوند؛ همه با هم آخر جمله می‌آیند.
+row: ich | habe | *eingekauft* | من خرید کردم
+row: sie | hat | *angerufen* | او زنگ زد
+row: wir | haben | *ferngesehen* | ما تلویزیون دیدیم
+
+practice:
+Ich habe eingekauft. | خرید کردم.
+Hast du Mama angerufen? | به مامان زنگ زدی؟
+Lukas hat einmal angerufen. | لوکاس یک بار زنگ زد.
+Wir haben gestern ferngesehen. | دیروز تلویزیون دیدیم.
+Mia hat am Samstag eingekauft. | میا شنبه خرید کرد.
+Ich war einmal in Hamburg. | من یک بار در هامبورگ بودم.
+Noch einmal, bitte! | یک بار دیگر، لطفاً!

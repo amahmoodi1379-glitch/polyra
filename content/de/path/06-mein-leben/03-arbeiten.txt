@@ -1,0 +1,46 @@
+code: de-u06-l03
+title: کار می‌کنی؟
+can_do: بگویی کار می‌کنی یا درس می‌خوانی، و از کار دیگران بپرسی.
+
+scene: شب در راهروی خوابگاه. لنا خسته از کارِ پاره‌وقتش در پذیرش یک هتل برمی‌گردد. وندا با کتاب‌هایش از اتاقش بیرون می‌آید.
+image: Evening in the corridor of the student residence. Lena comes home tired, still wearing a hotel staff name badge on her yellow sweater and carrying her bag; Wanda stands at her open door holding two schoolbooks and a pen. Warm lamp light, numbered doors along the corridor.
+Lena: Hallo, Wanda! Arbeitest du? | سلام، وندا! کار می‌کنی؟
+Wanda: Nein, ich studiere. Und du? Arbeitest du? | نه، درس می‌خوانم. تو چی؟ کار می‌کنی؟
+- Nein, ich arbeitest. Und du? | نه، کار می‌کنم. تو چی؟
+- Ja, ich habe Hunger. Und du? | آره، گرسنه‌ام. تو چی؟
+why: وندا کار نمی‌کند، دانشجوست. arbeitest هم برای du است، نه ich. لنا هم از گرسنگی نپرسید!
+Lena: Ja, ich habe einen Job. Ich arbeite in Kreuzberg. | آره، یک کار دارم. در کرویتسبرگ کار می‌کنم.
+Wanda: Oh! Ist die Arbeit gut? | اوه! کار خوب است؟
+- Oh! Tschüss, Lena! Bis morgen! | اوه! خداحافظ، لنا! تا فردا!
+- Oh! Arbeitet du gut? | اوه! خوب کار می‌کنی؟
+why: لنا تازه از کارش گفته؛ وقت خداحافظی نیست. با du هم arbeitest می‌گوییم، نه arbeitet.
+Lena: Ja, die Arbeit ist gut. Aber ein Beruf? Nein! Ich bin Studentin. | آره، کار خوب است. ولی شغل اصلی‌ام؟ نه! من دانشجو هستم.
+role: Wanda
+
+new:
+arbeiten | Ich arbeite in Berlin. | من در برلین کار می‌کنم. | use: arbeiten یعنی «کار کردن». Arbeitest du? یعنی «کار می‌کنی؟»: یعنی شغل داری؟ | tip: ar را با a کشیده بگو و ei مثل «آی» است: «آربایتن».
+Arbeit | Die Arbeit ist gut. | کار خوب است. | use: Arbeit یعنی «کار»: هم خودِ کار کردن، هم جایی که کار می‌کنی. | tip: «آربایت». t آخر را واضح بگو.
+Job | Ich habe einen Job. | یک کار دارم. | use: Job یعنی «کار»، بیشتر کارِ پاره‌وقت یا کاری که برای پول درآوردن است، مثل کارِ دانشجوها. از انگلیسی آمده. | tip: مثل انگلیسی گفته می‌شود: «جاب».
+Beruf | Lehrer ist ein Beruf. | معلمی یک شغل است. | use: Beruf یعنی «شغل» یا «حرفه»: کاری که برایش درس خوانده‌ای و کار اصلی زندگی‌ات است، مثل معلمی. لنا یک Job دارد، ولی Beruf ندارد؛ هنوز دانشجوست. | tip: تکیه روی ruf است و u کشیده: «بِروف».
+
+pattern: arbeiten: یک e برای راحتی
+ask: وندا و لنا از کار حرف می‌زنند. بشنو: آخرِ arbeitest و arbeitet چه آمده؟
+see: Arbeitest du? | کار می‌کنی؟
+see: Lena arbeitet in Kreuzberg. | لنا در کرویتسبرگ کار می‌کند.
+note: arbeiten مثل wohnen است: ich wohne، ich arbeite.
+note: ولی arbeit خودش با t تمام می‌شود. «arbeitst» یا «arbeitt» را نمی‌شود راحت گفت.
+note: برای همین با du و er یک e وسط می‌آید: du arbeitest، er arbeitet.
+row: ich | *arbeite* | من کار می‌کنم
+row: du | *arbeitest* | تو کار می‌کنی
+row: er | *arbeitet* | او کار می‌کند
+row: Sie | *arbeiten* | شما کار می‌کنید
+
+practice:
+Ich arbeite in Berlin. | من در برلین کار می‌کنم.
+Arbeitest du jetzt? | الان کار می‌کنی؟
+Lena arbeitet in Kreuzberg. | لنا در کرویتسبرگ کار می‌کند.
+Ich habe einen Job. | یک کار دارم.
+Die Arbeit ist neu. | کار جدید است.
+Frau Neumann arbeitet hier. | خانم نویمان اینجا کار می‌کند.
+Arbeiten Sie hier? | شما اینجا کار می‌کنید؟
+Paolo hat einen Job. | پائولو یک کار دارد.

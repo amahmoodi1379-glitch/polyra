@@ -1,0 +1,33 @@
+code: de-u07-l06
+title: اینجا سوپرمارکت هست؟
+can_do: بپرسی در محله چه چیزهایی هست و جواب را بفهمی.
+
+scene: یخچال وندا خالی است. جلوی در خوابگاه خانم بکر را با سگ کوچکش می‌بیند و از او می‌پرسد این دور و بر سوپرمارکت هست یا نه.
+image: In front of the student residence on a quiet Kreuzberg street. Frau Becker, holding her dachshund on a leash, points down the street to the right; Wanda, holding an empty shopping bag, listens and nods. In the distance: a small supermarket with fruit crates outside, the round blue roof of a swimming pool, and a police car parked at the corner. Late afternoon light.
+Wanda: Entschuldigung, Frau Becker, gibt es hier einen Supermarkt? | ببخشید، خانم بکر، اینجا سوپرمارکت هست؟
+- Entschuldigung, Frau Becker, gibt es hier ein Supermarkt? | ببخشید، خانم بکر، اینجا سوپرمارکت هست؟
+- Entschuldigung, Frau Becker, gibt es hier einen Krankenhaus? | ببخشید، خانم بکر، اینجا بیمارستان هست؟
+why: Supermarkt با der می‌آید؛ بعد از es gibt می‌شود einen Supermarkt، مثل Ich möchte einen Tee. وندا خرید دارد، بیمارستان نمی‌خواهد!
+Frau Becker: Ja, dort, rechts! Und dort gibt es ein Schwimmbad und ein Krankenhaus. | بله، آنجا، سمت راست! آنجا یک استخر و یک بیمارستان هم هست.
+Wanda: Gibt es hier auch ein Hotel? | اینجا هتل هم هست؟
+- Gibt es hier auch einen Hotel? | اینجا هتل هم هست؟
+- Gibt es hier auch eine Hotel? | اینجا هتل هم هست؟
+why: Hotel با das می‌آید، پس ein Hotel. einen برای اسم‌های der است و eine برای die.
+Frau Becker: Ja, das Hotel ist nah. Und die Polizei ist da. | بله، هتل نزدیک است. پلیس هم آنجاست.
+role: Wanda
+
+new:
+Supermarkt | Gibt es hier einen Supermarkt? | این‌جا سوپرمارکت هست؟ | use: Supermarkt یعنی «سوپرمارکت». Supermarkt با der است؛ پس بعد از es gibt، مثل بعد از möchte، می‌شود einen Supermarkt. | tip: s اول مثل «ز» است: «زوپرمارکت». تکیه روی su است.
+Schwimmbad | Das Schwimmbad ist groß. | استخر بزرگ است. | use: Schwimmbad یعنی «استخر»: جایی که شنا می‌کنی. | tip: sch مثل «ش» و w مثل «و»: «شویم‌بات». d آخر مثل «ت».
+Hotel | Das Hotel ist alt. | هتل قدیمی است. | use: Hotel یعنی «هتل». از درس اول می‌شناسی‌اش؛ حالا با das: das Hotel. | tip: تکیه روی tel است و h واضح: «هوتِل».
+Krankenhaus | Das Krankenhaus ist dort. | بیمارستان آنجاست. | use: Krankenhaus یعنی «بیمارستان». krank یعنی «مریض» و Haus یعنی «خانه»: «خانهٔ مریض‌ها». | tip: دو تکه است: Kranken و Haus، «کرانکن-هاوس».
+Polizei | Die Polizei ist da. | پلیس آنجاست. | use: Polizei یعنی «پلیس». شمارهٔ پلیس در آلمان ۱۱۰ است. | tip: z مثل «تس» است و تکیه روی آخر: «پولیتسای».
+
+practice:
+Gibt es hier einen Supermarkt? | این‌جا سوپرمارکت هست؟
+Es gibt ein Schwimmbad in Kreuzberg. | در کرویتسبرگ یک استخر هست.
+Das Krankenhaus ist nah. | بیمارستان نزدیک است.
+Das Hotel ist links. | هتل سمت چپ است.
+Die Polizei ist dort. | پلیس آنجاست.
+Der Supermarkt ist groß. | سوپرمارکت بزرگ است.
+Gibt es hier ein Hotel? | اینجا هتل هست؟

@@ -1,0 +1,46 @@
+code: de-u20-l06
+title: رفتیم!
+can_do: بگویی کجا رفتی و کی آمد.
+
+scene: لنا به خانهٔ وندا آمده و آلبوم عکس سفر عید را ورق می‌زند. یک عکس او را می‌خنداند: وندا و امیر بالای یک تپهٔ کوچک، با دست‌های بالا، انگار به قلهٔ دماوند رسیده‌اند!
+image: Lena and Wanda sit on the floor of Wanda's room leaning against the bed, a photo album open on their knees. Lena laughs and points at a photo of Wanda and Amir on top of a small green hill above the Elbe river with ships far below, both with arms raised in victory. Warm evening light.
+Lena: Die Fotos sind schön! Wo ist das? | عکس‌ها قشنگ‌اند! اینجا کجاست؟
+Wanda: Das ist Hamburg. Am Samstag sind wir nach Hamburg gefahren. | این هامبورگ است. شنبه به هامبورگ رفتیم.
+- Das ist Hamburg. Am Samstag haben wir nach Hamburg gefahren. | این هامبورگ است. شنبه به هامبورگ رفتیم.
+- Das ist Hamburg. Morgen sind wir nach Hamburg gefahren. | این هامبورگ است. فردا به هامبورگ رفتیم.
+why: برای رفتن، آلمانی sein می‌گیرد، نه haben: wir sind gefahren. «فردا» هم با «رفتیم» جور نیست.
+Lena: Mit Amir? | با امیر؟
+Wanda: Ja! Und am Sonntag sind wir auf einen Berg gegangen. | آره! و یکشنبه از یک کوه بالا رفتیم.
+- Ja! Und am Sonntag haben wir auf einen Berg gegangen. | آره! و یکشنبه از یک کوه بالا رفتیم.
+- Nein! Und am Sonntag sind wir auf einen Berg gegangen. | نه! و یکشنبه از یک کوه بالا رفتیم.
+why: وندا با امیر رفته بود، پس «آره». و برای رفتن باز sein: wir sind gegangen.
+Lena: Ein Berg in Hamburg? | یک کوه در هامبورگ؟
+Wanda: Ja, ein Berg! Klein, aber ein Berg! | آره، یک کوه! کوچک، ولی کوه!
+- Nein, ein Berg! Klein, aber ein Berg! | نه، یک کوه! کوچک، ولی کوه!
+- Ja, ein Meer! Klein, aber ein Meer! | آره، یک دریا! کوچک، ولی دریا!
+why: لنا تعجب کرده که هامبورگ کوه دارد؛ وندا می‌خندد و می‌گوید «آره، یک کوه»، کوچک ولی کوه! در عکس هم کوه است، نه دریا.
+role: Wanda
+
+new:
+Berg | Der Berg ist klein. | کوه کوچک است. | use: Berg یعنی «کوه». اسمی از der است. با «بُرز» در «البرز» هم‌ریشه است! | tip: e کوتاه است و g آخر مثل «ک»: «بِرک».
+
+pattern: گذشته با sein: رفتن و آمدن
+ask: وندا گفت wir sind nach Hamburg gefahren، نه wir haben. بشنو: کدام فعل‌ها sein می‌گیرند؟
+see: Wir sind nach Hamburg gefahren. | به هامبورگ رفتیم.
+see: Wir sind auf einen Berg gegangen. | از یک کوه بالا رفتیم.
+see: Amir ist gekommen. | امیر آمد.
+note: فعل‌هایی که رفتن و آمدن از جایی به جای دیگر را می‌گویند، haben نمی‌گیرند؛ sein می‌گیرند: ich bin gefahren.
+note: sein مثل همیشه صرف می‌شود: ich bin، du bist، er ist، wir sind.
+note: شکلِ آخر جمله: fahren ← gefahren، gehen ← gegangen، kommen ← gekommen.
+row: ich | *bin* | gefahren | من رفتم (با ماشین یا قطار)
+row: wir | sind | *gefahren* | ما رفتیم (با ماشین یا قطار)
+row: wir | sind | *gegangen* | ما رفتیم
+row: er | ist | *gekommen* | او آمد
+
+practice:
+Ich bin nach Hamburg gefahren. | به هامبورگ رفتم.
+Wir sind ins Kino gegangen. | ما به سینما رفتیم.
+Paolo ist gestern gekommen. | پائولو دیروز آمد.
+Bist du mit dem Zug gefahren? | با قطار رفتی؟
+Der Berg ist klein. | کوه کوچک است.
+Am Sonntag sind wir zu Fuß gegangen. | یکشنبه پیاده رفتیم.

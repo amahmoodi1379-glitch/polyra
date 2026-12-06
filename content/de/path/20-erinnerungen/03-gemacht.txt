@@ -1,0 +1,44 @@
+code: de-u20-l03
+title: چه کار کردی؟
+can_do: بگویی چه کاری کردی: خریدم، یاد گرفتم، عکس گرفتم.
+
+scene: دوشنبه عصر. لوکاس با دوچرخه از جلوی خانهٔ وندا رد می‌شود و می‌ایستد. وندا یک جعبهٔ کیک در دست دارد و دوربینش از گردنش آویزان است.
+image: Late afternoon on Wanda's street in Neukölln. Lukas, on his bicycle with one foot on the ground, has stopped to chat; Wanda stands on the pavement holding a cake box from the bakery, an old film camera hanging round her neck. Summer light, linden trees, a café table in the background.
+Lukas: Hallo, Wanda! Was hast du am Wochenende gemacht? | سلام، وندا! آخر هفته چه کار کردی؟
+Wanda: Ich habe viel fotografiert. Und ich habe Kuchen gekauft! | زیاد عکس گرفتم. و کیک خریدم!
+- Ich habe viel fotografieren. | من زیاد عکس گرفتن دارم.
+- Ich mache morgen Fotos. Und Kuchen! | فردا عکس می‌گیرم. و کیک!
+why: لوکاس از آخر هفتهٔ گذشته پرسید، پس وندا می‌گوید چه کرده: habe ... fotografiert. «فردا» برای کاری است که هنوز نکرده.
+Lukas: Kuchen? Lecker! | کیک؟ خوشمزه!
+Wanda: Und du? Hast du gelernt? | تو چی؟ درس خواندی؟
+- Und du? Hast du lernen? | تو چی؟ درس خواندن داری؟
+- Und du? Bist du gelernt? | تو چی؟ تو یاد گرفته‌شده‌ای؟
+why: برای پرسیدن «درس خواندی؟» می‌گوییم Hast du gelernt?: با haben، و آخرش gelernt.
+Lukas: Ja, ich habe viel gelernt. Morgen ist die Prüfung! | آره، خیلی درس خواندم. فردا امتحان است!
+role: Wanda
+
+new:
+fotografieren | Ich habe viel fotografiert. | زیاد عکس گرفتم. | use: fotografieren یعنی «عکاسی کردن» یا «عکس گرفتن». Fotos machen را می‌شناسی؛ معنی‌اش یکی است. | tip: تکیه روی ie است: «فوتوگرافیرِن».
+
+pattern: گذشته با haben: ge…t
+ask: لوکاس پرسید Was hast du gemacht? و وندا گفت Ich habe Kuchen gekauft. بشنو: آخرِ جمله‌ها چه شکلی از machen و kaufen آمد؟
+see: Was hast du am Wochenende gemacht? | آخر هفته چه کار کردی؟
+see: Ich habe Kuchen gekauft. | کیک خریدم.
+see: Ich habe viel fotografiert. | زیاد عکس گرفتم.
+note: برای گفتن کاری که کرده‌ای، آلمانی دو تکه می‌آورد: haben، و یک شکل تازه از فعل در آخر جمله.
+note: این شکل برای خیلی از فعل‌ها این‌طور ساخته می‌شود: ge + فعل بی en + t. machen ← gemacht، kaufen ← gekauft، lernen ← gelernt.
+note: فعل‌هایی که با ieren تمام می‌شوند ge نمی‌گیرند: fotografieren ← fotografiert.
+note: haben مثل همیشه صرف می‌شود و جای دوم است: ich habe، du hast، er hat.
+row: ich | habe | *gemacht* | من انجام دادم
+row: ich | habe | *gekauft* | من خریدم
+row: ich | habe | *fotografiert* | من عکس گرفتم
+row: hast | du | *gelernt* | تو درس خواندی؟
+
+practice:
+Was hast du gemacht? | چه کار کردی؟
+Ich habe Brot gekauft. | نان خریدم.
+Hast du Fotos gemacht? | عکس گرفتی؟
+Wir haben Deutsch gelernt. | ما آلمانی یاد گرفتیم.
+Mia hat viel fotografiert. | میا زیاد عکس گرفت.
+Hast du gestern gelernt? | دیروز درس خواندی؟
+Ich habe ein Geschenk gekauft. | یک هدیه خریدم.

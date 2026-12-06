@@ -1,0 +1,47 @@
+code: de-u06-l06
+title: امروز چه کار می‌کنی؟
+can_do: بگویی امروز و فردا چه کار می‌کنی، با فعل در جای دوم.
+
+scene: صبح جمعه. میا به وندا زنگ تصویری می‌زند. وندا پشت میزش نشسته و کتاب‌ها و دفترهایش جلویش باز است؛ امروز باید درس بخواند.
+image: Morning in Wanda's small room at the student residence. Wanda sits at her desk surrounded by open German books and notebooks, holding up her phone for a video call; on the screen Mia waves from her art studio, paintbrush in hand. A mug of tea and a pencil cup on the desk, rooftops through the window.
+Mia: Hallo, Wanda! Was machst du heute? | سلام، وندا! امروز چه کار می‌کنی؟
+Wanda: Heute lerne ich Deutsch. | امروز آلمانی یاد می‌گیرم.
+- Heute ich lerne Deutsch. | امروز آلمانی یاد می‌گیرم.
+- Heute bin ich frei! | امروز آزادم!
+why: وقتی جمله با heute شروع می‌شود، فعل باز هم جای دوم است: Heute lerne ich. وندا امروز آزاد نیست؛ ببین چقدر کتاب جلویش است!
+Mia: Und morgen? | فردا چی؟
+Wanda: Morgen bin ich frei! | فردا آزادم!
+- Morgen ich bin frei! | فردا آزادم!
+- Morgen ist ich frei! | فردا آزادم!
+why: فعل دوم است، پس بعد از morgen می‌آید bin و بعد ich. با ich هم همیشه bin، نه ist.
+Mia: Morgen? Gut! Bis morgen, Wanda! | فردا؟ خوب! تا فردا، وندا!
+role: Wanda
+
+new:
+heute | Heute lerne ich Deutsch. | امروز آلمانی یاد می‌گیرم. | use: heute یعنی «امروز». می‌تواند اول جمله بیاید یا وسط آن: Heute lerne ich یا Ich lerne heute. | tip: eu مثل «اُی» است: «هُویته».
+morgen | Morgen bin ich frei. | فردا آزادم. | use: morgen یعنی «فردا». از Bis morgen! می‌شناسی‌اش. با Guten Morgen اشتباهش نکن: آنجا Morgen یعنی «صبح». | tip: r نرم است، نزدیک «غ»ِ سبک: «مُرگن».
+machen | Was machst du? | چه کار می‌کنی؟ | use: machen یعنی «انجام دادن» یا «درست کردن». Was machst du? سؤالِ همیشگی است: «چه کار می‌کنی؟». | tip: ch بعد از a از ته گلوست، مثل «خ»: «ماخن».
+frei | Ich bin frei. | آزادم. | use: frei یعنی «آزاد». Ich bin frei یعنی کار یا کلاس ندارم و وقتم خالی است. | tip: ei مثل «آی» است: «فرای».
+
+pattern: فعل همیشه دوم است
+ask: بشنو: Ich lerne heute و Heute lerne ich. جای ich و lerne چه شد؟
+see: Ich lerne heute Deutsch. | امروز آلمانی یاد می‌گیرم.
+see: Heute lerne ich Deutsch. | امروز آلمانی یاد می‌گیرم.
+note: در فارسی فعل آخر جمله است. در آلمانی فعل جای دوم را دارد.
+note: اگر جمله را با heute یا morgen شروع کنی، فعل باز هم دوم می‌ماند و ich بعد از فعل می‌آید.
+note: در سؤال با was هم همین است: Was machst du؟ اول was، دوم فعل.
+note: معنی عوض نمی‌شود؛ فقط ترتیب کلمه‌ها فرق دارد.
+row: was | *machst* | du | تو چه کار می‌کنی؟
+row: ich | *lerne* | heute | من امروز یاد می‌گیرم
+row: heute | *lerne* | ich | امروز من یاد می‌گیرم
+row: morgen | *bin* | ich | frei | فردا من آزادم
+
+practice:
+Was machst du heute? | امروز چه کار می‌کنی؟
+Heute lerne ich Deutsch. | امروز آلمانی یاد می‌گیرم.
+Morgen bin ich frei. | فردا آزادم.
+Ich bin heute frei. | امروز آزادم.
+Heute trinke ich Tee. | امروز چای می‌نوشم.
+Was machst du morgen? | فردا چه کار می‌کنی؟
+Morgen arbeite ich. | فردا کار می‌کنم.
+Bist du heute frei? | امروز آزادی؟

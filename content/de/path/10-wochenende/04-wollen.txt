@@ -1,0 +1,46 @@
+code: de-u10-l04
+title: می‌خواهم!
+can_do: بگویی چه کاری می‌خواهی بکنی و بگویی چیزی کیف می‌دهد.
+
+scene: شنبه عصر. لوکاس و وندا کاپشن به تن از پله‌ها پایین می‌روند. خانم بکر با سگ کوچکش از پیاده‌روی برمی‌گردد.
+image: The old staircase of the residence building on a Saturday evening. Lukas and Wanda, in jackets and scarves, hurry down the stairs, Lukas holding two cinema tickets; Frau Becker, coming up with her small dachshund, smiles and waves at them. Warm light from the stairwell window, the street lamps outside just switched on.
+Lukas: Wir wollen ins Kino gehen. Willst du mitkommen? | می‌خواهیم برویم سینما. می‌خواهی با ما بیایی؟
+Wanda: Ja, ich will mitkommen! Kino macht Spaß. | آره، می‌خواهم بیایم! سینما کیف می‌دهد.
+- Ja, ich willst mitkommen! Kino macht Spaß. | آره، می‌خواهم بیایم! سینما کیف می‌دهد.
+- Ja, du willst mitkommen! Kino macht Spaß. | آره، تو می‌خواهی بیایی! سینما کیف می‌دهد.
+why: با ich می‌گوییم will؛ willst برای du است. وندا هم از خودش می‌گوید، نه از لوکاس.
+Frau Becker: Ins Kino? Viel Spaß! | سینما؟ خوش بگذرد!
+Wanda: Danke, Frau Becker! | ممنون، خانم بکر!
+- Bitte, Frau Becker! | بفرمایید، خانم بکر!
+- Hallo, Frau Becker! Wie geht's? | سلام، خانم بکر! حالت چطوره؟
+why: خانم بکر برایشان آرزوی خوشی کرد؛ جوابش تشکر است. سلامِ تازه و Wie geht's? هم برای این وقت و برای خانم بکر جا ندارد.
+role: Wanda
+
+new:
+wollen | Willst du mitkommen? | می‌خواهی با ما بیایی؟ | use: wollen یعنی «خواستن». با آن می‌گویی چه کاری را می‌خواهی بکنی. ich will شبیه will انگلیسی است، ولی یعنی «می‌خواهم»، نه آینده. با دوست‌ها راحت است؛ در کافه و مغازه möchte مؤدبانه‌تر است. | tip: w مثل «و»: «وُلن». در will، i کوتاه است: «ویل».
+Spaß | Wir haben Spaß! | به ما خوش می‌گذرد! | use: Spaß یعنی «تفریح» یا «خوش گذشتن». Spaß haben یعنی «خوش گذراندن». | tip: sp اول کلمه مثل «اشپ» است، a کشیده و ß مثل «س»: «اشپاس».
+Spaß machen | Das macht Spaß! | این کیف می‌دهد! | use: یعنی «کیف دادن» یا «خوش گذشتن». وقتی کاری را با لذت می‌کنی، می‌گویی Das macht Spaß! | tip: macht را با «خ»ِ ته گلو بگو: «ماخت اشپاس».
+viel Spaß | Viel Spaß! | خوش بگذرد! | use: یعنی «خوش بگذرد!». وقتی کسی به سینما، مهمانی یا سفر می‌رود، به او می‌گویی Viel Spaß! | tip: v اینجا هم مثل «ف» است: «فیل اشپاس».
+
+pattern: wollen: می‌خواهم + کارِ اصلی آخر جمله
+ask: بشنو: لوکاس با wollen چه پرسید؟ mitkommen کجای جمله آمد؟
+see: Wir wollen ins Kino gehen. | می‌خواهیم برویم سینما.
+see: Willst du mitkommen? | می‌خواهی با ما بیایی؟
+note: wollen درست مثل können کار می‌کند: خودش دوم جمله است و کارِ اصلی آخر جمله: Ich will ins Kino gehen.
+note: با ich و er یک شکل دارد: will. با du می‌شود willst.
+note: آخر جمله، mitkommen یک‌تکه می‌ماند: Willst du mitkommen?
+note: Das macht Spaß یعنی «کیف می‌دهد». macht همان machen است، برای «او» و «این».
+row: ich | *will* | من می‌خواهم
+row: du | *willst* | تو می‌خواهی
+row: er | *will* | او می‌خواهد
+row: wir | *wollen* | ما می‌خواهیم
+row: das | *macht* | Spaß | کیف می‌دهد
+
+practice:
+Ich will ins Kino gehen. | می‌خواهم بروم سینما.
+Willst du mitkommen? | می‌خواهی با ما بیایی؟
+Wir wollen am Samstag schwimmen gehen. | می‌خواهیم شنبه برویم شنا.
+Lukas will Fußball spielen. | لوکاس می‌خواهد فوتبال بازی کند.
+Tanzen macht Spaß! | رقصیدن کیف می‌دهد!
+Viel Spaß, Mia! | خوش بگذرد، میا!
+Was willst du heute machen? | امروز می‌خواهی چه کار کنی؟

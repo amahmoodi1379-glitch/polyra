@@ -1,0 +1,48 @@
+code: de-u15-l01
+title: تکلیف
+can_do: دستورهای کلاس را بفهمی و از هم‌کلاسی‌ات بخواهی با هم تکلیف بنویسید.
+
+scene: ژانویه، اولین روز ترم دوم کلاس آلمانی. بیرون برف می‌بارد. در ترم دوم خانم نویمان به شاگردها «تو» می‌گوید؛ در کلاس‌های زبان آلمان این خیلی معمول است. شاگردها هنوز به او Sie می‌گویند.
+image: The classroom of the language school on a snowy January morning, snow falling past the tall windows. Frau Neumann stands at the front holding up an open textbook and pointing at a page; Paolo, at the desk next to Wanda, leans over to ask her something; Wanda holds out a few sheets of paper to him. Winter coats on the chairs.
+Frau Neumann: Guten Morgen! Seite zehn, bitte. Lest den Text! | صبح بخیر! صفحهٔ ده، لطفاً. متن را بخوانید!
+Paolo: Wanda, hast du Papier? | وندا، کاغذ داری؟
+Wanda: Ja, hier, bitte! | آره، بفرما!
+- Ja, ich bin Papier! | آره، من کاغذ هستم!
+- Nein, ich habe kein Papier. Hier, bitte! | نه، کاغذ ندارم. بفرما!
+why: وندا کاغذ دارد و به پائولو می‌دهد. «کاغذ ندارم» و بعد «بفرما» با هم جور نیست!
+Frau Neumann: Wanda, lies den Text, bitte! | وندا، متن را بخوان، لطفاً!
+Paolo: Machen wir die Hausaufgaben zusammen? | تکلیف‌ها را با هم بنویسیم؟
+Wanda: Ja, super! Heute am Nachmittag? | آره، عالی است! امروز بعدازظهر؟
+- Nein, danke! Zusammen, bitte! | نه، ممنون! با هم، لطفاً!
+- Ja, super! Lies den Text, Frau Neumann! | آره، عالی است! متن را بخوان، خانم نویمان!
+why: وندا قبول می‌کند و وقت پیشنهاد می‌دهد. «نه» و «با هم، لطفاً» با هم جور نیست، و به معلم با «تو» دستور نمی‌دهند!
+role: Wanda
+
+new:
+Seite | Seite zehn, bitte. | صفحهٔ ده، لطفاً. | use: Seite یعنی «صفحه»، صفحهٔ کتاب یا دفتر. معلم شمارهٔ صفحه را بعدش می‌گوید: Seite zehn. | tip: ei مثل «آی» است و s اول مثل «ز»: «زایته».
+Text | Der Text ist interessant. | متن جالب است. | use: Text یعنی «متن»؛ یک نوشتهٔ کوتاه یا بلند. اسمی از der است: der Text. | tip: x مثل «کس» است: «تِکست».
+Hausaufgabe | Die Hausaufgabe ist für morgen. | تکلیف برای فرداست. | use: Hausaufgabe یعنی «تکلیف» یا «مشق»: کاری که معلم برای خانه می‌دهد. Haus یعنی «خانه» و Aufgabe یعنی «کار». | tip: هر دو au مثل «آئو» هستند: «هائوس‌آئوفگابه».
+Hausaufgaben machen | Ich mache heute Hausaufgaben. | امروز تکلیف می‌نویسم. | use: Hausaufgaben machen یعنی «تکلیف نوشتن» یا «مشق نوشتن». آلمانی برای تکلیف machen می‌گوید، یعنی «انجام دادن». | tip: Hausaufgaben با en آخر، یعنی چندتا تکلیف: «هائوس‌آئوفگابن».
+Papier | Hast du Papier? | کاغذ داری؟ | use: Papier یعنی «کاغذ». اسمی از das است: das Papier. | tip: تکیه روی pier است و ie کشیده: «پاپیر». r آخر نرم است.
+
+pattern: دستور به تو، به شما (چند نفر) و به شما (مؤدبانه)
+ask: خانم نویمان یک بار به همه گفت Lest den Text! و یک بار به وندا Lies den Text!. بشنو: فرقشان چیست؟
+see: Lest den Text! | متن را بخوانید!
+see: Wanda, lies den Text, bitte! | وندا، متن را بخوان، لطفاً!
+note: وقتی به کسی می‌گویی کاری بکند، فعل اول جمله می‌آید، مثل Gehen Sie geradeaus!.
+note: به یک نفر که «تو» صدایش می‌کنی: du نمی‌آید و st آخر هم نمی‌آید: lies.
+note: به چند نفر با هم: فعلِ ihr، ولی بی ihr: lest، macht.
+note: مؤدبانه، به کسی که Sie صدایش می‌کنی: فعل و بعد Sie: lesen Sie.
+row: *lies* | den | Text | متن را بخوان (به یک نفر)
+row: *lest* | den | Text | متن را بخوانید (به چند نفر)
+row: *lesen* | Sie | den | Text | متن را بخوانید (مؤدبانه)
+row: *macht* | die | Hausaufgaben | تکلیف‌ها را بنویسید (به چند نفر)
+
+practice:
+Lies den Text, bitte! | متن را بخوان، لطفاً!
+Lest Seite zwölf! | صفحهٔ دوازده را بخوانید!
+Lesen Sie den Text, bitte. | لطفاً متن را بخوانید.
+Macht die Hausaufgaben! | تکلیف‌ها را بنویسید!
+Ich mache am Abend Hausaufgaben. | عصر تکلیف می‌نویسم.
+Hier ist Papier für dich. | این کاغذ برای توست.
+Der Text ist sehr lang. | متن خیلی بلند است.

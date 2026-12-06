@@ -1,0 +1,48 @@
+code: de-u07-l01
+title: به بانک می‌روم
+can_do: بگویی کجا می‌روی: به بانک، به پست یا به داروخانه.
+
+scene: صبح شنبه در راه‌پلهٔ خوابگاه. وندا باید به بانک برود و برای اولین بار در آلمان حساب باز کند. لوکاس سرما خورده و با دماغ قرمز از پله‌ها پایین می‌آید.
+image: Saturday morning on the wide old staircase of the student residence. Wanda, dressed to go out with her tote bag and a folder of papers, meets Lukas coming down the stairs with a red nose, a scarf wrapped round his neck and a tissue in his hand. Light from a tall stairwell window.
+Lukas: Hallo, Wanda! Gehst du zur Post? | سلام، وندا! به پست می‌روی؟
+Wanda: Nein, ich gehe zur Bank. Und du? | نه، به بانک می‌روم. تو چی؟
+- Nein, ich gehst zur Bank. Und du? | نه، به بانک می‌روم. تو چی؟
+- Ja, ich gehe zur Post. Und du? | آره، به پست می‌روم. تو چی؟
+why: با ich می‌گوییم gehe؛ gehst برای du است. و وندا امروز کارِ بانکی دارد، نه پستی.
+Lukas: Ich gehe zur Apotheke. | من به داروخانه می‌روم.
+Wanda: Zur Apotheke? Oh! Wie geht's, Lukas? | به داروخانه؟ اوه! حالت چطوره، لوکاس؟
+- Zur Apotheke? Super! Tschüss! | به داروخانه؟ عالی! خداحافظ!
+- Zur Apotheke? Ich gehe zur Lukas! | به داروخانه؟ من به لوکاس می‌روم!
+why: کسی که به داروخانه می‌رود احتمالاً مریض است؛ «عالی!» اصلاً مهربان نیست. وندا حال دوستش را می‌پرسد.
+Lukas: Nicht sehr gut ... | خیلی خوب نیستم...
+role: Wanda
+
+new:
+gehen | Ich gehe zur Bank. | به بانک می‌روم. | use: gehen یعنی «رفتن»، بیشتر پیاده. Wie geht's? را یادت هست؟ همان gehen است: کلمه‌به‌کلمه «چطور می‌رود؟». | tip: e کشیده است: «گِیئن». در gehe، h خوانده نمی‌شود: «گِیه».
+Bank | Die Bank ist dort. | بانک آنجاست. | use: Bank یعنی «بانک»، همان کلمهٔ فارسی. | tip: a کوتاه است و n و k با هم: «بانک».
+Post | Die Post ist nah. | اداره پست نزدیک است. | use: Post یعنی «پست»: هم اداره پست، هم نامه‌ها و بسته‌هایی که می‌رسند. | tip: o کوتاه است و st آخر واضح: «پُست».
+Apotheke | Wo ist die Apotheke? | داروخانه کجاست؟ | use: Apotheke یعنی «داروخانه». در آلمان داروخانه‌ها یک A بزرگِ قرمز بالای در دارند. | tip: th مثل «ت» ساده است و تکیه روی te: «آپوتِیکه».
+
+teaches:
+zur | به | Ich gehe zur Post. | به اداره پست می‌روم. | note: zur یعنی «به»، برای جاهایی که اسمشان با die می‌آید: die Bank، پس zur Bank. پیش از جاهای die همیشه zur بگو. u کشیده است: «تسور».
+
+pattern: gehen: می‌روم، می‌روی
+ask: لوکاس و وندا از رفتن حرف می‌زنند. بشنو: با ich و du چه می‌گویند؟
+see: Gehst du zur Post? | به پست می‌روی؟
+see: Ich gehe zur Bank. | به بانک می‌روم.
+note: gehen مثل wohnen است و عوض نمی‌شود: فقط آخرش با هر کس فرق می‌کند.
+note: با ich آخرش e، با du آخرش st و با er آخرش t.
+note: با wir همان gehen: Wir gehen zur Bank.
+row: ich | *gehe* | من می‌روم
+row: du | *gehst* | تو می‌روی
+row: er | *geht* | او می‌رود
+row: wir | *gehen* | ما می‌رویم
+
+practice:
+Ich gehe zur Bank. | به بانک می‌روم.
+Gehst du zur Post? | به پست می‌روی؟
+Lukas geht zur Apotheke. | لوکاس به داروخانه می‌رود.
+Wir gehen zusammen zur Bank. | با هم به بانک می‌رویم.
+Die Post ist nah. | اداره پست نزدیک است.
+Die Apotheke ist dort. | داروخانه آنجاست.
+Gehst du heute zur Apotheke? | امروز به داروخانه می‌روی؟

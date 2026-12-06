@@ -1,0 +1,44 @@
+code: de-u19-l03
+title: عوض کنیم؟
+can_do: بگویی سوار می‌شوی، پیاده می‌شوی یا باید قطار عوض کنی.
+
+scene: قطار روی سکو ایستاده و درهایش باز است. امیر هنوز دارد از ایستگاه عکس می‌گیرد. وندا عجله دارد: قطار ساعت ده حرکت می‌کند!
+image: The open door of a white train at the platform. Wanda, already one step inside, waves Amir in urgently; Amir, still holding up his phone to take a photo of the station, hurries towards the door with his backpack bouncing. A conductor with a whistle stands further down the platform.
+Wanda: Der Zug ist da! Steig ein, Amir! | قطار آمده! سوار شو، امیر!
+- Der Zug ist da! Steig aus, Amir! | قطار آمده! پیاده شو، امیر!
+- Der Zug ist da! Gute Nacht, Amir! | قطار آمده! شب بخیر، امیر!
+why: امیر هنوز روی سکوست و باید سوار قطار شود، نه پیاده. وقت خداحافظی هم نیست؛ با هم می‌روند!
+Amir: Müssen wir umsteigen? | باید قطار عوض کنیم؟
+Wanda: Nein. Wir steigen in Hamburg aus. | نه. در هامبورگ پیاده می‌شویم.
+- Nein. Wir steigen in Hamburg ein. | نه. در هامبورگ سوار می‌شویم.
+- Nein. Wir steigen in Teheran aus. | نه. در تهران پیاده می‌شویم.
+why: آن‌ها در برلین سوار می‌شوند و در هامبورگ پیاده: aus یعنی «بیرون». و این قطار به تهران نمی‌رود!
+Amir: Toll! Ich habe Hunger. | عالی! گرسنه‌ام.
+role: Wanda
+
+new:
+einsteigen | Wir steigen in Berlin ein. | در برلین سوار می‌شویم. | use: einsteigen یعنی «سوار شدن» قطار، اتوبوس یا ماشین. ein یعنی «تو»: «رفتن تو». | tip: st اولِ steigen مثل «اشت» است: «آین‌اِشتایگِن».
+aussteigen | Wir steigen in Hamburg aus. | در هامبورگ پیاده می‌شویم. | use: aussteigen یعنی «پیاده شدن». aus یعنی «بیرون»: «رفتن بیرون». | tip: «آئوس‌اِشتایگِن»؛ ei مثل «آی».
+umsteigen | Müssen wir umsteigen? | باید قطار عوض کنیم؟ | use: umsteigen یعنی «عوض کردن» قطار یا اتوبوس: پیاده می‌شوی و سوارِ یکی دیگر می‌شوی. | tip: u در um کوتاه است: «اوم‌اِشتایگِن».
+
+pattern: einsteigen، aussteigen، umsteigen
+ask: وندا گفت Steig ein! و Wir steigen in Hamburg aus. بشنو: ein و aus کجا آمدند؟
+see: Steig ein, Amir! | سوار شو، امیر!
+see: Wir steigen in Hamburg aus. | در هامبورگ پیاده می‌شویم.
+see: Müssen wir umsteigen? | باید قطار عوض کنیم؟
+note: هر سه از steigen ساخته شده‌اند: ein یعنی «تو»، aus یعنی «بیرون» و um یعنی «عوض».
+note: این تکه‌ها هم مثل an در anrufen آخر جمله می‌آیند: Wir steigen in Hamburg aus.
+note: به دوست می‌گویی Steig ein!؛ مثل Bleib im Bett!
+note: با müssen، فعل کامل و یک‌تکه آخر جمله می‌آید: Müssen wir umsteigen?
+row: *steig* | ein | سوار شو
+row: wir | *steigen* | aus | ما پیاده می‌شویم
+row: wir | müssen | *umsteigen* | ما باید قطار عوض کنیم
+
+practice:
+Steig ein! | سوار شو!
+Wir steigen in Hamburg aus. | در هامبورگ پیاده می‌شویم.
+Müssen wir umsteigen? | باید قطار عوض کنیم؟
+Nein, wir müssen nicht umsteigen. | نه، لازم نیست قطار عوض کنیم.
+Steig schnell ein! | زود سوار شو!
+In Hamburg steigen wir aus. | در هامبورگ پیاده می‌شویم.
+Wir steigen hier ein. | اینجا سوار می‌شویم.

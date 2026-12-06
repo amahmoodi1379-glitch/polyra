@@ -1,0 +1,35 @@
+code: de-u14-l02
+title: سفارش
+can_do: در رستوران غذایت را سفارش بدهی و از گارسون چیزی بخواهی.
+
+scene: گارسون برگشته تا سفارش بگیرد. میا عاشق پیتزاست و وندا امشب غذای سبک می‌خواهد.
+image: The same cosy restaurant table, now with two glasses of water. The Kellner stands beside the table holding a small notepad and pen; Mia points at the menu excitedly, Wanda lowers her menu and smiles at him. Later, a huge pizza arrives on a big plate, too big for the table.
+Kellner: Möchten Sie bestellen? | می‌خواهید سفارش بدهید؟
+Mia: Ja! Ich hätte gern eine Pizza. | بله! یک پیتزا می‌خواستم.
+Wanda: Und ich nehme einen Salat. | و من یک سالاد می‌گیرم.
+- Und ich nehme einen Teller. | و من یک بشقاب می‌گیرم.
+- Und ich bin ein Salat. | و من یک سالاد هستم.
+why: وندا غذایش را سفارش می‌دهد، پس سالاد می‌گیرد. بشقاب که غذا نیست! و وندا سالاد نیست.
+Kellner: Eine Pizza und einen Salat. Sehr gut! | یک پیتزا و یک سالاد. خیلی خوب!
+Mia: Oh, die Pizza ist sehr groß! Wanda, möchtest du auch Pizza? | اوه، پیتزا خیلی بزرگ است! وندا، تو هم پیتزا می‌خواهی؟
+Wanda: Ja! Entschuldigung, einen Teller, bitte! | آره! ببخشید، یک بشقاب، لطفاً!
+- Nein! Entschuldigung, einen Teller, bitte! | نه! ببخشید، یک بشقاب، لطفاً!
+- Ja! Entschuldigung, einen Kellner, bitte! | آره! ببخشید، یک گارسون، لطفاً!
+why: وندا پیتزا می‌خواهد، پس «آره» می‌گوید و برای پیتزا از گارسون یک بشقاب می‌خواهد. گارسون که همین‌جاست!
+role: Wanda
+
+new:
+bestellen | Möchten Sie bestellen? | می‌خواهید سفارش بدهید؟ | use: bestellen یعنی «سفارش دادن»: در رستوران غذا می‌خواهی، یا چیزی را از اینترنت می‌خری. گارسون همیشه می‌پرسد Möchten Sie bestellen?. | tip: e اول خیلی کوتاه است و تکیه روی stel: «بِشتِلن». st اینجا «شت» است.
+Kellner | Der Kellner ist sehr nett. | گارسون خیلی مهربان است. | use: Kellner یعنی «گارسون»، کسی که در رستوران یا کافه سفارش می‌گیرد. اسمی از der است: der Kellner. | tip: e کوتاه است و ll یک «ل» محکم: «کِلنِر». r آخر تقریباً شنیده نمی‌شود.
+Pizza | Ich hätte gern eine Pizza. | یک پیتزا می‌خواستم. | use: Pizza یعنی «پیتزا»؛ آن را از اول می‌شناسی. حالا بدان که اسمی از die است: die Pizza، eine Pizza. | tip: zz مثل «تس» است: «پیتسا».
+Salat | Ich nehme einen Salat. | من یک سالاد می‌گیرم. | use: Salat یعنی «سالاد». در رستوران با nehmen می‌گویی چه می‌خواهی: Ich nehme einen Salat. اسمی از der است، پس einen Salat. | tip: تکیه روی دومی است و a آخر کشیده: «زالات». s اول مثل «ز» است.
+Teller | Einen Teller, bitte! | یک بشقاب، لطفاً! | use: Teller یعنی «بشقاب». اسمی از der است، پس وقتی یکی می‌خواهی می‌گویی einen Teller. | tip: e کوتاه است: «تِلِر». r آخر تقریباً شنیده نمی‌شود.
+
+practice:
+Ich möchte bestellen, bitte. | می‌خواهم سفارش بدهم، لطفاً.
+Der Salat ist sehr lecker. | سالاد خیلی خوشمزه است.
+Die Pizza ist groß, aber der Teller ist klein. | پیتزا بزرگ است، اما بشقاب کوچک است.
+Wo ist der Kellner? | گارسون کجاست؟
+Mia nimmt eine Pizza. | میا یک پیتزا می‌گیرد.
+Ich nehme einen Salat ohne Tomaten. | من یک سالاد بدون گوجه‌فرنگی می‌گیرم.
+Der Kellner ist sehr nett. | گارسون خیلی مهربان است.

@@ -1,0 +1,46 @@
+code: de-u13-l01
+title: در بازار
+can_do: بگویی چه لازم داری و چه می‌خری.
+
+scene: جمعه، بازار ترکی کنار کانالِ نوی‌کُلن (مای‌باخ‌اوفر). غرفه‌ها پر از میوه، سبزی، نان و پنیر است و فروشنده‌ها بلند جنس‌هایشان را تعریف می‌کنند. میا وندا را برای اولین بار به این بازار آورده.
+image: The Turkish market on the canal bank in Berlin on a cold, sunny Friday: long rows of stalls under striped awnings, piles of tomatoes, peppers, oranges, flat breads and olives, the canal and bare trees behind. Mia, in her denim overalls under a coat, points at a stall; Wanda, with her canvas tote bag, looks at the tomatoes; the Verkäufer in his green apron holds up a tomato and smiles. Lively, colourful, no written signs.
+Mia: Was brauchst du? | چه لازم داری؟
+Wanda: Ich brauche Gemüse. Ich kaufe Tomaten. | سبزیجات لازم دارم. گوجه‌فرنگی می‌خرم.
+- Ich brauchst Gemüse. Ich kaufe Tomaten. | سبزیجات لازم دارم. گوجه‌فرنگی می‌خرم.
+- Ich brauche Gemüse. Ich kaufe ein Bett. | سبزیجات لازم دارم. یک تخت‌خواب می‌خرم.
+why: با ich می‌گوییم brauche؛ brauchst برای du است. و در بازارِ سبزی که تخت‌خواب نمی‌فروشند!
+Verkäufer: Die Tomaten hier sind sehr gut! | گوجه‌فرنگی‌های اینجا خیلی خوب‌اند!
+Wanda: Gut, ich nehme die Tomaten! | خوب است، گوجه‌فرنگی‌ها را برمی‌دارم!
+- Gut, ich nimmt die Tomaten! | خوب است، گوجه‌فرنگی‌ها را برمی‌دارم!
+- Danke, ich brauche keine Tomaten! | ممنون، گوجه‌فرنگی لازم ندارم!
+why: با ich می‌گوییم nehme؛ nimmt برای «او» است. و وندا همین الان گفت گوجه‌فرنگی می‌خرد!
+Mia: Ich mag den Markt! | من این بازار را دوست دارم!
+role: Wanda
+
+new:
+Markt | Der Markt ist am Freitag. | بازار جمعه است. | use: Markt یعنی «بازار». بازارِ ترکیِ کنار کانال هفته‌ای دو بار برپاست: سه‌شنبه و جمعه. | tip: a کوتاه است: «مارکت».
+kaufen | Ich kaufe Tomaten. | گوجه‌فرنگی می‌خرم. | use: kaufen یعنی «خریدن». einkaufen یعنی «خرید کردن» به‌طور کلی؛ با kaufen می‌گویی دقیقاً چه می‌خری. | tip: au مثل «آئو» است: «کائوفن».
+brauchen | Was brauchst du? | چه لازم داری؟ | use: brauchen یعنی «لازم داشتن» یا «احتیاج داشتن». | tip: au مثل «آئو» و ch بعد از آن از ته گلو، مثل «خ»: «برائوخن».
+Gemüse | Ich brauche Gemüse. | سبزیجات لازم دارم. | use: Gemüse یعنی «سبزیجات» یا «صیفی»: گوجه، سیب‌زمینی، خیار و... همیشه das Gemüse، و جمع ندارد. | tip: ü را گرد بگو و s مثل «ز»: «گِموُزه».
+Tomate | Die Tomate ist sehr gut. | این گوجه‌فرنگی خیلی خوب است. | use: Tomate یعنی «گوجه‌فرنگی». | tip: o کشیده و a کشیده: «توماته».
+
+pattern: brauchen و kaufen
+ask: بشنو: brauche و brauchst. یک گوجه و چندتا گوجه چه فرقی دارند؟
+see: Ich brauche Gemüse. | سبزیجات لازم دارم.
+see: Was brauchst du? | چه لازم داری؟
+note: brauchen و kaufen باقاعده‌اند، مثل wohnen: ich brauche، du brauchst؛ ich kaufe، du kaufst.
+note: بعد از brauchen چیزی می‌آید که لازم داری: Ich brauche Gemüse.
+note: Tomate با n جمع می‌شود: die Tomaten.
+row: ich | *brauche* | من لازم دارم
+row: du | *brauchst* | تو لازم داری
+row: ich | *kaufe* | من می‌خرم
+row: die | Tomate | die | *Tomaten* | گوجه‌فرنگی، گوجه‌فرنگی‌ها
+
+practice:
+Was brauchst du? | چه لازم داری؟
+Ich brauche Tomaten. | گوجه‌فرنگی لازم دارم.
+Wir kaufen Gemüse. | سبزیجات می‌خریم.
+Der Markt ist am Freitag. | بازار جمعه است.
+Brauchst du Milch? | شیر لازم داری؟
+Die Tomaten sind sehr gut. | گوجه‌فرنگی‌ها خیلی خوب‌اند.
+Ich kaufe heute Brot. | امروز نان می‌خرم.

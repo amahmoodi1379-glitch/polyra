@@ -1,0 +1,53 @@
+code: de-u14-l03
+title: خوشمزه است؟
+can_do: «نوش جان» بگویی، بپرسی غذا خوشمزه است یا نه، و نوشیدنی را با لیوان و بطری بخواهی.
+
+scene: غذا رسیده. در آلمان پیش از خوردن به هم می‌گویند Guten Appetit. آب هم در رستوران‌های آلمان معمولاً مجانی نیست و آن را بطری‌ای سفارش می‌دهند.
+image: The restaurant table with the food: a big pizza for Mia, a colourful salad for Wanda. The Kellner sets down a bottle of water and two empty glasses and wishes them a good meal; Mia, fork in hand, looks at Wanda curiously while Wanda takes her first bite with a happy face. A cup of tea steams beside her plate.
+Kellner: Guten Appetit! | نوش جان!
+Wanda: Danke! | ممنون!
+- Gute Nacht! | شب بخیر!
+- Auf Wiedersehen! | خداحافظ!
+why: گارسون غذا را آورده و «نوش جان» می‌گوید؛ وندا تشکر می‌کند. هنوز وقت خداحافظی و خواب نیست!
+Mia: Schmeckt es dir? | خوشمزه است؟
+Wanda: Ja, sehr lecker! | آره، خیلی خوشمزه است!
+- Ja, ich heiße Wanda! | آره، اسم من وندا است!
+- Nein, danke! Tschüss! | نه، ممنون! خداحافظ!
+why: میا می‌پرسد غذا به دهان وندا مزه می‌دهد یا نه؛ وندا می‌گوید خیلی خوشمزه است. میا اسم وندا را که می‌داند!
+Wanda: Entschuldigung! Eine Flasche Wasser und zwei Gläser, bitte. | ببخشید! یک بطری آب و دو لیوان، لطفاً.
+- Entschuldigung! Eine Flasche Wasser und zwei Teller, bitte. | ببخشید! یک بطری آب و دو بشقاب، لطفاً.
+- Entschuldigung! Eine Tasse Wasser und zwei Kellner, bitte. | ببخشید! یک فنجان آب و دو گارسون، لطفاً.
+why: آب را با لیوان می‌خورند، نه با بشقاب! و آب را در فنجان نمی‌آورند؛ گارسون هم یکی کافی است.
+Mia: Und eine Tasse Tee für Wanda! | و یک فنجان چای برای وندا!
+role: Wanda
+
+new:
+guten Appetit | Guten Appetit! | نوش جان! | use: guten Appetit یعنی «نوش جان». درست پیش از اینکه غذا خوردن را شروع کنید، به هم می‌گویید؛ گارسون هم وقتی غذا را می‌آورد همین را می‌گوید. جوابش Danke! است. | tip: تکیه روی tit است: «گوتن آپه‌تیت». A اولِ Appetit کوتاه است.
+schmecken | Schmeckt es dir? | خوشمزه است؟ | use: schmecken یعنی «مزه دادن». Schmeckt es dir? یعنی «غذا به دهانت مزه می‌دهد؟»، یعنی «خوشمزه است؟». | tip: sch مثل «ش» است و e کوتاه: «شمِکت».
+Glas | Ein Glas Wasser, bitte. | یک لیوان آب، لطفاً. | use: Glas یعنی «لیوان». اسمی از das است: das Glas. برای یک لیوان آب لازم نیست بگویی «از»: ein Glas Wasser. | tip: a کشیده است و s آخر مثل «س»: «گلاس».
+Flasche | Eine Flasche Wasser, bitte. | یک بطری آب، لطفاً. | use: Flasche یعنی «بطری». اسمی از die است: eine Flasche Wasser یعنی «یک بطری آب». | tip: a کوتاه است و sch مثل «ش»: «فلاشه».
+Tasse | Eine Tasse Tee, bitte. | یک فنجان چای، لطفاً. | use: Tasse یعنی «فنجان»، برای چای و قهوه. اسمی از die است: eine Tasse Tee. | tip: a کوتاه است و ss مثل «س»: «تاسه».
+
+teaches:
+Gläser | لیوان‌ها | Zwei Gläser, bitte! | دو لیوان، لطفاً! | note: Gläser یعنی «لیوان‌ها»، چندتا Glas. a آن ä می‌شود و آخرش er می‌آید: das Glas، die Gläser. ä مثل «اِ»ی کشیده است: «گلِزِر».
+
+pattern: Schmeckt es dir?
+ask: میا پرسید Schmeckt es dir?. بشنو: «به تو» در این سؤال کجاست؟
+see: Schmeckt es dir? | خوشمزه است؟
+see: Die Pizza schmeckt sehr gut! | پیتزا خیلی خوشمزه است!
+note: آلمانی کلمه‌به‌کلمه می‌گوید: «مزه می‌دهد آن به تو؟».
+note: dir یعنی «به تو»؛ آن را از Und dir? می‌شناسی.
+note: سؤال با فعل شروع می‌شود: schmeckt اول، بعد es، بعد dir.
+note: برای یک چیز، آخر فعل t می‌آید: es schmeckt، die Pizza schmeckt.
+row: es | *schmeckt* | مزه می‌دهد، خوشمزه است
+row: die | Pizza | *schmeckt* | پیتزا خوشمزه است
+row: schmeckt | es | *dir* | (به تو) خوشمزه است؟
+
+practice:
+Guten Appetit, Mia! | نوش جان، میا!
+Die Suppe schmeckt sehr gut. | سوپ خیلی خوشمزه است.
+Schmeckt es dir? Ja, sehr lecker! | خوشمزه است؟ آره، خیلی خوشمزه است!
+Zwei Gläser Saft, bitte. | دو لیوان آب‌میوه، لطفاً.
+Eine Tasse Kaffee mit Milch, bitte. | یک فنجان قهوه با شیر، لطفاً.
+Die Flasche ist groß. | بطری بزرگ است.
+Der Kuchen schmeckt super! | کیک فوق‌العاده خوشمزه است!

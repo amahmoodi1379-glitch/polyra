@@ -1,0 +1,44 @@
+code: de-u06-l07
+title: تنها یا با هم؟
+can_do: جمله‌ها را با und، aber و oder به هم وصل کنی و از آشپزی بگویی.
+
+scene: عصر در آشپزخانهٔ خوابگاه. وندا می‌خواهد برای اولین بار در برلین غذای ایرانی بپزد: برنج و خورش. لنا با یک قابلمهٔ خالی وارد می‌شود.
+image: Evening in the shared kitchen of the student residence. Wanda stands at the stove with a pot of rice and a jar of saffron, sleeves rolled up; Lena comes in holding an empty saucepan and looks hopefully at the steaming pot. Herbs and onions on the counter, a warm yellow lamp, steam rising.
+Lena: Kochst du heute? Allein oder zusammen? | امروز آشپزی می‌کنی؟ تنها یا با هم؟
+Wanda: Zusammen! Ich koche, und du kochst auch. | با هم! من آشپزی می‌کنم و تو هم آشپزی می‌کنی.
+- Zusammen! Ich koche allein. | با هم! من تنها آشپزی می‌کنم.
+- Zusammen! Ich kochst, und du koche auch. | با هم! من آشپزی می‌کنم و تو هم آشپزی می‌کنی.
+why: zusammen یعنی «با هم»، پس «تنها» با آن جور درنمی‌آید. با ich می‌گوییم koche و با du می‌گوییم kochst.
+Lena: Gut! Aber ich koche nicht gut! | خوب! ولی من خوب آشپزی نمی‌کنم!
+Wanda: Kein Problem! Wir kochen zusammen. | مشکلی نیست! با هم آشپزی می‌کنیم.
+- Kein Problem! Ich koche nicht. | مشکلی نیست! من آشپزی نمی‌کنم.
+- Kein Problem! Du kochst allein. | مشکلی نیست! تو تنها آشپزی می‌کنی.
+why: وندا همین حالا گفت «با هم»؛ لنا هم خوب آشپزی بلد نیست. پس با هم می‌پزند، نه تنها!
+role: Wanda
+
+new:
+kochen | Ich koche gern. | من آشپزی را دوست دارم. | use: kochen یعنی «آشپزی کردن» و «پختن». Ich koche یعنی «آشپزی می‌کنم». | tip: o کوتاه است و ch از ته گلو، مثل «خ»: «کُخن».
+allein | Ich wohne allein. | من تنها زندگی می‌کنم. | use: allein یعنی «تنها» یا «به‌تنهایی»، بدون کس دیگر. | tip: تکیه روی بخش دوم است و ei مثل «آی»: «آلاین».
+zusammen | Wir kochen zusammen. | ما با هم آشپزی می‌کنیم. | use: zusammen یعنی «با هم». ضدِ allein است. | tip: z اول مثل «تس» است و s وسط مثل «ز»: «تسوزامن».
+oder | Tee oder Kaffee? | چای یا قهوه؟ | use: oder یعنی «یا». وقتی دو چیز را پیشنهاد می‌کنی و یکی را باید انتخاب کرد، oder وسطشان می‌آید. | tip: o کشیده است و r آخر نرم: «اُودا».
+
+pattern: und، aber، oder
+ask: لنا و وندا دو تکه را به هم وصل کردند. بشنو: کدام کلمه «و» است، کدام «ولی» و کدام «یا»؟
+see: Allein oder zusammen? | تنها یا با هم؟
+see: Ich koche, und du kochst auch. | من آشپزی می‌کنم و تو هم آشپزی می‌کنی.
+see: Gut! Aber ich koche nicht gut! | خوب! ولی من خوب آشپزی نمی‌کنم!
+note: und یعنی «و»، aber یعنی «ولی» و oder یعنی «یا».
+note: هر سه دو تکه یا دو جمله را به هم وصل می‌کنند.
+note: بعد از آن‌ها ترتیب جمله عوض نمی‌شود: und du kochst، aber ich koche.
+row: ich | koche | *und* | du | kochst | من آشپزی می‌کنم و تو آشپزی می‌کنی
+row: ich | koche | *aber* | nicht | gut | ولی من خوب آشپزی نمی‌کنم
+row: allein | *oder* | zusammen | تنها یا با هم
+
+practice:
+Tee oder Kaffee? | چای یا قهوه؟
+Ich koche, und Lena isst. | من آشپزی می‌کنم و لنا می‌خورد.
+Kochst du gern? | آشپزی دوست داری؟
+Lernst du allein oder zusammen mit Paolo? | تنها درس می‌خوانی یا با پائولو؟
+Ich koche nicht gut, aber ich esse gern! | خوب آشپزی نمی‌کنم، ولی خوردن را دوست دارم!
+Wir kochen heute zusammen. | امروز با هم آشپزی می‌کنیم.
+Wohnst du allein? | تنها زندگی می‌کنی؟

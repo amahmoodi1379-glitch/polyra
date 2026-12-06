@@ -1,0 +1,52 @@
+code: de-u15-l05
+title: نمی‌دانم!
+can_do: بگویی سؤال داری، بپرسی چیزی به آلمانی چه می‌شود، و بگویی می‌دانی یا نمی‌دانی.
+
+scene: وسط درس، وندا عکس یک یخچال را در کتاب می‌بیند و اسمش را یادش نمی‌آید.
+image: The classroom; Wanda raises her hand and points at a picture of a fridge in her open textbook. Paolo beside her shrugs with a funny face. Frau Neumann at the front smiles and gives a thumbs up. Snow on the window sill outside.
+Wanda: Frau Neumann, ich habe eine Frage. | خانم نویمان، یک سؤال دارم.
+- Frau Neumann, ich bin eine Frage. | خانم نویمان، من یک سؤال هستم.
+- Frau Neumann, du hast eine Frage? | خانم نویمان، تو سؤال داری؟
+why: وندا سؤال دارد، پس ich habe eine Frage. با Ich bin می‌شود «من یک سؤال هستم»! و سؤال را خود وندا دارد، نه معلم.
+Frau Neumann: Ja, bitte? | بله، بفرمایید؟
+Wanda: Wie sagt man das auf Deutsch? | این را به آلمانی چطور می‌گویند؟
+- Wie heißt du auf Deutsch? | اسمت به آلمانی چیست؟
+- Wie geht's auf Deutsch? | به آلمانی حالت چطور است؟
+why: وندا اسم آلمانی یک چیز را می‌خواهد بداند، پس می‌پرسد Wie sagt man das auf Deutsch?.
+Paolo: Ich weiß es nicht. Frau Neumann weiß es! | من نمی‌دانم. خانم نویمان می‌داند!
+Frau Neumann: Gute Frage! Das ist ein Kühlschrank. | سؤال خوبی است! این یک یخچال است.
+role: Wanda
+
+new:
+eine Frage haben | Ich habe eine Frage. | یک سؤال دارم. | use: eine Frage haben یعنی «سؤال داشتن». در کلاس دستت را بالا می‌بری و می‌گویی Ich habe eine Frage. | tip: «آینه فراگه هابن»؛ a در Frage کشیده است.
+wissen | Ich weiß es nicht. | نمی‌دانم. | use: wissen یعنی «دانستن»: یک خبر، یک جواب یا یک چیز را دانستن. آدم و جا را kennen می‌کنی، ولی جواب را wissen. | tip: i کوتاه است و ss مثل «س»: «ویسن».
+sagen | Wie sagt man das? | این را چطور می‌گویند؟ | use: sagen یعنی «گفتن». Wie sagt man das? یعنی «این را چطور می‌گویند؟». | tip: a کشیده است و s اول مثل «ز»: «زاگن».
+auf Deutsch | Was ist das auf Deutsch? | این به آلمانی چیست؟ | use: auf Deutsch یعنی «به آلمانی». برای هر زبانی همین‌طور: auf Persisch یعنی «به فارسی». | tip: au مثل «آئو» است و eu در Deutsch مثل «اُی»: «آئوف دُیچ».
+Sprache | Eine Sprache lernen ist nicht leicht. | یاد گرفتن یک زبان آسان نیست. | use: Sprache یعنی «زبان»، مثل آلمانی یا فارسی. از sprechen می‌آید. | tip: sp اول «شپ» است و ch بعد از a از ته گلو: «شپراخه».
+
+teaches:
+man | آدم، کسی | Wie sagt man das auf Deutsch? | این را به آلمانی چطور می‌گویند؟ | note: man یعنی «آدم» یا «کسی»، وقتی کسِ مشخصی منظور نیست؛ مثل «می‌گویند» در فارسی. man با یک n است؛ Mann با دو n یعنی «مرد».
+gute | خوب | Gute Frage! | سؤال خوبی است! | note: gute همان gut است، وقتی پیش از یک اسمِ die می‌آید: die Frage، gute Frage. آن را در gute Nacht هم شنیده‌ای.
+
+pattern: wissen: می‌دانم
+ask: پائولو گفت Ich weiß es nicht و بعد Frau Neumann weiß es!. بشنو: با ich و با خانم نویمان، فعل چه شکلی دارد؟
+see: Ich weiß es nicht. | نمی‌دانم.
+see: Frau Neumann weiß es! | خانم نویمان می‌داند!
+note: wissen یعنی «دانستن».
+note: با ich و er هر دو weiß است، بی هیچ چیز اضافه؛ مثل ich muss و er muss.
+note: با du آخرش t می‌آید: du weißt.
+note: Ich weiß es nicht یعنی «نمی‌دانم». es یعنی «آن»: «آن را نمی‌دانم».
+row: ich | *weiß* | من می‌دانم
+row: du | *weißt* | تو می‌دانی
+row: er | *weiß* | او می‌داند
+row: wie | *sagt* | man | das | این را چه می‌گویند؟
+
+practice:
+Ich habe eine Frage. | یک سؤال دارم.
+Weißt du die Antwort? | جواب را می‌دانی؟
+Ich weiß es nicht. | نمی‌دانم.
+Wie sagt man das auf Deutsch? | این را به آلمانی چطور می‌گویند؟
+Was sagt Paolo? | پائولو چه می‌گوید؟
+Paolo weiß alles! | پائولو همه چیز را می‌داند!
+Gute Frage! | سؤال خوبی است!
+Deutsch ist eine Sprache, Persisch auch. | آلمانی یک زبان است، فارسی هم.

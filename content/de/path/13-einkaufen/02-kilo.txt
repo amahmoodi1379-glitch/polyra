@@ -1,0 +1,45 @@
+code: de-u13-l02
+title: یک کیلو، لطفاً
+can_do: بگویی چقدر از چیزی می‌خواهی: کیلو، گرم و لیتر.
+
+scene: همان بازار. وندا جلوی غرفهٔ سیب‌زمینی و گوجه است. فروشنده ترازوی قدیمی‌اش را آماده کرده.
+image: A vegetable stall at the canal market. The Verkäufer weighs potatoes on an old metal scale and looks at Wanda questioningly; Wanda counts on her fingers, her tote bag open. Crates of potatoes and tomatoes, a few bottles of milk and ayran in a cool box at the side. Cold bright light.
+Verkäufer: Kartoffeln? Wie viel möchten Sie? | سیب‌زمینی؟ چقدر می‌خواهید؟
+Wanda: Ein Kilo Kartoffeln und 500 Gramm Tomaten, bitte. | یک کیلو سیب‌زمینی و پانصد گرم گوجه‌فرنگی، لطفاً.
+- Ein Kilo Kartoffel und 500 Gramm Tomaten, bitte. | یک کیلو سیب‌زمینی و پانصد گرم گوجه‌فرنگی، لطفاً.
+- Ein Liter Kartoffeln, bitte. | یک لیتر سیب‌زمینی، لطفاً.
+why: سیب‌زمینی‌ها چندتا هستند، پس Kartoffeln. سیب‌زمینی را هم با کیلو می‌خرند، نه با لیتر!
+Verkäufer: Gern! Und Milch? Ein Liter? | با کمال میل! شیر چی؟ یک لیتر؟
+Wanda: Nein, danke. Wie viel kostet das? | نه، ممنون. چقدر می‌شود؟
+- Nein, danke. Wie alt kostet das? | نه، ممنون. چند سالش می‌شود؟
+- Ja, bitte, zwei Kilo Milch! | آره، لطفاً، دو کیلو شیر!
+why: برای قیمت می‌پرسیم Wie viel kostet das?؛ wie alt برای سن است. شیر را هم با لیتر می‌خرند، نه کیلو!
+Verkäufer: Drei Euro, bitte. | سه یورو، لطفاً.
+role: Wanda
+
+new:
+wie viel | Wie viel möchten Sie? | چقدر می‌خواهید؟ | use: wie viel یعنی «چقدر» یا «چندتا». آن را از Wie viel kostet das? می‌شناسی. | tip: v در viel مثل «ف» است: «وی فیل».
+Kilo | Ein Kilo Kartoffeln, bitte. | یک کیلو سیب‌زمینی، لطفاً. | use: Kilo یعنی «کیلو»، درست مثل فارسی. | tip: i کشیده است: «کیلو».
+Gramm | 500 Gramm Tomaten, bitte. | پانصد گرم گوجه‌فرنگی، لطفاً. | use: Gramm یعنی «گرم» برای وزن. | tip: a کوتاه است: «گرام».
+Liter | Ein Liter Milch, bitte. | یک لیتر شیر، لطفاً. | use: Liter یعنی «لیتر»؛ برای شیر، آب و آب‌میوه. | tip: i کشیده و er آخر «ا»ی کوتاه: «لیتا».
+Kartoffel | Die Kartoffel ist groß. | سیب‌زمینی بزرگ است. | use: Kartoffel یعنی «سیب‌زمینی». آلمانی‌ها تقریباً هر روز Kartoffel می‌خورند! | tip: صدا را روی tof محکم کن: «کارتُفِل».
+
+pattern: بعد از مقدار، اسم بی‌واسطه می‌آید
+ask: بشنو: Ein Kilo Kartoffeln. بین Kilo و Kartoffeln کلمه‌ای هست؟
+see: Ein Kilo Kartoffeln, bitte. | یک کیلو سیب‌زمینی، لطفاً.
+see: Ein Liter Milch, bitte. | یک لیتر شیر، لطفاً.
+note: درست مثل فارسی: «یک کیلو سیب‌زمینی». بین مقدار و چیز هیچ کلمه‌ای نمی‌آید.
+note: Kilo، Gramm و Liter بعد از عدد جمع نمی‌شوند: zwei Kilo، 500 Gramm.
+note: ولی چیزهایی که می‌شود شمرد، جمع می‌آیند: ein Kilo Kartoffeln، 500 Gramm Tomaten.
+row: ein | Kilo | *Kartoffeln* | یک کیلو سیب‌زمینی
+row: 500 | *Gramm* | Tomaten | پانصد گرم گوجه‌فرنگی
+row: zwei | *Kilo* | Tomaten | دو کیلو گوجه‌فرنگی
+
+practice:
+Wie viel möchten Sie? | چقدر می‌خواهید؟
+Ein Kilo Kartoffeln, bitte. | یک کیلو سیب‌زمینی، لطفاً.
+Zwei Kilo Tomaten, bitte. | دو کیلو گوجه‌فرنگی، لطفاً.
+Ich brauche einen Liter Milch. | یک لیتر شیر لازم دارم.
+500 Gramm Käse, bitte. | پانصد گرم پنیر، لطفاً.
+Wie viel kostet ein Kilo? | یک کیلو چند است؟
+Die Kartoffeln sind gut. | سیب‌زمینی‌ها خوب‌اند.

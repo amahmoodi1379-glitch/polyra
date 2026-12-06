@@ -1,0 +1,43 @@
+code: de-u07-l08
+title: آهسته‌تر، لطفاً!
+can_do: وقتی چیزی را نمی‌فهمی، مؤدبانه بخواهی آهسته‌تر بگویند یا تکرار کنند.
+
+scene: وندا نزدیک الکساندرپلاتس، میدان بزرگ برلین با برج تلویزیون، گم شده است. از آقایی که سرِ ایستگاه منتظر است راه مترو را می‌پرسد. آقا خیلی تند حرف می‌زند.
+image: Busy Alexanderplatz in Berlin with the tall TV tower in the background, trams and crowds. Wanda, looking a little lost with her phone in her hand, asks the Passant in a rain jacket; he points in several directions at once while talking quickly. Wanda raises a hand politely, asking him to slow down. Grey sky, city bustle.
+Passant: Gehen Sie geradeaus, dann links, dann rechts, dann geradeaus ... | مستقیم بروید، بعد چپ، بعد راست، بعد مستقیم...
+Wanda: Entschuldigung, ich verstehe noch nicht gut. Sprechen Sie bitte langsam! | ببخشید، هنوز خوب نمی‌فهمم. لطفاً آهسته صحبت کنید!
+- Entschuldigung, ich verstehe noch nicht gut. Sprechen Sie bitte schnell! | ببخشید، هنوز خوب نمی‌فهمم. لطفاً تند صحبت کنید!
+- Entschuldigung, ich verstehe noch nicht gut. Sprichst du bitte langsam? | ببخشید، هنوز خوب نمی‌فهمم. لطفاً آهسته صحبت می‌کنی؟
+why: وندا نمی‌فهمد، پس آهسته‌تر می‌خواهد، نه تندتر. این آقا غریبه است: با او Sie می‌گوییم، نه du.
+Passant: Gut. Geradeaus ... dann links. | باشد. مستقیم... بعد چپ.
+Wanda: Geradeaus, dann links? Danke für die Information! | مستقیم، بعد چپ؟ ممنون بابت اطلاعات!
+- Geradeaus, dann links? Bitte für die Information! | مستقیم، بعد چپ؟ لطفاً بابت اطلاعات!
+- Geradeaus, dann links? Gute Nacht! | مستقیم، بعد چپ؟ شب بخیر!
+why: برای تشکر danke می‌گوییم، نه bitte. و gute Nacht فقط برای آخر شب و خواب است.
+role: Wanda
+
+new:
+langsam | Sprechen Sie bitte langsam! | لطفاً آهسته صحبت کنید! | use: langsam یعنی «آهسته» یا «کند»، ضدِ schnell. وقتی کسی تند حرف می‌زند، این جمله نجاتت می‌دهد! | tip: s وسط مثل «ز» است: «لانگ‌زام».
+noch | Ich verstehe noch nicht gut. | هنوز خوب نمی‌فهمم. | use: noch یعنی «هنوز». noch nicht یعنی «هنوز نه»: یعنی دارم یاد می‌گیرم! | tip: o کوتاه است و ch از ته گلو: «نُخ».
+wiederholen | Wiederholen Sie bitte! | لطفاً تکرار کنید! | use: wiederholen یعنی «تکرار کردن». wieder یعنی «دوباره». وقتی جمله‌ای را نفهمیدی، از کسی می‌خواهی دوباره بگوید. | tip: تکیه روی hol است و ie کشیده: «ویدِرهولن».
+Information | Danke für die Information! | ممنون بابت اطلاعات! | use: Information یعنی «اطلاعات» یا «خبر». بعد از اینکه کسی راه یا چیزی را برایت توضیح داد، می‌گویی Danke für die Information!. | tip: tion آخر مثل «تسیون» است و تکیه روی آن: «اینفورماتسیون».
+
+pattern: خواهش مؤدبانه: فعل، Sie، bitte
+ask: وندا دو بار از آقا چیزی خواست. بشنو: اول جمله چه آمد؟
+see: Sprechen Sie bitte langsam! | لطفاً آهسته صحبت کنید!
+see: Wiederholen Sie bitte! | لطفاً تکرار کنید!
+note: درس پیش دیدی: Gehen Sie links! یعنی «چپ بروید!».
+note: برای خواهش مؤدبانه هم همین کار را می‌کنی: اول فعل، بعد Sie، بعد bitte.
+note: bitte جمله را مهربان‌تر می‌کند، مثل «لطفاً» در فارسی.
+row: *sprechen* | Sie | bitte | langsam | لطفاً آهسته صحبت کنید
+row: *wiederholen* | Sie | bitte | لطفاً تکرار کنید
+row: *gehen* | Sie | bitte | links | لطفاً چپ بروید
+
+practice:
+Sprechen Sie bitte langsam! | لطفاً آهسته صحبت کنید!
+Wiederholen Sie bitte! | لطفاً تکرار کنید!
+Ich verstehe noch nicht gut. | هنوز خوب نمی‌فهمم.
+Danke für die Information! | ممنون بابت اطلاعات!
+Ich lerne noch Deutsch. | من هنوز آلمانی یاد می‌گیرم.
+Der Bus ist langsam. | اتوبوس کند است.
+Bist du noch zu Hause? | هنوز خانه‌ای؟

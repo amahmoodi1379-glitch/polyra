@@ -1,0 +1,34 @@
+code: de-u11-l06
+title: ژوئیه تا دسامبر
+can_do: شش ماهِ دوم سال را بگویی و بگویی الان چه ماهی است.
+
+scene: اواخر اکتبر، صبح سرد. وندا و خانم بکر جلوی در ساختمان به هم می‌رسند. وندا منتظر اولین برفِ عمرش در برلین است.
+image: A chilly late-October morning in front of the old residence building, breath visible in the air. Wanda in her camel coat and teal scarf looks up at the grey sky hopefully; Frau Becker, buttoning her green coat, laughs kindly. Her dachshund sniffs at a pile of leaves.
+Wanda: Jetzt ist Oktober. Gibt es im November Schnee? | الان اکتبر است. نوامبر برف می‌آید؟
+- Jetzt ist Oktober. Gibt es am November Schnee? | الان اکتبر است. نوامبر برف می‌آید؟
+- Jetzt ist Juli. Gibt es im November Schnee? | الان ژوئیه است. نوامبر برف می‌آید؟
+why: پیش از ماه‌ها im می‌آید، نه am. و الان پاییز است، نه ژوئیه!
+Frau Becker: Vielleicht im Dezember! Im November regnet es oft. | شاید دسامبر! نوامبر زیاد باران می‌آید.
+Wanda: Im Dezember? Toll! Ich warte! | دسامبر؟ معرکه! منتظر می‌مانم!
+- Im Juli? Toll! Ich warte! | ژوئیه؟ معرکه! منتظر می‌مانم!
+- Im Dezember? Toll! Ich wartest! | دسامبر؟ معرکه! منتظر می‌مانم!
+why: خانم بکر گفت دسامبر، نه ژوئیه. و با ich می‌گوییم warte؛ wartest برای du است.
+Frau Becker: Sie mögen den Winter? Ich mag den Juli und den August! | شما زمستان را دوست دارید؟ من ژوئیه و اوت را دوست دارم!
+role: Wanda
+
+new:
+Juli | Im Juli ist es heiß. | ژوئیه هوا داغ است. | use: Juli یعنی «ژوئیه»؛ تقریباً از دهم تیر تا دهم مرداد. | tip: Juni و Juli را خوب گوش کن: یکی n دارد و یکی l: «یولی».
+August | Im August mache ich Urlaub. | اوت به تعطیلات می‌روم. | use: August یعنی «اوت»؛ تقریباً از دهم مرداد تا دهم شهریور. | tip: au مثل «آئو» و فشار روی gust: «آئوگوست».
+September | Im September beginnt der Kurs. | کلاس سپتامبر شروع می‌شود. | use: September یعنی «سپتامبر»؛ تقریباً از دهم شهریور تا دهم مهر. | tip: S اول مثل «ز» و er آخر «ا»ی کوتاه: «زِپتِمبا».
+Oktober | Jetzt ist Oktober. | الان اکتبر است. | use: Oktober یعنی «اکتبر»؛ تقریباً از دهم مهر تا دهم آبان. | tip: o اول کوتاه و o دوم کشیده: «اُکتوبا».
+November | Im November regnet es oft. | نوامبر زیاد باران می‌آید. | use: November یعنی «نوامبر»؛ تقریباً از دهم آبان تا دهم آذر. | tip: v اینجا مثل «و» است، نه «ف»: «نُوِمبا».
+Dezember | Im Dezember schneit es vielleicht. | دسامبر شاید برف بیاید. | use: Dezember یعنی «دسامبر»؛ تقریباً از دهم آذر تا دهم دی. آخر Dezember، شب یلدای ما هم هست. | tip: z مثل «تس» است: «دِتسِمبا».
+
+practice:
+Jetzt ist Oktober. | الان اکتبر است.
+Im Juli und August ist es warm. | ژوئیه و اوت هوا گرم است.
+Im Dezember ist es oft kalt. | در دسامبر اغلب هوا سرد است.
+Der Kurs beginnt im September. | کلاس در سپتامبر شروع می‌شود.
+Im November regnet es. | نوامبر باران می‌آید.
+Ich mag den Oktober. | اکتبر را دوست دارم.
+Gibt es im Dezember Schnee? | دسامبر برف می‌آید؟

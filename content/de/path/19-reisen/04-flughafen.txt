@@ -1,0 +1,42 @@
+code: de-u19-l04
+title: فرودگاه
+can_do: در فرودگاه بپرسی گذرنامه و بلیت همراه کسی هست و بگویی هواپیما کی پرواز می‌کند.
+
+scene: تعطیلات تمام شده. وندا امیر را به فرودگاه برلین آورده؛ امیر امروز به تهران برمی‌گردد. سالن فرودگاه بزرگ و شلوغ است و وندا نگران است چیزی جا نمانده باشد.
+image: The bright, busy departure hall of Berlin's airport, big windows with a plane taking off outside. Amir, with his backpack and a small suitcase, holds up his Iranian passport proudly; Wanda, slightly anxious, checks a boarding card on her phone. Other travellers with trolleys in the background.
+Amir: Der Flughafen ist so groß! | فرودگاه خیلی بزرگ است!
+Wanda: Ja! Hast du den Pass, Amir? | آره! گذرنامه‌ات را داری، امیر؟
+- Ja! Hast du den Zug, Amir? | آره! قطار را داری، امیر؟
+- Gute Besserung, Amir! | زودتر خوب شوی، امیر!
+why: در فرودگاه گذرنامه لازم است و وندا می‌خواهد مطمئن شود امیر آن را دارد. امیر هم که مریض نیست!
+Amir: Ja, hier ist der Pass. Und das Ticket! Das Flugzeug fliegt um zwölf Uhr. | آره، گذرنامه اینجاست. بلیت هم! هواپیما ساعت دوازده پرواز می‌کند.
+Wanda: Und wann kommt es in Teheran an? | و کی به تهران می‌رسد؟
+- Und wann fährt der Zug ab? | و قطار کی حرکت می‌کند؟
+- Und wann kommt es in Hamburg an? | و کی به هامبورگ می‌رسد؟
+why: امیر با هواپیما به تهران برمی‌گردد، نه با قطار به هامبورگ.
+Amir: Um acht Uhr am Abend. | ساعت هشت شب.
+role: Wanda
+
+new:
+Flugzeug | Das Flugzeug ist groß. | هواپیما بزرگ است. | use: Flugzeug یعنی «هواپیما». اسمی از das است: das Flugzeug. | tip: z مثل «تس» و eu مثل «اُی»: «فلوک‌تسُیک».
+fliegen | Amir fliegt nach Teheran. | امیر به تهران پرواز می‌کند. | use: fliegen یعنی «پرواز کردن» یا «با هواپیما رفتن». با هواپیما fahren نمی‌گوییم؛ می‌گوییم fliegen. | tip: ie یک «ای»ِ کشیده است: «فلیگِن».
+Flughafen | Wo ist der Flughafen? | فرودگاه کجاست؟ | use: Flughafen یعنی «فرودگاه». کلمه‌به‌کلمه «بندرِ پرواز»! اسمی از der است. | tip: «فلوک‌هافِن»؛ g در Flug مثل «ک» شنیده می‌شود.
+Pass | Hast du den Pass? | گذرنامه را داری؟ | use: Pass یعنی «گذرنامه» یا «پاسپورت». برای سفر به کشور دیگر لازمش داری. | tip: مثل «پاس» در فارسی؛ a کوتاه است.
+
+pattern: fliegen
+ask: امیر گفت Das Flugzeug fliegt. اگر وندا از خودش بگوید چه می‌شود؟ بشنو.
+see: Amir fliegt nach Teheran. | امیر به تهران پرواز می‌کند.
+see: Ich fliege im Sommer nach Teheran. | تابستان به تهران پرواز می‌کنم.
+note: fliegen مثل wohnen صرف می‌شود: ich fliege، er fliegt.
+note: Flugzeug و Flughafen هر دو از همین fliegen آمده‌اند: «ابزارِ پرواز» و «بندرِ پرواز».
+row: er | *fliegt* | او پرواز می‌کند
+row: ich | *fliege* | من پرواز می‌کنم
+
+practice:
+Amir fliegt nach Teheran. | امیر به تهران پرواز می‌کند.
+Ich fliege im Sommer nach Teheran. | تابستان به تهران پرواز می‌کنم.
+Das Flugzeug ist groß. | هواپیما بزرگ است.
+Wo ist der Flughafen? | فرودگاه کجاست؟
+Hast du den Pass? | گذرنامه را داری؟
+Der Pass ist in der Tasche. | گذرنامه توی کیف است.
+Das Flugzeug kommt um acht Uhr an. | هواپیما ساعت هشت می‌رسد.

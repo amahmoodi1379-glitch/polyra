@@ -1,0 +1,45 @@
+code: de-u13-l09
+title: خیلی گران است
+can_do: بگویی چیزی گران یا ارزان است، چیزی را انتخاب کنی و بپرسی صندوق کجاست.
+
+scene: همان فروشگاه. وندا برچسب قیمتِ کاپشن را نگاه می‌کند و چشم‌هایش گرد می‌شود. میا کنار صندوق یک کیف پارچه‌ای قشنگ پیدا کرده.
+image: Inside the clothing shop. Wanda looks at the price tag of a winter jacket with wide, shocked eyes; Mia, smiling, holds up a pretty patterned fabric bag from a basket near the checkout. The Verkäufer waits behind the till. Christmas lights, warm light.
+Wanda: Oh, die Jacke ist zu teuer! | اوه، این کاپشن زیادی گران است!
+- Oh, die Jacke ist zu billig! | اوه، این کاپشن زیادی ارزان است!
+- Oh, die Jacke ist zu lecker! | اوه، این کاپشن زیادی خوشمزه است!
+why: وندا از قیمت ترسیده، پس کاپشن گران است، نه ارزان. کاپشن را هم که نمی‌خورند!
+Mia: Und die Tasche hier? Sie ist billig! Zehn Euro! | این کیف چطور؟ ارزان است! ده یورو!
+Wanda: Gut, ich nehme sie! Wo ist die Kasse? | خوب است، برش می‌دارم! صندوق کجاست؟
+- Gut, ich nehme ihn! Wo ist die Kasse? | خوب است، برش می‌دارم! صندوق کجاست؟
+- Gut, ich nehme sie! Wo ist die Suppe? | خوب است، برش می‌دارم! سوپ کجاست؟
+why: Tasche از اسم‌های die است، پس به‌جایش sie می‌گوییم؛ ihn برای اسم‌های der است. و برای پول دادن دنبال صندوق می‌گردیم، نه سوپ!
+Verkäufer: Die Kasse ist dort. | صندوق آنجاست.
+role: Wanda
+
+new:
+teuer | Die Jacke ist teuer. | کاپشن گران است. | use: teuer یعنی «گران». | tip: eu مثل «اُی» است و er آخر «ا»: «تُیا».
+billig | Die Tasche ist billig. | کیف ارزان است. | use: billig یعنی «ارزان»، برعکسِ teuer. | tip: g آخر اینجا نرم است، مثل ch در ich: «بیلیش».
+zu-adv | Die Jacke ist zu teuer. | کاپشن زیادی گران است. | use: zu پیش از صفت یعنی «زیادی» یا «بیش از حد»: zu teuer یعنی «آن‌قدر گران که نمی‌خرم». این zu با zu در zu Fuß فرق دارد. | tip: z مثل «تس»: «تسو».
+Tasche | Die Tasche ist schön. | کیف قشنگ است. | use: Tasche یعنی «کیف»؛ کیف دستی یا کیف خرید. | tip: a کوتاه و sch مثل «ش»: «تاشه».
+Kasse | Wo ist die Kasse? | صندوق کجاست؟ | use: Kasse یعنی «صندوق»، جایی که در مغازه پول می‌دهی. درست مثل «کاسه» گفته می‌شود، ولی یعنی صندوق! | tip: a کوتاه و ss مثل «س»: «کاسه».
+
+pattern: برش می‌دارم: ihn، sie، es
+ask: بشنو: وندا دربارهٔ کیف گفت Ich nehme sie. اگر پالتو بود، چه می‌گفت؟
+see: Die Tasche? Ich nehme sie! | کیف؟ برش می‌دارم!
+see: Der Mantel? Ich nehme ihn. | پالتو؟ برش می‌دارم.
+note: وقتی اسمِ یک چیز را دوباره نمی‌گوییم، به‌جایش «آن» می‌گوییم. فارسی برای همه یک «ـَش» دارد: «برش می‌دارم».
+note: آلمانی نگاه می‌کند اسم der است، die یا das.
+note: برای اسم‌های der می‌گوییم ihn، مثل einen و den: Ich nehme ihn.
+note: برای die همان sie و برای das همان es: Ich nehme sie. Ich nehme es.
+row: der | Mantel | ich | nehme | *ihn* | پالتو: برش می‌دارم
+row: die | Tasche | ich | nehme | *sie* | کیف: برش می‌دارم
+row: das | Kleid | ich | nehme | *es* | پیراهن: برش می‌دارم
+
+practice:
+Die Jacke ist zu teuer. | کاپشن زیادی گران است.
+Die Tasche ist billig. | کیف ارزان است.
+Wo ist die Kasse? | صندوق کجاست؟
+Der Mantel? Ich nehme ihn. | پالتو؟ برش می‌دارم.
+Das Kleid ist schön. Ich nehme es. | پیراهن قشنگ است. برش می‌دارم.
+Das ist zu teuer! | این زیادی گران است!
+Ist die Tasche teuer? | کیف گران است؟

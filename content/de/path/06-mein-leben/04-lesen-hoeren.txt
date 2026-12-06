@@ -1,0 +1,47 @@
+code: de-u06-l04
+title: می‌خوانم، گوش می‌دهم
+can_do: بگویی چه می‌خوانی، چه گوش می‌دهی و چه بازی می‌کنی.
+
+scene: اتاق نشیمنِ مشترکِ خوابگاه. وندا روی مبل نشسته و یک کتاب تازهٔ آلمانی می‌خواند. فلیکس با هدفون دور گردن و یک توپ وارد می‌شود.
+image: The common room of the student residence with an old sofa and a bookshelf. Wanda sits curled up on the sofa reading a new book with a colourful cover, a notebook and pen beside her; Felix stands in the doorway, headphones round his neck and a football in his hand, peering curiously at her book. Soft afternoon light.
+Felix: Hallo, Wanda! Was liest du? | سلام، وندا! چی می‌خوانی؟
+Wanda: Ich lese ein Buch. Es ist neu! | یک کتاب می‌خوانم. تازه است!
+- Ich liest ein Buch. Es ist neu! | یک کتاب می‌خوانم. تازه است!
+- Ich trinke ein Buch. Es ist neu! | یک کتاب می‌نوشم. تازه است!
+why: با ich می‌گوییم lese؛ liest برای du و er است. کتاب را هم که نمی‌نوشند!
+Felix: Ich lese nicht gern. Ich höre Musik und spiele Fußball. | من خواندن را دوست ندارم. موسیقی گوش می‌دهم و فوتبال بازی می‌کنم.
+Wanda: Fußball? Nein, danke! Ich lese und schreibe gern. | فوتبال؟ نه، ممنون! من خواندن و نوشتن را دوست دارم.
+- Fußball? Nein, danke! Ich liest und schreibe gern. | فوتبال؟ نه، ممنون! من خواندن و نوشتن را دوست دارم.
+- Fußball? Nein, danke! Ich lese und schreibe nicht. | فوتبال؟ نه، ممنون! من نه می‌خوانم نه می‌نویسم.
+why: باز هم با ich می‌گوییم lese. و وندا همین حالا دارد کتاب می‌خواند؛ پس خواندن را دوست دارد!
+role: Wanda
+
+new:
+lesen | Was liest du? | چه می‌خوانی؟ | use: lesen یعنی «خواندن»: کتاب، روزنامه یا پیام را می‌خوانی. برای آواز خواندن نیست، فقط برای متن. | tip: e در lesen کشیده است و s مثل «ز»: «لِیزن». در liest، ie یک «ای» کشیده است: «لیست».
+schreiben | Ich schreibe ein Wort. | یک کلمه می‌نویسم. | use: schreiben یعنی «نوشتن»: با خودکار، با مداد یا روی موبایل. | tip: sch مثل «ش» است و ei مثل «آی»: «شرایبن».
+hören | Ich höre das nicht. | این را نمی‌شنوم. | use: hören یعنی «شنیدن» و «گوش دادن». Ich höre das nicht یعنی «این را نمی‌شنوم»؛ با Musik هم می‌گویی: Ich höre Musik یعنی «موسیقی گوش می‌دهم». | tip: ö با لب‌های گرد است، مثل mögen: «هُورن».
+spielen | Ich spiele mit Lukas. | با لوکاس بازی می‌کنم. | use: spielen یعنی «بازی کردن»: فوتبال، بازی یا با بچه‌ها. | tip: Sp اول مثل «اِشپ» است، مثل Sport: «اِشپیلن».
+
+pattern: lesen: e می‌شود ie
+ask: بشنو: وندا می‌گوید lese و فلیکس می‌پرسد liest. فرقشان کجاست؟
+see: Ich lese ein Buch. | من یک کتاب می‌خوانم.
+see: Was liest du? | چه می‌خوانی؟
+note: lesen مثل sprechen و essen است: با du و er صدای وسطش عوض می‌شود.
+note: lese می‌شود liest: e کوتاه یک «ای» کشیده می‌شود.
+note: hören، spielen و schreiben عوض نمی‌شوند؛ آخرشان مثل wohnen است: ich höre، ich spiele، ich schreibe.
+row: ich | *lese* | من می‌خوانم
+row: du | *liest* | تو می‌خوانی
+row: er | *liest* | او می‌خواند
+row: ich | höre | من گوش می‌دهم
+row: ich | spiele | من بازی می‌کنم
+row: ich | schreibe | من می‌نویسم
+
+practice:
+Was liest du? | چه می‌خوانی؟
+Ich lese ein Buch. | من یک کتاب می‌خوانم.
+Felix liest nicht gern. | فلیکس خواندن را دوست ندارد.
+Ich höre gern Musik. | دوست دارم موسیقی گوش بدهم.
+Ich spiele Fußball mit Lukas. | با لوکاس فوتبال بازی می‌کنم.
+Ich schreibe ein Wort. | یک کلمه می‌نویسم.
+Liest du Deutsch? | آلمانی می‌خوانی؟
+Ich lese und schreibe Persisch. | فارسی می‌خوانم و می‌نویسم.

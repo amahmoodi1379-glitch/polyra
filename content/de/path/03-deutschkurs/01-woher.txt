@@ -1,0 +1,45 @@
+code: de-u03-l01
+title: اهل کجایی؟
+can_do: بپرسی کسی اهل کجاست و بگویی خودت اهل کجایی.
+
+scene: اولین روز کلاس آلمانی در یک آموزشگاه زبان در برلین. معلم وارد می‌شود و از همه می‌پرسد اهل کجا هستند. کنار وندا پسری ایتالیایی نشسته است.
+image: A bright classroom in a Berlin language school, chairs in a half circle and a whiteboard with a simple map of the world. Frau Neumann, reading glasses pushed up on her head, smiles at the class with open arms; Wanda raises her hand a little shyly, and Paolo next to her gestures with both hands.
+Frau Neumann: Guten Morgen! Ich bin Frau Neumann. Woher kommen Sie? | صبح بخیر! من خانم نویمان هستم. شما اهل کجا هستید؟
+Wanda: Guten Morgen! Ich komme aus Iran, aus Teheran. | صبح بخیر! من اهل ایرانم، اهل تهران.
+- Guten Morgen! Ich kommst aus Iran, aus Teheran. | صبح بخیر! من اهل ایرانم، اهل تهران.
+- Guten Morgen! Ich bin Frau Neumann. | صبح بخیر! من خانم نویمان هستم.
+why: با ich می‌گوییم komme؛ kommst برای du است. و خانم نویمان معلم است، نه وندا!
+Paolo: Ich komme aus Italien. | من اهل ایتالیا هستم.
+Wanda: Und Sie, Frau Neumann? Woher kommen Sie? | شما چی، خانم نویمان؟ شما اهل کجا هستید؟
+- Und Sie, Frau Neumann? Woher kommst du? | شما چی، خانم نویمان؟ تو اهل کجایی؟
+- Tschüss, Frau Neumann! Gute Nacht! | خداحافظ، خانم نویمان! شب بخیر!
+why: به معلم Sie می‌گوییم، نه du. و کلاس تازه شروع شده!
+Frau Neumann: Ich komme aus Berlin! | من اهل برلینم!
+role: Wanda
+
+new:
+woher | Woher kommst du? | اهل کجایی؟ | use: woher یعنی «از کجا». Woher kommst du? کلمه‌به‌کلمه یعنی «از کجا می‌آیی؟»، یعنی «اهل کجایی؟». | tip: o اول کشیده است و تأکید روی تکهٔ دوم: «وُهِا».
+kommen | Ich komme aus Iran. | من اهل ایرانم. | use: kommen یعنی «آمدن». با aus می‌گویی اهل کجایی: Ich komme aus Iran یعنی «اهل ایرانم». | tip: o کوتاه است و mm یک «م» ساده: «کُمِن».
+aus | Paolo kommt aus Italien. | پائولو اهل ایتالیاست. | use: aus یعنی «از». با kommen می‌آید و می‌گوید کسی اهل کجاست. | tip: au مثل «آئو» است: «آئوس».
+
+pattern: kommen: می‌آیم، می‌آیی
+ask: بشنو: ich komme، du kommst، er kommt. آخر کلمه چطور عوض می‌شود؟
+see: Ich komme aus Iran. | من اهل ایرانم.
+see: Woher kommst du? | اهل کجایی؟
+note: در فارسی آخر فعل با «من»، «تو» و «او» عوض می‌شود: می‌آیم، می‌آیی، می‌آید.
+note: آلمانی هم همین کار را می‌کند: با ich آخرش e، با du آخرش st و با er یا sie آخرش t.
+note: با Sie («شما»ی مؤدبانه) همان kommen می‌آید.
+note: heiße و heißt را یادت هست؟ همین الگو بود: ich heiße، du heißt.
+row: ich | *komme* | من می‌آیم
+row: du | *kommst* | تو می‌آیی
+row: er | *kommt* | او می‌آید
+row: Sie | *kommen* | شما می‌آیید
+
+practice:
+Ich komme aus Teheran. | اهل تهرانم.
+Woher kommen Sie, Frau Becker? | خانم بکر، شما اهل کجا هستید؟
+Lukas kommt aus Berlin. | لوکاس اهل برلین است.
+Du kommst aus Iran? | تو اهل ایرانی؟
+Er kommt aus Hamburg. | او اهل هامبورگ است.
+Woher kommt Paolo? | پائولو اهل کجاست؟
+Mia kommt aus Berlin. | میا اهل برلین است.

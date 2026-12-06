@@ -1,0 +1,41 @@
+code: de-u13-l04
+title: سوپ بی‌نمک!
+can_do: بگویی غذا خوب است یا بد، و چه چیزی کم دارد.
+
+scene: شب، آشپزخانهٔ خوابگاه. وندا برای اولین بار سوپ رشته پخته. لنا با قاشق می‌چشد و صورتش کمی عجیب می‌شود. بعد هر دو می‌خندند.
+image: Evening in the shared kitchen. A big pot of noodle soup steams on the stove. Lena, holding a spoon, makes a funny face after tasting; Wanda, in an apron, laughs and reaches for a salt shaker on the shelf. Warm, cheerful light.
+Lena: Die Suppe ist nicht gut ... ohne Salz! | سوپ خوب نیست... بی‌نمک است!
+Wanda: Oh nein! Hier ist das Salz. Und die Nudeln? | اوه نه! نمک اینجاست. ماکارونی‌ها چی؟
+- Oh nein! Hier ist der Salz. Und die Nudeln? | اوه نه! نمک اینجاست. ماکارونی‌ها چی؟
+- Oh nein! Hier ist der Zucker. Und die Nudeln? | اوه نه! شکر اینجاست. ماکارونی‌ها چی؟
+why: Salz از اسم‌های das است: das Salz. و سوپ نمک می‌خواهد، نه شکر!
+Lena: Die Nudeln sind nicht schlecht! | ماکارونی‌ها بد نیستند!
+Wanda: Nicht schlecht? Danke, Lena! | بد نیستند؟ ممنون، لنا!
+- Nicht schlecht? Das macht nichts! | بد نیستند؟ اشکالی ندارد!
+- Nicht schlecht? Viel Spaß, Lena! | بد نیستند؟ خوش بگذرد، لنا!
+why: لنا از ماکارونی تعریف کرد؛ جوابش تشکر است. das macht nichts جوابِ عذرخواهی است و viel Spaß برای کسی که به تفریح می‌رود.
+role: Wanda
+
+new:
+Suppe | Die Suppe ist heiß. | سوپ داغ است. | use: Suppe یعنی «سوپ». | tip: S اول مثل «ز» و u کوتاه: «زوپه».
+Salz | Die Suppe ist ohne Salz. | سوپ بی‌نمک است. | use: Salz یعنی «نمک». از اسم‌های das است. | tip: z آخر مثل «تس»: «زالتس».
+Nudel | Die Nudeln sind lecker. | ماکارونی خوشمزه است. | use: Nudel یعنی «ماکارونی» یا «رشته». چون همیشه چندتاست، بیشتر جمعش را می‌گوییم: die Nudeln. | tip: u کشیده است: «نودل».
+schlecht | Das ist nicht schlecht! | بد نیست! | use: schlecht یعنی «بد»، برعکسِ gut. Nicht schlecht! یعنی «بد نیست!»، یک تعریف کوچک. | tip: sch مثل «ش» و ch نرم مثل ich: «شلِشت».
+
+pattern: جمعِ Nudel و Suppe
+ask: بشنو: die Nudel و die Nudeln. آخر کلمه چه آمد؟
+see: Die Nudel ist lang. | رشته دراز است.
+see: Die Nudeln sind lecker. | ماکارونی خوشمزه است.
+note: خیلی از اسم‌هایی که آخرشان el یا e است با n جمع می‌شوند: Nudel، Nudeln؛ Suppe، Suppen؛ مثل Tomate، Tomaten.
+note: ماکارونی را معمولاً جمع می‌گوییم، چون همیشه چندتاست.
+row: die | Nudel | die | *Nudeln* | ماکارونی، ماکارونی‌ها
+row: die | Suppe | die | *Suppen* | سوپ، سوپ‌ها
+
+practice:
+Die Suppe ist heiß. | سوپ داغ است.
+Die Suppe ist ohne Salz. | سوپ بی‌نمک است.
+Ich koche Nudeln. | ماکارونی می‌پزم.
+Das Essen ist nicht schlecht! | غذا بد نیست!
+Salz, bitte! | نمک، لطفاً!
+Die Nudeln sind lecker. | ماکارونی خوشمزه است.
+Das Wetter ist schlecht. | هوا بد است.

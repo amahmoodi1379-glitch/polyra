@@ -1,0 +1,45 @@
+code: de-u13-l07
+title: چه می‌پوشی؟
+can_do: بگویی معمولاً چه رنگی می‌پوشی و بپرسی دیگران چه می‌پوشند.
+
+scene: میا با موهای صورتی و لباس‌های رنگارنگش، به وندا نگاه می‌کند که دوباره یک چیز تیره برداشته، و شوخی‌اش می‌گیرد.
+image: Still in the second-hand shop. Mia, colourful as always with her pink hair, an orange scarf and paint-stained overalls, teases Wanda and points at the dark clothes in her arms (a grey sweater, a brown skirt). Wanda laughs and holds up a white woolly hat as if to say "and this?". A rack of bright orange and white clothes beside them.
+Mia: Du trägst immer Schwarz! | تو همیشه مشکی می‌پوشی!
+Wanda: Nein, ich trage oft Grau und Braun. | نه، من اغلب خاکستری و قهوه‌ای می‌پوشم.
+- Nein, ich trägst oft Grau und Braun. | نه، من اغلب خاکستری و قهوه‌ای می‌پوشم.
+- Nein, ich trage oft Tomaten. | نه، من اغلب گوجه‌فرنگی می‌پوشم.
+why: با ich می‌گوییم trage؛ trägst برای du است. گوجه‌فرنگی را هم که نمی‌پوشند!
+Mia: Und Orange? Weiß? | نارنجی چی؟ سفید؟
+Wanda: Weiß im Winter? Nein! Aber Orange ist schön. | سفید در زمستان؟ نه! ولی نارنجی قشنگ است.
+- Weiß am Winter? Nein! Aber Orange ist schön. | سفید در زمستان؟ نه! ولی نارنجی قشنگ است.
+- Weiß im Winter? Ja, ich trage Schnee! | سفید در زمستان؟ آره، برف می‌پوشم!
+why: پیش از فصل‌ها im می‌آید، نه am: im Winter. برف را هم که نمی‌پوشند!
+Mia: Und ich? Ich trage Rot und Orange! | من چی؟ من قرمز و نارنجی می‌پوشم!
+role: Wanda
+
+new:
+tragen | Ich trage oft Grau. | من اغلب خاکستری می‌پوشم. | use: tragen یعنی «پوشیدن» یا «به تن داشتن»؛ برای لباسی که الان یا معمولاً تنت است. | tip: a کشیده و g نرم: «تراگن».
+weiß | Der Schnee ist weiß. | برف سفید است. | use: weiß یعنی «سفید». | tip: w مثل «و»، ei مثل «آی» و ß مثل «س»: «وایس».
+grau | Das Wetter ist grau. | هوا خاکستری است. | use: grau یعنی «خاکستری»؛ رنگ آسمانِ برلین در زمستان! | tip: au مثل «آئو»: «گرائو».
+braun | Der Tisch ist braun. | میز قهوه‌ای است. | use: braun یعنی «قهوه‌ای». | tip: au مثل «آئو»: «برائون».
+orange | Das T-Shirt ist orange. | تی‌شرت نارنجی است. | use: orange یعنی «نارنجی». از «نارنج» فارسی آمده، درست مثل خودِ «نارنجی»! | tip: g آخر مثل «ژ» نرم است: «اُرانژه».
+
+pattern: tragen: a در «تو» و «او» ä می‌شود
+ask: بشنو: trage، trägst، trägt. کدام‌ها صدای وسطشان عوض شد؟
+see: Ich trage oft Grau. | من اغلب خاکستری می‌پوشم.
+see: Du trägst immer Schwarz! | تو همیشه مشکی می‌پوشی!
+note: tragen مثل fahren و schlafen است: با du و er، a می‌شود ä: du trägst، er trägt.
+note: با ich عوض نمی‌شود: ich trage.
+note: رنگ را بعد از tragen می‌شود مثل اسم با حرف بزرگ نوشت: Ich trage Schwarz یعنی «مشکی می‌پوشم».
+row: ich | *trage* | من می‌پوشم
+row: du | *trägst* | تو می‌پوشی
+row: er | *trägt* | او می‌پوشد
+
+practice:
+Ich trage einen Pullover. | یک پلیور پوشیده‌ام.
+Du trägst immer Schwarz! | تو همیشه مشکی می‌پوشی!
+Mia trägt gern Orange. | میا دوست دارد نارنجی بپوشد.
+Der Schnee ist weiß. | برف سفید است.
+Das Wetter ist grau. | هوا خاکستری است.
+Der Tisch ist braun. | میز قهوه‌ای است.
+Was trägst du heute? | امروز چه می‌پوشی؟

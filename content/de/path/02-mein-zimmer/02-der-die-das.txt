@@ -1,0 +1,52 @@
+code: de-u02-l02
+title: der، die یا das؟
+can_do: اسم چند چیزِ اتاق را با der و die‌شان بگویی و بگویی «... اینجاست».
+
+scene: یوناس، که کلیدهای خوابگاه دست اوست، برای اتاق وندا اسباب می‌آورد: یک میز، یک صندلی و یک چراغ.
+image: The doorway of Wanda's room. Jonas, a bit out of breath, carries a wooden desk lamp in one hand and pushes a chair with his foot; a small table already stands inside. He is about to bump into the half-open door. Wanda points and laughs.
+Jonas: Hallo, Wanda! Der Tisch ist hier. | سلام، وندا! میز اینجاست.
+Wanda: Danke, Jonas! Und der Stuhl? | ممنون، یوناس! صندلی چی؟
+- Danke, Jonas! Und das Stuhl? | ممنون، یوناس! صندلی چی؟
+- Gute Nacht, Jonas! | شب بخیر، یوناس!
+why: Stuhl از اسم‌های der است: der Stuhl. و هنوز وقت خواب نیست!
+Jonas: Der Stuhl? Hier! | صندلی؟ اینجاست!
+Wanda: Und die Lampe? | چراغ چی؟
+- Und der Lampe? | چراغ چی؟
+- Das ist ein Buch. | این یک کتاب است.
+why: Lampe از اسم‌های die است: die Lampe. یوناس هم کتاب نیاورده؛ وندا دنبال چراغ است.
+Jonas: Die Lampe ist hier. Oh! Die Tür! | چراغ اینجاست. اوه! در!
+role: Wanda
+
+new:
+Tisch | Der Tisch ist hier. | میز اینجاست. | use: Tisch یعنی «میز». اسمش با der می‌آید: der Tisch. | tip: i کوتاه است و sch مثل «ش»: «تیش».
+Stuhl | Hier ist ein Stuhl. | یک صندلی اینجاست. | use: Stuhl یعنی «صندلی»: der Stuhl. | tip: St در اول کلمه «شت» گفته می‌شود و h خوانده نمی‌شود؛ u کشیده است: «شتول».
+Lampe | Die Lampe ist hier. | چراغ اینجاست. | use: Lampe یعنی «چراغ» یا «لامپ»، مثل چراغ مطالعهٔ روی میز: die Lampe. | tip: e آخر خوانده می‌شود، یک «ـه» نرم و کوتاه: «لامپه».
+Tür | Das ist die Tür. | این در است. | use: Tür یعنی «در»ِ اتاق یا خانه: die Tür. با «در» فارسی هم‌ریشه است! | tip: ü را مثل tschüss بگو: لب‌ها گرد برای «او» و «ای» بگو. r آخر نرم است: «تور».
+
+teaches:
+der | (پیش از اسم‌های der) | Der Stuhl ist hier. | صندلی اینجاست. | note: der پیش از بعضی اسم‌ها می‌آید و در فارسی ترجمه نمی‌شود: der Stuhl یعنی «صندلی»، همان صندلی‌ای که می‌دانیم کدام است. r آخر نرم است: «دِا».
+die | (پیش از اسم‌های die) | Die Tür ist hier. | در اینجاست. | note: die هم مثل der است، برای گروه دیگری از اسم‌ها: die Lampe، die Tür. ie یک «ای» کشیده است: «دی».
+
+pattern: هر اسم یک der، die یا das دارد
+ask: بشنو: der Tisch، die Lampe، das Buch. پیش از هر اسم چه آمد؟
+see: Der Tisch ist hier. | میز اینجاست.
+see: Die Lampe ist hier. | چراغ اینجاست.
+see: Das Buch ist hier. | کتاب اینجاست.
+note: در فارسی پیش از اسم چیزی نمی‌گذاریم: «میز اینجاست».
+note: آلمانی پیش از اسم یکی از این سه را می‌گذارد: der، die یا das. معنی‌اش شبیه «ـه» در «میزه اینجاست»: همان میزی که می‌دانیم کدام است.
+note: کدام اسم با کدام می‌آید؟ قاعدهٔ ساده‌ای ندارد. پس هر اسم را با der، die یا das‌اش یاد بگیر، مثل یک تکه: der Tisch.
+note: das را می‌شناسی: یعنی «این» هم هست. Das Buch یعنی «کتاب»، ولی Das ist ein Buch یعنی «این یک کتاب است».
+row: *der* | Tisch | میز
+row: *die* | Lampe | چراغ
+row: *das* | Buch | کتاب
+row: *der* | Stuhl | صندلی
+row: *die* | Tür | در
+
+practice:
+Die Tür ist hier. | در اینجاست.
+Das Bild ist hier. | عکس اینجاست.
+Das ist die Lampe. | این چراغ است.
+Der Stuhl? Danke, Jonas! | صندلی؟ ممنون، یوناس!
+Und der Tisch? | میز چی؟
+Das ist ein Stuhl. | این یک صندلی است.
+Hier ist die Tür. | در اینجاست.

@@ -1,0 +1,46 @@
+code: de-u16-l03
+title: روی میز، زیر مبل
+can_do: بگویی چیزی کجاست: روی، زیر یا کنار چیز دیگر.
+
+scene: وندا قرارداد را امضا کرده و میا کلید اتاق را به او داده. ولی حالا کلید گم شده! هر دو در اتاق نشیمن دنبالش می‌گردند.
+image: The living room of the Neukölln flat, slightly messy: a coffee table with mugs and magazines, an old green sofa, a standing lamp in the corner. Wanda kneels and looks under the sofa, reaching for a key; Mia stands by the table lifting a magazine, and a mobile phone lies on a side table next to the lamp.
+Mia: Wanda, wo ist der Schlüssel? | وندا، کلید کجاست؟
+Wanda: Er liegt auf dem Tisch. | روی میز است.
+- Sie liegt auf dem Tisch. | (آن) روی میز است.
+- Er liegt auf der Tisch. | روی میز است.
+why: Schlüssel از der است، پس er. Tisch هم از der است، پس بعد از auf می‌شود dem Tisch، نه der Tisch.
+Mia: Auf dem Tisch? Nein! | روی میز؟ نه!
+Wanda: Oh ... er liegt unter dem Sofa! | اوه... زیر مبل است!
+- Oh ... er liegt unter das Sofa! | اوه... زیر مبل است!
+- Oh ... er liegt unter dem Kühlschrank! Super! | اوه... زیر یخچال است! عالی!
+why: Sofa از das است، پس بعد از unter می‌شود dem Sofa. وندا زیر مبل را نگاه می‌کند، نه زیر یخچال!
+Mia: Super! Und das Handy liegt neben der Lampe. | عالی! موبایل هم کنار چراغ است.
+role: Wanda
+
+new:
+auf | Der Schlüssel liegt auf dem Tisch. | کلید روی میز است. | use: auf یعنی «روی»: چیزی که روی چیز دیگری است و به آن چسبیده. | tip: au مثل «آئو» است: «آئوف».
+unter | Er liegt unter dem Sofa! | زیر مبل است! | use: unter یعنی «زیرِ». ضدِ auf است. | tip: u کوتاه است و r آخر نرم: «اونتِر».
+neben | Das Handy liegt neben der Lampe. | موبایل کنار چراغ است. | use: neben یعنی «کنارِ» یا «بغلِ». | tip: e اول کشیده است: «نه‌بن».
+liegen | Wo liegt der Schlüssel? | کلید کجاست؟ | use: liegen یعنی «دراز کشیدن» یا «قرار داشتن». برای چیزهایی که خوابیده‌اند می‌گوییم: کلید، کتاب، موبایل. آدم هم در تخت liegt. | tip: ie کشیده است و g آخر در liegt مثل «ک»: «لیکت».
+
+pattern: کجا؟ dem و der بعد از auf، unter، neben
+ask: وندا گفت auf dem Tisch و میا گفت neben der Lampe. بشنو: بعد از auf و neben، der Tisch و die Lampe چه شدند؟
+see: Der Schlüssel liegt auf dem Tisch. | کلید روی میز است.
+see: Das Handy liegt neben der Lampe. | موبایل کنار چراغ است.
+note: وقتی می‌گویی چیزی کجاست، بعد از auf، unter و neben اسم کمی عوض می‌شود.
+note: der و das هر دو dem می‌شوند: der Tisch، auf dem Tisch؛ das Sofa، unter dem Sofa.
+note: die می‌شود der: die Lampe، neben der Lampe.
+note: liegt یعنی «آنجا خوابیده است»، برای چیزهایی که روی زمین یا میز افتاده‌اند.
+row: auf | *dem* | Tisch | روی میز (der Tisch)
+row: unter | *dem* | Sofa | زیر مبل (das Sofa)
+row: neben | *der* | Lampe | کنار چراغ (die Lampe)
+row: er | *liegt* | auf | dem | Tisch | (آن) روی میز است
+
+practice:
+Das Buch liegt auf dem Tisch. | کتاب روی میز است.
+Die Katze liegt unter dem Bett. | گربه زیر تخت است.
+Der Bleistift liegt neben dem Heft. | مداد کنار دفتر است.
+Das Handy liegt auf dem Sofa. | موبایل روی مبل است.
+Wo liegt die Zeitung? | روزنامه کجاست؟
+Die Tasche liegt neben der Tür. | کیف کنار در است.
+Der Schlüssel liegt nicht unter dem Tisch. | کلید زیر میز نیست.

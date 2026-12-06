@@ -1,0 +1,45 @@
+code: de-u07-l05
+title: پیاده یا با دوچرخه؟
+can_do: بگویی پیاده می‌روی، با دوچرخه یا با اتوبوس.
+
+scene: صبح در حیاط خوابگاه، پر از دوچرخه. یوناس سوار دوچرخه‌اش می‌شود. وندا می‌خواهد پیاده تا مرکز شهر برود؛ برلین شهر دوچرخه‌هاست.
+image: Morning in the courtyard of the student residence, full of parked bicycles. Jonas sits on an old green bicycle with one foot on the pedal, ready to ride off, and grins at Wanda; Wanda, in her camel coat and walking shoes, gestures that she will walk. Autumn leaves, a bike rack, soft sunlight.
+Jonas: Hallo, Wanda! Ich fahre Fahrrad. Das ist schnell! | سلام، وندا! من با دوچرخه می‌روم. سریع است!
+Wanda: Ich gehe zu Fuß. Das ist schön! | من پیاده می‌روم. قشنگ است!
+- Ich fahre zu Fuß. Das ist schön! | من پیاده می‌روم. قشنگ است!
+- Ich gehe Fahrrad. Das ist schön! | من با دوچرخه می‌روم. قشنگ است!
+why: پیاده رفتن با gehen است: zu Fuß gehen. دوچرخه، مثل اتوبوس، با fahren است.
+Jonas: Zu Fuß? Ins Zentrum? Das ist weit! | پیاده؟ تا مرکز شهر؟ دور است!
+Wanda: Ja ... dann{=پس} fahre ich Bus. | خب... پس با اتوبوس می‌روم.
+- Ja ... dann gehe ich Bus. | خب... پس با اتوبوس می‌روم.
+- Ja ... dann ich fahre Bus. | خب... پس با اتوبوس می‌روم.
+why: اتوبوس با fahren است، نه gehen. و بعد از dann هم فعل دوم است: dann fahre ich.
+Jonas: Oder Fahrrad! Das ist schnell und toll. | یا دوچرخه! سریع و عالی است.
+role: Wanda
+
+new:
+Fahrrad | Das Fahrrad ist neu. | دوچرخه نو است. | use: Fahrrad یعنی «دوچرخه». در برلین خیلی‌ها هر روز با دوچرخه به کار و دانشگاه می‌روند. | tip: «فار-رات». d آخر مثل «ت» است.
+Fahrrad fahren | Ich fahre gern Fahrrad. | دوچرخه‌سواری را دوست دارم. | use: Fahrrad fahren یعنی «دوچرخه‌سواری کردن» یا «با دوچرخه رفتن». fahren جای دوم جمله است و Fahrrad آخر: Ich fahre Fahrrad. | tip: fahre و Fahrrad هر دو با «فا»ی کشیده شروع می‌شوند.
+zu Fuß gehen | Ich gehe zu Fuß. | پیاده می‌روم. | use: zu Fuß gehen یعنی «پیاده رفتن». Fuß یعنی «پا»، پس کلمه‌به‌کلمه «با پا رفتن». | tip: ß مثل «س» و u کشیده: «تسو فوس».
+Bus fahren | Wir fahren Bus. | با اتوبوس می‌رویم. | use: Bus fahren یعنی «با اتوبوس رفتن». آلمانی کلمه‌ای برای «با» نمی‌گوید: فقط Ich fahre Bus. | tip: «فارن بوس»؛ s آخرِ Bus مثل «س».
+schnell | Der Bus ist schnell. | اتوبوس سریع است. | use: schnell یعنی «سریع» یا «تند». | tip: sch مثل «ش» است و e کوتاه: «شنِل».
+
+pattern: با چه می‌روی؟
+ask: یوناس و وندا هر کدام جور دیگری می‌روند. بشنو: بعد از fahre و gehe چه آمد؟
+see: Ich fahre Fahrrad. | با دوچرخه می‌روم.
+see: Ich gehe zu Fuß. | پیاده می‌روم.
+note: با وسیله fahren می‌گوییم و اسم وسیله را بعدش می‌آوریم: Ich fahre Bus، Ich fahre Fahrrad.
+note: فارسی می‌گوید «با اتوبوس»؛ آلمانی اینجا «با» نمی‌گوید.
+note: پیاده رفتن یک تکهٔ آماده است: Ich gehe zu Fuß.
+row: ich | fahre | *Bus* | با اتوبوس می‌روم
+row: ich | fahre | *Fahrrad* | با دوچرخه می‌روم
+row: ich | gehe | zu | *Fuß* | پیاده می‌روم
+
+practice:
+Ich gehe zu Fuß zur Bank. | پیاده به بانک می‌روم.
+Fährst du gern Fahrrad? | دوچرخه‌سواری دوست داری؟
+Jonas fährt Fahrrad. | یوناس دوچرخه‌سواری می‌کند.
+Der Bus ist schnell. | اتوبوس سریع است.
+Fahren wir Bus oder gehen wir zu Fuß? | با اتوبوس برویم یا پیاده؟
+Das Fahrrad ist alt, aber schnell. | دوچرخه قدیمی است، ولی سریع.
+Lena geht zu Fuß. | لنا پیاده می‌رود.

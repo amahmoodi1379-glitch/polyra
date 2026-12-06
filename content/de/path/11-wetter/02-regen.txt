@@ -1,0 +1,45 @@
+code: de-u11-l02
+title: باران می‌آید
+can_do: بگویی باران می‌آید، هوا سرد است و چند درجه است.
+
+scene: یک صبح خاکستری اواسط اکتبر. وندا پشت پنجرهٔ آشپزخانهٔ خوابگاه ایستاده؛ بیرون باران می‌بارد و باد برگ‌ها را می‌برد. لوکاس با موهای خیس از بیرون می‌آید.
+image: A grey, rainy October morning seen from the shared kitchen of the residence. Rain streaks the tall window, wind blows yellow leaves across the courtyard. Wanda, wrapped in her teal scarf, holds a mug of tea by the window; Lukas comes in dripping wet, shaking a broken umbrella. A thermometer outside the window.
+Lukas: Guten Morgen! Wie ist das Wetter? | صبح بخیر! هوا چطور است؟
+Wanda: Es regnet, und es ist kalt! | باران می‌آید و هوا سرد است!
+- Es regnet, und es ist heiß! | باران می‌آید و هوا داغ است!
+- Es regnet, und die Sonne scheint! | باران می‌آید و آفتاب است!
+why: بیرون خاکستری و سرد است؛ نه داغ است و نه آفتابی.
+Lukas: Ja, zehn Grad! Und der Wind! | آره، ده درجه! و این باد!
+Wanda: Regen und Wind? Heute bin ich zu Hause! | باران و باد؟ امروز خانه می‌مانم!
+- Regen und Wind? Heute bin ich nach Hause! | باران و باد؟ امروز خانه می‌مانم!
+- Regen und Wind? Toll, die Sonne scheint! | باران و باد؟ معرکه، آفتاب است!
+why: وقتی جایی هستی و می‌مانی، می‌گویی zu Hause؛ nach Hause برای رفتن است. و آفتابی در کار نیست!
+Lukas: Ich auch! Tee? | من هم! چای؟
+role: Wanda
+
+new:
+kalt | Es ist kalt. | هوا سرد است. | use: kalt یعنی «سرد». برلین از پاییز تا بهار زیاد kalt است! | tip: a کوتاه است: «کالت».
+Regen | Ich mag Regen. | باران را دوست دارم. | use: Regen یعنی «باران». | tip: e اول کشیده است: «رِیگن».
+regnen | Es regnet. | باران می‌آید. | use: regnen یعنی «باران آمدن». آلمانی فقط می‌گوید Es regnet، کلمه‌به‌کلمه «می‌بارد». | tip: g و n را پشت هم بگو: «رِگنِت».
+Wind | Der Wind ist sehr kalt. | باد خیلی سرد است. | use: Wind یعنی «باد». | tip: W مثل «و» و d آخر مثل «ت»: «وینت».
+Grad | Es ist zehn Grad. | ده درجه است. | use: Grad یعنی «درجه»، برای دمای هوا. بعد از عدد هم Grad می‌ماند: zehn Grad یعنی «ده درجه». | tip: a کشیده است و d آخر مثل «ت»: «گرات».
+
+pattern: es regnet: «باران می‌آید»
+ask: بشنو: Es regnet و Es ist kalt. «باران» و «هوا» کجای این جمله‌هاست؟
+see: Es regnet. | باران می‌آید.
+see: Es ist kalt. | هوا سرد است.
+note: در فارسی می‌گوییم «باران می‌آید». آلمانی می‌گوید Es regnet: خودِ باریدن کار است.
+note: es اینجا هم کسی نیست؛ مثل Es ist kalt، فقط جای خالی جمله را پر می‌کند.
+note: regnet مثل wartet پیش از t یک e دارد تا راحت گفته شود.
+row: es | *regnet* | باران می‌آید
+row: es | ist | *kalt* | هوا سرد است
+row: es | ist | zehn | *Grad* | ده درجه است
+
+practice:
+Es regnet. | باران می‌آید.
+Heute ist es kalt. | امروز هوا سرد است.
+Es ist zehn Grad. | ده درجه است.
+Der Wind ist sehr kalt. | باد خیلی سرد است.
+Regnet es in Berlin oft? | در برلین زیاد باران می‌آید؟
+Ich mag Regen. | باران را دوست دارم.
+Es regnet, und ich bin zu Hause. | باران می‌آید و من خانه‌ام.

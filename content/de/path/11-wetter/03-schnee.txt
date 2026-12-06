@@ -1,0 +1,47 @@
+code: de-u11-l03
+title: برف!
+can_do: بگویی در پاییز و زمستان هوا چطور است و برف می‌آید یا نه.
+
+scene: آخر اکتبر، حیاط خوابگاه پر از برگ زرد است. خانم بکر با سگش از پیاده‌روی برمی‌گردد و به وندا می‌گوید زمستان برلین چطور است. وندا تا حالا زمستانِ واقعیِ برلین را ندیده.
+image: The courtyard of the residence at the end of October, covered with yellow and brown leaves. Frau Becker in her green loden coat, her dachshund in a little knitted coat, talks to Wanda and points at the grey sky; Wanda listens wide-eyed, imagining snow (a small dreamy cloud with snowflakes above her head). Cold light.
+Frau Becker: Im Herbst regnet es oft, und im Winter schneit es. | پاییز زیاد باران می‌آید و زمستان برف می‌آید.
+Wanda: Schnee? Toll! In Teheran schneit es nicht oft. | برف؟ معرکه! در تهران زیاد برف نمی‌آید.
+- Schnee? Oh nein! Ich mag Schnee! | برف؟ اوه نه! برف را دوست دارم!
+- Schnee? Toll! Es ist heiß! | برف؟ معرکه! هوا داغ است!
+why: «اوه نه» با «برف را دوست دارم» جور نیست. و وقتی برف می‌آید، هوا داغ نیست!
+Frau Becker: Ja, und im Winter ist es sehr kalt! | آره، و زمستان هوا خیلی سرد است!
+Wanda: Kein Problem! Ich mag den Winter. | مشکلی نیست! من زمستان را دوست دارم.
+- Kein Problem! Ich mag der Winter. | مشکلی نیست! من زمستان را دوست دارم.
+- Kein Problem! Im Winter ist es heiß. | مشکلی نیست! زمستان هوا داغ است.
+why: Winter از اسم‌های der است و بعد از mag، der می‌شود den: Ich mag den Winter. زمستان هم که داغ نیست!
+Frau Becker: Gut! Der Schnee in Berlin ist schön. | خوب است! برفِ برلین قشنگ است.
+role: Wanda
+
+new:
+Herbst | Im Herbst regnet es oft. | در پاییز اغلب باران می‌آید. | use: Herbst یعنی «پاییز»: سپتامبر تا نوامبر. برگ‌ها زرد می‌شوند و باران زیاد است. | tip: e کوتاه است و bst آخر را پشت هم بگو: «هِربست».
+Winter | Im Winter ist es kalt. | در زمستان هوا سرد است. | use: Winter یعنی «زمستان». زمستان برلین سرد و تاریک است، ولی گاهی برف قشنگی می‌آید. | tip: W مثل «و» و er آخر یک «ا»ی کوتاه: «وینتا».
+Schnee | Der Schnee ist schön. | برف قشنگ است. | use: Schnee یعنی «برف». | tip: sch مثل «ش» و ee یک «ای»ِ کشیده: «اشنِی».
+schneien | Es schneit! | برف می‌آید! | use: schneien یعنی «برف آمدن»؛ درست مثل regnen می‌گوییم Es schneit. | tip: ei مثل «آی» است: «اشنایت».
+
+teaches:
+im | در | Im Winter schneit es. | زمستان برف می‌آید. | note: im یعنی «در». پیش از فصل‌ها و ماه‌ها می‌آید: im Winter، im Herbst. فارسی اینجا معمولاً چیزی نمی‌گذارد و فقط می‌گوید «زمستان». پیش از بعضی جاها هم می‌آید: im Park یعنی «در پارک».
+
+pattern: کِی؟ im Winter
+ask: بشنو: خانم بکر از پاییز و زمستان گفت. پیش از Herbst و Winter چه آمد؟
+see: Im Herbst regnet es oft. | در پاییز اغلب باران می‌آید.
+see: Im Winter schneit es. | زمستان برف می‌آید.
+note: برای فصل‌ها، آلمانی پیش از اسم im می‌گذارد: im Winter، im Herbst.
+note: بعد از im Winter، فعل باز هم دوم جمله است: Im Winter schneit es.
+note: برف هم مثل باران است: Es schneit یعنی «برف می‌آید».
+row: *im* | Winter | در زمستان
+row: *im* | Herbst | در پاییز
+row: es | *schneit* | برف می‌آید
+
+practice:
+Im Winter schneit es. | زمستان برف می‌آید.
+Im Herbst regnet es oft. | در پاییز اغلب باران می‌آید.
+Es schneit! Toll! | برف می‌آید! معرکه!
+Der Winter in Berlin ist kalt. | زمستانِ برلین سرد است.
+Ich mag den Herbst. | پاییز را دوست دارم.
+Schneit es in Teheran? | در تهران برف می‌آید؟
+Im Winter ist es oft kalt. | زمستان‌ها اغلب هوا سرد است.

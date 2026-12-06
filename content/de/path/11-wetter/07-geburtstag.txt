@@ -1,0 +1,46 @@
+code: de-u11-l07
+title: تولدت مبارک!
+can_do: بپرسی تولد کسی کی است، تاریخ را بگویی و تبریک بگویی.
+
+scene: یک هفته پیش، میا پرسیده بود تولد وندا کی است. حالا اول نوامبر است. صبح زود میا با یک کادوی کوچک و یک تکه کیک با شمع در اتاق وندا را می‌زند.
+image: Early morning on the first of November. Mia stands at Wanda's door holding a small wrapped present with a pink ribbon and a slice of cake with one lit candle; Wanda, in pyjamas and with sleepy eyes, opens the door and puts her hand on her heart, touched. Soft morning light in the corridor.
+Mia: Wann hast du Geburtstag? | تولدت کی است؟
+Wanda: Am ersten November! | اول نوامبر!
+- Im ersten November! | اول نوامبر!
+- Am erste November! | اول نوامبر!
+why: برای یک روز am می‌گوییم، نه im. و بعد از am، erste یک n می‌گیرد: am ersten November.
+Mia: Herzlichen Glückwunsch, Wanda! Hier ist ein Geschenk für dich. | تولدت مبارک، وندا! این یک هدیه برای توست.
+Wanda: Oh, ein Geschenk! Danke, Mia! | اوه، یک هدیه! ممنون، میا!
+- Oh, ein Geschenk! Bitte, Mia! | اوه، یک هدیه! بفرمایید، میا!
+- Herzlichen Glückwunsch, Mia! | تولدت مبارک، میا!
+why: وقتی هدیه می‌گیری، danke می‌گویی. و امروز تولد وندا است، نه میا!
+role: Wanda
+
+new:
+Geburtstag | Heute ist mein Geburtstag! | امروز تولد من است! | use: Geburtstag یعنی «تولد» یا «روز تولد». | tip: G مثل «گ»، u کشیده و g آخر مثل «ک»: «گِبورتس‌تاک».
+Geburtstag haben | Wann hast du Geburtstag? | تولدت کی است؟ | use: آلمانی می‌گوید «تولد داشتن»: Ich habe heute Geburtstag یعنی «امروز تولدم است». برای پرسیدن: Wann hast du Geburtstag? | tip: hast و du را به هم بچسبان: «هاست‌دو».
+Datum | Das Datum? Der erste November. | تاریخ؟ اول نوامبر. | use: Datum یعنی «تاریخ»، یعنی روز و ماه: der erste November. | tip: a کشیده است: «داتوم».
+erste | Heute ist der erste November. | امروز اول نوامبر است. | use: erste یعنی «اول» یا «اولین». برای تاریخ هم می‌آید: der erste November یعنی «اول نوامبر». | tip: e اول کشیده است و r نرم: «اِرسته».
+Geschenk | Hier ist ein Geschenk für dich. | این یک هدیه برای توست. | use: Geschenk یعنی «هدیه» یا «کادو». | tip: sch مثل «ش» و e کوتاه: «گِشِنک».
+herzlichen Glückwunsch | Herzlichen Glückwunsch! | تبریک می‌گویم! | use: یعنی «تبریک!» یا «مبارک باشد!». برای تولد، قبولی یا هر خبر خوشی می‌گویی؛ روز تولد یعنی «تولدت مبارک!». | tip: z مثل «تس» و ü گرد: «هِرتسلیشن گلوک‌ونش».
+
+pattern: اولِ ماه: am ersten
+ask: بشنو: وندا گفت تولدش کی است. erste در جملهٔ دوم چه شد؟
+see: Heute ist der erste November. | امروز اول نوامبر است.
+see: Ich habe am ersten November Geburtstag. | من اول نوامبر تولدم است.
+note: آلمانی برای تاریخ می‌گوید «اولینِ نوامبر»: der erste November.
+note: وقتی می‌گویی چیزی در آن روز است، am می‌آید و erste یک n می‌گیرد: am ersten November.
+note: با هر ماهی همین‌طور است: am ersten Mai، am ersten Dezember.
+note: یادت باشد: روزها با am (am Montag، am ersten November)، ماه‌ها و فصل‌ها با im (im November).
+row: der | *erste* | November | اول نوامبر
+row: am | *ersten* | November | در اول نوامبر
+row: am | *ersten* | Mai | در اول ماه مه
+
+practice:
+Wann hast du Geburtstag? | تولدت کی است؟
+Ich habe am ersten November Geburtstag. | من اول نوامبر تولدم است.
+Heute ist der erste November. | امروز اول نوامبر است.
+Herzlichen Glückwunsch, Wanda! | تولدت مبارک، وندا!
+Das Geschenk ist für dich. | این هدیه برای توست.
+Wann hat Mia Geburtstag? | تولد میا کی است؟
+Das Datum? Am ersten Dezember. | تاریخ؟ اول دسامبر.

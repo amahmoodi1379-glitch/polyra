@@ -1,0 +1,33 @@
+code: de-u14-l01
+title: به رستوران می‌رویم
+can_do: کسی را به رستوران دعوت کنی و مؤدبانه غذا بخواهی.
+
+scene: اوایل دسامبر است و هوا زود تاریک می‌شود. میا می‌خواهد وندا را برای اولین بار به یک رستوران آلمانی ببرد. در آلمان معمولاً خودت میزی پیدا می‌کنی و می‌نشینی؛ بعد گارسون منو را می‌آورد.
+image: Early evening in December on a street in Kreuzberg, the windows of a small traditional German restaurant glowing warm yellow, a little snow on the pavement. Inside, at a wooden table with a candle, Wanda and Mia sit down in their winter coats; the Kellner arrives with two menus and a friendly smile. Fairy lights in the window.
+Mia: Wanda, gehen wir heute essen? | وندا، امروز برویم بیرون غذا بخوریم؟
+Wanda: Ja! Das Restaurant hier ist gut. | آره! این رستوران خوب است.
+- Ja! Das Krankenhaus hier ist gut. | آره! این بیمارستان خوب است.
+- Tschüss, Mia! Gute Nacht! | خداحافظ، میا! شب بخیر!
+why: میا وندا را برای شام دعوت کرده؛ وندا قبول می‌کند و یک رستوران پیشنهاد می‌دهد. برای غذا که به بیمارستان نمی‌روند!
+Kellner: Guten Abend! Hier ist die Speisekarte. | عصر بخیر! بفرمایید، این منوست.
+Wanda: Danke! Ich hätte gern eine Suppe. | ممنون! یک سوپ می‌خواستم.
+- Danke! Ich bin eine Suppe. | ممنون! من یک سوپ هستم.
+- Danke! Ich hätte gern ein Bett. | ممنون! یک تخت می‌خواستم.
+why: وندا غذا می‌خواهد، پس Ich hätte gern می‌گوید. Ich bin یعنی «من هستم»؛ وندا که سوپ نیست! و در رستوران تخت نمی‌خواهند.
+Mia: Und ich hätte gern einen Tee, bitte. | من هم یک چای می‌خواستم، لطفاً.
+role: Wanda
+
+new:
+Restaurant | Das Restaurant hier ist gut. | این رستوران خوب است. | use: Restaurant یعنی «رستوران»، همان کلمه‌ای که فارسی هم دارد. اسمی از das است: das Restaurant. | tip: کلمه از فرانسوی آمده و آخرش نرم است: «رِستورانگ»؛ t آخر خوانده نمی‌شود.
+Speisekarte | Hier ist die Speisekarte. | بفرمایید، این منوست. | use: Speisekarte یعنی «منوی غذا»، کاغذی که غذاها و قیمت‌ها را رویش می‌خوانی. Karte یعنی «کارت»، پس کلمه‌به‌کلمه «کارتِ غذاها». | tip: sp اول کلمه «شپ» است و ei مثل «آی»: «شپایزه‌کارته».
+essen gehen | Wir möchten heute essen gehen. | امروز می‌خواهیم بیرون غذا بخوریم. | use: essen gehen یعنی «برای غذا خوردن بیرون رفتن»، به رستوران یا کافه. اگر بپرسی Gehen wir essen? یعنی «برویم بیرون غذا بخوریم؟»: این‌طور کسی را دعوت می‌کنی. | tip: e در gehen کشیده است و در essen کوتاه: «گی‌اِن»، «اِسِن».
+ich hätte gern | Ich hätte gern eine Suppe. | یک سوپ می‌خواستم. | use: ich hätte gern یعنی «... می‌خواستم» یا «... میل دارم»؛ خیلی مؤدبانه است. در رستوران و مغازه با آن چیزی می‌خواهی، حتی مؤدبانه‌تر از Ich möchte. | tip: ä مثل «اِ» است و tt کوتاه و محکم: «ایش هِته گِرن».
+
+practice:
+Ich hätte gern einen Tee, bitte. | یک چای می‌خواستم، لطفاً.
+Das Restaurant ist sehr schön. | رستوران خیلی قشنگ است.
+Gehen wir heute essen? | امروز برویم بیرون غذا بخوریم؟
+Die Speisekarte, bitte! | منو، لطفاً!
+Ich hätte gern ein Wasser und eine Suppe. | یک آب و یک سوپ می‌خواستم.
+Am Samstag gehen wir essen. | شنبه بیرون غذا می‌خوریم.
+Wo ist das Restaurant? | رستوران کجاست؟

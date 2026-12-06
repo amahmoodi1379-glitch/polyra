@@ -1,0 +1,41 @@
+code: de-u19-l05
+title: سفر
+can_do: بگویی سفر را دوست داری یا نه و بگویی کجا سفر می‌کنی.
+
+scene: هنوز در فرودگاه. تا پرواز امیر کمی وقت مانده و دوتایی در کافهٔ فرودگاه نشسته‌اند. امیر عکس‌های هامبورگ را روی موبایلش ورق می‌زند و خیلی خوشحال است.
+image: A small café inside the airport with a view of planes through tall windows. Wanda and Amir sit side by side with two cups of tea; Amir scrolls through photos on his phone (a harbour, seagulls, the two of them grinning) and laughs. Wanda smiles at him, a little sad that he is leaving.
+Amir: Die Reise ist toll! Danke, Wanda! Reist du gern? | این سفر عالی است! ممنون، وندا! سفر کردن را دوست داری؟
+Wanda: Ja, sehr gern! Im Sommer mache ich eine Reise nach Teheran. | آره، خیلی! تابستان به تهران سفر می‌کنم.
+- Nein, sehr gern! Im Sommer mache ich eine Reise nach Teheran. | نه، خیلی دوست دارم! تابستان به تهران سفر می‌کنم.
+- Ja, ich reise nicht gern. | آره، سفر کردن را دوست ندارم.
+why: وندا سفر را دوست دارد، پس «آره، خیلی». «نه» با «خیلی دوست دارم» جور نیست، و «آره» با «دوست ندارم» هم.
+Amir: Super! Mama ist dann sehr glücklich! | عالی! مامان آن‌وقت خیلی خوشحال می‌شود!
+Wanda: Und du? Reist du auch gern? | تو چی؟ تو هم سفر کردن را دوست داری؟
+- Und du? Ich reise auch gern? | تو چی؟ من هم سفر کردن را دوست دارم؟
+- Und dir? Reist du auch gern? | تو چطوری؟ تو هم سفر کردن را دوست داری؟
+why: وندا همان سؤال را از امیر برمی‌گرداند: Und du?. Und dir? فقط بعد از Wie geht's? می‌آید.
+Amir: Ja! Ich reise gern mit dem Zug. | آره! سفر با قطار را دوست دارم.
+role: Wanda
+
+new:
+Reise | Die Reise ist toll! | این سفر عالی است! | use: Reise یعنی «سفر». اسمی از die است: die Reise. | tip: ei مثل «آی» است و s وسط مثل «ز»: «رایزه».
+eine Reise machen | Im Sommer mache ich eine Reise. | تابستان به سفر می‌روم. | use: یعنی «سفر رفتن». آلمانی کلمه‌به‌کلمه می‌گوید «یک سفر می‌سازم»، با همان machen. | tip: همه را با هم و نرم بگو: «آینه رایزه ماخِن».
+reisen | Reist du gern? | سفر کردن را دوست داری؟ | use: reisen یعنی «سفر کردن». با gern می‌گویی سفر را دوست داری: Ich reise gern. | tip: s وسط مثل «ز» است: «رایزِن».
+
+pattern: reisen
+ask: امیر پرسید Reist du gern? و خودش گفت Ich reise gern. بشنو: آخرِ reist و reise چه فرقی دارد؟
+see: Reist du gern? | سفر کردن را دوست داری؟
+see: Ich reise gern mit dem Zug. | سفر با قطار را دوست دارم.
+note: با ich آخرش e می‌آید: ich reise.
+note: با du معمولاً st می‌آید، ولی reis خودش s دارد، پس فقط t می‌آید: du reist. مثل du heißt.
+note: با er و sie هم همین reist است: Paolo reist nach Italien.
+row: du | *reist* | تو سفر می‌کنی
+row: ich | *reise* | من سفر می‌کنم
+
+practice:
+Reist du gern? | سفر کردن را دوست داری؟
+Ich reise gern mit dem Zug. | سفر با قطار را دوست دارم.
+Die Reise ist lang. | سفر طولانی است.
+Wir machen eine Reise nach Hamburg. | به هامبورگ سفر می‌کنیم.
+Im Sommer mache ich eine Reise. | تابستان به سفر می‌روم.
+Paolo reist nach Italien. | پائولو به ایتالیا سفر می‌کند.

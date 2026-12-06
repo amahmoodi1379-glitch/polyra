@@ -1,0 +1,44 @@
+code: de-u07-l07
+title: کجا؟ به کجا؟
+can_do: بپرسی کسی کجاست و کجا می‌رود، و بگویی به خانه می‌روی یا خانه هستی.
+
+scene: غروب. وندا خسته از یک روز گشت‌وگذار از یک میدانِ قشنگ در کرویتسبرگ رد می‌شود. لوکاس، که حالش بهتر شده، روی یک نیمکت نشسته است.
+image: Dusk on a small square in Kreuzberg with old trees, a fountain and benches, and warm lights coming on in the cafés around it. Lukas, looking healthy again with a scarf, gets up from a bench and waves; Wanda, tired after a long day with her tote bag over her shoulder, smiles back. Pink and orange evening sky.
+Lukas: Hallo, Wanda! Wohin gehst du? | سلام، وندا! کجا می‌روی؟
+Wanda: Nach Hause. Und du? | خانه. تو چی؟
+- Zu Hause. Und du? | در خانه. تو چی؟
+- Ich bin nach Hause. Und du? | من به خانه هستم. تو چی؟
+why: لوکاس پرسید «به کجا می‌روی؟». جای رفتن nach Hause است؛ zu Hause یعنی «در خانه»، جایی که هستی.
+Lukas: Ich gehe auch nach Hause! Der Platz ist schön, ja? | من هم می‌روم خانه! میدان قشنگ است، نه؟
+Wanda: Ja, sehr schön! Bist du morgen zu Hause? | آره، خیلی قشنگ! فردا خانه‌ای؟
+- Ja, sehr schön! Bist du morgen nach Hause? | آره، خیلی قشنگ! فردا به خانه‌ای؟
+- Ja, sehr schön! Wohin bist du morgen? | آره، خیلی قشنگ! فردا به کجایی؟
+why: با bist می‌پرسی کسی کجاست، پس zu Hause. nach Hause و wohin برای رفتن‌اند، با gehen یا fahren.
+Lukas: Ja, morgen bin ich zu Hause. | آره، فردا خانه‌ام.
+role: Wanda
+
+new:
+wohin | Wohin gehst du? | کجا می‌روی؟ | use: wohin یعنی «به کجا». وقتی کسی دارد جایی می‌رود و می‌خواهی بدانی کجا، می‌پرسی Wohin gehst du?. | tip: تکیه روی hin است: «ووهین».
+nach Hause | Ich gehe nach Hause. | من به خانه می‌روم. | use: nach Hause یعنی «به خانه». برای رفتن است: Ich gehe nach Hause یا Ich fahre nach Hause. | tip: au مثل «آئو» و s مثل «ز»: «ناخ هاوزه».
+zu Hause | Ich bin zu Hause. | من خانه هستم. | use: zu Hause یعنی «در خانه». برای بودن است: Ich bin zu Hause یعنی «خانه هستم». | tip: «تسو هاوزه». z مثل «تس».
+Platz | Der Platz ist schön. | میدان قشنگ است. | use: Platz یعنی «میدان»، جای باز وسط شهر که خیابان‌ها به آن می‌رسند. برلین پر از میدان است، مثل Alexanderplatz. | tip: tz مثل «تس» است: «پلاتس».
+
+pattern: wo یا wohin؟
+ask: بشنو: «کجایی؟» و «کجا می‌روی؟». آلمانی هر کدام را چطور می‌پرسد؟
+see: Wo bist du? | کجایی؟
+see: Wohin gehst du? | کجا می‌روی؟
+note: فارسی برای هر دو می‌گوید «کجا». آلمانی دو کلمه دارد.
+note: wo برای جایی است که هستی: Wo bist du؟ جوابش: zu Hause.
+note: wohin برای جایی است که می‌روی: Wohin gehst du؟ جوابش: nach Hause.
+row: *wo* | bist | du | zu | Hause | کجایی؟ خانه
+row: *wohin* | gehst | du | nach | Hause | کجا می‌روی؟ خانه
+
+practice:
+Wohin gehst du? | کجا می‌روی؟
+Ich gehe nach Hause. | من به خانه می‌روم.
+Lena ist heute zu Hause. | لنا امروز خانه است.
+Wohin fährst du? | کجا می‌روی؟
+Der Platz ist groß. | میدان بزرگ است.
+Bist du morgen zu Hause? | فردا خانه‌ای؟
+Wo bist du? Zu Hause? | کجایی؟ خانه؟
+Wir fahren nach Hause. | داریم می‌رویم خانه.

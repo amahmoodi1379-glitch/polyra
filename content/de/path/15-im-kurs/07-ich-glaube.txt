@@ -1,0 +1,47 @@
+code: de-u15-l07
+title: فکر می‌کنم...
+can_do: نظرت را بگویی و نظر کسی را بپرسی.
+
+scene: زنگ تفریح. پائولو و وندا در راهروی آموزشگاه دربارهٔ متن امروز حرف می‌زنند. پائولو حوصله‌اش سر رفته، ولی وندا متن را دوست داشته.
+image: The corridor of the language school during the break, a coffee machine and a window with snowy rooftops. Paolo leans against the wall with a bored face, holding the text sheet loosely and gesturing with his other hand; Wanda, holding a paper cup of tea, disagrees with a lively smile.
+Paolo: Ich finde{finden-2} den Text langweilig. Was denkst du? | به نظرم متن خسته‌کننده است. تو چه فکر می‌کنی؟
+Wanda: Ich glaube, er ist interessant! | فکر می‌کنم جالب است!
+- Ich glaube, du bist langweilig! | فکر می‌کنم تو خسته‌کننده‌ای!
+- Gute Nacht, Paolo! | شب بخیر، پائولو!
+why: پائولو نظر وندا را دربارهٔ متن پرسید و وندا جواب می‌دهد. «تو خسته‌کننده‌ای» بی‌ادبانه است و جواب سؤال او نیست.
+Paolo: Interessant? Und leicht? | جالب؟ و آسان؟
+Wanda: Das stimmt, er ist leicht. | درست است، آسان است.
+- Das stimmt, er ist eine Lampe. | درست است، یک چراغ است.
+- Das stimmt nicht, er ist leicht. | درست نیست، آسان است.
+why: وندا با پائولو موافق است، پس Das stimmt. «درست نیست» و بعد همان حرف، با هم جور نیست.
+Paolo: Leicht ... und langweilig! | آسان... و خسته‌کننده!
+role: Wanda
+
+new:
+finden-2 | Ich finde{finden-2} den Text langweilig. | به نظرم متن خسته‌کننده است. | use: finden اینجا یعنی «به نظر کسی ... بودن». Ich finde ... یعنی «به نظرم ...»؛ با آن نظرت را دربارهٔ چیزی می‌گویی. | tip: i کوتاه است و d آخرِ find نرم: «فینده».
+glauben | Ich glaube, er ist interessant. | فکر می‌کنم جالب است. | use: glauben یعنی «گمان کردن» یا «باور کردن». Ich glaube, ... یعنی «فکر کنم ...»؛ وقتی مطمئن نیستی. | tip: au مثل «آئو» است: «گلائوبن».
+denken | Was denkst du? | چه فکر می‌کنی؟ | use: denken یعنی «فکر کردن». Was denkst du? یعنی «نظرت چیست؟». | tip: e کوتاه است و k واضح: «دِنکن».
+stimmen | Das stimmt! | درست است! | use: stimmen یعنی «درست بودن». Das stimmt! یعنی «درست است!» یا «راست می‌گویی!»؛ وقتی با کسی موافقی. | tip: st اول «شت» است: «شتیمن».
+langweilig | Der Film ist langweilig. | فیلم خسته‌کننده است. | use: langweilig یعنی «خسته‌کننده» یا «بی‌مزه»، ضدِ interessant. | tip: ei مثل «آی» است و g آخر نرم: «لانگ‌وایلیش».
+
+pattern: نظر دادن
+ask: پائولو گفت Ich finde ... و وندا گفت Ich glaube .... بشنو: هر دو چه می‌خواهند بگویند؟
+see: Ich finde{finden-2} den Text langweilig. | به نظرم متن خسته‌کننده است.
+see: Ich glaube, er ist interessant. | فکر می‌کنم جالب است.
+note: Ich finde ... یعنی «به نظرم ...»: نظرت را دربارهٔ چیزی می‌گویی.
+note: Ich glaube ... یعنی «فکر کنم ...»: وقتی کاملاً مطمئن نیستی.
+note: Das stimmt یعنی «درست است». ضدش Das stimmt nicht است.
+note: denken یعنی «فکر کردن». با du آخرش st می‌آید: Was denkst du?
+row: ich | *finde* | den | Text | gut | به نظرم متن خوب است
+row: ich | *glaube* | فکر می‌کنم
+row: das | *stimmt* | درست است
+row: du | *denkst* | تو فکر می‌کنی
+
+practice:
+Ich finde{finden-2} Berlin toll! | به نظرم برلین عالی است!
+Ich glaube, Paolo hat heute keine Zeit. | فکر می‌کنم پائولو امروز وقت ندارد.
+Was denkst du? | چه فکر می‌کنی؟
+Das stimmt nicht! | درست نیست!
+Ich finde{finden-2} den Kurs nicht langweilig. | به نظرم کلاس خسته‌کننده نیست.
+Ich glaube, das ist richtig. | فکر می‌کنم این درست است.
+Der Film ist langweilig. | فیلم خسته‌کننده است.

@@ -1,0 +1,33 @@
+code: de-u11-l05
+title: ژانویه تا ژوئن
+can_do: شش ماهِ اول سال را بگویی و بگویی هوا در هر کدام چطور است.
+
+scene: عصر، آپارتمان کوچک خانم بکر. روی دیوار یک تقویم بزرگ با عکس‌های برلین آویزان است. وندا برای خانم بکر نان شیرینی آورده و می‌پرسد هوای برلین در ماه‌های سال چطور است.
+image: Frau Becker's small, tidy flat in the evening: old wooden furniture, plants on the windowsill, her dachshund asleep in a basket. A big wall calendar with photos of Berlin (snowy January, cherry blossoms in April). Frau Becker turns its pages and points at the months while Wanda, holding a cup of tea, listens. Warm lamp light.
+Wanda: Frau Becker, wie ist das Wetter im Januar? | خانم بکر، هوا در ژانویه چطور است؟
+- Frau Becker, wie ist das Wetter in Januar? | خانم بکر، هوا در ژانویه چطور است؟
+- Frau Becker, wie alt ist das Wetter? | خانم بکر، هوا چند سالش است؟
+why: پیش از ماه‌ها im می‌گوییم، مثل فصل‌ها: im Januar. و هوا که سن ندارد!
+Frau Becker: Im Januar und Februar ist es kalt. Im März und April regnet es oft. | ژانویه و فوریه هوا سرد است. مارس و آوریل زیاد باران می‌آید.
+Wanda: Und im Mai und Juni ist es warm? | و مه و ژوئن هوا گرم است؟
+- Und im Montag und Dienstag? | و دوشنبه و سه‌شنبه؟
+- Und am Mai und Juni? | و مه و ژوئن؟
+why: روزها با am می‌آیند و ماه‌ها با im. وندا می‌خواهد بقیهٔ ماه‌ها را بداند، پس im Mai.
+Frau Becker: Ja! Der Mai ist sehr schön. | آره! ماه مه خیلی قشنگ است.
+role: Wanda
+
+new:
+Januar | Im Januar ist es kalt. | ژانویه هوا سرد است. | use: Januar یعنی «ژانویه»، اولین ماهِ سالِ میلادی؛ تقریباً از دهم دی تا دهم بهمن. | tip: J مثل «ی» است: «یانوآر».
+Februar | Im Februar schneit es oft. | فوریه زیاد برف می‌آید. | use: Februar یعنی «فوریه»؛ تقریباً از دهم بهمن تا دهم اسفند. | tip: e کشیده است و u و a جدا: «فِبروآر».
+März | Im März regnet es. | مارس باران می‌آید. | use: März یعنی «مارس»؛ تقریباً از دهم اسفند تا دهم فروردین. نوروز ما در März است! | tip: ä مثل «اِ» و z آخر مثل «تس»: «مِرتس».
+April | Im April regnet es oft. | در آوریل اغلب باران می‌آید. | use: April یعنی «آوریل»؛ تقریباً از دهم فروردین تا دهم اردیبهشت. | tip: a کوتاه است و فشار روی ril: «آپریل».
+Mai | Der Mai ist sehr schön. | ماه مه خیلی قشنگ است. | use: Mai یعنی «ماه مه»؛ تقریباً از دهم اردیبهشت تا دهم خرداد. | tip: ai مثل «آی» است: «مای».
+Juni | Im Juni ist es warm. | ژوئن هوا گرم است. | use: Juni یعنی «ژوئن»؛ تقریباً از دهم خرداد تا دهم تیر. | tip: J مثل «ی» و u کشیده: «یونی».
+
+practice:
+Im Januar ist es sehr kalt. | ژانویه هوا خیلی سرد است.
+Im März und April regnet es oft. | مارس و آوریل زیاد باران می‌آید.
+Der Mai ist schön. | ماه مه قشنگ است.
+Im Juni ist es warm. | ژوئن هوا گرم است.
+Im April mache ich Urlaub. | آوریل به تعطیلات می‌روم.
+Wie ist das Wetter im Februar? | هوا در فوریه چطور است؟

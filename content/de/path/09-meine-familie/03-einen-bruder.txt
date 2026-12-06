@@ -1,0 +1,46 @@
+code: de-u09-l03
+title: یک برادر دارم
+can_do: بگویی چه کسی را داری و نداری: einen Bruder، keinen Sohn.
+
+scene: تماس تمام شده. وندا عکس‌های قدیمی خانواده را روی موبایلش به لنا نشان می‌دهد. اولین عکس، نوزادی در یک پتوی صورتی است.
+image: Wanda and Lena sit close together on the bed in Wanda's room, looking at old family photos on Wanda's phone. On the screen: a tiny baby girl wrapped in a pink blanket, and next to it a photo of a small boy with a big football. Lena laughs and points; Wanda grins proudly. Cosy evening light.
+Lena: Oh, ein Baby! Ein Junge oder ein Mädchen? | اوه، یک نوزاد! پسر است یا دختر؟
+Wanda: Ein Mädchen! Das bin ich! | دختر! این منم!
+- Ein Junge! Das bin ich! | پسر! این منم!
+- Ein Mädchen! Das ist mein Bruder! | دختر! این برادرم است!
+why: وندا دختر است، پس این نوزادِ دختر خودِ اوست. برادر که دختر نیست!
+Lena: Und der Junge hier? Ist das dein Sohn? | این پسربچه اینجا چی؟ پسرت است؟
+Wanda: Nein! Ich habe keinen Sohn! Das ist Amir. | نه! من پسر ندارم! این امیر است.
+- Nein! Ich habe kein Sohn! Das ist Amir. | نه! من پسر ندارم! این امیر است.
+- Ja! Ich habe keinen Sohn! Das ist Amir. | آره! من پسر ندارم! این امیر است.
+why: Sohn با der می‌آید؛ بعد از habe می‌شود keinen Sohn، نه kein. و «آره» با «پسر ندارم» جور نیست!
+Lena: Amir? Er ist hier ein Kind! | امیر؟ اینجا یک بچه است!
+role: Wanda
+
+new:
+Kind | Amir ist hier ein Kind. | امیر اینجا یک بچه است. | use: Kind یعنی «بچه» یا «کودک»، دختر یا پسر. | tip: i کوتاه است و d آخر مثل «ت»: «کینت».
+Baby | Das Baby ist sehr klein. | نوزاد خیلی کوچک است. | use: Baby یعنی «نوزاد» یا «بچهٔ خیلی کوچک». از انگلیسی آمده و با das است: das Baby. | tip: مثل انگلیسی: «بِیبی».
+Junge | Ein Junge oder ein Mädchen? | پسر است یا دختر؟ | use: Junge یعنی «پسر» یا «پسربچه». برای پسرِ کسی، یعنی فرزند، Sohn می‌گوییم. | tip: J مثل «ی» است و e آخر نرم: «یونگه».
+Mädchen | Das Mädchen heißt Wanda. | اسم دختر وندا است. | use: Mädchen یعنی «دختر» یا «دختربچه». با اینکه دختر است، با das می‌آید: das Mädchen! همهٔ کلمه‌های ـchen با das می‌آیند. | tip: ä مثل «اِ»ی کشیده و ch نرم: «مِدشن».
+
+pattern: اسم‌های der بعد از «دارم»: einen، keinen، den
+ask: بشنو: وندا می‌گوید einen Bruder و keinen Sohn. اگر خواهر بود چه می‌گفت؟
+see: Ich habe einen Bruder. | یک برادر دارم.
+see: Ich habe keinen Sohn! | پسر ندارم!
+note: einen را از کافه می‌شناسی: Ich möchte einen Tee.
+note: اسم‌های der وقتی آن‌ها را داری، می‌خواهی یا برمی‌داری عوض می‌شوند: ein می‌شود einen، kein می‌شود keinen و der می‌شود den.
+note: اسم‌های die و das عوض نمی‌شوند: eine Schwester، ein Kind.
+row: der | Bruder | ich | habe | *einen* | Bruder | یک برادر دارم
+row: der | Bruder | ich | habe | *keinen* | Bruder | برادر ندارم
+row: der | Apfel | ich | nehme | *den* | Apfel | سیب را برمی‌دارم
+row: die | Schwester | ich | habe | *eine* | Schwester | یک خواهر دارم
+row: das | Kind | ich | habe | *ein* | Kind | یک بچه دارم
+
+practice:
+Ich habe einen Bruder. | یک برادر دارم.
+Ich habe keinen Sohn. | پسر ندارم.
+Ich nehme den Apfel. | سیب را برمی‌دارم.
+Das Baby ist sehr klein. | نوزاد خیلی کوچک است.
+Hast du ein Kind? | بچه داری؟
+Ist das ein Junge oder ein Mädchen? | این پسر است یا دختر؟
+Lena hat eine Schwester und keinen Bruder. | لنا یک خواهر دارد و برادر ندارد.

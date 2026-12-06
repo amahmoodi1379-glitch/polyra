@@ -1,0 +1,50 @@
+code: de-u15-l03
+title: اشتباه اشکالی ندارد
+can_do: بپرسی چیزی درست است یا غلط، و از کسی بخواهی که بپرسد.
+
+scene: وندا تکلیفش را نوشته، ولی مطمئن نیست. اول از پائولو می‌پرسد. در کلاس‌های آلمان، معلم‌ها اشتباه کردن را بخشی از یاد گرفتن می‌دانند.
+image: The classroom during a quiet exercise. Wanda shows her notebook to Paolo with a worried face; Paolo shrugs with both palms up and nods towards the teacher. In the next moment Frau Neumann bends over Wanda's desk, pointing at one word with a pencil and smiling warmly.
+Wanda: Paolo, ist das richtig? | پائولو، این درست است؟
+- Paolo, ich bin richtig? | پائولو، من درستم؟
+- Paolo, das ist falsch! Tschüss! | پائولو، این غلط است! خداحافظ!
+why: وندا مطمئن نیست جوابش درست باشد، پس از پائولو می‌پرسد: ist das richtig?
+Paolo: Ich ... Nein! Frag Frau Neumann! | من... نه! از خانم نویمان بپرس!
+Wanda: Frau Neumann, ist das richtig? | خانم نویمان، این درست است؟
+- Frau Neumann, frag Paolo! | خانم نویمان، از پائولو بپرس!
+- Hallo, Frau Neumann! Wie geht's? | سلام، خانم نویمان! حالت چطوره؟
+why: وندا از معلم می‌پرسد جوابش درست است یا نه. به معلم با «تو» دستور نمی‌دهند، و Wie geht's? برای معلم زیادی خودمانی است.
+Frau Neumann: Nein, das ist falsch. Aber Fehler machen ist gut! | نه، این غلط است. اما اشتباه کردن خوب است!
+Paolo: Ja! Ich mache immer Fehler! | آره! من همیشه اشتباه می‌کنم!
+Wanda: Ich auch! Danke, Frau Neumann! | من هم! ممنون، خانم نویمان!
+- Ich auch! Das ist falsch, Frau Neumann! | من هم! این غلط است، خانم نویمان!
+- Nein! Ich mache nie Fehler! | نه! من هیچ‌وقت اشتباه نمی‌کنم!
+why: وندا هم اشتباه کرده بود و حالا خوشحال است؛ از معلم تشکر می‌کند. «هیچ‌وقت اشتباه نمی‌کنم» درست نیست؛ همین الان یکی کرد!
+role: Wanda
+
+new:
+fragen | Ich frage Frau Neumann. | از خانم نویمان می‌پرسم. | use: fragen یعنی «پرسیدن»؛ با «پرسیدن» فارسی هم‌ریشه است! کسی که از او می‌پرسی بی «از» می‌آید: Ich frage Frau Neumann. | tip: a کشیده است و g «گ»: «فراگن».
+Fehler | Ist das ein Fehler? | این یک اشتباه است؟ | use: Fehler یعنی «اشتباه» یا «غلط». اسمی از der است: der Fehler. | tip: eh یک «اِ»ی کشیده است: «فِیلر».
+Fehler machen | Ich mache immer Fehler. | من همیشه اشتباه می‌کنم. | use: Fehler machen یعنی «اشتباه کردن». آلمانی می‌گوید «اشتباه ساختن»: ich mache Fehler. | tip: Fehler را با تکیه بگو و machen را نرم: «فِیلر ماخِن».
+richtig | Ist das richtig? | این درست است؟ | use: richtig یعنی «درست» یا «صحیح». جواب درست، کلمهٔ درست، ساعت درست. | tip: ch اول نرم است مثل ich، و g آخر هم نرم: «ریشتیش».
+falsch | Nein, das ist falsch. | نه، این غلط است. | use: falsch یعنی «غلط» یا «اشتباه»، ضدِ richtig. | tip: a کوتاه است و sch مثل «ش»: «فالش».
+
+pattern: fragen: می‌پرسم، بپرس!
+ask: پائولو گفت Frag Frau Neumann!. بشنو: frag با frage و fragst چه فرقی دارد؟
+see: Ich frage Frau Neumann. | از خانم نویمان می‌پرسم.
+see: Frag Frau Neumann! | از خانم نویمان بپرس!
+note: fragen مثل lernen عوض می‌شود: ich frage، du fragst، er fragt.
+note: برای دستور به یک نفر که «تو» صدایش می‌کنی، du و st را برمی‌داری: frag!
+note: این همان کاری است که با lies کردی.
+row: ich | *frage* | من می‌پرسم
+row: du | *fragst* | تو می‌پرسی
+row: er | *fragt* | او می‌پرسد
+row: *frag* | Frau | Neumann | از خانم نویمان بپرس
+
+practice:
+Frag Paolo, bitte! | لطفاً از پائولو بپرس!
+Fragst du Frau Neumann? | از خانم نویمان می‌پرسی؟
+Die Antwort ist richtig! | جواب درست است!
+Das Wort ist falsch. | کلمه غلط است.
+Fehler machen ist kein Problem. | اشتباه کردن مشکلی نیست.
+Paolo fragt, und Wanda antwortet. | پائولو می‌پرسد و وندا جواب می‌دهد.
+Der Satz hat einen Fehler. | جمله یک اشتباه دارد.

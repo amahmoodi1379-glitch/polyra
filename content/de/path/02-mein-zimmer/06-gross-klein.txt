@@ -1,0 +1,45 @@
+code: de-u02-l06
+title: بزرگ یا کوچک؟
+can_do: بگویی چیزی بزرگ، کوچک، نو یا کهنه است، و با «اما» دو چیز را کنار هم بگذاری.
+
+scene: میا در اتاق وندا می‌چرخد و همه‌چیز را با چشمِ یک دانشجوی هنر نگاه می‌کند.
+image: Wanda's room, now a little more lived-in. Mia stands in the middle with her arms spread wide, pretending the room is tiny; Wanda sits on a big bed and laughs. An old dark wardrobe in the corner and a shiny new desk lamp on the table.
+Mia: Das Zimmer ist klein! | اتاق کوچک است!
+Wanda: Ja, aber das Bett ist groß! | آره، اما تخت بزرگ است!
+- Ja, aber die Bett ist groß! | آره، اما تخت بزرگ است!
+- Gute Nacht, Mia! | شب بخیر، میا!
+why: Bett از اسم‌های das است: das Bett. و میا تازه آمده؛ وقت خداحافظی نیست.
+Mia: Und der Schrank ist alt. | و کمد کهنه است.
+Wanda: Aber die Lampe ist neu! | اما چراغ نو است!
+- Aber der Lampe ist neu! | اما چراغ نو است!
+- Aber die Lampe ist alt! | اما چراغ کهنه است!
+why: Lampe از اسم‌های die است. و aber یعنی «اما»: وندا چیزی می‌گوید که با «کهنه» فرق دارد.
+Mia: Neu? Oh, sehr gut! | نو؟ اوه، خیلی خوب!
+role: Wanda
+
+new:
+groß | Das Bett ist groß. | تخت بزرگ است. | use: groß یعنی «بزرگ». برای آدم یعنی «قدبلند»: Jonas ist groß. | tip: o کشیده است و ß مثل «س»: «گروس».
+klein | Das Zimmer ist klein. | اتاق کوچک است. | use: klein یعنی «کوچک». برای آدم یعنی «قدکوتاه». | tip: ei مثل «آی» است: «کلاین».
+alt | Der Schrank ist alt. | کمد کهنه است. | use: alt برای چیزها یعنی «کهنه» یا «قدیمی» و برای آدم‌ها «پیر». | tip: a کوتاه است: «آلت».
+neu | Die Lampe ist neu. | چراغ نو است. | use: neu یعنی «نو» یا «تازه». با «نو»ی فارسی هم‌ریشه است! | tip: eu مثل «اُی» است: «نُی».
+aber | Klein, aber gut! | کوچک، اما خوب! | use: aber یعنی «اما» یا «ولی». دو چیز را کنار هم می‌گذارد که با هم فرق دارند. | tip: a اول کشیده است و er آخر نرم: «آبا».
+
+pattern: بعد از ist عوض نمی‌شود
+ask: بشنو: der Tisch، die Lampe و das Bett. groß بعد از ist عوض شد؟
+see: Der Tisch ist groß. | میز بزرگ است.
+see: Die Lampe ist groß. | چراغ بزرگ است.
+note: der باشد یا die یا das، بعد از ist کلمهٔ groß همیشه همان groß است.
+note: درست مثل فارسی: «میز بزرگ است»، «چراغ بزرگ است».
+note: klein، alt و neu هم بعد از ist عوض نمی‌شوند.
+row: der | Tisch | ist | groß | میز بزرگ است
+row: die | Lampe | ist | groß | چراغ بزرگ است
+row: das | Bett | ist | groß | تخت بزرگ است
+
+practice:
+Das Zimmer ist klein, aber gut. | اتاق کوچک است، اما خوب است.
+Jonas ist groß. | یوناس قدبلند است.
+Das Buch ist neu. | کتاب نو است.
+Der Tisch ist alt, aber gut. | میز کهنه است، اما خوب است.
+Der Stuhl? Er ist klein. | صندلی؟ کوچک است.
+Die Tür ist alt. | در کهنه است.
+Das Bild ist sehr groß! | عکس خیلی بزرگ است!

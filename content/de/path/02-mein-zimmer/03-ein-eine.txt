@@ -1,0 +1,48 @@
+code: de-u02-l03
+title: ein یا eine؟
+can_do: بگویی «یک ...» و بدانی کی ein بگویی و کی eine.
+
+scene: لنا برای کمک آمده. با هم جعبه‌ها و چمدان وندا را باز می‌کنند و برای هر چیز جایی پیدا می‌کنند.
+image: Wanda's room in the afternoon, boxes open on the floor. Lena, in her yellow sweater and round glasses, holds up a small key on a ring; Wanda unpacks a desk lamp from a box. Behind them a simple bed, an old wardrobe and a tall window with a view of Berlin rooftops.
+Lena: Hallo, Wanda! Oh, ein Schlüssel! | سلام، وندا! اوه، یک کلید!
+Wanda: Danke, Lena! Und hier ist eine Lampe. | ممنون، لنا! اینجا هم یک چراغ هست.
+- Danke, Lena! Und hier ist ein Lampe. | ممنون، لنا! اینجا هم یک چراغ هست.
+- Gute Nacht, Lena! | شب بخیر، لنا!
+why: Lampe از اسم‌های die است، پس «یک» برایش eine است. لنا هم تازه آمده؛ وقت خواب نیست.
+Lena: Das ist ein Bett, und das ist ein Schrank. | این یک تخت است، و این یک کمد.
+Wanda: Ja! Und das Fenster ist hier. | آره! پنجره هم اینجاست.
+- Ja! Und der Fenster ist hier. | آره! پنجره هم اینجاست.
+- Nein! Das ist ein Taxi. | نه! این یک تاکسی است.
+why: Fenster از اسم‌های das است: das Fenster. و آن تخت و کمد است، نه تاکسی!
+Lena: Sehr gut! | خیلی خوب!
+role: Wanda
+
+new:
+Bett | Das ist ein Bett. | این یک تخت است. | use: Bett یعنی «تخت‌خواب»: das Bett. | tip: e کوتاه است و tt یک «ت» واضح: «بِت».
+Schrank | Hier ist ein Schrank. | یک کمد اینجاست. | use: Schrank یعنی «کمد»، کمدِ لباس یا کمدِ آشپزخانه: der Schrank. | tip: sch مثل «ش» است و a کوتاه: «شرانک».
+Fenster | Das Fenster ist hier. | پنجره اینجاست. | use: Fenster یعنی «پنجره»: das Fenster. | tip: er آخر نرم است و تقریباً «ا» شنیده می‌شود: «فِنستا».
+Schlüssel | Ein Schlüssel! Danke! | یک کلید! ممنون! | use: Schlüssel یعنی «کلید»: der Schlüssel. | tip: Schl یعنی «شل»، و ü را مثل tschüss بگو: «شلوسِل».
+
+teaches:
+eine | یک (برای اسم‌های die) | Das ist eine Lampe. | این یک چراغ است. | note: eine هم یعنی «یک»، ولی برای اسم‌های die: die Lampe، پس eine Lampe. e آخرش نرم خوانده می‌شود: «آینه».
+
+pattern: ein برای der و das، eine برای die
+ask: بشنو: ein Bett و eine Lampe. کدام یک «ـه» آخرش دارد؟
+see: Das ist ein Bett. | این یک تخت است.
+see: Das ist eine Lampe. | این یک چراغ است.
+note: در فارسی «یک» همیشه «یک» است.
+note: آلمانی دو «یک» دارد: ein برای اسم‌های der و das، و eine برای اسم‌های die.
+note: پس اگر der، die یا das یک اسم را بدانی، «یک»ش را هم می‌دانی.
+row: der | Tisch | *ein* | Tisch | میز، یک میز
+row: die | Lampe | *eine* | Lampe | چراغ، یک چراغ
+row: das | Bett | *ein* | Bett | تخت، یک تخت
+row: der | Schlüssel | *ein* | Schlüssel | کلید، یک کلید
+
+practice:
+Das ist eine Tür. | این یک در است.
+Hier ist ein Schlüssel. | یک کلید اینجاست.
+Das ist ein Bett, und das ist ein Schrank. | این یک تخت است، و این یک کمد.
+Ein Stuhl und eine Lampe, bitte. | یک صندلی و یک چراغ، لطفاً.
+Der Schrank ist hier. | کمد اینجاست.
+Was ist das? Ein Fenster? | این چیست؟ یک پنجره؟
+Eine Lampe? Danke, Lena! | یک چراغ؟ ممنون، لنا!

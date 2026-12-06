@@ -1,0 +1,44 @@
+code: de-u18-l02
+title: تب دارید؟
+can_do: در مطب بگویی وقت داری، بگویی تب و درد داری و بفهمی چند قرص بخوری.
+
+scene: مطبِ دکترِ خانوادگی نزدیک خانه. منشی پشت میز است و وندا را صدا می‌زند. بعد دکتر، زنی آرام و مهربان، تب وندا را اندازه می‌گیرد: سی‌ونه درجه!
+image: A bright, calm doctor's practice in Berlin with plants and a white examination couch. The Ärztin, a kind woman with short dark hair and a white coat, reads a digital thermometer and holds out a small box of tablets to Wanda, who sits wrapped in her teal scarf, pale and tired. Through the open door, the Arzthelferin at the reception desk with her headset.
+Arzthelferin: Guten Morgen! Haben Sie einen Termin? | صبح بخیر! وقت دارید؟
+Wanda: Ja, um neun Uhr. Ich heiße Wanda Ahmadi. | بله، ساعت نُه. اسم من وندا احمدی است.
+- Nein, um neun Uhr. Ich heiße Wanda Ahmadi. | نه، ساعت نُه. اسم من وندا احمدی است.
+- Ja, ich bin die Ärztin. | بله، من دکتر هستم.
+why: وندا وقت گرفته، پس «بله» و ساعتش را می‌گوید. «نه» با ساعتِ وقت جور نیست، و وندا بیمار است، نه دکتر!
+Ärztin: Guten Morgen! Haben Sie Fieber? | صبح بخیر! تب دارید؟
+Wanda: Ja, 39 Grad. Und ich habe Schmerzen. | بله، سی‌ونه درجه. و درد دارم.
+- Nein, 39 Grad. Ich bin gesund. | نه، سی‌ونه درجه. سالمم.
+- Ja, ich habe Fieber für Sie. | بله، برای شما تب دارم.
+why: سی‌ونه درجه یعنی تب بالا، پس جواب «بله» است و وندا سالم نیست.
+Ärztin: Nehmen{=خوردن (قرص)} Sie diese Tabletten, zwei am Tag. | این قرص‌ها را بخورید، روزی دوتا.
+role: Wanda
+
+new:
+Fieber | Das Fieber ist 39 Grad. | تب سی‌ونه درجه است. | use: Fieber یعنی «تب»: وقتی بدنت داغ است و دماسنج بیشتر از ۳۷ درجه نشان می‌دهد. اسمی از das است. | tip: ie یک «ای»ِ کشیده است: «فیبِر». r آخر خیلی نرم است.
+Fieber haben | Ich habe Fieber. | تب دارم. | use: یعنی «تب داشتن». درست مثل فارسی: Ich habe Fieber یعنی «تب دارم». | tip: habe و Fieber را به هم بچسبان: «هابه فیبِر».
+Tablette | Nehmen{=خوردن (قرص)} Sie eine Tablette. | یک قرص بخورید. | use: Tablette یعنی «قرص». حواست باشد: «تبلت» در فارسی دستگاه است، ولی Tablette در آلمانی «قرص» است! آلمانی قرص را nehmen می‌کند («برمی‌دارد»)، فارسی «می‌خورد». | tip: تکیه روی le است: «تابلِته».
+Schmerz | Der Schmerz ist im Kopf. | درد توی سر است. | use: Schmerz یعنی «درد». وقتی جایی‌ات درد می‌کند، معمولاً جمعش را می‌گویی: Ich habe Schmerzen. | tip: sch مثل «ش» و z مثل «تس»: «شمِرتس».
+
+pattern: جمعِ Schmerz و Tablette
+ask: دکتر گفت diese Tabletten و وندا گفت Ich habe Schmerzen. بشنو: آخرِ Tablette و Schmerz در جمع چه آمده؟
+see: Ich habe Schmerzen. | درد دارم.
+see: Nehmen{=خوردن (قرص)} Sie diese Tabletten. | این قرص‌ها را بخورید.
+note: جمعِ Schmerz با en است: die Schmerzen.
+note: جمعِ Tablette فقط یک n می‌گیرد، مثل die Lampen: die Tabletten.
+note: Fieber را مثل Hunger با haben می‌گوییم و جمع ندارد: Ich habe Fieber.
+row: der | Schmerz | die | *Schmerzen* | درد، دردها
+row: die | Tablette | die | *Tabletten* | قرص، قرص‌ها
+row: ich | habe | *Fieber* | من تب دارم
+
+practice:
+Ich habe Fieber. | تب دارم.
+Lukas, hast du auch Fieber? | لوکاس، تو هم تب داری؟
+Ich habe Schmerzen. | درد دارم.
+Nehmen{=خوردن (قرص)} Sie eine Tablette, bitte. | لطفاً یک قرص بخورید.
+Die Tabletten sind in der Apotheke. | قرص‌ها در داروخانه هستند.
+Ich nehme{=خوردن (قرص)} zwei Tabletten am Tag. | روزی دو قرص می‌خورم.
+Wanda hat 39 Grad Fieber. | وندا سی‌ونه درجه تب دارد.

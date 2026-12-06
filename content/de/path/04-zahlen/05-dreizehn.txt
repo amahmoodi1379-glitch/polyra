@@ -1,0 +1,46 @@
+code: de-u04-l05
+title: سیزده تا شانزده
+can_do: از سیزده تا شانزده بشمری و بفهمی این عددها چطور ساخته می‌شوند.
+
+scene: یک دانشجوی تازه به خوابگاه آمده. فلیکس قرار است کلید را به او برساند، ولی شمارهٔ اتاقش را درست نشنیده.
+image: The upper floor corridor of the residence, doors numbered 13 to 16. Felix, headphones round his neck, holds a key and looks unsure between two doors; Wanda, coming up the stairs with a bag, points him to the right door.
+Felix: Wanda, Zimmer vierzehn? | وندا، اتاق چهارده؟
+Wanda: Nein, sechzehn! Die Zahl ist sechzehn. | نه، شانزده! عدد شانزده است.
+- Nein, sechs! Die Zahl ist sechzehn. | نه، شش! عدد شانزده است.
+- Nein, sechzehn! Der Zahl ist sechzehn. | نه، شانزده! عدد شانزده است.
+why: sechs یعنی «شش»، نه «شانزده». و Zahl از اسم‌های die است: die Zahl.
+Felix: Und dreizehn und fünfzehn? | سیزده و پانزده چی؟
+Wanda: Dreizehn ist hier, und fünfzehn ist dort. | سیزده اینجاست، و پانزده آنجا.
+- Dreizehn ist hier, und fünf ist dort. | سیزده اینجاست، و پنج آنجا.
+- Gute Nacht, Felix! | شب بخیر، فلیکس!
+why: فلیکس fünfzehn («پانزده») را پرسید، نه fünf («پنج»). و هنوز روز است!
+Felix: Danke, Wanda! | ممنون، وندا!
+role: Wanda
+
+new:
+dreizehn | Zimmer dreizehn ist hier. | اتاق سیزده اینجاست. | use: dreizehn یعنی «سیزده»: drei و zehn با هم. | tip: «درای-تسین»؛ تأکید روی drei.
+vierzehn | Vierzehn Studenten lernen Deutsch. | چهارده دانشجو آلمانی یاد می‌گیرند. | use: vierzehn یعنی «چهارده»: vier و zehn. | tip: «فیر-تسین».
+fünfzehn | Fünfzehn Hefte, bitte. | پانزده دفتر، لطفاً. | use: fünfzehn یعنی «پانزده»: fünf و zehn. | tip: «فونف-تسین».
+sechzehn | Zimmer sechzehn ist dort. | اتاق شانزده آنجاست. | use: sechzehn یعنی «شانزده». دقت کن: s آخرِ sechs اینجا می‌افتد! | tip: ch اینجا نرم است، مثل ich: «زِش-تسین».
+Zahl | Die Zahl ist sechzehn. | عدد شانزده است. | use: Zahl یعنی «عدد»: die Zahl. | tip: Z «تس» است و h خوانده نمی‌شود: «تسال».
+
+pattern: سیزده = سه + ده
+ask: بشنو: drei و dreizehn. dreizehn از چه ساخته شده؟
+see: Zimmer drei ist dort. | اتاق سه آنجاست.
+see: Zimmer dreizehn ist hier. | اتاق سیزده اینجاست.
+note: در فارسی هم «سیزده» از «سه» و «ده» آمده.
+note: آلمانی هم همین کار را می‌کند: drei و zehn می‌شود dreizehn، vier و zehn می‌شود vierzehn.
+note: فقط حواست به sechzehn باشد: s آخرِ sechs در آن نیست.
+note: یازده و دوازده جدا هستند: elf و zwölf.
+row: drei | *dreizehn* | سه، سیزده
+row: vier | *vierzehn* | چهار، چهارده
+row: fünf | *fünfzehn* | پنج، پانزده
+row: sechs | *sechzehn* | شش، شانزده
+
+practice:
+Dreizehn, vierzehn, fünfzehn, sechzehn! | سیزده، چهارده، پانزده، شانزده!
+Wo ist Zimmer fünfzehn? | اتاق پانزده کجاست؟
+Die Klasse hat vierzehn Studenten. | کلاس چهارده دانشجو دارد.
+Die Zahl? Sechzehn! | عدد؟ شانزده!
+Lukas ist sechzehn Jahre alt? Nein, 22! | لوکاس شانزده سالشه؟ نه، ۲۲!
+Zimmer vierzehn ist hier, und sechzehn ist dort. | اتاق چهارده اینجاست، و شانزده آنجا.

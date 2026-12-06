@@ -1,0 +1,55 @@
+code: de-u13-l08
+title: کدام کاپشن؟
+can_do: بپرسی «کدام؟» و با «این» جواب بدهی.
+
+scene: یک فروشگاه لباس در خیابان اصلی. فروشنده سه کاپشن جلوی وندا گذاشته. وندا پالتوی شتری‌رنگش را دارد، ولی برای برف کاپشن و کفش گرم لازم دارد.
+image: A bright clothing shop on a busy Berlin street, early December. The Verkäufer shows Wanda three warm winter jackets laid on the counter; Wanda, wearing her oversized camel coat, touches one of them. Mia, excited, holds up a dress and a skirt from a rack and points at a shelf of winter boots. Christmas lights in the shop window.
+Verkäufer: Welche Jacke möchten Sie? | کدام کاپشن را می‌خواهید؟
+Wanda: Diese hier, bitte! | این یکی، لطفاً!
+- Dieser hier, bitte! | این یکی، لطفاً!
+- Welche hier, bitte! | کدام یکی، لطفاً!
+why: Jacke از اسم‌های die است، پس diese، مثل die. و فروشنده پرسیده «کدام؟»؛ وندا باید جواب بدهد، نه دوباره بپرسد.
+Mia: Und dieser Mantel? Er ist sehr schön! | و این پالتو؟ خیلی قشنگ است!
+Wanda: Ich habe einen Mantel. Aber ich brauche Schuhe! | من پالتو دارم. ولی کفش لازم دارم!
+- Ich habe ein Mantel. Aber ich brauche Schuhe! | من پالتو دارم. ولی کفش لازم دارم!
+- Ich habe einen Mantel. Aber ich brauche Suppe! | من پالتو دارم. ولی سوپ لازم دارم!
+why: Mantel از اسم‌های der است و بعد از habe می‌شود einen Mantel. و در مغازهٔ لباس که سوپ نمی‌فروشند!
+Mia: Welche Schuhe? Und welches Kleid? Und der Rock? | کدام کفش‌ها؟ و کدام پیراهن؟ و این دامن؟
+role: Wanda
+
+new:
+Jacke | Die Jacke ist warm. | کاپشن گرم است. | use: Jacke یعنی «کاپشن» یا «ژاکت»: لباسی که روی لباس‌های دیگر می‌پوشی. | tip: J مثل «ی» و a کوتاه: «یاکه».
+Mantel | Ich habe einen Mantel. | من پالتو دارم. | use: Mantel یعنی «پالتو». با «مانتو»ی فارسی اشتباهش نکن: Mantel پالتوی بلند و گرمِ زمستانی است. | tip: a کوتاه است: «مانتل».
+Kleid | Das Kleid ist schön. | پیراهن قشنگ است. | use: Kleid یعنی «پیراهن زنانه»، لباسی یک‌تکه از بالا تا پایین. | tip: ei مثل «آی» و d آخر مثل «ت»: «کلایت».
+Rock | Der Rock ist kurz. | دامن کوتاه است. | use: Rock یعنی «دامن». با موسیقی راک کاری ندارد! | tip: o کوتاه و r از ته گلو: «رُک».
+Schuh | Ich brauche Schuhe. | کفش لازم دارم. | use: Schuh یعنی «کفش». چون کفش جفت است، بیشتر جمعش را می‌گوییم: Schuhe. | tip: sch مثل «ش»، u کشیده و h خوانده نمی‌شود: «شو».
+welcher | Welche Jacke möchten Sie? | کدام کاپشن را می‌خواهید؟ | use: welcher یعنی «کدام». مثل der، die، das سه شکل دارد: welcher، welche، welches. | tip: w مثل «و» و ch نرم: «وِلشا».
+
+teaches:
+dieser | این | Dieser Mantel ist schön. | این پالتو قشنگ است. | note: dieser یعنی «این»، وقتی به یک چیزِ مشخص اشاره می‌کنی. مثل der، die، das سه شکل دارد: dieser Mantel، diese Jacke، dieses Kleid.
+
+pattern: کدام؟ این!
+ask: بشنو: Welche Jacke? Diese hier! آخرِ welche و diese را با die Jacke مقایسه کن.
+see: Welche Jacke möchten Sie? | کدام کاپشن را می‌خواهید؟
+see: Dieser Mantel ist schön. | این پالتو قشنگ است.
+note: welcher یعنی «کدام» و dieser یعنی «این». آخرشان مثل der، die، das عوض می‌شود.
+note: اسم‌های der: welcher، dieser؛ r آخرشان مثل der است.
+note: اسم‌های die و چندتا: welche، diese؛ e آخرشان مثل die است.
+note: اسم‌های das: welches، dieses؛ s آخرشان مثل das است.
+note: Schuh با e جمع می‌شود: die Schuhe.
+row: *welcher* | Mantel | کدام پالتو؟
+row: *welche* | Jacke | کدام کاپشن؟
+row: *welches* | Kleid | کدام پیراهن؟
+row: *dieser* | Mantel | این پالتو
+row: *diese* | Jacke | این کاپشن
+row: *dieses* | Kleid | این پیراهن
+row: der | Schuh | die | *Schuhe* | کفش، کفش‌ها
+
+practice:
+Welche Jacke möchten Sie? | کدام کاپشن را می‌خواهید؟
+Welches Kleid magst du? | کدام پیراهن را دوست داری؟
+Diese Schuhe sind schön! | این کفش‌ها قشنگ‌اند!
+Der Rock ist kurz. | دامن کوتاه است.
+Ich nehme diese Jacke. | این کاپشن را برمی‌دارم.
+Welcher Mantel ist neu? | کدام پالتو نو است؟
+Dieses Kleid ist sehr schön. | این پیراهن خیلی قشنگ است.

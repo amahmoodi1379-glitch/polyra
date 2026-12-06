@@ -1,0 +1,41 @@
+code: de-u19-l01
+title: در ایستگاه قطار
+can_do: در ایستگاه قطار بلیت بخری و بپرسی قطار کجاست.
+
+scene: تعطیلات عید پاک. امیر، برادر وندا، دیروز از تهران به برلین رسیده. امروز صبح با هم به ایستگاه مرکزی برلین آمده‌اند تا با قطار به هامبورگ بروند. امیر از دیدن این ایستگاهِ شیشه‌ای و چندطبقه شگفت‌زده است.
+image: Inside Berlin's huge glass main railway station, with several levels, escalators and a sleek white train below. At a ticket counter, Wanda leans towards the Verkäufer, a friendly man with a short ginger beard behind the glass, holding up two fingers. Amir, 18, thin with a black quiff and a football jersey, stares up at the glass roof with his mouth open, a backpack on one shoulder.
+Wanda: Guten Tag! Zwei Fahrkarten nach Hamburg, bitte. | روز بخیر! دو بلیت به هامبورگ، لطفاً.
+- Guten Tag! Zwei Brötchen nach Hamburg, bitte. | روز بخیر! دو نان به هامبورگ، لطفاً.
+- Guten Appetit! Zwei Fahrkarten nach Hamburg. | نوش جان! دو بلیت به هامبورگ.
+why: در ایستگاه قطار بلیت می‌خرند، نه نان! و برای سلام به فروشنده guten Tag می‌گوییم؛ guten Appetit برای سرِ غذاست.
+Verkäufer: Bitte schön! Der Zug steht auf Gleis 5. | بفرمایید! قطار روی سکوی ۵ است.
+Amir: Gleis 5? Wo ist das? | سکوی ۵؟ کجاست؟
+Wanda: Dort, rechts! | آنجا، سمت راست!
+- Dort, Mama! | آنجا، مامان!
+- Guten Appetit, Amir! | نوش جان، امیر!
+why: امیر پرسید سکو کجاست؛ وندا جایش را نشان می‌دهد. مامان که اینجا نیست، و کسی هم غذا نمی‌خورد!
+Amir: Der Bahnhof ist so groß! Und der Zug ist schnell? | ایستگاه خیلی بزرگ است! قطار هم سریع است؟
+Wanda: Ja, sehr schnell. Die Bahn ist super! | آره، خیلی سریع. قطار عالی است!
+- Nein, der Zug ist sehr schnell. | نه، قطار خیلی سریع است.
+- Ja, der Bahnhof ist sehr klein. | آره، ایستگاه خیلی کوچک است.
+why: امیر پرسید قطار سریع است یا نه؛ جواب «آره، خیلی سریع» است. «نه» با «خیلی سریع» جور نیست، و ایستگاه هم بزرگ است، نه کوچک.
+role: Wanda
+
+new:
+Bahnhof | Der Bahnhof ist so groß! | ایستگاه خیلی بزرگ است! | use: Bahnhof یعنی «ایستگاه قطار». برای اتوبوس Haltestelle را می‌شناسی؛ برای قطار Bahnhof می‌گوییم. | tip: h وسط تقریباً شنیده نمی‌شود: «بان‌هوف». o کشیده است.
+Zug | Der Zug ist schnell. | قطار سریع است. | use: Zug یعنی «قطار». اسمی از der است: der Zug. | tip: z اول مثل «تس» است و g آخر مثل «ک»: «تسوک».
+Bahn | Ich fahre mit der Bahn. | با قطار می‌روم. | use: Bahn یعنی «راه‌آهن» یا «قطار». Ich fahre mit der Bahn یعنی «با قطار می‌روم». U-Bahn را می‌شناسی؛ قطارِ زیرِ زمین! | tip: h فقط a را کشیده می‌کند: «بان».
+Fahrkarte | Eine Fahrkarte nach Hamburg, bitte. | یک بلیت به هامبورگ، لطفاً. | use: Fahrkarte یعنی «بلیت» قطار، اتوبوس یا مترو. از fahren و Karte ساخته شده: «کارتِ رفتن». | tip: «فارکارته»؛ h در Fahr شنیده نمی‌شود و فقط a را کشیده می‌کند.
+Gleis | Der Zug steht auf Gleis 5. | قطار روی سکوی ۵ است. | use: Gleis یعنی «سکو» یا «ریل» در ایستگاه قطار. شماره‌اش را روی تابلو می‌بینی: Gleis 5. | tip: ei مثل «آی» است و s آخر مثل «س»: «گلایس».
+
+teaches:
+Fahrkarten | بلیت‌ها | Zwei Fahrkarten, bitte. | دو بلیت، لطفاً. | note: Fahrkarten جمعِ Fahrkarte است: یک n آخرش می‌آید، مثل die Lampen. وقتی برای دو نفر بلیت می‌خری، این را می‌گویی.
+
+practice:
+Eine Fahrkarte nach Hamburg, bitte. | یک بلیت به هامبورگ، لطفاً.
+Zwei Fahrkarten, bitte. | دو بلیت، لطفاً.
+Wo ist der Bahnhof? | ایستگاه قطار کجاست؟
+Der Zug steht auf Gleis 5. | قطار روی سکوی ۵ است.
+Ich fahre mit der Bahn. | با قطار می‌روم.
+Die Fahrkarte kostet 30 Euro. | بلیت سی یورو است.
+Der Bahnhof ist groß. | ایستگاه بزرگ است.
